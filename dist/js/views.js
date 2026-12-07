@@ -55,7 +55,7 @@ export async function viewToday(root, go) {
   const paused = getSession();
   mergeStars(h.stars);                                   // ดาวจากเครื่องอื่น
   root.innerHTML = header() + demoNote();
-  if (h.access && h.access.level === 'free') root.appendChild(el(`<div class="row"><span class="tag" id="freeTag">ช่วงเปิดตัว ใช้ฟรีทุกคอร์สถึง ${esc(freeLast(h.access.until))}</span></div>`));
+  if (h.access && h.access.level === 'free') root.appendChild(el(`<div class="row"><span class="tag" id="freeTag">ช่วงเปิดตัว ใช้ฟรีทุกคอร์ส${h.access.until ? `ถึง ${esc(freeLast(h.access.until))}` : ''}</span></div>`));
   if (h.access && h.access.level === 'trial') root.appendChild(el(`<div class="row"><span class="tag" id="trialTag">สัปดาห์ทดลองฟรี</span><a class="link" href="#buy">ดูราคาคอร์ส</a></div>`));
   if (h.access && h.access.level === 'review') root.appendChild(el('<div class="card" id="trialEnded"><h2>จบสัปดาห์ทดลองฟรีแล้ว</h2><p class="small">ยังทบทวนข้อที่เคยเรียนได้ต่อ ส่วนบทเรียนใหม่เปิดเมื่อซื้อคอร์ส</p><a class="btn" href="#buy">ดูราคาคอร์ส</a></div>'));
   if (h.content_missing) root.appendChild(el(h.pointer.week === 1 ? '<div class="card" id="soonCard"><h2>บทเรียนกำลังจะเปิด</h2><p class="small">เนื้อหาสัปดาห์แรกอยู่ระหว่างตรวจครั้งสุดท้าย เปิดให้เรียนเร็ว ๆ นี้ ระหว่างนี้ลองวัดระดับฟรีได้</p><a class="btn quiet" href="placement.html">วัดระดับฟรี</a></div>' : '<div class="card"><h2>จบเนื้อหาที่มีแล้ว</h2><p class="small">สัปดาห์ถัดไปยังไม่มีเนื้อหา</p></div>'));
@@ -111,7 +111,7 @@ export async function viewBuy(root, go, msg) {
   if (msg) root.appendChild(el(`<div class="note" id="buyMsg">${esc(msg)}</div>`));
   const hh = await api.home().catch(() => null);
   const free = !!(hh && hh.access && hh.access.level === 'free');
-  if (free) root.appendChild(el(`<div class="card" id="freeCard"><h2>ช่วงเปิดตัว ใช้ฟรีทุกคอร์ส</h2><p>เรียนได้ครบทุกสัปดาห์ ทำชุดย่อยและชุดวัดผลได้ ถึง <b>${esc(freeLast(hh.access.until))}</b> ไม่ต้องจ่ายอะไร</p><p class="small">หลังจากนั้นความคืบหน้าและดาวยังอยู่ครบ เรียนสัปดาห์ที่เหลือต่อได้ด้วยราคาด้านล่าง</p><a class="btn" href="#today">ไปเรียนต่อ</a></div>`));
+  if (free) root.appendChild(el(`<div class="card" id="freeCard"><h2>ช่วงเปิดตัว ใช้ฟรีทุกคอร์ส</h2><p>เรียนได้ครบทุกสัปดาห์ ทำชุดย่อยและชุดวัดผลได้${hh.access.until ? ` ถึง <b>${esc(freeLast(hh.access.until))}</b>` : ''} ไม่ต้องจ่ายอะไร</p><p class="small">${hh.access.until ? 'หลังจากนั้น' : 'ถ้าวันหนึ่งช่วงฟรีสิ้นสุด เราจะแจ้งล่วงหน้าอย่างน้อย 30 วัน'} ความคืบหน้าและดาวยังอยู่ครบ เรียนต่อได้ด้วยราคาด้านล่าง</p><a class="btn" href="#today">ไปเรียนต่อ</a></div>`));
   const live = !free && !!(s && !s.error && s.prices);
   if (!live) {                                             // ยังไม่ล็อกอิน ระบบชำระเงินขัดข้อง หรือช่วงใช้ฟรี: แสดงราคาจากกติกาเดียวกับเซิร์ฟเวอร์ แต่ไม่มีปุ่มซื้อ
     const keep = s && !s.error ? s : null;
