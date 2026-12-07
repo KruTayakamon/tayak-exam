@@ -1,0 +1,239 @@
+# โพสต์สัปดาห์ 7–13 ธ.ค. 2569 · บอส 7 ธ.ค.: "เตรียมโพสต์ใหม่ 1 สัปดาห์ เริ่มวันจันทร์ ใน comment ให้มีคำตอบด้วย" · draft รอบอสอนุมัติ
+# คอมเมนต์แรกสร้างอัตโนมัติจาก tools/make_posts.py (เฉลย + ลิงก์ + comment_note ใน marketing/config.yaml)
+# หัวข้อผสม A2–B1 ให้คนเพิ่งรู้จักเข้ามาได้ง่าย · ไม่ใช้ข้อจากคลังที่ขาย · บริบทผู้ใหญ่ทั่วไป
+# ลำดับ: จ. quiz · อ. word · พ. trap · พฤ. quiz · ศ. class · ส. tip · อา. recap
+
+- id: mk-quiz-0006
+  type: quiz
+  course: b1
+  topic: indirect-questions
+  status: draft
+  head: "โจทย์วันจันทร์ · ถามทางให้สุภาพ"
+  stem: "Excuse me, could you tell me where ____?"
+  choices:
+    - {t: the station is, why: "ถามแบบสุภาพ ประโยคหลัง where ==เรียงแบบบอกเล่า== คือ ประธาน + is"}
+    - {t: is the station, why: "สลับ is ไว้หน้าใช้กับคำถามตรง ๆ แต่หลัง could you tell me ต้องเรียงแบบบอกเล่า"}
+    - {t: does the station, why: "does ใช้กับ be ไม่ได้ และคำถามซ้อนไม่ต้องมี does"}
+    - {t: the station, why: "ขาดกริยา is ไปเลย ประโยคไม่ครบ"}
+  caption: "ถามทางคนแปลกหน้าให้สุภาพ คนไทยพลาดข้อนี้กันเยอะมาก\nตอบในคอมเมนต์ก่อนนะ แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "Do you know what time ____?"
+      choices:
+        - {t: the shop opens, why: "หลัง Do you know ใช้ ==ประธาน + กริยา== เหมือนประโยคบอกเล่า"}
+        - {t: does the shop open, why: "does ใช้กับคำถามตรงเท่านั้น คำถามซ้อนไม่ต้องมี"}
+        - {t: the shop does open, why: "ไม่ต้องใส่ does เลย ใช้ opens ได้ทันที"}
+        - {t: opens the shop, why: "กริยาวางหน้าประธานไม่ได้ในประโยคแบบนี้"}
+    - stem: "I wonder ____ the meeting will finish on time."
+      choices:
+        - {t: if, why: "คำถามใช่ไหมแบบซ้อน ใช้ ==if หรือ whether=="}
+        - {t: that, why: "that ใช้กับข้อความบอกเล่า ไม่ใช้กับคำถาม"}
+        - {t: what, why: "what ต้องถามหาสิ่งของ ประโยคนี้ไม่ขาดสิ่งของ"}
+        - {t: does, why: "does ไม่ใช้เชื่อมคำถามซ้อนแบบนี้"}
+    - stem: "Can you tell me how much ____?"
+      choices:
+        - {t: this bag costs, why: "หลัง how much ใช้ ==ประธาน + กริยา== คือ this bag costs"}
+        - {t: does this bag cost, why: "does ใช้กับคำถามตรง ไม่ใช้หลัง can you tell me"}
+        - {t: costs this bag, why: "กริยาวางหน้าประธานไม่ได้"}
+        - {t: this bag cost, why: "this bag เป็นเอกพจน์ ต้องเติม s เป็น costs"}
+    - stem: "Could you tell me ____ the toilets are?"
+      choices:
+        - {t: where, why: "ถามสถานที่ใช้ ==where== แล้วตามด้วย ประธาน + are"}
+        - {t: what, why: "what ไม่ได้ถามสถานที่"}
+        - {t: who, why: "who ใช้ถามคน ไม่ใช่สถานที่"}
+        - {t: when, why: "when ใช้ถามเวลา"}
+
+- id: mk-word-0003
+  type: word
+  course: b1
+  topic: work-vocabulary
+  status: draft
+  head: "คำศัพท์ที่ทำงาน · เลื่อนนัดแบบมืออาชีพ"
+  word: postpone
+  pos: (verb)
+  th: เลื่อนออกไป (ยังไม่ยกเลิก)
+  example: We have to postpone the meeting until next Monday.
+  example_th: เราต้องเลื่อนประชุมไปเป็นวันจันทร์หน้า
+  caption: "เลื่อนนัด ไม่ใช่ยกเลิกนัด ภาษาอังกฤษใช้คนละคำ\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}"
+  more:
+    - stem: "The concert was ____ because of the storm. It will be next week instead."
+      choices:
+        - {t: postponed, why: "ยังจัดอยู่แต่ย้ายวัน ใช้ ==postponed=="}
+        - {t: cancelled, why: "cancelled แปลว่ายกเลิกเลย แต่ประโยคบอกว่ายังจัดสัปดาห์หน้า"}
+        - {t: delayed to, why: "delayed to ตามด้วยประธานแบบนี้ไม่เป็นธรรมชาติ"}
+        - {t: moved on, why: "moved on แปลว่าก้าวต่อไป ไม่ใช่เลื่อนวัน"}
+    - stem: "Can we postpone the call ____ Friday?"
+      choices:
+        - {t: until, why: "เลื่อนไปถึงวันไหน ใช้ ==postpone until== (หรือ to)"}
+        - {t: for, why: "postpone for ตามด้วยระยะเวลา เช่น for a week ไม่ใช่วัน"}
+        - {t: at, why: "at ใช้กับเวลาเป็นจุด ไม่ใช้กับวัน"}
+        - {t: since, why: "since แปลว่าตั้งแต่ ใช้กับเรื่องที่ผ่านมาแล้ว"}
+    - stem: "Sorry, the flight is ____. It will leave two hours late."
+      choices:
+        - {t: delayed, why: "ออกช้ากว่ากำหนดไม่กี่ชั่วโมง ใช้ ==delayed=="}
+        - {t: postponed, why: "postponed ใช้กับนัดหรืองานที่ย้ายวัน ไม่ใช้กับเที่ยวบินช้า"}
+        - {t: cancelled, why: "cancelled แปลว่าไม่บินแล้ว แต่ประโยคบอกว่าจะออก"}
+        - {t: late on, why: "late on ไม่ใช่วลีที่ใช้บอกเที่ยวบินช้า"}
+    - stem: "Please don't ____ your dental check-up again. It's important."
+      choices:
+        - {t: put off, why: "put off = ==เลื่อนออกไป== แบบภาษาพูด ความหมายเดียวกับ postpone"}
+        - {t: put on, why: "put on แปลว่าสวมใส่"}
+        - {t: put up, why: "put up แปลว่าติดตั้ง หรือให้ที่พัก"}
+        - {t: put in, why: "put in แปลว่าใส่เข้าไป"}
+
+- id: mk-trap-0004
+  type: trap
+  course: a2
+  topic: agree
+  status: draft
+  head: "จุดที่คนไทยพลาดบ่อย"
+  wrong: I am agree with you.
+  right: I agree with you.
+  note: "agree เป็น ==กริยาอยู่แล้ว== ไม่ต้องมี am · ไม่เห็นด้วยพูดว่า I don't agree"
+  caption: "ประโยคนี้ได้ยินในห้องประชุมบ่อยมาก แต่ผิดนิดเดียว\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}"
+  more:
+    - stem: "\"I think we should start earlier.\" \"Yes, I ____.\""
+      choices:
+        - {t: agree, why: "agree เป็นกริยา ใช้ตรง ๆ ได้เลย ==I agree=="}
+        - {t: am agree, why: "am ใช้กับ agree ไม่ได้ เพราะ agree เป็นกริยาอยู่แล้ว"}
+        - {t: agreed, why: "agreed เป็นอดีต แต่กำลังตอบตอนนี้"}
+        - {t: am agreeing, why: "agree ไม่ค่อยใช้รูป -ing ในความหมายนี้"}
+    - stem: "I'm sorry, but I don't ____ with that idea."
+      choices:
+        - {t: agree, why: "ปฏิเสธใช้ ==don't agree=="}
+        - {t: agreed, why: "หลัง don't ใช้กริยารูปเดิม"}
+        - {t: am agree, why: "don't กับ am ใช้ด้วยกันไม่ได้"}
+        - {t: agreement, why: "agreement เป็นคำนาม ใช้หลัง don't ไม่ได้"}
+    - stem: "Does your manager ____ with the new plan?"
+      choices:
+        - {t: agree, why: "หลัง does ใช้ ==กริยารูปเดิม== agree"}
+        - {t: agrees, why: "มี does แล้ว ไม่ต้องเติม s ซ้ำ"}
+        - {t: is agree, why: "does กับ is ใช้ด้วยกันไม่ได้"}
+        - {t: agreed, why: "หลัง does ไม่ใช้รูปอดีต"}
+    - stem: "We all ____ that the price is too high."
+      choices:
+        - {t: agree, why: "we ใช้ ==agree== รูปเดิม ไม่เติม s"}
+        - {t: are agree, why: "are ใช้กับ agree ไม่ได้"}
+        - {t: agrees, why: "ประธาน we ไม่เติม s ที่กริยา"}
+        - {t: agreeing, why: "-ing ยืนเดี่ยวเป็นกริยาหลักไม่ได้"}
+
+- id: mk-quiz-0007
+  type: quiz
+  course: b1
+  topic: verb-ing
+  status: draft
+  head: "โจทย์วันพฤหัส · ปิดอีเมลให้ถูก"
+  stem: I'm looking forward to ____ from you soon.
+  choices:
+    - {t: hearing, why: "to ในวลีนี้เป็นคำบุพบท ตามด้วย ==กริยา -ing=="}
+    - {t: hear, why: "to ตรงนี้ไม่ใช่ to หน้ากริยา จึงใช้รูปเดิมไม่ได้"}
+    - {t: heard, why: "รูปอดีตใช้หลัง to ไม่ได้"}
+    - {t: be heard, why: "รูปถูกกระทำไม่ตรงความหมาย และต้องเป็น -ing"}
+  caption: "ประโยคปิดอีเมลยอดฮิต แต่คนเขียนผิดกันเยอะมาก\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "I'm used to ____ up early. I do it every day."
+      choices:
+        - {t: getting, why: "be used to = ==ชินกับ== ตามด้วย -ing"}
+        - {t: get, why: "be used to ต่างจาก used to ต้องใช้ -ing"}
+        - {t: got, why: "รูปอดีตใช้หลัง to ไม่ได้"}
+        - {t: gets, why: "เติม s หลัง to ไม่ได้"}
+    - stem: "Thank you for ____ me with the report."
+      choices:
+        - {t: helping, why: "หลังคำบุพบท for ใช้ ==กริยา -ing=="}
+        - {t: help, why: "หลัง for ต้องเป็น -ing"}
+        - {t: to help, why: "for to help ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: helped, why: "หลัง for ใช้รูปอดีตไม่ได้"}
+    - stem: "She's interested in ____ a new language."
+      choices:
+        - {t: learning, why: "หลัง in ใช้ ==กริยา -ing=="}
+        - {t: learn, why: "หลังคำบุพบท in ต้องเป็น -ing"}
+        - {t: to learn, why: "in to learn ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: learned, why: "หลัง in ใช้รูปอดีตไม่ได้"}
+    - stem: "I want ____ a new phone this month."
+      choices:
+        - {t: to buy, why: "want ตามด้วย ==to + กริยารูปเดิม== (to ตรงนี้เป็น to หน้ากริยา)"}
+        - {t: buying, why: "want ไม่ตามด้วย -ing"}
+        - {t: buy, why: "ขาด to หลัง want"}
+        - {t: to buying, why: "to หลัง want ตามด้วยกริยารูปเดิม ไม่ใช่ -ing"}
+
+- id: mk-class-0004
+  type: class
+  course: b1
+  topic: online-meetings
+  status: draft
+  head: "3 ประโยคประชุมออนไลน์ ใช้ได้ทันที"
+  lines:
+    - {en: "Sorry, you're on mute.", th: "ขอโทษนะ ไมค์คุณปิดอยู่"}
+    - {en: "Can everyone see my screen?", th: "ทุกคนเห็นหน้าจอของฉันไหม"}
+    - {en: "Sorry, could you say that again?", th: "ขอโทษนะ พูดอีกครั้งได้ไหม"}
+  caption: "ประชุมออนไลน์เป็นภาษาอังกฤษแล้วเงียบไม่รู้จะพูดอะไร 3 ประโยคนี้ช่วยได้\nฟังเสียงอ่านแล้วฝึกต่อ {link}"
+  more:
+    - stem: "\"Sorry, I didn't catch that. Could you ____ it again?\""
+      choices:
+        - {t: say, why: "say it again = ==พูดอีกครั้ง== ใช้บ่อยมาก"}
+        - {t: tell, why: "tell ต้องมีคนตามหลัง เช่น tell me"}
+        - {t: speak, why: "speak it again ไม่เป็นธรรมชาติ"}
+        - {t: talk, why: "talk ไม่มีกรรม it ตามหลังแบบนี้"}
+    - stem: "\"Your camera is ____. We can't see you.\""
+      choices:
+        - {t: "off", why: "กล้องปิดอยู่ใช้ ==off=="}
+        - {t: "on", why: "on แปลว่าเปิด แต่เราเห็นไม่ได้"}
+        - {t: out, why: "out ไม่ใช้บอกว่ากล้องปิด"}
+        - {t: down, why: "down ใช้กับระบบล่ม ไม่ใช้กับกล้องปิด"}
+    - stem: "\"I think we ____ you for a moment. Your internet stopped.\""
+      choices:
+        - {t: lost, why: "lost you = ==สัญญาณหลุด ไม่ได้ยินคุณ== ในการประชุมออนไลน์"}
+        - {t: missed, why: "missed you แปลว่าคิดถึง หรือพลาด ไม่ตรงความหมาย"}
+        - {t: dropped, why: "dropped you แปลว่าทำหล่น หรือส่งลง ไม่ใช่สัญญาณหลุด"}
+        - {t: left, why: "left you แปลว่าทิ้งคุณไว้"}
+    - stem: "\"Can I ____ my screen now?\""
+      choices:
+        - {t: share, why: "เปิดหน้าจอให้คนอื่นเห็น ใช้ ==share my screen=="}
+        - {t: show off, why: "show off แปลว่าอวด"}
+        - {t: open up, why: "open up my screen ไม่ใช่วลีที่ใช้"}
+        - {t: give, why: "give my screen แปลว่ายกหน้าจอให้"}
+
+- id: mk-tip-0003
+  type: tip
+  course: a2
+  topic: make-do
+  status: draft
+  head: "เทคนิค 30 วินาที · make หรือ do"
+  note: "สร้างของใหม่ใช้ ==make== · ทำงานหรือหน้าที่ใช้ ++do++"
+  lines:
+    - {en: "I make coffee every morning.", th: "ชงกาแฟ = สร้างของขึ้นมา"}
+    - {en: "I do the dishes after dinner.", th: "ล้างจาน = ทำหน้าที่"}
+  caption: "make กับ do แปลว่า ทำ เหมือนกัน แต่ใช้คนละแบบ จำแค่ข้อเดียวพอ\nลองใช้เทคนิคนี้ 4 ข้อ {link}"
+  more:
+    - stem: "Can you ____ me a favour?"
+      choices:
+        - {t: do, why: "สำนวนตายตัว ==do someone a favour== = ช่วยหน่อย"}
+        - {t: make, why: "make a favour ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: give, why: "give a favour ไม่ใช่สำนวนนี้"}
+        - {t: take, why: "take a favour ไม่ใช่สำนวนนี้"}
+    - stem: "I need to ____ a phone call. I'll be back in five minutes."
+      choices:
+        - {t: make, why: "โทรออก ใช้ ==make a phone call=="}
+        - {t: do, why: "do a phone call ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: call, why: "call a phone call ซ้ำคำ"}
+        - {t: take, why: "take a call แปลว่ารับสาย แต่ประโยคนี้ตั้งใจโทรออก"}
+    - stem: "Have you ____ your homework yet?"
+      choices:
+        - {t: done, why: "การบ้านเป็นงาน ใช้ ==do your homework=="}
+        - {t: made, why: "make homework ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: did, why: "หลัง have ต้องเป็นช่อง 3 คือ done"}
+        - {t: making, why: "หลัง have ต้องเป็นช่อง 3"}
+    - stem: "Don't worry. Everyone ____ mistakes."
+      choices:
+        - {t: makes, why: "สำนวน ==make a mistake== และ everyone เติม s"}
+        - {t: does, why: "do mistakes ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: make, why: "everyone เป็นเอกพจน์ ต้องเติม s"}
+        - {t: is making, why: "พูดถึงความจริงทั่วไป ใช้รูปปกติ makes"}
+
+- id: mk-recap-0003
+  type: recap
+  course: b1
+  topic: weekly-recap
+  status: draft
+  head: "สรุปสัปดาห์นี้ · เฉลยโจทย์"
+  note: "เฉลยวันจันทร์ ==the station is== · วันพฤหัส ==hearing== · ลองวัดระดับฟรี 20 นาที"
+  caption: "สัปดาห์นี้เราฝึกถามแบบสุภาพ เลื่อนนัด agree make do และประโยคประชุมออนไลน์\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}"

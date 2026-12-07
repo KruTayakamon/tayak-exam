@@ -27,7 +27,7 @@ HEAD_MAX, EN_MAX, NOTE_MAX = 40, 110, 110      # ความยาวข้อ�
 def cfg():
     p = os.path.join(ROOT, 'marketing', 'config.yaml')
     c = yaml.safe_load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
-    return {'base_url': (c.get('base_url') or '').rstrip('/'), 'hashtags': c.get('hashtags') or [], 'placement_path': c.get('placement_path') or '/app.html'}
+    return {'base_url': (c.get('base_url') or '').rstrip('/'), 'hashtags': c.get('hashtags') or [], 'placement_path': c.get('placement_path') or '/app.html', 'comment_note': c.get('comment_note') or ''}
 
 def link_of(C, pid):
     return f"{C['base_url'] or 'https://<โดเมน>'}/p/{pid}/"
@@ -112,8 +112,28 @@ def build_post(p, C):
                    for j, m in enumerate(p.get('more') or [], 1)]
     tags = ' '.join(C['hashtags'])
     out['caption_text'] = str(p['caption']).replace('{link}', out['link']) + (f'\n\n{tags}' if tags else '')
-    out['comment_text'] = f"ลิงก์ฝึกต่อ (ไม่ต้องสมัคร): {out['link']}"
+    out['comment_text'] = comment_of(p, out, C)
     return out
+
+def comment_of(p, out, C):
+    """คอมเมนต์แรก: เฉลย/สรุปของโพสต์ (มติบอส 7 ธ.ค. 2569 "ใน comment ให้มีคำตอบด้วยเลย") + ลิงก์ฝึกต่อ + ข้อความช่วงโปรโมชันใน config"""
+    t, L = p['type'], []
+    if t == 'quiz':
+        it = out['item']; c = p['choices'][0]
+        L += [f"เฉลย: ข้อ {it['answer'] + 1}) {c['t']}", plain(c['why'])]
+        if p.get('answer_note'): L.append(plain(p['answer_note']))
+    elif t == 'trap':
+        L += [f"❌ {plain(p['wrong'])}", f"✅ {plain(p['right'])}", plain(p['note'])]
+    elif t == 'word':
+        L += [f"{p['word']} {p['pos']} = {p['th']}", f"{p['example']}", f"({p['example_th']})"]
+    elif t in ('class', 'tip'):
+        if p.get('note'): L.append(plain(p['note']))
+        L += [f"{l['en']} = {l['th']}" for l in p.get('lines') or []]
+    elif t == 'recap':
+        L.append(plain(p['note']))
+    L += ['', (f"วัดระดับฟรีหรือเริ่มเรียน: {out['link']}" if t == 'recap' else f"ดูเหตุผลทุกตัวเลือกและฝึกต่อ (ไม่ต้องสมัคร): {out['link']}")]
+    if C.get('comment_note'): L.append(C['comment_note'])
+    return '\n'.join(L)
 
 def review_html(posts, C):
     e = lambda s: html.escape(str(s))
@@ -132,7 +152,7 @@ def review_html(posts, C):
             pic = f'<img alt="ภาพโพสต์ {e(p["id"])}" src="data:image/png;base64,{base64.b64encode(open(img, "rb").read()).decode()}">'
         body = f'<div class="meta">{e(p["id"])} · {e(p["type"])} · {e(p["course"]).upper()} · {e(p["topic"])} · <b>{e(p["status"])}</b></div>{pic}'
         body += f'<h3>แคปชัน</h3><pre>{e(p["caption_text"])}</pre><h3>คอมเมนต์แรก</h3><pre>{e(p["comment_text"])}</pre>'
-        if p.get('item'): body += '<h3>โจทย์ในภาพ (เฉลยอยู่บนเว็บเท่านั้น)</h3><p class="en">' + e(p['item']['stem']) + '</p>' + ch(p['item'])
+        if p.get('item'): body += '<h3>โจทย์ในภาพ (เฉลยอยู่ในคอมเมนต์แรกและบนเว็บ)</h3><p class="en">' + e(p['item']['stem']) + '</p>' + ch(p['item'])
         if p['more']: body += f'<h3>ชุดสั้นบนเว็บ {len(p["more"])} ข้อ</h3>' + ''.join(f'<p class="en">{n}. {e(m["stem"])}</p>' + ch(m) for n, m in enumerate(p['more'], 1))
         cards.append(f'<section class="card">{body}</section>')
     warn = '' if C['base_url'] else '<p class="warn">ยังไม่ได้ตั้งโดเมน ลิงก์ในแคปชันจึงเป็น https://&lt;โดเมน&gt; ตั้งค่าที่ marketing/config.yaml แล้วสร้างใหม่ก่อนโพสต์จริง</p>'

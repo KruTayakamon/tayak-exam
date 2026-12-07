@@ -35,6 +35,14 @@ eq(lv([{ product: 'cefr-b2', expires_at: now + D }], { week: 1, done: false })[0
 eq(lv([], { week: 1, done: false }, { ...P.RULES, free_weeks: 0 })[0], 'review', 'เจ้าของปิดสัปดาห์ฟรีได้');
 eq(lv([], { week: 2, done: false }, P.catalog({ free_weeks: 2 }).rules)[0], 'trial', 'เจ้าของขยายเป็น 2 สัปดาห์ได้');
 eq([P.validSetting('free_weeks', 1).ok, P.validSetting('free_weeks', 3).ok, P.validSetting('free_weeks', '1').ok], [true, false, false], 'สัปดาห์ฟรีตั้งได้ 0–2 เท่านั้น');
+// ช่วงเปิดตัวใช้ฟรี (free_until)
+const fr = P.catalog({ free_until: '2099-01-01' }).rules;
+eq(lv([], { week: 7, done: false }, fr), ['free', true, true, true], 'ช่วงใช้ฟรี: เรียนได้ทุกสัปดาห์และทำชุดวัดผลได้');
+eq(P.studyAccess([], 'c2', now, { week: 12 }, fr).until, '2099-01-01', 'บอกวันสิ้นสุดช่วงฟรี');
+eq(lv([], { week: 7, done: false }, P.catalog({ free_until: '2000-01-01' }).rules)[0], 'review', 'หมดช่วงฟรีแล้วกลับไปใช้กติกาเดิม');
+eq(lv([{ product: 'cefr-b1', expires_at: now + 1e9 }], { week: 7 }, fr)[0], 'paid', 'คนที่ซื้อแล้วยังเป็น paid');
+eq([P.validSetting('free_until', '2027-01-01').ok, P.validSetting('free_until', null).ok, P.validSetting('free_until', 'soon').ok], [true, true, false], 'ตรวจวันสิ้นสุดช่วงฟรี');
+eq(P.catalog().rules.free_until, null, 'ค่าเริ่มต้นไม่มีช่วงฟรี');
 // การตั้งค่าของเจ้าของ
 const cat = P.catalog({ prices: { 'cefr-b1': { baht: 590, launch: 390 } }, launch_until: '2026-11-30', on_sale: { 'cefr-c2': false } });
 eq([P.quote('cefr-b1', now, cat.rules, cat.products).amount, P.quote('cefr-b2', now, cat.rules, cat.products).amount], [590, 490], 'ราคาที่เจ้าของตั้งมีผลเฉพาะสินค้านั้น และวันสิ้นสุดเปิดตัวมีผล');

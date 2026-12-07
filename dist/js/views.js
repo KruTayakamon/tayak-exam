@@ -55,6 +55,7 @@ export async function viewToday(root, go) {
   const paused = getSession();
   mergeStars(h.stars);                                   // ดาวจากเครื่องอื่น
   root.innerHTML = header() + demoNote();
+  if (h.access && h.access.level === 'free') root.appendChild(el(`<div class="row"><span class="tag" id="freeTag">ช่วงเปิดตัว ใช้ฟรีทุกคอร์สถึง ${esc(freeLast(h.access.until))}</span></div>`));
   if (h.access && h.access.level === 'trial') root.appendChild(el(`<div class="row"><span class="tag" id="trialTag">สัปดาห์ทดลองฟรี</span><a class="link" href="#buy">ดูราคาคอร์ส</a></div>`));
   if (h.access && h.access.level === 'review') root.appendChild(el('<div class="card" id="trialEnded"><h2>จบสัปดาห์ทดลองฟรีแล้ว</h2><p class="small">ยังทบทวนข้อที่เคยเรียนได้ต่อ ส่วนบทเรียนใหม่เปิดเมื่อซื้อคอร์ส</p><a class="btn" href="#buy">ดูราคาคอร์ส</a></div>'));
   if (h.content_missing) root.appendChild(el(h.pointer.week === 1 ? '<div class="card" id="soonCard"><h2>บทเรียนกำลังจะเปิด</h2><p class="small">เนื้อหาสัปดาห์แรกอยู่ระหว่างตรวจครั้งสุดท้าย เปิดให้เรียนเร็ว ๆ นี้ ระหว่างนี้ลองวัดระดับฟรีได้</p><a class="btn quiet" href="placement.html">วัดระดับฟรี</a></div>' : '<div class="card"><h2>จบเนื้อหาที่มีแล้ว</h2><p class="small">สัปดาห์ถัดไปยังไม่มีเนื้อหา</p></div>'));
@@ -101,15 +102,21 @@ export async function viewResults(root) {
 }
 
 const thDay = (ms) => new Date(ms).toLocaleDateString('th-TH', { dateStyle: 'medium' });
+/** วันสุดท้ายของช่วงใช้ฟรี (free_until เก็บแบบไม่รวมวันนั้น) */
+export const freeLast = (iso) => new Date(Date.parse(iso) - 864e5).toLocaleDateString('th-TH', { dateStyle: 'medium', timeZone: 'UTC' });
 /** หน้าคอร์สและราคา: สิทธิ์ที่มี · ปุ่มซื้อ (ต้องยอมรับข้อกำหนดก่อน) · ตรวจสอบการชำระเงิน · ราคาและสินค้าที่ขายมาจากเซิร์ฟเวอร์ (exam-billing status) */
 export async function viewBuy(root, go, msg) {
   let s = await api.status().catch(() => null);
   root.innerHTML = header() + '<h1>คอร์สและราคา</h1>';
   if (msg) root.appendChild(el(`<div class="note" id="buyMsg">${esc(msg)}</div>`));
-  const live = !!(s && !s.error && s.prices);
-  if (!live) {                                             // ยังไม่ล็อกอินหรือระบบชำระเงินขัดข้อง: แสดงราคาจากกติกาเดียวกับเซิร์ฟเวอร์ แต่ไม่มีปุ่มซื้อ
-    s = { prices: OPEN_COURSES.map((c) => quote('cefr-' + c, Date.now())), entitlements: [], orders: [] };
-    root.appendChild(el('<div class="note" id="payingSoon">ยังเปิดหน้าซื้อไม่ได้ในขณะนี้ ลองใหม่อีกครั้งภายหลัง ระหว่างนี้เรียนสัปดาห์แรกฟรีได้เลย</div>'));
+  const hh = await api.home().catch(() => null);
+  const free = !!(hh && hh.access && hh.access.level === 'free');
+  if (free) root.appendChild(el(`<div class="card" id="freeCard"><h2>ช่วงเปิดตัว ใช้ฟรีทุกคอร์ส</h2><p>เรียนได้ครบทุกสัปดาห์ ทำชุดย่อยและชุดวัดผลได้ ถึง <b>${esc(freeLast(hh.access.until))}</b> ไม่ต้องจ่ายอะไร</p><p class="small">หลังจากนั้นความคืบหน้าและดาวยังอยู่ครบ เรียนสัปดาห์ที่เหลือต่อได้ด้วยราคาด้านล่าง</p><a class="btn" href="#today">ไปเรียนต่อ</a></div>`));
+  const live = !free && !!(s && !s.error && s.prices);
+  if (!live) {                                             // ยังไม่ล็อกอิน ระบบชำระเงินขัดข้อง หรือช่วงใช้ฟรี: แสดงราคาจากกติกาเดียวกับเซิร์ฟเวอร์ แต่ไม่มีปุ่มซื้อ
+    const keep = s && !s.error ? s : null;
+    s = { prices: OPEN_COURSES.map((c) => quote('cefr-' + c, Date.now())), entitlements: keep ? keep.entitlements || [] : [], orders: keep ? keep.orders || [] : [] };
+    if (!free) root.appendChild(el('<div class="note" id="payingSoon">ยังเปิดหน้าซื้อไม่ได้ในขณะนี้ ลองใหม่อีกครั้งภายหลัง ระหว่างนี้เรียนสัปดาห์แรกฟรีได้เลย</div>'));
   }
   const now = Date.now(), ents = (s.entitlements || []).filter((e) => e.expires_at > now);
   const PROD_TH = Object.fromEntries((s.prices || []).map((p) => [p.product, p.th]));

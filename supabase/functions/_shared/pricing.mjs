@@ -20,7 +20,9 @@ export const RULES = {
   guarantee_days: 90,
   free_weeks: 1,                 // มติบอส 17 พ.ย. 2569: สัปดาห์ที่ 1 ของทุกคอร์สเรียนฟรีทั้งสัปดาห์ (ต้องล็อกอิน) · เจ้าของปรับได้ 0–2
   extend_grace_days: 90,         // ต่อเวลาได้แม้สิทธิ์หมดไปแล้วไม่เกินกี่วัน
+  free_until: null,              // ช่วงเปิดตัวใช้ฟรีทุกคอร์ส (ข้อเสนอ 7 ธ.ค. 2569): ผู้ล็อกอินทุกคนเรียนได้ครบถึงก่อนวันนี้ (ISO date ไม่รวมวันนั้น) · null = ปิด · ตั้งใน exam_settings
 };
+export const freeOn = (now, rules = RULES) => !!rules.free_until && now < Date.parse(rules.free_until);
 
 export const launchOn = (now, rules = RULES) => rules.launch_until == null || now < Date.parse(rules.launch_until);
 
@@ -41,9 +43,11 @@ export function hasAccess(ents, course, now) {
  * paid   = ซื้อแล้ว ทำได้ทุกอย่าง
  * trial  = ยังไม่ซื้อ อยู่ในสัปดาห์ฟรี: เซสชันเต็ม/สั้น และชุดย่อยของสัปดาห์นั้นทำได้ · ชุดวัดผลทำไม่ได้
  * review = สัปดาห์ฟรีจบแล้วหรือสิทธิ์หมดอายุ: ทบทวนข้อที่เคยเรียน (เซสชันสั้น) ได้ต่อ เนื้อหาใหม่ล็อก → จอขาย
+ * free   = ช่วงเปิดตัวใช้ฟรี (rules.free_until): ทำได้ทุกอย่างเหมือน paid จนถึง until · หมดช่วงแล้วกลับไปใช้กติกา trial/review
  * left   = จำนวนสัปดาห์ฟรีที่เหลือรวมสัปดาห์ปัจจุบัน (เฉพาะ trial) */
 export function studyAccess(ents, course, now, pointer, rules = RULES) {
   if (hasAccess(ents, course, now)) return { level: 'paid', full: true, short: true, checkpoint: true };
+  if (freeOn(now, rules)) return { level: 'free', full: true, short: true, checkpoint: true, until: rules.free_until };
   const free = Math.max(0, rules.free_weeks ?? 0);
   const week = pointer?.week ?? 1;
   if (!pointer?.done && week <= free) return { level: 'trial', full: true, short: true, checkpoint: false, left: free - week + 1 };
@@ -87,8 +91,8 @@ export function applyGuarantee(ent, now, rules = RULES) {
 }
 
 // ---------- การตั้งค่าที่เจ้าของแก้ได้จาก owner panel (เก็บในตาราง exam_settings) ----------
-// คีย์ที่อนุญาต: free_weeks (0–2) · prices {สินค้า:{baht,launch}} · launch_until (ISO date หรือ null) · on_sale {สินค้า:boolean} · banner {text, until} · maintenance boolean
-export const SETTING_KEYS = ['prices', 'launch_until', 'on_sale', 'banner', 'maintenance', 'free_weeks'];
+// คีย์ที่อนุญาต: free_until (ISO date หรือ null) · free_weeks (0–2) · prices {สินค้า:{baht,launch}} · launch_until (ISO date หรือ null) · on_sale {สินค้า:boolean} · banner {text, until} · maintenance boolean
+export const SETTING_KEYS = ['prices', 'launch_until', 'on_sale', 'banner', 'maintenance', 'free_weeks', 'free_until'];
 const isDate = (v) => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v));
 
 /** ตรวจค่าก่อนบันทึก (เซิร์ฟเวอร์เรียกทุกครั้ง) */
@@ -96,7 +100,7 @@ export function validSetting(key, value) {
   if (!SETTING_KEYS.includes(key)) return { ok: false, error: 'bad_key' };
   if (key === 'maintenance') return typeof value === 'boolean' ? { ok: true } : { ok: false, error: 'bad_value' };
   if (key === 'free_weeks') return Number.isInteger(value) && value >= 0 && value <= 2 ? { ok: true } : { ok: false, error: 'bad_value' };
-  if (key === 'launch_until') return value === null || isDate(value) ? { ok: true } : { ok: false, error: 'bad_date' };
+  if (key === 'launch_until' || key === 'free_until') return value === null || isDate(value) ? { ok: true } : { ok: false, error: 'bad_date' };
   if (key === 'on_sale') return value && typeof value === 'object' && Object.entries(value).every(([k, v]) => PRODUCTS[k] && typeof v === 'boolean') ? { ok: true } : { ok: false, error: 'bad_value' };
   if (key === 'banner') return value === null || (typeof value === 'object' && typeof value.text === 'string' && value.text.length <= 200 && (value.until == null || isDate(value.until))) ? { ok: true } : { ok: false, error: 'bad_value' };
   if (key === 'prices') {
@@ -118,7 +122,7 @@ export function catalog(settings = {}) {
     const o = settings.prices?.[k];
     products[k] = { ...P, ...(o ? { baht: o.baht, launch: o.launch } : {}) };
   }
-  const rules = { ...RULES, launch_until: settings.launch_until === undefined ? RULES.launch_until : settings.launch_until, free_weeks: Number.isInteger(settings.free_weeks) ? settings.free_weeks : RULES.free_weeks };
+  const rules = { ...RULES, launch_until: settings.launch_until === undefined ? RULES.launch_until : settings.launch_until, free_weeks: Number.isInteger(settings.free_weeks) ? settings.free_weeks : RULES.free_weeks, free_until: settings.free_until === undefined ? RULES.free_until : settings.free_until };
   const onSale = (p) => !!products[p] && settings.maintenance !== true && settings.on_sale?.[p] !== false;
   return { products, rules, onSale };
 }
