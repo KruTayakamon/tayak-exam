@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: เขาบอกว่า...
     lesson:
-      rule_th: "เล่าว่าใครพูดอะไรด้วย said หรือ told แล้ว ==ถอย tense ลงหนึ่งขั้น== และ ++tell ต้องมีคนฟังเสมอ++ ส่วน say ไม่ต้อง"
+      rule_th: "เล่าคำพูดด้วย said / told ==ถอย tense ลงหนึ่งขั้น== · ==tell ต้องมีคนฟังเสมอ== · ++say ไม่ต้องมีคนฟัง++"
       examples:
         - {en: "\"I'm tired.\" → She <k>said</k> she <k>was</k> tired.", th: "am → was"}
         - {en: "He <k>told me</k> the meeting <k>was</k> cancelled.", th: "==tell + คน=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การสื่อสาร 12 คำ
     lesson:
-      rule_th: "คำกริยาเล่าคำพูดแต่ละตัว ==ตามด้วยรูปต่างกัน== เช่น ++refuse/agree to do++ · apologise for doing · complain about"
+      rule_th: "กริยาเล่าคำพูด ==ตามด้วยรูปต่างกัน== · ==refuse / agree to do== · ==apologise for doing== · ++complain about++"
       examples:
         - {en: "He <k>apologised for</k> being late.", th: "apologise for + -ing"}
         - {en: "She <k>refused to</k> sign the contract.", th: "refuse to + กริยา"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: เขาถามว่า... และถามอย่างสุภาพ
     lesson:
-      rule_th: "เล่าคำถามหรือถามอ้อม ==ไม่มี do/did และเรียงแบบบอกเล่า== คำถาม yes/no ใช้ ++if++ และเล่าคำขอใช้ asked someone to do"
+      rule_th: "เล่าคำถาม ==ไม่มี do/did เรียงแบบบอกเล่า== · ==คำถาม yes/no ใช้ if== · ++เล่าคำขอ asked someone to do++"
       examples:
         - {en: "She asked where I <k>lived</k>.", th: "ไม่ใช่ where did I live"}
         - {en: "He asked <k>if</k> I was free.", th: "คำถาม yes/no ใช้ if"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบันทึกการประชุมและฟังข้อความฝาก
     lesson:
-      rule_th: "บันทึกการประชุมแบ่ง ==ใครพูดอะไร ตกลงอะไร ใครทำอะไรต่อ== คำถามมักถามคำว่า ++agreed และ will++ ส่วนข้อความฝากให้ฟังสิ่งที่ต้องทำต่อ"
+      rule_th: "บันทึกประชุม ==ใครพูดอะไร · ตกลงอะไร · ใครทำอะไรต่อ== · ++คำถามมักถาม agreed และ will++"
       examples:
         - {en: "Krit <k>complained</k> that the change would be difficult.", th: "ใครพูดอะไร"}
         - {en: "The team <k>agreed</k> that emails must get a reply in one day.", th: "==ตกลงอะไร=="}

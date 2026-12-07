@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ความต่างเล็กน้อยของ tense
     lesson:
-      rule_th: "ระดับนี้ไม่ใช่แค่ถูกหรือผิด แต่คือ ==เลือกรูปให้ตรงกับสิ่งที่อยากเน้น== มีจำนวนชิ้นงานใช้ have + ช่อง 3 · เน้นระยะเวลาหรือร่องรอยที่เห็นใช้ ++have been + -ing++"
+      rule_th: "ระดับนี้ ==เลือกรูปให้ตรงกับสิ่งที่อยากเน้น== · บอกจำนวนชิ้นงาน ==ใช้ have + ช่อง 3== · เน้นระยะเวลาหรือร่องรอย ++ใช้ have been + -ing++"
       examples:
         - {en: "I <k>have written</k> three reports this morning.", th: "มีจำนวนชิ้นที่เสร็จ"}
         - {en: "I <k>have been working</k> all morning, so I'm exhausted.", th: "เน้นกิจกรรมต่อเนื่องและผลที่เห็น"}
@@ -44,7 +44,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การสื่อสารอย่างแม่นยำ 12 คำ
     lesson:
-      rule_th: "ศัพท์ชุดนี้ใช้พูดถึงการสื่อสารเอง แยกคู่ตรงข้ามให้ขาด ==explicit (ชัดแจ้ง) กับ implicit (โดยนัย)== และระวัง ++allude ต้องมี to++ เสมอ"
+      rule_th: "ศัพท์การสื่อสาร ==explicit = ชัดแจ้ง== · ==implicit = โดยนัย== · ++allude ต้องมี to เสมอ++ · ++concise = กระชับ · ambiguous = กำกวม++"
       examples:
         - {en: "She <k>articulated</k> her concerns clearly.", th: "อธิบายความคิดออกมาได้ชัด"}
         - {en: "The rules weren't <k>explicit</k>, but they were <k>implicit</k>.", th: "==เขียนชัด กับ เข้าใจกันเอง=="}
@@ -83,7 +83,7 @@ sessions:
     minutes: 20
     title_th: ระดับความแน่ใจ และ modal perfect
     lesson:
-      rule_th: "ไล่ความแน่ใจจาก ==bound to → likely to → might== (แน่นอน → น่าจะ → อาจจะ) และแยกให้ขาด ++needn't have = ทำไปแล้วโดยไม่จำเป็น++ ส่วน didn't need to = ไม่จำเป็นเลยไม่ได้ทำ"
+      rule_th: "ไล่ความแน่ใจ ==bound to → likely to → might== · ==needn't have = ทำไปแล้วโดยไม่จำเป็น== · ++didn't need to = ไม่จำเป็นเลยไม่ได้ทำ++"
       examples:
         - {en: "We're <k>bound to</k> be late.", th: "แน่นอนว่าจะสาย"}
         - {en: "Rents are <k>likely to</k> rise.", th: "น่าจะ ไม่ถึงกับแน่"}
@@ -111,7 +111,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความและฟังบรรยาย
     lesson:
-      rule_th: "บทความระดับนี้มักเปิดด้วย ==ความเชื่อทั่วไปแล้วแย้ง== ประเด็นหลักจึงอยู่หลังคำอย่าง however หรือ in fact และข้ออนุมานต้อง ++มีหลักฐานในบท++ ไม่ใช่สิ่งที่เราคิดเอง"
+      rule_th: "บทความมักเปิดด้วย ==ความเชื่อทั่วไปแล้วแย้ง== · ประเด็นหลัก ==อยู่หลัง however / in fact== · ++ข้ออนุมานต้องมีหลักฐานในบท++"
       examples:
         - {en: "Most managers believe ... Their staff, <k>however</k>, often disagree.", th: "แย้งความเชื่อทั่วไป"}
         - {en: "<k>In fact</k>, research suggests ...", th: "==ตรงนี้คือประเด็นจริง=="}

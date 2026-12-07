@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ควร ไม่ควร
     lesson:
-      rule_th: "ให้คำแนะนำใช้ ==should / shouldn't + กริยารูปเดิม== ++ไม่เติม s ไม่มี to++"
+      rule_th: "ให้คำแนะนำ ==should / shouldn't + กริยารูปเดิม== · ~~ไม่เติม s ไม่มี to~~"
       examples:
         - {en: "You <k>should</k> see a doctor.", th: "คุณควรไปหาหมอ"}
         - {en: "You <k>shouldn't</k> work so late.", th: "==คุณไม่ควรทำงานดึกขนาดนี้=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์กฎ นิสัย และความปลอดภัย 12 คำ
     lesson:
-      rule_th: "advice (คำแนะนำ) ==นับไม่ได้ ไม่เติม s== ++นับได้ใช้ a piece of advice++"
+      rule_th: "==advice นับไม่ได้ ไม่เติม s== · อยากนับ ++ใช้ a piece of advice++"
       examples:
         - {en: "Be <k>careful</k>!", th: "ระวังนะ"}
         - {en: "Can you give me some <k>advice</k>?", th: "==ช่วยแนะนำหน่อยได้ไหม=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: ต้อง และห้าม
     lesson:
-      rule_th: "ต้องทำใช้ must / have to ห้ามใช้ ==mustn't== ++ไม่จำเป็นใช้ don't have to++ (ไม่ใช่ห้าม)"
+      rule_th: "ต้องทำ ==must / have to== · ห้ามทำ ==mustn't== · ไม่จำเป็น ++don't have to++ (ไม่ใช่ห้าม)"
       examples:
         - {en: "You <k>must</k> show your ID.", th: "คุณต้องแสดงบัตร"}
         - {en: "You <k>mustn't</k> smoke here.", th: "==ห้ามสูบบุหรี่ที่นี่=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านกฎของห้องสมุด และฟังเจ้าหน้าที่อธิบายกฎ
     lesson:
-      rule_th: "ป้ายกฎใช้ ==must · mustn't · don't have to== แยกให้ออกว่า ++อะไรต้อง อะไรห้าม++ อะไรไม่จำเป็น"
+      rule_th: "ป้ายกฎ แยกให้ออก ==must = ต้อง== · ==mustn't = ห้าม== · ++don't have to = ไม่จำเป็น++"
       examples:
         - {en: "You <k>must</k> show your library card.", th: "ต้องแสดงบัตรห้องสมุด"}
         - {en: "You <k>mustn't</k> eat in the reading rooms.", th: "==ห้ามกินในห้องอ่านหนังสือ=="}

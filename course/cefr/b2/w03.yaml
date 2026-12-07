@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ณ เวลานั้นจะ...
     lesson:
-      rule_th: "ณ จุดเวลาในอนาคต ++กำลังทำอยู่++ ใช้ will be + -ing · ==เสร็จก่อนจุดเวลานั้น== ใช้ will have + ช่อง 3 (มักมาคู่กับ by / by the time)"
+      rule_th: "ณ จุดเวลาในอนาคต ==กำลังทำอยู่ ใช้ will be + -ing== · ==เสร็จก่อนจุดนั้น ใช้ will have + ช่อง 3== · ++มักมาคู่กับ by / by the time++"
       examples:
         - {en: "At 8 tonight I <k>will be having</k> dinner.", th: "กำลังกินอยู่ตอนนั้น"}
         - {en: "By Friday I <k>will have written</k> the report.", th: "==เสร็จก่อนวันศุกร์=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์แผนและเป้าหมาย 12 คำ
     lesson:
-      rule_th: "คำศัพท์แผนงานแยกเป็นสามกลุ่ม ==เป้าหมาย (objective, priority)== ++วิธีการ (strategy++, initiative, implement) และเวลา (postpone, temporary, permanent)"
+      rule_th: "ศัพท์แผนงานสามกลุ่ม ==เป้าหมาย objective · priority== · ==วิธีการ strategy · implement== · ++เวลา postpone · temporary · permanent++"
       examples:
         - {en: "Our main <k>objective</k> is to cut costs.", th: "เป้าหมาย"}
         - {en: "Safety is our top <k>priority</k>.", th: "==เรื่องสำคัญอันดับหนึ่ง=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: กำลังจะ ควรจะ
     lesson:
-      rule_th: "==was going to== ตั้งใจแต่ไม่ได้ทำ · ++be about to++ กำลังจะเกิดในไม่ช้า · be supposed to ควรจะตามกฎหรือที่ตกลงไว้ · be due to ตามกำหนดการ ทุกรูปตามด้วย to + กริยารูปเดิม"
+      rule_th: "==was going to = ตั้งใจแต่ไม่ได้ทำ== · ==be about to = กำลังจะเกิดเร็ว ๆ นี้== · ==be supposed to = ควรจะตามที่ตกลง== · ==be due to = ตามกำหนดการ== · ++ทุกรูปตามด้วย to + กริยารูปเดิม++"
       examples:
         - {en: "I <k>was going to</k> call you, but I forgot.", th: "==ตั้งใจแต่ไม่ได้ทำ=="}
         - {en: "The train <k>is about to</k> leave.", th: "อีกไม่กี่วินาที"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านแผนพัฒนาธุรกิจและฟังการนำเสนอ
     lesson:
-      rule_th: "แผนพัฒนามีลำดับ ==เป้าหมาย → กลยุทธ์== → ความท้าทาย → ผลที่คาด คำถามมักถามว่า ++อะไรเสร็จเมื่อไร++ ให้หา by + เวลา และ will have + ช่อง 3"
+      rule_th: "แผนพัฒนา ==เป้าหมาย → กลยุทธ์== · ==ความท้าทาย → ผลที่คาด== · คำถามถามว่าอะไรเสร็จเมื่อไร ++หา by + เวลา และ will have + ช่อง 3++"
       examples:
         - {en: "Our main <k>objective</k> is ...", th: "เป้าหมาย"}
         - {en: "<k>By the end of March</k>, we will have translated ...", th: "==สิ่งที่เสร็จตามเวลา=="}

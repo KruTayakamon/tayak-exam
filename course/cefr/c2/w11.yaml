@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ถอดความและสังเคราะห์
     lesson:
-      rule_th: "ถอดความ เปลี่ยนคำและโครงสร้าง ==แต่ความหมายครบเท่าเดิม== (รวมถึงระดับความมั่นใจ) · ++สังเคราะห์ = บอกความสัมพันธ์ระหว่างแหล่ง++ (เห็นตรงกัน ต่าง เสริม) ไม่ใช่สรุปทีละแหล่ง"
+      rule_th: "ถอดความ ==เปลี่ยนคำและโครงสร้าง== · ==แต่ความหมายและความมั่นใจเท่าเดิม== · ++สังเคราะห์ = บอกความสัมพันธ์ระหว่างแหล่ง++ (ตรงกัน ต่าง เสริม) · ~~ไม่ใช่สรุปทีละแหล่ง~~"
       examples:
         - {en: "Few attended. → <k>Attendance was low.</k>", th: "ถอดความ"}
         - {en: "<k>Whereas</k> A highlights flexibility, B focuses on completion.", th: "==สังเคราะห์=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การให้เหตุผลและการโต้แย้ง 12 คำ
     lesson:
-      rule_th: "แยกคู่ที่สับสน ==refute== (พิสูจน์ว่าผิด) กับ rebut (โต้กลับ) ++substantiate++ (ยืนยันด้วยหลักฐาน) กับ vindicate (พิสูจน์ว่าถูกหลังถูกสงสัย) และ spurious (เทียม) กับ specious (ดูดีแต่ผิด)"
+      rule_th: "คู่ที่สับสน ==refute = พิสูจน์ว่าผิด · rebut = โต้กลับ== · ==substantiate = ยืนยันด้วยหลักฐาน== · ==vindicate = พิสูจน์ว่าถูกหลังถูกสงสัย== · ++spurious = เทียม · specious = ดูดีแต่ผิด++"
       examples:
         - {en: "The data <k>refuted</k> the claim.", th: "พิสูจน์ว่าผิด"}
         - {en: "She had ten minutes to <k>rebut</k> them.", th: "==โต้กลับ=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: เรียบเรียงใหม่และการสร้างคำ
     lesson:
-      rule_th: "เรียบเรียงใหม่ด้วยคำที่กำหนด ==หาโครงสร้างที่คำนั้นบังคับ (wish== · no sooner · said · needn't) แล้วตรวจว่าความหมายและเวลาไม่เปลี่ยน · ++การสร้างคำที่พบน้อย++ ต้องเลือก prefix ให้ถูก (impracticable · indecision)"
+      rule_th: "เรียบเรียงด้วยคำที่กำหนด ==หาโครงสร้างที่คำนั้นบังคับ== (wish · no sooner · needn't) · ==ตรวจว่าความหมายและเวลาไม่เปลี่ยน== · ++การสร้างคำ เลือก prefix ให้ถูก++ (impracticable · indecision)"
       examples:
         - {en: "I regret not studying. → I <k>wish I had</k> studied.", th: "wish ย้อนอดีต"}
         - {en: "<k>No sooner had</k> she arrived <k>than</k> it started.", th: "==คู่ no sooner ... than=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านสองบทที่เห็นต่างและฟังบรรยายสองช่วง
     lesson:
-      rule_th: "อ่านสองบท ==หาจุดที่ทั้งสองยอมรับร่วมกันก่อน== แล้วดูว่าตีความต่างกันอย่างไร ++คำถามมักถามจุดที่เห็นตรงกัน++ ซึ่งซ่อนอยู่ใต้ความเห็นต่าง"
+      rule_th: "อ่านสองบท ==หาจุดที่ทั้งสองยอมรับร่วมกันก่อน== · ==แล้วดูว่าตีความต่างกันอย่างไร== · ++คำถามมักถามจุดที่เห็นตรงกัน++"
       examples:
         - {en: "A: test scores <k>remained stable</k>.", th: "ข้อเท็จจริง"}
         - {en: "B: <k>Stable test scores are not the same as stable learning.</k>", th: "==ยอมรับข้อเท็จจริง แต่ตีความต่าง=="}

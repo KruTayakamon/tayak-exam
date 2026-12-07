@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: กำลังทำ
     lesson:
-      rule_th: "สิ่งที่กำลังเกิดตอนนี้ ==am / is / are + กริยาเติม -ing== ++ห้ามลืม am is are ข้างหน้า++"
+      rule_th: "กำลังเกิดตอนนี้ ==am / is / are + กริยา -ing== · ~~ห้ามลืม am is are ข้างหน้า~~"
       examples:
         - {en: "I <k>am cooking</k> dinner.", th: "ฉันกำลังทำอาหารเย็น"}
         - {en: "She <k>is talking</k> on the phone.", th: "==เธอกำลังคุยโทรศัพท์=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์กิจกรรม 12 คำ
     lesson:
-      rule_th: "กริยากิจกรรมใช้ได้ทั้งรูปปกติและ -ing ==ระวังการสะกดตอนเติม ing== ++write → writing · sit → sitting++"
+      rule_th: "เติม -ing ==ปกติเติมท้ายเลย== (read → reading) · ==ลงท้าย e ตัด e== (write → writing) · ++สระสั้นตัวเดียวซ้ำตัวท้าย++ (sit → sitting)"
       examples:
         - {en: "He is <k>reading</k> a book.", th: "เขากำลังอ่านหนังสือ"}
         - {en: "I'm <k>wearing</k> a jacket.", th: "==ฉันใส่แจ็กเก็ตอยู่=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: ประจำ หรือ ตอนนี้
     lesson:
-      rule_th: "ทำเป็นประจำใช้รูปปกติ (I work) ==กำลังทำตอนนี้ใช้ -ing (I'm working)== ++ดูคำบอกเวลาในประโยคแล้วเลือก++"
+      rule_th: "ทำเป็นประจำ ==ใช้รูปปกติ (I work)== · กำลังทำตอนนี้ ==ใช้ -ing (I'm working)== · ++ดูคำบอกเวลาในประโยคแล้วเลือก++"
       examples:
         - {en: "I <k>usually walk</k> to work.", th: "ปกติฉันเดินไปทำงาน"}
         - {en: "Today I'<k>m taking</k> a taxi.", th: "==วันนี้ฉันนั่งแท็กซี่=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านคำบรรยายภาพในสวนสาธารณะ และฟังสิ่งที่กำลังเกิด
     lesson:
-      rule_th: "คำบรรยายภาพบอก ==ใคร · กำลังทำอะไร · อยู่ตรงไหน== ++จับคู่สามอย่างนี้ระหว่างอ่าน++"
+      rule_th: "คำบรรยายภาพบอก ==ใคร== · ==กำลังทำอะไร== · ==อยู่ตรงไหน== · ++จับคู่สามอย่างนี้ระหว่างอ่าน++"
       examples:
         - {en: "<k>A father</k> is playing football <k>on the grass</k>.", th: "ใคร + ทำอะไร + ที่ไหน"}
         - {en: "A young woman is sitting <k>under a tree</k>.", th: "==หญิงสาวนั่งใต้ต้นไม้=="}

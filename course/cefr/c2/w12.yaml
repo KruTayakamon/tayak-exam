@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ทบทวน ก · โครงสร้าง เงื่อนไข ภาษาทางการ การย่อความ
     lesson:
-      rule_th: "ข้อสอบระดับนี้ปนทุกเรื่อง ==หาคำสัญญาณต้นประโยคก่อนดูตัวเลือก== (Not until · Had · So + adj · Were we to) ++สัญญาณบอกโครงสร้างที่ตามมา++"
+      rule_th: "ข้อปนทุกเรื่อง ==หาคำสัญญาณต้นประโยคก่อนดูตัวเลือก== · ==Not until · Had · So + adj · Were we to== · ++สัญญาณบอกโครงสร้างที่ตามมา++"
       examples:
         - {en: "<k>Not until</k> the final whistle <k>did</k> they realise ...", th: "กลับลำดับ"}
         - {en: "<k>Had it not been for</k> the volunteers, ...", th: "==เงื่อนไขทางการ=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์งานวิชาชีพและการศึกษา 12 คำ
     lesson:
-      rule_th: "คำศัพท์ชุดสุดท้ายใช้พูดถึงงานและการศึกษาอย่างเป็นทางการ ==คำนามบุคลากร tenure== · remuneration · calibre · stewardship และ ++คำนามการศึกษา pedagogy++ · accreditation · attainment · aptitude คุณศัพท์บรรยายคน erudite · exemplary · magnanimous"
+      rule_th: "ศัพท์งานและการศึกษา ==บุคลากร tenure · remuneration== · ==calibre · stewardship== · ==การศึกษา pedagogy · accreditation== · ++attainment · aptitude++ · ++บรรยายคน erudite · exemplary++"
       examples:
         - {en: "during her <k>tenure</k> as principal", th: "ช่วงดำรงตำแหน่ง"}
         - {en: "teachers of the highest <k>calibre</k>", th: "==คุณภาพสูงสุด=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ทบทวน ข · คำคู่ ระดับภาษา อ่านระหว่างบรรทัด และกลยุทธ์
     lesson:
-      rule_th: "ครึ่งหลังของคอร์สเน้นการเลือก ==คำคู่ ระดับภาษา และน้ำเสียง== ซึ่งต้องใช้ความไวต่อบริบท ++กลยุทธ์จับเวลา++ อ่านคำถามก่อน · ตัดตัวเลือกผิดชัด · อย่าค้างข้อเดียวนาน"
+      rule_th: "ครึ่งหลังเน้นเลือก ==คำคู่ · ระดับภาษา · น้ำเสียง== · จับเวลา ==อ่านคำถามก่อน== · ==ตัดตัวเลือกผิดชัด== · ++อย่าค้างข้อเดียวนาน++"
       examples:
         - {en: "<k>levy</k> a tax · <k>draw</k> a conclusion", th: "คู่คำ"}
         - {en: "I would be grateful if this could be <k>resolved promptly</k>.", th: "==ระดับภาษาทางการ=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความวิชาการยาวและฟังปนกันทุกแบบ
     lesson:
-      rule_th: "บทความวิชาการยาว ==ย่อหน้าแรกตั้งคำถาม ย่อหน้าสุดท้ายตอบ== ++ย่อหน้ากลางไล่ดูทีละคำตอบ++ คำถามหลักมักอยู่ที่ The point is rather that ..."
+      rule_th: "บทความวิชาการยาว ==ย่อหน้าแรกตั้งคำถาม== · ==ย่อหน้าสุดท้ายตอบ== · ++ย่อหน้ากลางไล่ดูทีละคำตอบ++ · คำถามหลักมักอยู่ที่ The point is rather that ..."
       examples:
         - {en: "<k>Each answer captures something; none, on its own, is sufficient.</k>", th: "บอกโครงทั้งบท"}
         - {en: "<k>Yet research consistently suggests</k> ...", th: "==แย้งความเชื่อทั่วไป=="}

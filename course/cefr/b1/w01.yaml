@@ -16,7 +16,7 @@ sessions:
     minutes: 20
     title_th: กิจวัตร หรือ กำลังทำอยู่ตอนนี้
     lesson:
-      rule_th: "เรื่องที่ทำเป็นประจำ ใช้ ==present simple== ส่วนเรื่องที่กำลังทำอยู่ตอนนี้ หรือทำแค่ช่วงนี้ ใช้ ==present continuous== (am/is/are + กริยา -ing) จำแค่นี้ก่อนเลย"
+      rule_th: "ทำเป็นประจำ ==ใช้ present simple== · กำลังทำตอนนี้หรือแค่ช่วงนี้ ==ใช้ present continuous== · ++am / is / are + กริยา -ing++"
       examples:
         - {en: "I <k>check</k> my email <k>every day</k>.", th: "มี every day แปลว่าทำเป็นประจำ"}
         - {en: "I <k>am working</k> from home <k>this month</k>.", th: "this month คือแค่เดือนนี้ เดี๋ยวก็เปลี่ยน"}
@@ -45,7 +45,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์เรื่องงานและการเรียน 12 คำ
     lesson:
-      rule_th: "เคล็ดลับวันนี้คือ ==จำคำเป็นก้อน== ไม่จำทีละคำ เช่น attend a meeting, responsible for, hand in an assignment จำทั้งก้อนแล้วเอาไปพูดได้เลย ++ไม่ต้องมานั่งเดาบุพบท++"
+      rule_th: "==จำคำเป็นก้อน ไม่จำทีละคำ== · เช่น ==attend a meeting · responsible for== · ==hand in an assignment== · ++ไม่ต้องนั่งเดาบุพบท++"
       examples:
         - {en: "<k>attend</k> a meeting", th: "เข้าร่วมประชุม ตรงนี้ ~~ไม่มี to~~ นะ"}
         - {en: "be <k>responsible for</k> the library", th: "รับผิดชอบห้องสมุด จำเป็นคู่ ==responsible for=="}
@@ -84,7 +84,7 @@ sessions:
     minutes: 20
     title_th: กริยาที่ไม่ใช้ -ing และการตั้งคำถาม
     lesson:
-      rule_th: "กริยาที่เป็นเรื่องในหัวหรือในใจ เช่น know, like, need ==ไม่ใช้ -ing== ถึงจะหมายถึงตอนนี้ก็ตาม ส่วนคำถามต้องมี ++do/does นำหน้า++ หรือย้าย am/is/are มาไว้หน้าประธาน"
+      rule_th: "กริยาเรื่องในหัว ==know like need ไม่ใช้ -ing== · แม้จะหมายถึงตอนนี้ก็ตาม · คำถาม ++ใช้ do / does นำหน้า++ · ++หรือย้าย am / is / are ไว้หน้าประธาน++"
       examples:
         - {en: "I <k>know</k> the answer.", th: "รู้อยู่ในหัว ~~ไม่ใช้ I am knowing~~"}
         - {en: "We <k>need</k> more chairs.", th: "need ก็เป็นเรื่องในใจ ใช้รูปธรรมดาพอ"}
@@ -112,7 +112,7 @@ sessions:
     minutes: 20
     title_th: อ่านข่าวสั้นและฟังประกาศ จับ ใคร ทำอะไร เมื่อไร ที่ไหน
     lesson:
-      rule_th: "ทริกวันนี้ ==อ่านคำถามก่อน== แล้วค่อยอ่านบท จะรู้ว่าต้องหาอะไร คำตอบมักใช้ ++คำคนละคำแต่ความหมายเดียวกัน++ เช่น preparing = getting ready และคำถามมักเรียงตามลำดับเนื้อหา"
+      rule_th: "==อ่านคำถามก่อน แล้วค่อยอ่านบท== · คำตอบมักใช้ ==คำต่างกันแต่ความหมายเดียวกัน== (preparing = getting ready) · ++คำถามมักเรียงตามลำดับเนื้อหา++"
       examples:
         - {en: "She runs the English Club <k>every Thursday after school</k>.", th: "เจอคำถาม When ให้กวาดตาหา ==วันและเวลา=="}
         - {en: "<k>At the moment</k> she is preparing an activity.", th: "ถามเรื่องตอนนี้ ให้หา at the moment หรือ currently"}

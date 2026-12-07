@@ -72,7 +72,7 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   await p.click('#startBtn'); await p.waitForSelector('#stepLabel');
   ok((await p.textContent('#stepLabel')).includes('ขั้น 2 จาก 5'), 'วันแรกไม่มีข้อทบทวน เริ่มที่ขั้นเรียน');
   await p.screenshot({ path: path.join(SHOTS, 'app_learn.png'), fullPage: true });
-  ok(await p.$$eval('.sticky', (x) => x.length) === 2 && await p.$$eval('h2.rule mark.hl', (x) => x.length) === 2 && await p.$$eval('h2.rule mark.hl.y', (x) => x.length) === 1, 'บทเรียนมีโน้ตแปะ 2 ใบ และไฮไลต์ในกติกาหลายสี');
+  ok(await p.$$eval('.sticky', (x) => x.length) === 2 && await p.$$eval('h2.rule mark.hl', (x) => x.length) === 3 && await p.$$eval('h2.rule mark.hl.y', (x) => x.length) === 1 && await p.$$eval('h2.rule mark.hl.g', (x) => x.length) === 1, 'บทเรียนมีโน้ตแปะ 2 ใบ และไฮไลต์ในกติกาหลายสี');
   ok(await p.$$eval('.ex .spk', (x) => x.length) === 4 && await p.$('.spkth') !== null, 'บทเรียนมีปุ่มฟังประโยคตัวอย่างครบ 4 ประโยค และปุ่มฟังคำอธิบาย');
   ok(await p.evaluate(() => { const b = document.querySelector('.ex .spk'); const r = b.getBoundingClientRect(); return r.width >= 44 && r.height >= 44; }), 'ปุ่มลำโพงใหญ่พอสำหรับนิ้ว (44px)');
   // กดค้างที่คำ → คำแปล + ชนิดคำ (บอสขอ 22 พ.ย.)

@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: คำบอกจุดยืน
     lesson:
-      rule_th: "คำวิเศษณ์ต้นประโยคบอก ==ท่าทีของผู้พูดต่อทั้งประโยค== · ++admittedly (ยอมรับก่อนแย้ง)++ · allegedly / reportedly (ไม่ยืนยันเอง) · frankly (กำลังจะพูดตรง) · ระดับ C2 ผสมความมั่นใจกับความระวังในประโยคเดียว"
+      rule_th: "วิเศษณ์ต้นประโยค ==บอกท่าทีต่อทั้งประโยค== · ==admittedly = ยอมรับก่อนแย้ง== · ==allegedly / reportedly = ไม่ยืนยันเอง== · ==frankly = กำลังจะพูดตรง== · ++ผสมความมั่นใจกับความระวังในประโยคเดียว++"
       examples:
         - {en: "<k>Admittedly</k>, the plan has weaknesses, but ...", th: "ยอมรับก่อนแย้ง"}
         - {en: "He <k>allegedly</k> accepted payments.", th: "==ถูกกล่าวหา ยังไม่พิสูจน์=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ความเห็นต่างและความสุภาพ 12 คำ
     lesson:
-      rule_th: "แยกระดับการเห็นด้วย ==concur (เห็นด้วย)== · acquiesce (ยอมตามไม่เต็มใจ) · demur (ลังเลแย้งสุภาพ) · dissent (แย้งชัด) และ ++คู่ที่สับสน intimate++ (บอกเป็นนัยธรรมดา) กับ insinuate (บอกเป็นนัยทางลบ)"
+      rule_th: "ระดับการเห็นด้วย ==concur = เห็นด้วย== · ==acquiesce = ยอมตามไม่เต็มใจ== · ==demur = ลังเลแย้งสุภาพ== · ==dissent = แย้งชัด== · ~~insinuate = บอกเป็นนัยทางลบ~~"
       examples:
         - {en: "I <k>concur</k> with the previous speaker.", th: "เห็นด้วย"}
         - {en: "He finally <k>acquiesced</k> to their demands.", th: "==ยอมตามไม่เต็มใจ=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: พูดอ้อมและปฏิเสธอย่างสุภาพ
     lesson:
-      rule_th: "ภาษาอังกฤษแบบสุภาพ ==พูดเบากว่าความจริง (understatement)== และ ++ปฏิเสธสิ่งตรงข้าม (litotes เช่น not bad++ · not unaware) · แย้งสุภาพด้วย I wonder whether · not entirely · With respect"
+      rule_th: "สุภาพแบบอังกฤษ ==พูดเบากว่าความจริง (understatement)== · ==ปฏิเสธสิ่งตรงข้าม== (not bad · not unaware) · ++แย้งสุภาพ I wonder whether++ · ++not entirely · With respect++"
       examples:
         - {en: "The food <k>wasn't bad</k>.", th: "litotes = ค่อนข้างดี"}
         - {en: "It's <k>not exactly</k> what we hoped for.", th: "==พูดเบา แต่ผิดหวัง=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านจดหมายโต้ตอบทางการและฟังการประชุมที่เห็นต่าง
     lesson:
-      rule_th: "จดหมายแย้งที่สุภาพเรียงเป็น ==ขอบคุณ → ยอมรับ → แย้ง → เสนอทางเลือก== คำถามมักถามว่า ++แย้งข้อไหน ยอมรับข้อไหน++"
+      rule_th: "จดหมายแย้งสุภาพ ==ขอบคุณ → ยอมรับ → แย้ง → เสนอทางเลือก== · คำถามมักถาม ++แย้งข้อไหน ยอมรับข้อไหน++"
       examples:
         - {en: "<k>We concur that</k> the timetable cannot continue.", th: "ยอมรับ"}
         - {en: "<k>With the greatest respect, however,</k> ...", th: "==เริ่มแย้ง=="}

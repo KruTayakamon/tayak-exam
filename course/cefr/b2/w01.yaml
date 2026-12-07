@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ลำดับเหตุการณ์ในอดีต
     lesson:
-      rule_th: "เล่าเรื่องให้ชัดต้องใช้สาม tense ร่วมกัน ==past continuous = ฉากหลัง== · past simple = เหตุการณ์หลัก และ ++past perfect = เกิดก่อนหน้านั้น++"
+      rule_th: "เล่าเรื่องใช้สาม tense ==past continuous = ฉากหลัง== · ==past simple = เหตุการณ์หลัก== · ++past perfect = เกิดก่อนหน้านั้น++"
       examples:
         - {en: "I <k>was walking</k> along the beach when I <k>saw</k> a turtle.", th: "ฉากหลัง + เหตุการณ์แทรก"}
         - {en: "When I arrived, the train <k>had</k> already <k>left</k>.", th: "==เกิดก่อนอีกเหตุการณ์=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ความท้าทายและการรับมือ 12 คำ
     lesson:
-      rule_th: "ศัพท์ชุดนี้ใช้เล่าเรื่องยากที่ผ่านมาได้ แยก ==initially== (ตอนแรก) กับ eventually (ในที่สุด) และจำว่า ++cope ต้องมี with++"
+      rule_th: "ศัพท์เล่าเรื่องยาก ==initially = ตอนแรก== · ==eventually = ในที่สุด== · ++cope ต้องมี with++ · ++overcome + ปัญหา (ไม่มีบุพบท)++"
       examples:
         - {en: "Starting a new job was a big <k>challenge</k>.", th: "ความท้าทาย"}
         - {en: "She <k>overcame</k> her fear of speaking.", th: "เอาชนะ"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ทำมาก่อนหน้านั้น และนิสัยในอดีต
     lesson:
-      rule_th: "ทำต่อเนื่องมาก่อนจุดหนึ่งในอดีตใช้ ==had been + -ing== · เล่านิสัยในอดีตใช้ used to หรือ would แต่ ++would ใช้กับสภาพไม่ได้++ (live, have, be)"
+      rule_th: "ทำต่อเนื่องก่อนจุดในอดีต ==had been + -ing== · นิสัยในอดีต ==used to / would + กริยา== · ~~would ใช้กับสภาพไม่ได้ (live, have, be)~~"
       examples:
         - {en: "Her eyes were red because she <k>had been crying</k>.", th: "ทำต่อเนื่องก่อนหน้า เห็นผล"}
         - {en: "We <k>would</k> visit my grandparents every summer.", th: "การกระทำซ้ำในอดีต"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านเรื่องเล่าและฟังลำดับเหตุการณ์
     lesson:
-      rule_th: "เรื่องเล่าไม่ได้เรียงตามเวลาเสมอ ==past perfect บอกว่ากระโดดย้อน== ส่วนคำอย่าง The turning point · Gradually · Eventually ++บอกโครงของเรื่อง++"
+      rule_th: "เรื่องเล่าไม่ได้เรียงเวลาเสมอ ==past perfect = กระโดดย้อน== · คำบอกโครงเรื่อง ++The turning point++ · ++Gradually · Eventually++"
       examples:
         - {en: "a senior nurse <k>had been watching</k> from the corridor", th: "ย้อนไปก่อนหน้า"}
         - {en: "<k>The turning point</k> came when ...", th: "==จุดเปลี่ยนของเรื่อง=="}

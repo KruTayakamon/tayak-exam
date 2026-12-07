@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: น้ำเสียงของข้อความ
     lesson:
-      rule_th: "ภาษาอังกฤษสุภาพด้วย ==ความอ้อม== ไม่ใช่คำว่า please อย่างเดียว ลดความแรงด้วย could · perhaps · a little และ ++understatement++ (พูดเบากว่าความจริง) มักหมายถึงเรื่องหนัก"
+      rule_th: "สุภาพด้วย ==ความอ้อม ไม่ใช่แค่ please== · ==ลดความแรงด้วย could · perhaps · a little== · ++understatement มักหมายถึงเรื่องหนัก++"
       examples:
         - {en: "<k>I was wondering if</k> you <k>might</k> reply by Friday.", th: "ขอแบบอ้อม สุภาพมาก"}
         - {en: "The report <k>could perhaps be a little</k> shorter.", th: "ติแบบเบาลงสามชั้น"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์บุคลิกและทัศนคติ 12 คำ
     lesson:
-      rule_th: "คำบรรยายนิสัยระดับนี้มี ==น้ำหนักบวกลบ== ชัด candid · astute · diligent · meticulous เป็นคำชม ส่วน ++condescending · complacent · dogmatic++ เป็นคำติ เลือกผิดคือดูถูกคนโดยไม่ตั้งใจ"
+      rule_th: "คำนิสัยมีน้ำหนักชัด ==ชม candid · astute · diligent== · ==ติ condescending · complacent== · ~~เลือกผิดคือดูถูกคนโดยไม่ตั้งใจ~~"
       examples:
         - {en: "Thanks for your <k>candid</k> feedback.", th: "ชมว่าตรงไปตรงมา"}
         - {en: "Don't be so <k>condescending</k>!", th: "ติว่าดูถูก"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: สมมติและตำหนิอย่างสุภาพ
     lesson:
-      rule_th: "สามโครงสร้างนี้ ==ใช้อดีตแต่หมายถึงตอนนี้== It's high time we left · as if he were the boss · ++I'd rather you didn't++ ใช้ตำหนิหรือขออย่างสุภาพได้ดีมาก"
+      rule_th: "==ใช้อดีตแต่หมายถึงตอนนี้== · ==It's high time we left== · ==as if he were the boss== · ++I'd rather you didn't++ · ++ใช้ตำหนิหรือขออย่างสุภาพ++"
       examples:
         - {en: "<k>It's high time</k> we <k>made</k> a decision.", th: "ช้าไปแล้วนะ"}
         - {en: "He talks <k>as if</k> he <k>were</k> the boss.", th: "ราวกับว่า (ไม่จริง)"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านคอลัมน์ทัศนะและฟังบทสนทนาที่มีนัย
     lesson:
-      rule_th: "คอลัมน์ทัศนะมักใช้ ==ประชดและพูดเบาเกินจริง== เพื่อวิจารณ์ ถามตัวเองว่าผู้เขียน ++หมายความตามตัวอักษรไหม++ ส่วนในบทสนทนา คำชมสั้น ๆ แค่เรื่องเล็กมักหมายถึงไม่ชอบเรื่องใหญ่"
+      rule_th: "คอลัมน์ทัศนะ ==ประชดและพูดเบาเกินจริง== · ถาม ==ผู้เขียนหมายความตามตัวอักษรไหม== · ++ชมแค่เรื่องเล็ก มักไม่ชอบเรื่องใหญ่++"
       examples:
         - {en: "what was, <k>by any measure</k>, a remarkable meeting", th: "ประชด remarkable = แย่"}
         - {en: "the figure becomes, <k>to put it mildly</k>, uncomfortable", th: "==พูดเบาแต่หมายถึงหนัก=="}

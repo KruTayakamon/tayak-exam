@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: พูดถึงอนาคต 3 แบบ
     lesson:
-      rule_th: "อนาคตมี 3 แบบหลัก นัดที่จองแล้วใช้ ==am/is/are + -ing== แผนที่ตั้งใจไว้ใช้ ++be going to++ ส่วนตัดสินใจตอนพูด เสนอตัว หรือสัญญา ใช้ will"
+      rule_th: "อนาคต 3 แบบ ==นัดที่จองแล้ว am/is/are + -ing== · ==แผนที่ตั้งใจไว้ be going to== · ++ตัดสินใจตอนพูด เสนอ สัญญา will++"
       examples:
         - {en: "I'm <k>seeing</k> the dentist at 3 tomorrow.", th: "นัดจองแล้ว มีเวลาชัด"}
         - {en: "I'm <k>going to</k> learn Japanese next year.", th: "แผนที่คิดไว้ก่อน"}
@@ -44,7 +44,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์กิจกรรมและการนัดหมาย 12 คำ
     lesson:
-      rule_th: "ศัพท์วันนี้ใช้กับงานกิจกรรมทุกแบบ คู่ที่ต้องแยกให้ออกคือ ==cancel ยกเลิกเลย== กับ ++delay เลื่อนช้าออกไป++ และ competition แข่งขัน กับ exhibition นิทรรศการ"
+      rule_th: "ศัพท์กิจกรรม ==cancel = ยกเลิกเลย== · ==delay = เลื่อนช้าออกไป== · ++competition = แข่งขัน++ · ++exhibition = นิทรรศการ++"
       examples:
         - {en: "The concert was <k>cancelled</k>.", th: "ยกเลิก ไม่จัดแล้ว"}
         - {en: "Our flight was <k>delayed</k> by two hours.", th: "ยังบิน แต่ช้าไปสองชั่วโมง"}
@@ -83,7 +83,7 @@ sessions:
     minutes: 20
     title_th: ถ้า... ก็จะ...
     lesson:
-      rule_th: "เงื่อนไขที่เกิดได้จริงใช้ ==If + present, ... will + กริยา== ส่วน unless แปลว่า ++ถ้าไม่ ห้ามใส่ not ซ้ำ++ และหลัง when, as soon as ก็ใช้ปัจจุบันเหมือนกัน"
+      rule_th: "เงื่อนไขที่เกิดได้จริง ==If + present, will + กริยา== · ==unless = ถ้าไม่== (~~ห้ามใส่ not ซ้ำ~~) · ++หลัง when / as soon as ใช้ปัจจุบัน++"
       examples:
         - {en: "<k>If</k> it <k>rains</k>, we'<k>ll</k> stay inside.", th: "ส่วน if ใช้ปัจจุบัน ส่วนผลใช้ will"}
         - {en: "I won't go <k>unless</k> you come with me.", th: "unless = ==if not=="}
@@ -111,7 +111,7 @@ sessions:
     minutes: 20
     title_th: อ่านประกาศกิจกรรมและฟังการเปลี่ยนกำหนดการ
     lesson:
-      rule_th: "ประกาศกิจกรรมมี 4 อย่างที่ต้องจับ ==อะไร เมื่อไร ที่ไหน ต้องทำอะไร== และระวังส่วนที่ขึ้นต้นด้วย ++If ... (กรณีพิเศษ)++ เพราะมักถูกถาม"
+      rule_th: "ประกาศกิจกรรมจับ 4 อย่าง ==อะไร · เมื่อไร · ที่ไหน · ต้องทำอะไร== · ~~ระวังส่วน If ... (กรณีพิเศษ) มักถูกถาม~~"
       examples:
         - {en: "It will run <k>every Saturday</k> from 5 p.m.", th: "every Saturday ตอบคำถาม How often ได้ = once a week"}
         - {en: "<k>If</k> it rains heavily, the opening <k>will move</k> to the following Saturday.", th: "กรณีพิเศษ ==มักเป็นคำถามท้ายบท=="}

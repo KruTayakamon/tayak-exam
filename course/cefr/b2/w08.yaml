@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ขยายความให้กระชับ
     lesson:
-      rule_th: "ไม่มีจุลภาค = ==บอกว่าคนหรือสิ่งไหน (defining)== ใช้ that ได้ ละ pronoun ที่เป็นกรรมได้ · มีจุลภาค = ++ข้อมูลเสริม (non-defining)++ ห้าม that ห้ามละ · ทางการย้ายบุพบทไว้หน้า which / whom"
+      rule_th: "==ไม่มีจุลภาค = บอกว่าสิ่งไหน (defining)== · ใช้ that ได้ ละกรรมได้ · ==มีจุลภาค = ข้อมูลเสริม== · ~~ห้าม that ห้ามละ~~ · ++ทางการ บุพบท + which / whom++"
       examples:
         - {en: "The company <k>I work for</k> is big.", th: "ละ pronoun ได้"}
         - {en: "My brother, <k>who lives in Phuket</k>, is a diver.", th: "==ข้อมูลเสริม ห้าม that=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์นโยบายและกฎ 12 คำ
     lesson:
-      rule_th: "แยกระดับของกฎ ==legislation== (กฎหมาย) → policy (นโยบาย) → procedure (ขั้นตอน) · ++บังคับ compulsory = mandatory++ · เลือกได้ optional · กริยาที่มาคู่บุพบท impose on · restrict to · exclude from"
+      rule_th: "ระดับของกฎ ==legislation → policy → procedure== · ==บังคับ compulsory = mandatory== · ==เลือกได้ optional== · ++impose on · restrict to · exclude from++"
       examples:
         - {en: "a strict <k>policy</k> on phones", th: "นโยบาย"}
         - {en: "Follow the correct <k>procedure</k>.", th: "ขั้นตอน"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ย่อประโยคด้วย -ing และ -ed
     lesson:
-      rule_th: "ย่อ relative clause หรือประโยคเวลา/เหตุผล ==ผู้กระทำใช้ -ing · ถูกกระทำใช้ช่อง 3== · ++เกิดก่อนอีกเหตุการณ์ใช้ Having + ช่อง 3++ · ประธานของส่วนย่อต้องตรงกับประธานประโยคหลัก"
+      rule_th: "ย่อประโยค ==ผู้กระทำใช้ -ing== · ==ถูกกระทำใช้ช่อง 3== · ==เกิดก่อนใช้ Having + ช่อง 3== · ~~ประธานส่วนย่อต้องตรงกับประโยคหลัก~~"
       examples:
         - {en: "the woman <k>sitting</k> by the window", th: "ผู้กระทำ"}
         - {en: "houses <k>built</k> after the flood", th: "==ถูกกระทำ=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความอธิบายนโยบายและฟังการบรรยาย
     lesson:
-      rule_th: "บทความอธิบายนโยบายเรียง ==นโยบายคืออะไร → ใช้อย่างไร== → ข้อยกเว้น → การบังคับใช้ → ความเห็น คำถามรายละเอียดมักอยู่ใน ++relative clause++ ที่ขยายคำนาม"
+      rule_th: "บทความนโยบาย ==คืออะไร → ใช้อย่างไร → ข้อยกเว้น== · ==→ การบังคับใช้ → ความเห็น== · ++รายละเอียดมักอยู่ใน relative clause++"
       examples:
         - {en: "The policy, <k>which was approved in March</k>, ...", th: "ข้อมูลเสริม"}
         - {en: "Some groups are <k>excluded</k> from the rules.", th: "==ข้อยกเว้น=="}

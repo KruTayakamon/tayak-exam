@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: เปลี่ยนรูปคำ
     lesson:
-      rule_th: "ดูตำแหน่งในประโยคก่อนเลือกรูปคำ ==หลัง the / your = คำนาม== · หลัง be / very = คุณศัพท์ · ขยายกริยา = คำวิเศษณ์ · ++prefix ปฏิเสธ un- in- il- im- ir- dis-++ · คุณศัพท์เป็นกริยาด้วย -en -ise -ify"
+      rule_th: "ดูตำแหน่งก่อนเลือกรูปคำ ==หลัง the / your = คำนาม== · ==หลัง be / very = คุณศัพท์== · ==ขยายกริยา = คำวิเศษณ์== · ++ปฏิเสธ un- in- il- im- ir- dis-++ · ++ทำเป็นกริยา -en -ise -ify++"
       examples:
         - {en: "the <k>construction</k> of the hospital", th: "==หลัง the = คำนาม=="}
         - {en: "She answered <k>confidently</k>.", th: "ขยายกริยา"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การพัฒนางาน 12 คำ
     lesson:
-      rule_th: "กริยาพัฒนา ==enhance (ทำให้ดีขึ้น)== · reinforce (ตอกย้ำ) · promote (ส่งเสริม) กับคน ++motivate / inspire someone to++ · คุณศัพท์ความพอ adequate (พอใช้) · sufficient (เพียงพอ)"
+      rule_th: "กริยาพัฒนา ==enhance = ทำให้ดีขึ้น== · ==reinforce = ตอกย้ำ · promote = ส่งเสริม== · ==motivate / inspire someone to== · ++adequate = พอใช้ · sufficient = เพียงพอ++"
       examples:
         - {en: "Good lighting can <k>enhance</k> a room.", th: "ทำให้ดีขึ้น"}
         - {en: "Bonuses <k>motivate</k> staff to work harder.", th: "==กระตุ้นคน=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: คำที่ไปด้วยกัน
     lesson:
-      rule_th: "จำคำเป็นก้อน ไม่จำทีละคำ ==คำ + บุพบท (depend on== · good at · responsible for) · ++กริยา + นาม (make a decision++ · pay attention) · phrasal verb (look after · call off · run out of)"
+      rule_th: "จำคำเป็นก้อน ==คำ + บุพบท depend on · good at== · ==กริยา + นาม make a decision== · ++phrasal verb look after · run out of++"
       examples:
         - {en: "She's good <k>at</k> solving problems.", th: "==คำ + บุพบท=="}
         - {en: "We need to <k>make</k> a decision.", th: "make ไม่ใช่ do"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความแนะนำแนวปฏิบัติและฟังบรรยายสั้น
     lesson:
-      rule_th: "บทความแนะนำแบบเป็นข้อ ==แต่ละย่อหน้าเริ่มด้วยใจความหลัก (First==, Second, ...) คำถามมักถาม ++เงื่อนไขหรือเหตุผล++ ที่ซ่อนอยู่หลัง as long as · because · consequently"
+      rule_th: "บทความแนะนำ ==แต่ละย่อหน้าเริ่มด้วยใจความหลัก== · คำถามมักถาม ==เงื่อนไขหรือเหตุผลที่ซ่อนอยู่== · ++หลัง as long as · because · consequently++"
       examples:
         - {en: "<k>First</k>, effective teams make decisions quickly.", th: "ใจความหลัก"}
         - {en: "<k>as long as</k> people feel safe to speak up", th: "==เงื่อนไข=="}

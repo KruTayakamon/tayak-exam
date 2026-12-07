@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: มากกว่า
     lesson:
-      rule_th: "เทียบสองอย่าง ==คำสั้นเติม -er · คำยาวใช้ more== แล้วตามด้วย ++than++"
+      rule_th: "เทียบสองอย่าง ==คำสั้นเติม -er== · ==คำยาวใช้ more== · ++แล้วตามด้วย than++"
       examples:
         - {en: "Bangkok is <k>bigger than</k> Chiang Mai.", th: "กรุงเทพฯ ใหญ่กว่าเชียงใหม่"}
         - {en: "This hotel is <k>more comfortable</k>.", th: "==โรงแรมนี้สบายกว่า=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์บรรยายสถานที่ 12 คำ
     lesson:
-      rule_th: "คุณศัพท์ชุดนี้ส่วนใหญ่ ==มาเป็นคู่ตรงข้าม== big–small · long–short · fast–slow · noisy–quiet ++จำเป็นคู่จะง่ายกว่า++"
+      rule_th: "คุณศัพท์ชุดนี้ ==มาเป็นคู่ตรงข้าม== · ==big–small · long–short== · ==fast–slow · noisy–quiet== · ++จำเป็นคู่ง่ายกว่า++"
       examples:
         - {en: "The BTS is <k>crowded</k> in the morning.", th: "รถไฟฟ้าแน่นตอนเช้า"}
         - {en: "This café is <k>quiet</k> and <k>comfortable</k>.", th: "==ร้านนี้เงียบและนั่งสบาย=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: ที่สุด และเท่ากัน
     lesson:
-      rule_th: "เทียบสามอย่างขึ้นไปใช้ ==the -est / the most== ++เท่ากันใช้ as + คุณศัพท์รูปเดิม + as++"
+      rule_th: "เทียบสามอย่างขึ้นไป ==the -est / the most== · เท่ากัน ++as + คุณศัพท์รูปเดิม + as++"
       examples:
         - {en: "It's <k>the highest</k> mountain.", th: "เป็นภูเขาที่สูงที่สุด"}
         - {en: "That's <k>the most expensive</k> hotel.", th: "==นั่นเป็นโรงแรมที่แพงที่สุด=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านข้อความเปรียบเทียบร้านอาหาร และฟังการเปรียบเทียบ
     lesson:
-      rule_th: "บทเปรียบเทียบมักเล่าทีละร้าน ==จดข้อดีข้อเสียของแต่ละร้านแยกกัน== ++แล้วดูว่าผู้เขียนเลือกอะไรตอนท้าย++"
+      rule_th: "บทเปรียบเทียบเล่าทีละร้าน ==จดข้อดีข้อเสียแยกแต่ละร้าน== · ++แล้วดูว่าผู้เขียนเลือกอะไรตอนท้าย++"
       examples:
         - {en: "Baan Khao is <k>bigger and more popular</k>.", th: "ร้านบ้านข้าวใหญ่และดังกว่า"}
         - {en: "It <k>isn't as famous as</k> Baan Khao.", th: "==ไม่ดังเท่าร้านบ้านข้าว=="}

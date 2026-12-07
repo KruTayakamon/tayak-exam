@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: เปลี่ยนระดับภาษา
     lesson:
-      rule_th: "ทางการกับไม่ทางการต่างกันที่ ==คำ (get → obtain== · look into → investigate) โครงสร้าง (passive · คำนาม) และน้ำเสียง ++ระดับ C2 ต้องสม่ำเสมอ++ อย่าปนคำพูดเข้าไปในจดหมายทางการ และอย่าทางการเกินกับเพื่อนสนิท"
+      rule_th: "ทางการกับไม่ทางการต่างกันที่ ==คำ (get → obtain)== · ==โครงสร้าง (passive · คำนาม)== · ==และน้ำเสียง== · ~~อย่าปนคำพูดในจดหมายทางการ~~ · ++อย่าทางการเกินกับเพื่อน++"
       examples:
         - {en: "We got loads of complaints. → <k>A considerable number of complaints were received.</k>", th: "พูด → ทางการ"}
         - {en: "Attendance is mandatory. → <k>You have to come.</k>", th: "==ทางการ → พูด=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์เกี่ยวกับภาษาและงานเขียน 12 คำ
     lesson:
-      rule_th: "คำบรรยายสำนวนการเขียนแบ่งเป็น ==ยาวเกิน (verbose== · florid) กับ สั้น (terse · laconic · pithy) ++pithy ความหมายบวก terse มักความหมายลบ++ และคำนามประเภทของภาษา colloquial · vernacular · jargon"
+      rule_th: "สำนวนการเขียน ==ยาวเกิน verbose · florid== · ==สั้น terse · laconic · pithy== · ==pithy บวก · terse มักลบ== · ประเภทภาษา ++colloquial · vernacular · jargon++"
       examples:
         - {en: "a <k>pithy</k> summary", th: "สั้นคมคาย (ชม)"}
         - {en: "a <k>terse</k> reply", th: "==ห้วน (ติ)=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: แบบแผนของงานเขียนแต่ละประเภท
     lesson:
-      rule_th: "แต่ละประเภทมีแบบแผน ==report (หัวข้อ ข้อเท็จจริง ข้อเสนอแนะ)== · proposal (แผน ค่าใช้จ่าย ประโยชน์) · review (บรรยาย ประเมิน แนะนำ) ++essay (จุดยืนมีเหตุผล ไม่มีหัวข้อ)++ · article (เปิดดึงความสนใจ เป็นกันเองกว่า)"
+      rule_th: "แต่ละประเภทมีแบบแผน ==report หัวข้อ ข้อเท็จจริง ข้อเสนอแนะ== · ==proposal แผน ค่าใช้จ่าย ประโยชน์== · ==review บรรยาย ประเมิน แนะนำ== · ++essay จุดยืนมีเหตุผล ไม่มีหัวข้อ++ · ++article เปิดดึงความสนใจ เป็นกันเองกว่า++"
       examples:
         - {en: "<k>Findings</k> · <k>Recommendations</k>", th: "หัวข้อรายงาน"}
         - {en: "The total cost is <k>estimated at</k> ...", th: "==ข้อเสนอแสดงความคุ้มค่า=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทวิจารณ์หนังสือและฟังรายการสนทนาเชิงวิชาการ
     lesson:
-      rule_th: "บทวิจารณ์ที่ดีมีทั้งชมและติ ==ประโยคสรุปท้ายมักบอกความเห็นรวม== ++คำเชื่อม It is a pity, then++ · Had he ... he might have บอกจุดที่ผู้วิจารณ์ผิดหวัง"
+      rule_th: "บทวิจารณ์ที่ดี ==มีทั้งชมและติ== · ==ประโยคสรุปท้ายบอกความเห็นรวม== · It is a pity, then · Had he ... ++บอกจุดที่ผิดหวัง++"
       examples:
         - {en: "by turns <k>illuminating and frustrating</k>", th: "บอกล่วงหน้าว่ามีทั้งดีและไม่ดี"}
         - {en: "<k>It is a pity, then,</k> that the second half loses its way.", th: "==เปลี่ยนเป็นติ=="}

@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: รายงานเจตนาของผู้พูด
     lesson:
-      rule_th: "แทนที่จะพูด said ทุกครั้ง ใช้กริยาที่บอกเจตนา แต่ละตัวมีรูปที่ตามมาเฉพาะ ==suggest / deny / admit + -ing== · ++remind / warn / urge / advise + คน + to++ · promise / agree / refuse + to"
+      rule_th: "กริยาบอกเจตนาแทน said ==suggest / deny / admit + -ing== · ==remind / warn / urge + คน + to== · ++promise / agree / refuse + to++"
       examples:
         - {en: "She <k>suggested moving</k> the meeting.", th: "==suggest + -ing=="}
         - {en: "He <k>denied taking</k> the money.", th: "ปฏิเสธว่าไม่ได้ทำ"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การประชุมและความร่วมมือ 12 คำ
     lesson:
-      rule_th: "คำศัพท์การประชุมหลายคำต้องมีคำบุพบทตามหลัง ==participate in== · contribute to · collaborate on · consent to ++propose กับ oppose++ ความหมายตรงกันข้าม"
+      rule_th: "ศัพท์ประชุมกับบุพบท ==participate in · contribute to== · ==collaborate on · consent to== · ++propose = เสนอ · oppose = คัดค้าน++"
       examples:
         - {en: "Arthit <k>proposed</k> a chatbot.", th: "เสนอ"}
         - {en: "Mina <k>opposed</k> the idea.", th: "==คัดค้าน=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ประโยคที่ทำหน้าที่เป็นนาม
     lesson:
-      rule_th: "ประโยคย่อยที่ทำหน้าที่เป็นนาม ==ใช้ลำดับบอกเล่าเสมอ (ประธาน + กริยา)== แม้เริ่มด้วยคำแสดงคำถาม · ใช่หรือไม่ใช้ ++whether / if++ · ประโยคเป็นประธานใช้ The fact that"
+      rule_th: "ประโยคทำหน้าที่นาม ==ลำดับบอกเล่าเสมอ (ประธาน + กริยา)== · ใช่หรือไม่ ==ใช้ whether / if== · ++เป็นประธานใช้ The fact that++"
       examples:
         - {en: "I don't know <k>what time the meeting starts</k>.", th: "==ไม่ใช้ does=="}
         - {en: "Can you tell me <k>whether</k> it's open?", th: "ใช่หรือไม่"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านรายงานการประชุมและฟังการประชุมหลายคน
     lesson:
-      rule_th: "รายงานการประชุมแยก ==สิ่งที่แต่ละคนพูด== ออกจาก ++มติและงานที่มอบหมาย (Actions)++ คำถามมักถามว่าตกลงอะไร ไม่ใช่ใครเสนออะไร"
+      rule_th: "รายงานการประชุม ==แยกสิ่งที่แต่ละคนพูด== · ออกจาก ==มติและงานที่มอบหมาย (Actions)== · ++คำถามมักถามว่าตกลงอะไร++"
       examples:
         - {en: "Arthit <k>proposed</k> ... Mina <k>opposed</k> ...", th: "ความเห็นของแต่ละคน"}
         - {en: "The team <k>agreed to</k> Sam's suggestion.", th: "==มติ=="}

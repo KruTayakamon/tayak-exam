@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: นามวลียาว
     lesson:
-      rule_th: "งานเขียนวิชาการเปลี่ยน ==กริยาเป็นคำนาม (nominalisation)== เพื่อย่อหลายประโยคเป็นหนึ่ง แต่ ++ต้องหาคำนามหลักให้เจอ++ เพราะกริยาตามคำนามหลัก และเมื่อเขียนให้คนทั่วไปอ่าน ให้แตกนามวลีกลับเป็นประโยค"
+      rule_th: "วิชาการ ==เปลี่ยนกริยาเป็นนาม (nominalisation)== · ==ย่อหลายประโยคเป็นหนึ่ง== · ==หานามหลักให้เจอ กริยาตามนามหลัก== · ++เขียนให้คนทั่วไป แตกกลับเป็นประโยค++"
       examples:
         - {en: "<k>The sharp rise in prices</k> worried consumers.", th: "==สองประโยคเหลือหนึ่ง=="}
         - {en: "an increase <k>in</k> numbers · an increase <k>of</k> 10%", th: "in กับสิ่ง of กับจำนวน"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การเปลี่ยนแปลงและผลตามมา 12 คำ
     lesson:
-      rule_th: "คำนามชุดนี้ใช้บรรยายการเปลี่ยนแปลงในงานวิชาการ ==จุดเริ่ม inception== · การหยุด cessation · การเพิ่ม proliferation · การลด attrition / erosion และ ++ผลตามมา ramification++ · corollary · precedent"
+      rule_th: "นามบรรยายการเปลี่ยนแปลง ==เริ่ม inception · หยุด cessation== · ==เพิ่ม proliferation== · ==ลด attrition / erosion== · ++ผลตามมา ramification · corollary++"
       examples:
         - {en: "<k>the proliferation of</k> fake news", th: "แพร่ขยายรวดเร็ว"}
         - {en: "since its <k>inception</k>", th: "==ตั้งแต่ก่อตั้ง=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ประโยคย่อไม่มีกริยาแท้
     lesson:
-      rule_th: "ย่อประโยคเวลาหรือเหตุผลได้โดยไม่มีกริยาแท้ ==ประธานต่างกัน ใช้ absolute== (The work finished, ...) · ++ประธานเดียวกัน ใช้ Though++ / When + คุณศัพท์ หรือ participle · with + คำนาม + -ing บอกสภาพที่เกิดพร้อมกัน"
+      rule_th: "ย่อประโยคโดยไม่มีกริยาแท้ ==ประธานต่างกัน ใช้ absolute== (The work finished, ...) · ==ประธานเดียวกัน ใช้ Though / When + adj== · ++with + นาม + -ing = สภาพที่เกิดพร้อมกัน++"
       examples:
         - {en: "<k>The work finished</k>, we went out.", th: "==ประธานต่างกัน=="}
         - {en: "<k>Though tired</k>, she kept working.", th: "ละ she was"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทคัดย่องานวิจัยและฟังการนำเสนอ
     lesson:
-      rule_th: "บทคัดย่อเรียงตายตัว ==ปัญหา → วิธีวิจัย → ผล → ความหมาย== บทนำบอก ++ช่องว่างของงานวิจัยเดิม++ (Little is known about ...) และจุดประสงค์ของงานนี้"
+      rule_th: "บทคัดย่อเรียงตายตัว ==ปัญหา → วิธีวิจัย → ผล → ความหมาย== · บทนำบอก ==ช่องว่างของงานวิจัยเดิม== (Little is known about ...) · ++แล้วจุดประสงค์ของงานนี้++"
       examples:
         - {en: "<k>This study investigated</k> ...", th: "วิธีวิจัย"}
         - {en: "<k>Contrary to expectations</k>, ...", th: "==ผลที่ไม่คาดคิด=="}

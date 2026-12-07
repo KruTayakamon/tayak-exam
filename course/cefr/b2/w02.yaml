@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ผลลัพธ์ หรือ ความต่อเนื่อง
     lesson:
-      rule_th: "อยากบอก ==ผลหรือจำนวนที่เสร็จ== ใช้ have + ช่อง 3 · อยากบอก ++กิจกรรมที่ทำมาต่อเนื่องหรือร่องรอย++ ใช้ have been + -ing"
+      rule_th: "บอก ==ผลหรือจำนวนที่เสร็จ ใช้ have + ช่อง 3== · บอกกิจกรรมต่อเนื่องหรือร่องรอย ==ใช้ have been + -ing== · ~~กริยาสภาพ know, own ไม่ใช้ -ing~~"
       examples:
         - {en: "I <k>have answered</k> twenty emails.", th: "จำนวนที่เสร็จ"}
         - {en: "I <k>have been reading</k> this book for weeks.", th: "ยังไม่จบ ทำต่อเนื่อง"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การทำงานต่อเนื่อง 12 คำ
     lesson:
-      rule_th: "แยกคู่ที่คนไทยสับสนบ่อย ==efficient (ไม่สิ้นเปลือง)== กับ effective (ได้ผล) และ ++maintain (รักษาไว้)++ กับ monitor (เฝ้าดู)"
+      rule_th: "คู่ที่สับสน ==efficient = ไม่สิ้นเปลือง== · ==effective = ได้ผล== · ++maintain = รักษาไว้++ · ++monitor = เฝ้าดู++"
       examples:
         - {en: "We've made good <k>progress</k>.", th: "ความคืบหน้า นับไม่ได้"}
         - {en: "My <k>workload</k> has doubled.", th: "ปริมาณงาน"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: a the หรือไม่ใส่ และ each every either neither
     lesson:
-      rule_th: "นามนามธรรมพูดทั่วไป ==ไม่ใส่ article== · ชื่อแม่น้ำ ทะเล เครื่องดนตรีใช้ the · ++in hospital / at school++ ตามหน้าที่ไม่ใส่ the · each/every + เอกพจน์ · either/neither ใช้กับสองอย่าง"
+      rule_th: "==นามนามธรรมพูดทั่วไป ไม่ใส่ article== · ==แม่น้ำ ทะเล เครื่องดนตรี ใช้ the== · ++in hospital / at school ไม่ใส่ the++ · ++each / every + เอกพจน์++ · ++either / neither ใช้กับสองอย่าง++"
       examples:
         - {en: "<k>Honesty</k> is important.", th: "นามธรรมทั่วไป ไม่ใส่ article"}
         - {en: "<k>The</k> Mekong flows through six countries.", th: "ชื่อแม่น้ำใช้ the"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านรายงานความคืบหน้าและฟังรายงานปากเปล่า
     lesson:
-      rule_th: "รายงานความคืบหน้ามีสี่ส่วน ==ผลที่ได้== · ปัญหา · สิ่งที่กำลังทำ · แผนต่อไป ปัญหามักนำด้วย ++However++ และคำถามมักถามตัวเลขเทียบกับที่คาด"
+      rule_th: "รายงานความคืบหน้ามีสี่ส่วน ==ผลที่ได้ · ปัญหา== · ==สิ่งที่กำลังทำ · แผนต่อไป== · ปัญหามักนำด้วย ++However++ · ++คำถามมักเทียบตัวเลขกับที่คาด++"
       examples:
         - {en: "<k>So far</k>, 1,200 patients have registered.", th: "ผลที่ได้"}
         - {en: "<k>However</k>, two issues need attention.", th: "==เปลี่ยนไปพูดถึงปัญหา=="}

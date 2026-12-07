@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ขึ้นต้นด้วยคำปฏิเสธ
     lesson:
-      rule_th: "อยากเน้นแบบทางการ ให้ยกคำปฏิเสธขึ้นต้นแล้ว ==เรียงเหมือนคำถาม== (กริยาช่วย + ประธาน) ถ้าประโยคเดิมไม่มีกริยาช่วย ++เติม do/does/did++"
+      rule_th: "เน้นแบบทางการ ==ยกคำปฏิเสธขึ้นต้น== · แล้ว ==เรียงเหมือนคำถาม (กริยาช่วย + ประธาน)== · ไม่มีกริยาช่วย ++เติม do / does / did++"
       examples:
         - {en: "<k>Never have I seen</k> such a sunrise.", th: "I have never seen... แบบเน้น"}
         - {en: "<k>Seldom do we hear</k> complaints.", th: "ไม่มีกริยาช่วย จึงเติม do"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ความรุนแรงและความเร่งด่วน 12 คำ
     lesson:
-      rule_th: "ศัพท์ชุดนี้ใช้ในข่าวและบทความเชิงโน้มน้าว แยก ==imminent กับ unprecedented== (ใกล้จะเกิด กับ ไม่เคยเกิด) และระวัง ++exacerbate มีกรรม++ แต่ deteriorate ไม่มีกรรม"
+      rule_th: "ศัพท์ข่าว ==imminent = ใกล้จะเกิด== · ==unprecedented = ไม่เคยเกิด== · ++exacerbate มีกรรม++ · ++deteriorate ไม่มีกรรม++"
       examples:
         - {en: "A storm seemed <k>imminent</k>.", th: "ใกล้จะมาเต็มที"}
         - {en: "Safety is <k>paramount</k>.", th: "สำคัญเหนือทุกอย่าง"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: เงื่อนไขแบบทางการ
     lesson:
-      rule_th: "ตัด If ออกแล้วยก ==Had / Were / Should== ขึ้นต้นแทน ความหมายเท่าเดิมแต่ทางการขึ้น ++Should you need++ ใช้ปิดอีเมลได้ทันที"
+      rule_th: "ตัด If ออก ==ยก Had / Were / Should ขึ้นต้น== · ==ความหมายเท่าเดิมแต่ทางการขึ้น== · ++Should you need ... ใช้ปิดอีเมลได้++"
       examples:
         - {en: "<k>Had I known</k>, I'd have taken the train.", th: "= If I had known (อดีต)"}
         - {en: "<k>Were it not for</k> the rain, we'd eat outside.", th: "= If it weren't for (ปัจจุบัน)"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทบรรณาธิการและฟังสุนทรพจน์
     lesson:
-      rule_th: "บทบรรณาธิการคือ ==ความเห็นที่แต่งตัวเป็นข้อเท็จจริง== มองหาประโยคที่ผู้เขียนต้องการให้เชื่อ (should · imperative) และ ++ประโยคสลับลำดับ++ มักเป็นจุดที่ผู้เขียนเน้นที่สุด"
+      rule_th: "บทบรรณาธิการคือ ==ความเห็นที่แต่งตัวเป็นข้อเท็จจริง== · หา ==ประโยค should / คำสั่ง== · ++ประโยคสลับลำดับคือจุดที่เน้นที่สุด++"
       examples:
         - {en: "<k>Rarely have they read</k> so little of it with care.", th: "ประโยคเน้น = ประเด็นสำคัญ"}
         - {en: "It would be easy to blame smartphones. <k>Yet</k> ...", th: "==ปัดความเห็นทั่วไปแล้วแย้ง=="}

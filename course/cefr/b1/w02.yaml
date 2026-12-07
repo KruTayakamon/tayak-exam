@@ -16,7 +16,7 @@ sessions:
     minutes: 20
     title_th: บ่อยแค่ไหน เมื่อไร
     lesson:
-      rule_th: "คำบอกความถี่อย่าง always, usually, never ==วางหน้ากริยาหลัก== แต่ถ้าเป็น am/is/are ให้ ++วางไว้ข้างหลัง++ ส่วนเวลาจำง่าย ๆ ว่า at เวลา on วัน in เดือนหรือปี"
+      rule_th: "always usually never ==วางหน้ากริยาหลัก== · แต่ ==วางหลัง am / is / are== · เวลา ++at เวลา · on วัน · in เดือนหรือปี++"
       examples:
         - {en: "I <k>usually</k> <k>start</k> work <k>at</k> 8.30.", th: "usually อยู่หน้ากริยา start · เวลาตัวเลขใช้ at"}
         - {en: "She <k>is never</k> late.", th: "เจอ is เมื่อไร never ไป ==อยู่หลัง is=="}
@@ -45,7 +45,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ตารางงานและชีวิตประจำวัน 12 คำ
     lesson:
-      rule_th: "ศัพท์วันนี้ใช้นัดเวลาและเล่ากิจวัตรได้ทันที เคล็ดลับคือแยกให้ออกว่า ==คนว่างใช้ available== แต่ ++เวลาสะดวกใช้ convenient++ สองคำนี้คนไทยสลับกันบ่อยมาก"
+      rule_th: "ศัพท์นัดเวลา ==คนว่าง ใช้ available== · ==เวลาสะดวก ใช้ convenient== · ~~สองคำนี้คนไทยสลับกันบ่อยมาก~~"
       examples:
         - {en: "Are you <k>available</k> on Friday?", th: "ถามว่า คน ว่างไหม ใช้ available"}
         - {en: "Is 3 p.m. <k>convenient</k> for you?", th: "ถามว่า เวลา สะดวกไหม ใช้ convenient"}
@@ -84,7 +84,7 @@ sessions:
     minutes: 20
     title_th: มาก น้อย พอ
     lesson:
-      rule_th: "ก่อนเลือกคำ ถามตัวเองก่อนว่า ==นับได้หรือนับไม่ได้== นับได้ใช้ many, a few ส่วนนับไม่ได้ใช้ much, a little ถ้ามากเกินจนเป็นปัญหาใช้ ++too much / too many++"
+      rule_th: "ถามก่อนว่า ==นับได้หรือนับไม่ได้== · นับได้ ==many · a few== · นับไม่ได้ ==much · a little== · มากเกินจนเป็นปัญหา ++too much / too many++"
       examples:
         - {en: "How <k>much</k> water do you drink?", th: "water นับไม่ได้ ใช้ much"}
         - {en: "I have <k>a few</k> questions.", th: "questions นับได้ มีอยู่บ้าง ใช้ a few"}
@@ -114,7 +114,7 @@ sessions:
     minutes: 20
     title_th: อ่านตารางกิจกรรมและฟังการนัดเวลา
     lesson:
-      rule_th: "อ่านตารางหรือฟังการนัด ให้จด ==วัน เวลา ที่ไหน== ไว้สามช่องก่อนเลย ข้อมูลที่ถูกแก้ทีหลังด้วยคำว่า not หรือ instead ++คือคำตอบจริง++"
+      rule_th: "อ่านตารางหรือฟังการนัด ==จด วัน · เวลา · ที่ไหน ไว้สามช่อง== · ข้อมูลที่ถูกแก้ด้วย not หรือ instead ++คือคำตอบจริง++"
       examples:
         - {en: "Yoga is on <k>Tuesday and Thursday</k> evenings.", th: "twice a week = สองวันนี้ คำถามมักถามด้วยคำอื่น"}
         - {en: "Friday morning is full, but we have <k>two thirty</k>.", th: "ได้ยิน full เมื่อไร ให้รอฟังเวลาที่เสนอใหม่"}

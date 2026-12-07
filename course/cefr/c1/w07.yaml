@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: คำเชื่อมทางการ
     lesson:
-      rule_th: "คำเชื่อมระดับนี้แต่ละตัว ==ตามด้วยสิ่งต่างกัน== albeit + วลีสั้น · whereby + ประโยค (หลังคำนามที่เป็นวิธี) · notwithstanding + คำนาม · ++insofar as = ในแง่ที่++"
+      rule_th: "คำเชื่อมแต่ละตัว ==ตามด้วยสิ่งต่างกัน== · ==albeit + วลีสั้น== · ==whereby + ประโยค== · ==notwithstanding + คำนาม== · ++insofar as = ในแง่ที่++"
       examples:
         - {en: "It worked, <k>albeit</k> slowly.", th: "แม้จะช้า"}
         - {en: "a scheme <k>whereby</k> staff can buy shares", th: "ซึ่งโดยวิธีนั้น"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การวิเคราะห์ภาพรวม 12 คำ
     lesson:
-      rule_th: "ศัพท์ชุดนี้ใช้มองภาพใหญ่ แยก ==prevalent · pervasive · ubiquitous== (พบบ่อย · แผ่ไปทั่วมักไม่ดี · มีทุกที่) และ ++dichotomy ต่างจาก disparity++ (แบ่งสองขั้ว กับ เหลื่อมล้ำ)"
+      rule_th: "มองภาพใหญ่ ==prevalent = พบบ่อย== · ==pervasive = แผ่ไปทั่ว (มักไม่ดี)== · ==ubiquitous = มีทุกที่== · ++dichotomy = แบ่งสองขั้ว++ · ++disparity = เหลื่อมล้ำ++"
       examples:
         - {en: "Smartphones are <k>ubiquitous</k>.", th: "มีอยู่ทุกที่"}
         - {en: "Risk is <k>inherent in</k> business.", th: "มีอยู่ในตัว"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ผูกเรื่องให้ต่อเนื่อง
     lesson:
-      rule_th: "บทความที่อ่านลื่น ==ชี้กลับไปหาสิ่งที่พูดแล้ว== ด้วย the former/the latter · This + นามสรุป · Such + นาม และใช้ ++discourse markers++ บอกทิศทาง (By contrast · That said · In particular · On the contrary)"
+      rule_th: "บทความลื่น ==ชี้กลับสิ่งที่พูดแล้ว== · ==the former / the latter · This + นามสรุป== · ++By contrast · That said · In particular++"
       examples:
         - {en: "Renting and buying: <k>the former</k> is cheaper.", th: "อ้างถึงตัวแรก"}
         - {en: "Prices rose 20%. <k>This sudden increase</k> caused panic.", th: "==This + นามที่สรุปเรื่อง=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความเชิงวิเคราะห์และฟังบรรยายยาว
     lesson:
-      rule_th: "บทความยาวมีโครง ==เปิดประเด็น → ด้าน A → ด้าน B → ข้อสรุป== ประโยคแรกของแต่ละย่อหน้าบอกหน้าที่ของย่อหน้า และ ++คำอ้างอิงอย่าง the latter มักถูกถาม++ ว่าหมายถึงอะไร"
+      rule_th: "บทความยาว ==เปิดประเด็น → ด้าน A → ด้าน B → สรุป== · ==ประโยคแรกบอกหน้าที่ย่อหน้า== · ++the latter มักถูกถามว่าหมายถึงอะไร++"
       examples:
         - {en: "<k>The appeal of</k> mass tourism is obvious.", th: "ย่อหน้าข้อดีของด้าน A"}
         - {en: "Slower tourism, <k>by contrast</k>, ...", th: "==ย่อหน้าด้าน B=="}

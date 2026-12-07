@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: subjunctive ตายตัว
     lesson:
-      rule_th: "subjunctive ในภาษาอังกฤษปัจจุบันเหลือสองแบบ ==หลัง recommend== / insist / essential that ใช้กริยารูปเดิมทุกประธาน · ++สำนวนตายตัวที่ต้องจำทั้งก้อน (be it++ · come what may · if need be · so be it · suffice it to say)"
+      rule_th: "subjunctive เหลือสองแบบ ==หลัง recommend / insist / essential that== · ==ใช้กริยารูปเดิมทุกประธาน== · ++สำนวนตายตัว be it · come what may++ · ++if need be · suffice it to say++"
       examples:
         - {en: "They recommended that he <k>be</k> interviewed.", th: "==ไม่ใช้ is / was=="}
         - {en: "It's essential that she <k>not eat</k> before the test.", th: "ปฏิเสธใช้ not + กริยา"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ภาษาทางการและข้อตกลง 12 คำ
     lesson:
-      rule_th: "ภาษาในสัญญาใช้คำเก่าที่ภาษาพูดไม่ใช้ ==hitherto (จนถึงบัดนี้)== · henceforth (นับจากนี้) · forthwith (ทันที) · thereof (ของสิ่งนั้น) และ ++คำบอกเงื่อนไข proviso++ · contingent on · abide by"
+      rule_th: "ภาษาสัญญาใช้คำเก่า ==hitherto = จนถึงบัดนี้== · ==henceforth = นับจากนี้== · ==forthwith = ทันที== · ++เงื่อนไข proviso · contingent on++ · ++abide by = ปฏิบัติตาม++"
       examples:
         - {en: "a species <k>hitherto</k> unknown", th: "จนถึงบัดนี้"}
         - {en: "<k>Henceforth</k>, badges are required.", th: "==นับจากนี้ไป=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: เงื่อนไขแฝง
     lesson:
-      rule_th: "ไม่ต้องมี if ก็เป็นเงื่อนไขได้ ==without / but for + คำนาม== · otherwise · in the absence of และวลีทางการ ++in the event that++ · on condition that · Had it not been for · Were it not for"
+      rule_th: "ไม่มี if ก็เป็นเงื่อนไขได้ ==without / but for + คำนาม== · ==otherwise · in the absence of== · ==in the event that · on condition that== · ++Had it not been for · Were it not for++"
       examples:
         - {en: "<k>Without</k> your help, I would have failed.", th: "==ถ้าไม่มี (แต่มี)=="}
         - {en: "<k>Had it not been for</k> the delay, we'd have arrived.", th: "ถ้าไม่ใช่เพราะ (อดีต)"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านข้อตกลงความร่วมมือและฟังการเจรจา
     lesson:
-      rule_th: "ข้อตกลงทางการแบ่งเป็นข้อ คำถามมักถาม ==ใครมีหน้าที่อะไร== และเงื่อนไขไหนเปลี่ยนผล ++อ่านคำว่า shall++ · with the proviso that · in the event of · only if ให้ละเอียด"
+      rule_th: "ข้อตกลงทางการ ==ถามว่าใครมีหน้าที่อะไร== · ==และเงื่อนไขไหนเปลี่ยนผล== · ++อ่าน shall · with the proviso that++ · ++in the event of · only if ให้ละเอียด++"
       examples:
         - {en: "Riverside <k>shall</k> provide the building.", th: "หน้าที่"}
         - {en: "<k>with the proviso that</k> ...", th: "==ข้อแม้ที่เปลี่ยนผล=="}

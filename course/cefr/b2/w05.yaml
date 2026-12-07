@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ถ้าตอนนั้น...
     lesson:
-      rule_th: "สมมติย้อนอดีต (ความจริงตรงกันข้าม) ใช้ ==If + had + ช่อง 3, would have + ช่อง 3== · ผลไม่แน่นอนใช้ ++might / could have++"
+      rule_th: "สมมติย้อนอดีต (ความจริงตรงข้าม) ==If + had + ช่อง 3, would have + ช่อง 3== · ผลไม่แน่นอน ++might / could have + ช่อง 3++"
       examples:
         - {en: "If I <k>had left</k> earlier, I <k>would have caught</k> the train.", th: "ความจริง ออกช้า เลยตกรถ"}
         - {en: "We <k>wouldn't have got</k> lost if we'd had a map.", th: "==สลับ if ไว้หลังได้=="}
@@ -42,7 +42,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การตัดสินใจ 12 คำ
     lesson:
-      rule_th: "คำศัพท์การตัดสินใจจับเป็นคู่ ==dilemma== (เลือกยาก) → compromise (ยอมกันคนละครึ่ง) ++convince++ (โน้มน้าว) กับ justify (ให้เหตุผลสนับสนุน)"
+      rule_th: "ศัพท์การตัดสินใจ ==dilemma = เลือกยาก== · ==compromise = ยอมกันคนละครึ่ง== · ++convince = โน้มน้าว++ · ++justify = ให้เหตุผลสนับสนุน++"
       examples:
         - {en: "I'm in a real <k>dilemma</k>.", th: "เลือกยาก"}
         - {en: "We reached a <k>compromise</k>.", th: "==ตกลงกันได้=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: เงื่อนไขผสม และคำแทน if
     lesson:
-      rule_th: "==อดีตส่งผลถึงตอนนี้== If + had + ช่อง 3, would + กริยา (now) · ความจริงตอนนี้ส่งผลถึงอดีต If + อดีต, would have + ช่อง 3 · ++unless = if not++ · provided that / as long as = ถ้า (เงื่อนไขจำเป็น)"
+      rule_th: "อดีตส่งผลถึงตอนนี้ ==If + had + ช่อง 3, would + กริยา== · ตอนนี้ส่งผลถึงอดีต ==If + อดีต, would have + ช่อง 3== · ++unless = if not++ · ++provided that / as long as = ถ้า++"
       examples:
         - {en: "If I <k>had taken</k> the job, I <k>would be living</k> in Singapore now.", th: "==อดีต → ตอนนี้=="}
         - {en: "If I <k>weren't</k> afraid of flying, I <k>would have visited</k> you.", th: "นิสัยตอนนี้ → อดีต"}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความสะท้อนบทเรียนและฟังการอภิปราย
     lesson:
-      rule_th: "บทความสะท้อนบทเรียนบอก ==ความผิดพลาด → สิ่งที่ควรทำ → ข้อคิด== ++ทุกประโยค If + had++ บอกความจริงตรงกันข้าม คำถามมักถามว่าความจริงคืออะไร"
+      rule_th: "บทความสะท้อนบทเรียน ==ความผิดพลาด → ควรทำอะไร → ข้อคิด== · ++ประโยค If + had บอกความจริงตรงข้าม++"
       examples:
         - {en: "If we <k>had spent</k> a week counting customers, ...", th: "==ความจริง ไม่ได้นับ=="}
         - {en: "We <k>neglected</k> our costs.", th: "ความผิดพลาด"}

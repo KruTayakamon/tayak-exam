@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: พูดอย่างระวัง
     lesson:
-      rule_th: "ภาษาอังกฤษทางการไม่ชอบฟันธงเกินหลักฐาน ใช้ ==tend to== · seem / appear to · be likely to และ ++may / might suggest++ · โดยรวมใช้ On the whole · ในระดับหนึ่งใช้ to some extent"
+      rule_th: "ทางการไม่ฟันธงเกินหลักฐาน ==tend to · seem / appear to== · ==be likely to · may suggest== · ++On the whole · to some extent++"
       examples:
         - {en: "Younger customers <k>tend to</k> shop online.", th: "มักจะ"}
         - {en: "The results <k>appear to</k> show a link.", th: "==ดูเหมือนจะ=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ข้อมูลและแนวโน้ม 12 คำ
     lesson:
-      rule_th: "บรรยายขนาดของการเปลี่ยนแปลงให้แม่น ==drastic (มาก)== · notable (น่าสังเกต) · marginal (นิดเดียว) ++ความแน่นอน tentative (เบื้องต้น)++ · ความสำคัญ crucial / fundamental"
+      rule_th: "ขนาดการเปลี่ยนแปลง ==drastic = มาก · marginal = นิดเดียว== · ==notable = น่าสังเกต== · ++tentative = เบื้องต้น++ · ++crucial / fundamental = สำคัญ++"
       examples:
         - {en: "a <k>drastic</k> change", th: "==เปลี่ยนมาก=="}
         - {en: "The increase was <k>marginal</k>.", th: "นิดเดียว"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: เน้นให้หนักแน่น
     lesson:
-      rule_th: "เน้นได้สามแบบ ==What ... is== / It is ... that (ยกส่วนที่เน้นออกมา) · ++คำปฏิเสธขึ้นต้น Never++ / Rarely / Not only แล้วกลับลำดับเหมือนคำถาม · do / does / did + กริยาเพื่อเน้นว่าจริง"
+      rule_th: "เน้นได้สามแบบ ==What ... is / It is ... that== · ==Never / Rarely / Not only ขึ้นต้น== แล้วกลับลำดับเหมือนคำถาม · ++do / does / did + กริยา = เน้นว่าจริง++"
       examples:
         - {en: "<k>What I need is</k> a holiday.", th: "สิ่งที่ต้องการคือ"}
         - {en: "<k>It was</k> my sister <k>who</k> told me.", th: "==เน้นคน=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทคัดย่องานวิจัยและฟังการบรรยายแนวโน้ม
     lesson:
-      rule_th: "บทคัดย่องานวิจัยแยก ==สิ่งที่พบ (ข้อเท็จจริง)== กับ ++การตีความ (appear to · may · tentative)++ คำถามมักถามว่าผู้เขียนมั่นใจแค่ไหน"
+      rule_th: "บทคัดย่อวิจัย ==แยกสิ่งที่พบ (ข้อเท็จจริง)== · ==กับการตีความ (appear · may · tentative)== · ++คำถามมักถามว่าผู้เขียนมั่นใจแค่ไหน++"
       examples:
         - {en: "Learners who read scored <k>12% higher</k>.", th: "ข้อเท็จจริง"}
         - {en: "These results <k>appear to support</k> ...", th: "==การตีความอย่างระวัง=="}

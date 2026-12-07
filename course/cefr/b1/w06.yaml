@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: กว่า ที่สุด เท่ากัน
     lesson:
-      rule_th: "คำสั้นเติม ==-er / -est== คำยาวใช้ ++more / most++ ส่วนเท่ากันใช้ as ... as และ ห้ามใช้ very กับขั้นกว่า ให้ใช้ much หรือ a bit"
+      rule_th: "==คำสั้นเติม -er / -est== · ==คำยาวใช้ more / most== · ++เท่ากันใช้ as ... as++ · ~~ห้าม very กับขั้นกว่า ใช้ much / a bit~~"
       examples:
         - {en: "The new phone is <k>cheaper than</k> the old one.", th: "คำสั้น เติม -er + than"}
         - {en: "This is <k>the most popular</k> restaurant in town.", th: "คำยาว ใช้ the most"}
@@ -44,7 +44,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์เปรียบเทียบและแนะนำ 12 คำ
     lesson:
-      rule_th: "แนะนำสิ่งของใช้ ==recommend + ของ== แนะนำคนให้ทำใช้ ++advise + คน + to++ ส่วน suggest กับ recommend ตามด้วย -ing ได้"
+      rule_th: "==recommend + สิ่งของ== · ==advise + คน + to + กริยา== · ++suggest / recommend + -ing ได้++"
       examples:
         - {en: "Can you <k>recommend</k> a good hotel?", th: "แนะนำสถานที่ใช้ recommend"}
         - {en: "The doctor <k>advised</k> me <k>to</k> rest.", th: "advise + คน + to + กริยา"}
@@ -83,7 +83,7 @@ sessions:
     minutes: 20
     title_th: ควรทำ ไม่ควรทำ ลองทำดูไหม
     lesson:
-      rule_th: "should, had better ตามด้วย ==กริยารูปเดิม ไม่มี to== แต่ ++ought ต้องมี to++ ส่วนชวนทำด้วยกันใช้ Why don't we + กริยา หรือ How about + -ing"
+      rule_th: "==should / had better + กริยารูปเดิม== · ~~ไม่มี to~~ · ==แต่ ought ต้องมี to== · ชวนทำด้วยกัน ++Why don't we + กริยา++ · ++How about + -ing++"
       examples:
         - {en: "You <k>should</k> go to bed early.", th: "แนะนำแบบเป็นมิตร"}
         - {en: "You<k>'d better</k> leave now.", th: "เตือนแรงกว่า ==ถ้าไม่ทำจะมีปัญหา=="}
@@ -112,7 +112,7 @@ sessions:
     minutes: 20
     title_th: อ่านรีวิวสินค้าและฟังการขอคำแนะนำ
     lesson:
-      rule_th: "อ่านรีวิวสองชิ้นให้ทำตาราง ==ข้อดี ข้อเสีย เหมาะกับใคร== แยกของแต่ละชิ้น คำถามมักถามว่า ++ใครควรเลือกอันไหน++"
+      rule_th: "อ่านรีวิวสองชิ้น ==ทำตาราง ข้อดี · ข้อเสีย · เหมาะกับใคร== · ++คำถามมักถามว่าใครควรเลือกอันไหน++"
       examples:
         - {en: "The only <k>disadvantage</k> is the size.", th: "the only disadvantage = มีข้อเสียข้อเดียว"}
         - {en: "Model B is more expensive, <k>but</k> it's much more reliable.", th: "but แยกข้อเสียกับข้อดี"}

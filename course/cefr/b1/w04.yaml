@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: เคยทำ หรือ ทำเมื่อไร
     lesson:
-      rule_th: "เล่าประสบการณ์แบบ ==ไม่บอกเวลา ใช้ have/has + ช่อง 3== แต่ถ้า ++บอกเวลาที่จบแล้ว ใช้ past simple++ เช่น last year, in 2019"
+      rule_th: "ประสบการณ์ ==ไม่บอกเวลา ใช้ have/has + ช่อง 3== · ==บอกเวลาที่จบแล้ว ใช้ past simple== · ++last year · in 2019 · ago = past simple++"
       examples:
         - {en: "<k>Have</k> you ever <k>tried</k> Korean food?", th: "ถามประสบการณ์ทั้งชีวิต ไม่สนว่าเมื่อไร"}
         - {en: "Yes, I <k>tried</k> it <k>last month</k>.", th: "พอบอกเวลาชัด เปลี่ยนเป็น past simple"}
@@ -44,7 +44,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การอบรมและพัฒนาตนเอง 12 คำ
     lesson:
-      rule_th: "ศัพท์วันนี้ใช้เล่าการอบรมและเรื่องงาน จุดที่สลับกันบ่อยคือ ==develop ใช้กับทักษะ== ส่วน ++achieve ใช้กับเป้าหมาย++ และ knowledge ห้ามเติม s"
+      rule_th: "ศัพท์การอบรม ==develop ใช้กับทักษะ== · ==achieve ใช้กับเป้าหมาย== · ~~knowledge นับไม่ได้ ห้ามเติม s~~"
       examples:
         - {en: "I want to <k>develop</k> my presentation <k>skills</k>.", th: "พัฒนาทักษะใช้ develop"}
         - {en: "She <k>achieved</k> her goal this year.", th: "ทำเป้าหมายสำเร็จใช้ achieve"}
@@ -83,7 +83,7 @@ sessions:
     minutes: 20
     title_th: นานแค่ไหน ทำหรือยัง
     lesson:
-      rule_th: "for ตามด้วย ==ระยะเวลา== (for 5 years) since ตามด้วย ++จุดเริ่ม++ (since 2021) ส่วน already, just วางหลัง have และ yet อยู่ท้ายคำถามหรือปฏิเสธ"
+      rule_th: "==for + ระยะเวลา== (for 5 years) · ==since + จุดเริ่ม== (since 2021) · ++already / just วางหลัง have++ · ++yet อยู่ท้ายคำถามหรือปฏิเสธ++"
       examples:
         - {en: "I've worked here <k>since</k> 2021.", th: "since + ปีที่เริ่ม"}
         - {en: "We've known each other <k>for</k> ten years.", th: "for + ระยะเวลา"}
@@ -112,7 +112,7 @@ sessions:
     minutes: 20
     title_th: อ่านประวัติย่อและฟังการสัมภาษณ์
     lesson:
-      rule_th: "ประวัติย่อมักใช้ ==has + ช่อง 3 บอกผลงานรวม== และใช้ past simple บอกเรื่องที่มีปีชัด ตอนอ่านให้ ++แยกตัวเลขว่าเป็นของเรื่องไหน++"
+      rule_th: "ประวัติย่อ ==has + ช่อง 3 บอกผลงานรวม== · ==past simple บอกเรื่องที่มีปีชัด== · ++แยกตัวเลขให้ออกว่าเป็นของเรื่องไหน++"
       examples:
         - {en: "She <k>has worked</k> in public health for fifteen years.", th: "ผลงานรวมถึงตอนนี้"}
         - {en: "In 2022 she <k>received</k> an award.", th: "มีปีชัด ใช้ past simple"}

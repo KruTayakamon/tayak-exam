@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ที่ ซึ่ง อัน
     lesson:
-      rule_th: "คำว่า ที่ ในภาษาไทยมีหลายตัวในอังกฤษ ==คน who · ของ which · ที่ where== ส่วน ++whose = ซึ่ง...ของเขา++ และ that ใช้ได้ทั้งคนและสิ่งของ"
+      rule_th: "คำว่า ที่ ==คน who== · ==ของ which== · ==สถานที่ where== · ==whose = ซึ่ง...ของเขา== · ++that ใช้ได้ทั้งคนและของ++"
       examples:
         - {en: "The woman <k>who</k> lives next door is a nurse.", th: "คน → who"}
         - {en: "This is the phone <k>which</k> I bought.", th: "สิ่งของ → which"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ความเห็นและสังคม 12 คำ
     lesson:
-      rule_th: "แยกคู่ที่ใกล้กัน ==reason (สาเหตุ) กับ purpose (จุดประสงค์)== และ ++society กับ community++ (สังคมใหญ่ กับ ชุมชน)"
+      rule_th: "คู่ใกล้กัน ==reason = สาเหตุ · purpose = จุดประสงค์== · ++society = สังคมใหญ่ · community = ชุมชน++"
       examples:
         - {en: "<k>In my opinion</k>, we need more parks.", th: "เปิดความเห็น"}
         - {en: "The <k>reason for</k> the delay was traffic.", th: "สาเหตุ"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: เชื่อมเหตุผลและความขัดแย้ง
     lesson:
-      rule_th: "เลือกคำเชื่อมจาก ==สิ่งที่ตามมาเป็นประโยคหรือคำนาม== เช่น ++because + ประโยค แต่ because of + คำนาม++ และ although กับ but ห้ามใช้ซ้อนกัน"
+      rule_th: "ดูว่าตามด้วย ==ประโยคหรือคำนาม== · ==because + ประโยค · because of + คำนาม== · ~~although กับ but ห้ามใช้ซ้อนกัน~~"
       examples:
         - {en: "<k>Although</k> he was tired, he finished.", th: "although + ประโยค"}
         - {en: "The hotel was expensive. <k>However</k>, it was clean.", th: "However ขึ้นประโยคใหม่"}
@@ -111,7 +111,7 @@ sessions:
     minutes: 20
     title_th: อ่านความเห็นสามคน และฟังการเห็นด้วยไม่เห็นด้วย
     lesson:
-      rule_th: "อ่านความเห็นหลายคนให้หา ==ท่าทีของแต่ละคน== (เห็นด้วย ไม่เห็นด้วย ไม่แน่ใจ) แล้วดู ++ข้อเสนอหลัง should++ เพราะคำถามมักถามว่าใครเสนออะไร"
+      rule_th: "ความเห็นหลายคน ==หาท่าทีของแต่ละคน== (เห็นด้วย · ไม่เห็นด้วย · ไม่แน่ใจ) · ++ดูข้อเสนอหลัง should++"
       examples:
         - {en: "<k>I agree</k> with the idea, although ...", th: "เห็นด้วย"}
         - {en: "It's a good start, <k>but it isn't enough</k>.", th: "เห็นด้วยบางส่วน"}

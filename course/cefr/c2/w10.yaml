@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ความหมายโดยนัยและทัศนคติ
     lesson:
-      rule_th: "ผู้เขียนบอกทัศนคติผ่าน ==คำเล็ก ๆ (even== · actually · so-called · at least) และ ++เครื่องหมายคำพูดรอบคำ (scare quotes)++ · คำถามบางแบบซ่อนข้อสมมติล่วงหน้า (Have you stopped ...?)"
+      rule_th: "ทัศนคติซ่อนใน ==คำเล็ก even · actually · so-called== · ==เครื่องหมายคำพูดรอบคำ (scare quotes)== · ++คำถามบางแบบซ่อนข้อสมมติ++ (Have you stopped ...?)"
       examples:
         - {en: "<k>Even</k> the manager admitted it.", th: "แม้แต่คนที่ไม่น่าจะยอม"}
         - {en: "The <k>so-called</k> reform ...", th: "==ไม่เชื่อว่าสมชื่อ=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การชม ติ และน้ำเสียง 12 คำ
     lesson:
-      rule_th: "แยกคำชม ==extol · laud== คำติ ++disparage · deride++ และคุณศัพท์น้ำเสียง sardonic (เยาะเย้ย) · wry (ขำแห้ง ๆ) · facetious (ตลกไม่ถูกเวลา) · scathing (รุนแรง) · disingenuous (ไม่จริงใจ)"
+      rule_th: "ชม ==extol · laud== · ติ ==disparage · deride== · น้ำเสียง ==sardonic = เยาะเย้ย · wry = ขำแห้ง ๆ== · ++facetious = ตลกไม่ถูกเวลา++ · ~~scathing = รุนแรง~~ · disingenuous = ไม่จริงใจ"
       examples:
         - {en: "The book <k>extols</k> the benefits of walking.", th: "ยกย่อง"}
         - {en: "Critics <k>derided</k> it as impossible.", th: "==เยาะเย้ย=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ประเมินข้อโต้แย้ง
     lesson:
-      rule_th: "ข้อโต้แย้งที่ดี ==มีข้ออ้าง + หลักฐานที่ตรวจสอบได้== จุดอ่อนที่พบบ่อยคือ ++เหตุผลวิบัติ++ ตัวอย่างเดียว · โจมตีตัวบุคคล · บิดข้อเสนอ (straw man) · บีบให้เหลือสองทาง · ลากผลไปไกล · สับสนความสัมพันธ์กับเหตุผล"
+      rule_th: "ข้อโต้แย้งที่ดี ==ข้ออ้าง + หลักฐานที่ตรวจสอบได้== · เหตุผลวิบัติ ==ตัวอย่างเดียว · โจมตีตัวบุคคล== · ==บิดข้อเสนอ (straw man)== · ++บีบเหลือสองทาง · ลากผลไปไกล++ · ~~สับสนความสัมพันธ์กับเหตุผล~~"
       examples:
         - {en: "My grandfather smoked and lived to 95.", th: "ตัวอย่างเดียว"}
         - {en: "You can't trust him; he failed maths.", th: "==โจมตีตัวบุคคล=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความโต้แย้งที่มีน้ำเสียงประชดและฟังการโต้วาที
     lesson:
-      rule_th: "บทความประชด ==พูดตรงข้ามกับสิ่งที่คิดตลอดทั้งบท== สังเกตจาก ++เหตุผลที่ไร้สาระจงใจ และคำชมที่เกินจริง++ คำถามมักถามความเห็นจริงของผู้เขียน และเทคนิคที่ใช้"
+      rule_th: "บทความประชด ==พูดตรงข้ามกับที่คิดตลอดบท== · ==เหตุผลไร้สาระจงใจ · คำชมเกินจริง== · ++คำถามถามความเห็นจริงและเทคนิคที่ใช้++"
       examples:
         - {en: "I would like to offer a <k>humble defence</k>.", th: "เริ่มด้วยท่าทีประชด"}
         - {en: "the <k>alarming prospect of free time</k>", th: "==เรียกสิ่งดีว่าน่ากลัว=="}

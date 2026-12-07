@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ความหมายเดิม โครงสร้างใหม่
     lesson:
-      rule_th: "เขียนใหม่ให้ความหมายเท่าเดิม ==เช็กสามอย่าง: เวลา ผู้กระทำ ความหมาย== ไม่เปลี่ยน แล้วเลือกโครงสร้างใหม่ เช่น have something done · ++is said to be++ · wish + had"
+      rule_th: "เขียนใหม่ให้ความหมายเท่าเดิม ==เช็ก เวลา · ผู้กระทำ · ความหมาย== · ==แล้วเลือกโครงสร้างใหม่== · ++have something done · is said to be++ · ++wish + had++"
       examples:
         - {en: "A mechanic repaired my car. → I <k>had my car repaired</k>.", th: "ให้คนอื่นทำ"}
         - {en: "People say it's old. → It <k>is said to be</k> old.", th: "รายงานแบบไม่ระบุคนพูด"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์คุณลักษณะของผู้เรียนรู้ 12 คำ
     lesson:
-      rule_th: "ศัพท์ชุดนี้ใช้ชมคนและงานในบริบทวิชาการ จำคำที่มาคู่ ==adept at · proficient in== · a compelling case · rigorous testing และ ++impartial = เป็นกลาง++ ไม่ใช่ ไม่สมบูรณ์"
+      rule_th: "ชมคนและงาน ==adept at · proficient in== · ==a compelling case · rigorous testing== · ~~impartial = เป็นกลาง ไม่ใช่ ไม่สมบูรณ์~~"
       examples:
         - {en: "She is <k>proficient in</k> Japanese.", th: "ชำนาญภาษา"}
         - {en: "He's <k>adept at</k> calming customers.", th: "==ทำได้เก่ง=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ตระกูลคำระดับสูง
     lesson:
-      rule_th: "ดู ==ตำแหน่งในประโยค== ก่อนเลือกรูป หลัง the/his เป็นนาม · ขยายนามเป็นคุณศัพท์ · ขยายกริยาหรือคุณศัพท์เป็นวิเศษณ์ แล้วจึงดู ++คำนำหน้าปฏิเสธ++ (un- in- im- ir- dis-)"
+      rule_th: "==ดูตำแหน่งในประโยคก่อน== · ==หลัง the / his เป็นนาม== · ==ขยายนามเป็นคุณศัพท์== · ==ขยายกริยาเป็นวิเศษณ์== · ++คำนำหน้าปฏิเสธ un- in- im- ir- dis-++"
       examples:
         - {en: "The <k>completion</k> of the road", th: "หลัง The ... of ต้องเป็นนาม"}
         - {en: "<k>unbelievably</k> slow", th: "ขยายคุณศัพท์ใช้วิเศษณ์"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความและฟังบรรยายที่ต้องจดประเด็น
     lesson:
-      rule_th: "บทความระดับนี้ ==แก้ความเชื่อผิด ๆ ด้วยหลักฐาน== ดูคำอย่าง wrongly · Research paints a more encouraging picture ส่วนการฟังบรรยาย ++จดเป็นรายการตามที่ผู้พูดนับ++ (First · Second · And third)"
+      rule_th: "บทความ ==แก้ความเชื่อผิดด้วยหลักฐาน== · ==ดูคำ wrongly · Research paints...== · ++ฟังบรรยาย จดเป็นรายการตามที่ผู้พูดนับ++"
       examples:
         - {en: "others believe, <k>wrongly</k>, that ...", th: "ผู้เขียนบอกว่าความเชื่อนี้ผิด"}
         - {en: "<k>Research paints a more encouraging picture.</k>", th: "==กำลังจะแย้งด้วยหลักฐาน=="}

@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: เชื่อมประโยค
     lesson:
-      rule_th: "เลือกคำเชื่อมตามความหมาย ==and เพิ่ม== · but ขัดแย้ง · or เลือก · because เหตุ · so ผล ++เล่าลำดับใช้ first then after that++"
+      rule_th: "คำเชื่อม ==and เพิ่ม== · ==but ขัดแย้ง== · ==or เลือก== · ==because เหตุ== · ==so ผล== · เล่าลำดับใช้ first then after that"
       examples:
         - {en: "It rained, <k>so</k> we stayed home.", th: "ฝนตก เราเลยอยู่บ้าน"}
         - {en: "I took a taxi <k>because</k> I was late.", th: "==ฉันนั่งแท็กซี่เพราะสาย=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การเรียนและออนไลน์ 12 คำ
     lesson:
-      rule_th: "ระวังคู่ที่คนไทยสับสน ==borrow (ยืมมา) · lend (ให้ยืม)== ++Can I borrow your pen?++ / Can you lend me your pen?"
+      rule_th: "คู่ที่คนไทยสับสน ==borrow = ยืมมา== · ==lend = ให้ยืม== · ++Can I borrow your pen?++ · ++Can you lend me your pen?++"
       examples:
         - {en: "Can I <k>borrow</k> your dictionary?", th: "ขอยืมพจนานุกรมได้ไหม"}
         - {en: "Can you <k>lend</k> me 100 baht?", th: "==ให้ฉันยืมร้อยบาทได้ไหม=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: ทบทวนปนกัน
     lesson:
-      rule_th: "หลังกริยาและคำบุพบท ==ใช้สรรพนามกรรม me him her us them== ++ทบทวนเวลา now++ · usually · yesterday · next week ใช้รูปกริยาต่างกัน"
+      rule_th: "หลังกริยาและคำบุพบท ==ใช้ me him her us them== · ทบทวนคำบอกเวลา ++now · usually · yesterday · next week++ ใช้รูปกริยาต่างกัน"
       examples:
         - {en: "I called <k>her</k> yesterday.", th: "เมื่อวานฉันโทรหาเธอ"}
         - {en: "Can you help <k>me</k>?", th: "==ช่วยฉันหน่อยได้ไหม=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านอีเมลสั้นถึงเพื่อน และฟังปนกันทุกแบบ
     lesson:
-      rule_th: "อีเมลถึงเพื่อนมักบอก ==เหตุผลที่เขียนในย่อหน้าแรก== (++I'm writing because...++) แล้วตามด้วยเรื่องอื่น"
+      rule_th: "อีเมลถึงเพื่อน ==บอกเหตุผลที่เขียนในย่อหน้าแรก== · ++I'm writing because...++ · แล้วจึงเล่าเรื่องอื่น"
       examples:
         - {en: "<k>I'm writing because</k> I need your help.", th: "ฉันเขียนมาเพราะอยากขอความช่วยเหลือ"}
         - {en: "<k>By the way</k>, are you free on Saturday?", th: "==อ้อ วันเสาร์ว่างไหม=="}

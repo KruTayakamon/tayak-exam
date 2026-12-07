@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ตั้งใจจะทำ
     lesson:
-      rule_th: "แผนที่คิดไว้แล้ว ==am / is / are + going to + กริยารูปเดิม== ++เห็นหลักฐานตรงหน้าก็ใช้ทำนายได้++"
+      rule_th: "แผนที่คิดไว้แล้ว ==am / is / are + going to + กริยา== · เห็นหลักฐานตรงหน้า ++ก็ใช้ทำนายได้++"
       examples:
         - {en: "I'<k>m going to</k> visit my parents.", th: "ฉันจะไปเยี่ยมพ่อแม่ (คิดไว้แล้ว)"}
         - {en: "She'<k>s going to</k> start a new job.", th: "==เธอกำลังจะเริ่มงานใหม่=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์นัดหมายและเดินทาง 12 คำ
     lesson:
-      rule_th: "นัดหมอหรือนัดธุระใช้ ==appointment== ส่วนประชุมงานใช้ meeting ++invite ใช้ชวนคนอื่น join ใช้ตอนเราไปร่วม++"
+      rule_th: "นัดหมอหรือธุระ ==appointment== · ประชุมงาน ==meeting== · ชวนคนอื่น ++invite++ · เราไปร่วม ++join++"
       examples:
         - {en: "I have a dentist <k>appointment</k>.", th: "ฉันมีนัดหมอฟัน"}
         - {en: "Can you <k>join</k> us?", th: "==มาร่วมกับเราได้ไหม=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: จะ และนัดไว้แล้ว
     lesson:
-      rule_th: "ตัดสินใจตอนพูด เสนอช่วย สัญญา ใช้ ==will (I'll)== ++นัดที่ลงวันเวลาแล้วใช้ am/is/are + -ing++"
+      rule_th: "ตัดสินใจตอนพูด เสนอช่วย สัญญา ==ใช้ will (I'll)== · นัดที่ลงวันเวลาแล้ว ++am / is / are + -ing++"
       examples:
         - {en: "I'<k>ll</k> carry it for you.", th: "เดี๋ยวฉันถือให้ (อาสาตอนนั้น)"}
         - {en: "I promise I <k>will</k> call you.", th: "==สัญญาว่าจะโทรหา=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านข้อความนัดหมายและบัตรเชิญ และฟังการนัดเวลา
     lesson:
-      rule_th: "ข้อความนัดหมายมักมี ==วัน เวลา สถานที่ และสิ่งที่ขอให้ทำ== ++หาคำว่า Please ... เพื่อดูว่าต้องทำอะไร++"
+      rule_th: "ข้อความนัดหมายมี ==วัน เวลา สถานที่== · และ ==สิ่งที่ขอให้ทำ== · ++หา Please ... เพื่อดูว่าต้องทำอะไร++"
       examples:
         - {en: "We're having a dinner <k>at 7 p.m.</k>", th: "เรามีนัดทานข้าวหนึ่งทุ่ม"}
         - {en: "<k>Please reply</k> by Wednesday.", th: "==กรุณาตอบภายในวันพุธ=="}

@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ถ้าสมมติว่า...
     lesson:
-      rule_th: "เรื่องที่ ==ไม่จริงตอนนี้หรือไม่น่าเกิด== ใช้ ++If + อดีต, would + กริยารูปเดิม++ แม้ใช้อดีตแต่หมายถึงปัจจุบันหรืออนาคต"
+      rule_th: "เรื่อง ==ไม่จริงตอนนี้หรือไม่น่าเกิด== · ==If + อดีต, would + กริยารูปเดิม== · ++ใช้อดีตแต่หมายถึงปัจจุบันหรืออนาคต++"
       examples:
         - {en: "If I <k>had</k> more money, I <k>would</k> buy a car.", th: "ความจริงคือเงินไม่พอ"}
         - {en: "If I <k>were</k> you, I'd talk to your manager.", th: "วลีให้คำแนะนำ ==If I were you=="}
@@ -44,7 +44,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์เรื่องเงินและผลลัพธ์ 12 คำ
     lesson:
-      rule_th: "ศัพท์เรื่องเงินมีคู่ที่คนสับสนบ่อย ==salary กับ income== (เงินเดือน กับ รายได้รวม) และ ++prevent กับ protect++ (กันไม่ให้เกิด กับ ปกป้อง)"
+      rule_th: "คู่ที่สับสน ==salary = เงินเดือน · income = รายได้รวม== · ==prevent = กันไม่ให้เกิด== · ==protect = ปกป้อง== · ++afford = มีเงินพอจ่าย++"
       examples:
         - {en: "I can't <k>afford</k> a new phone.", th: "afford = มีเงินพอซื้อ"}
         - {en: "She <k>earns</k> 30,000 baht a month.", th: "earn = หาเงินได้จากงาน"}
@@ -83,7 +83,7 @@ sessions:
     minutes: 20
     title_th: เลือกเงื่อนไขให้ถูก
     lesson:
-      rule_th: "ดูว่าเรื่องนั้น ==จริงเสมอ เป็นไปได้ หรือสมมติ== แล้วเลือกรูป ส่วน ++wish + อดีต++ ใช้บอกความเสียดาย และ would rather ใช้บอกสิ่งที่อยากทำมากกว่า"
+      rule_th: "ดูว่าเรื่อง ==จริงเสมอ · เป็นไปได้ · หรือสมมติ== แล้วเลือกรูป · ==wish + อดีต = เสียดาย== · ++would rather = อยากทำมากกว่า++"
       examples:
         - {en: "If you heat water, it <k>boils</k>.", th: "zero จริงเสมอ"}
         - {en: "If it rains tomorrow, we'<k>ll</k> stay home.", th: "first เป็นไปได้จริง"}
@@ -111,7 +111,7 @@ sessions:
     minutes: 20
     title_th: อ่านเรื่องการออม และฟังเรื่องสมมติ
     lesson:
-      rule_th: "บทความมักมี ==ตัวอย่างคนจริง + คำแนะนำผู้เชี่ยวชาญ== คำถามจะแยกถามสองส่วนนี้ ส่วนบทสนทนาสมมติให้ฟัง ++เหตุผลหลัง but หรือ so++"
+      rule_th: "บทความมี ==ตัวอย่างคนจริง== · กับ ==คำแนะนำผู้เชี่ยวชาญ== · บทสนทนาสมมติ ++ฟังเหตุผลหลัง but หรือ so++"
       examples:
         - {en: "\"I <k>wish</k> I had started five years ago,\" she says.", th: "wish บอกความเสียดาย"}
         - {en: "Experts <k>suggest</k> paying back loans first.", th: "==คำแนะนำของผู้เชี่ยวชาญ=="}

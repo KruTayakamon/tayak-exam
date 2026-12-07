@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ยอมรับก่อนแย้ง
     lesson:
-      rule_th: "นักเขียนเก่ง ==ยอมรับอีกฝ่ายก่อนแล้วจึงแย้ง== ใช้ Much as · However + คุณศัพท์ · ++No matter how/what++ ทำให้ข้อโต้แย้งฟังยุติธรรมและน่าเชื่อขึ้น"
+      rule_th: "==ยอมรับอีกฝ่ายก่อนแล้วจึงแย้ง== · ==Much as ... · However + คุณศัพท์== · ++No matter how / what++ · ++ข้อโต้แย้งฟังยุติธรรมขึ้น++"
       examples:
         - {en: "<k>Much as</k> I admire him, I can't accept this.", th: "แม้จะชื่นชมมาก"}
         - {en: "<k>However hard</k> I try, I forget names.", th: "ไม่ว่าจะพยายามแค่ไหน"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การประเมิน 12 คำ
     lesson:
-      rule_th: "ศัพท์ชุดนี้ใช้ประเมินนโยบายและแผน แยก ==viable กับ feasible== (อยู่รอดได้ กับ ทำได้จริง) และจำคู่ตรงข้าม ++detrimental to กับ conducive to++"
+      rule_th: "ประเมินนโยบาย ==viable = อยู่รอดได้== · ==feasible = ทำได้จริง== · ++detrimental to = เป็นผลเสีย++ · ++conducive to = เอื้อต่อ++"
       examples:
         - {en: "Smoking is <k>detrimental to</k> health.", th: "เป็นผลเสียต่อ"}
         - {en: "A quiet room is <k>conducive to</k> study.", th: "==เอื้อต่อ=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: เปรียบเทียบระดับสูง
     lesson:
-      rule_th: "เปรียบเทียบให้มีน้ำหนัก ใช้ ==the more ..., the more ...== (ยิ่ง...ยิ่ง) · nowhere near as ... as (ห่างไกล) และ ++not so much A as B++ ชี้ว่าประเด็นจริงคือ B"
+      rule_th: "เปรียบให้มีน้ำหนัก ==the more ..., the more ...== · ==nowhere near as ... as== · ++not so much A as B = ประเด็นจริงคือ B++"
       examples:
         - {en: "<k>The more</k> you practise, <k>the more confident</k> you become.", th: "ยิ่ง...ยิ่ง..."}
         - {en: "It's <k>by far</k> the best option.", th: "ดีที่สุดแบบทิ้งห่าง"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความวิชาการและฟังการอภิปรายเชิงวิเคราะห์
     lesson:
-      rule_th: "บทความวิเคราะห์มักบอก ==ข้อดีของแต่ละทาง แล้วตามด้วยข้อจำกัด== ข้อสรุปของผู้เขียนอยู่ในประโยคที่มี not so much ... as หรือ Neither ... ส่วน ++ข้ออนุมาน++ ให้ดูว่าผู้เขียนใช้อะไรวัดความสำเร็จ"
+      rule_th: "บทวิเคราะห์ ==ข้อดีแต่ละทาง → ข้อจำกัด== · ==ข้อสรุปอยู่ใน not so much ... as== · ++ข้ออนุมาน ดูว่าใช้อะไรวัดความสำเร็จ++"
       examples:
         - {en: "<k>By that measure alone</k>, the policy has been a success.", th: "ยอมรับแบบมีเงื่อนไข"}
         - {en: "<k>Yet</k> attendance is not the same as learning.", th: "==ประเด็นหลักหลัง Yet=="}

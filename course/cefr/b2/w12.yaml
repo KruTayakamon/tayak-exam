@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: รูปที่ตามมาเปลี่ยน ความหมายเปลี่ยน
     lesson:
-      rule_th: "กริยาบางตัวตามด้วยได้ทั้ง to และ -ing แต่ ==ความหมายต่างกัน== จำง่าย ๆ ว่า ++to = มองไปข้างหน้า (ยังไม่ได้ทำ)++ · -ing = มองย้อนหลัง (ทำไปแล้ว) · ถูกกระทำหลัง enjoy / avoid ใช้ being + ช่อง 3"
+      rule_th: "to กับ -ing ==ความหมายต่างกัน== · ==to = มองไปข้างหน้า (ยังไม่ทำ)== · ==-ing = มองย้อนหลัง (ทำแล้ว)== · หลัง enjoy / avoid ++ถูกกระทำใช้ being + ช่อง 3++"
       examples:
         - {en: "Remember <k>to lock</k> the door.", th: "อย่าลืมล็อก (ยังไม่ได้ทำ)"}
         - {en: "I remember <k>watching</k> this film.", th: "==จำได้ว่าเคยดู=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การพัฒนาวิชาชีพ 12 คำ
     lesson:
-      rule_th: "แยกคู่ที่สับสน ==adapt== (ปรับตัว) กับ adjust (ปรับเล็กน้อย) และ ++ensure++ (ทำให้แน่ใจ) กับ establish (ก่อตั้ง) · คำนามมาพร้อมบุพบท approach to · insight into · impact on"
+      rule_th: "คู่ที่สับสน ==adapt = ปรับตัว · adjust = ปรับเล็กน้อย== · ==ensure = ทำให้แน่ใจ== · ==establish = ก่อตั้ง== · ++approach to · insight into · impact on++"
       examples:
         - {en: "It took months to <k>adapt</k> to a new country.", th: "ปรับตัว"}
         - {en: "Can you <k>adjust</k> the chair?", th: "==ปรับเล็กน้อย=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ทบทวนปนกัน
     lesson:
-      rule_th: "ข้อสอบปนกันทุกเรื่อง ==อ่านทั้งประโยคหาคำสัญญาณก่อนดูตัวเลือก== (by the time · if · despite · Not only) · ++ไม่แน่ใจให้ตัดตัวเลือกที่ผิดรูปออกก่อน++ · อย่าใช้เวลาข้อเดียวนานเกิน 1 นาที"
+      rule_th: "ข้อปนทุกเรื่อง ==หาคำสัญญาณก่อนดูตัวเลือก== (by the time · if · despite) · ==ไม่แน่ใจ ตัดตัวเลือกผิดรูปก่อน== · ++อย่าค้างข้อเดียวเกิน 1 นาที++"
       examples:
         - {en: "<k>By the time</k> we arrived, the film had started.", th: "past perfect"}
         - {en: "<k>If</k> I had known, I would have come.", th: "==third conditional=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความยาวเรื่องการพัฒนาวิชาชีพและฟังปนกัน
     lesson:
-      rule_th: "บทความยาวอ่าน ==ย่อหน้าแรกกับย่อหน้าสุดท้ายก่อน== จะได้ข้อโต้แย้งหลัก แล้วค่อยกลับมาหาคำตอบรายละเอียด คำถามเรื่องความมั่นใจของผู้เขียนดูจาก ++suggest · appear · likely++"
+      rule_th: "บทความยาว ==อ่านย่อหน้าแรกกับสุดท้ายก่อน== · ==แล้วค่อยหาคำตอบรายละเอียด== · ความมั่นใจผู้เขียน ++ดูจาก suggest · appear · likely++"
       examples:
         - {en: "Why does so much training <k>fail</k>?", th: "คำถามที่บทความตอบ"}
         - {en: "<k>One reason</k> is timing.", th: "==เหตุผลทีละข้อ=="}

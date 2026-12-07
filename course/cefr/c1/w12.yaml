@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ทบทวนปนกัน 1 · โครงสร้างเน้น เงื่อนไข ภาษาทางการ
     lesson:
-      rule_th: "เวลาข้อปนกัน ==ดูคำแรกของประโยคก่อน== ถ้าเป็นคำปฏิเสธ Only So Should Had Were ให้คิดเรื่องการสลับลำดับทันที ถ้าเห็น recommend/insist that ให้คิด ++กริยารูปเดิม++"
+      rule_th: "ข้อปนกัน ==ดูคำแรกของประโยคก่อน== · ==Only So Should Had Were → สลับลำดับ== · ++recommend / insist that → กริยารูปเดิม++"
       examples:
         - {en: "<k>Only after</k> it was signed <k>did we</k> discover ...", th: "สลับในประโยคหลัก"}
         - {en: "<k>Should you require</k> help, ...", th: "เงื่อนไขทางการ"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ภาพรวมระดับ C1 12 คำ
     lesson:
-      rule_th: "ศัพท์สัปดาห์สุดท้ายเป็นคำนามที่ใช้บ่อยในบทความระดับสูง จำเป็น ==คู่ตรงข้าม plethora กับ paucity== และวลีตายตัว ++reach a consensus++ · business acumen · build a rapport"
+      rule_th: "นามระดับสูง ==plethora = มีล้นเหลือ== · ==paucity = ขาดแคลน== · ++reach a consensus · business acumen++ · ++build a rapport++"
       examples:
         - {en: "a bonus as an <k>incentive</k>", th: "สิ่งจูงใจ"}
         - {en: "They finally reached a <k>consensus</k>.", th: "มติร่วมกัน"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ทบทวนปนกัน 2 · การเชื่อมความ คำคู่ น้ำเสียง
     lesson:
-      rule_th: "ข้อเชื่อมความให้ดู ==สิ่งที่ตามหลังช่องว่าง== (ประโยค วลี หรือคำนาม) ข้อคำคู่ให้นึกเป็นก้อน และข้อน้ำเสียงให้ถามว่า ++ผู้พูดหมายความตามตัวอักษรไหม++ พร้อมแบ่งเวลาให้ครบทุกส่วน"
+      rule_th: "ข้อเชื่อมความ ==ดูสิ่งที่ตามหลังช่องว่าง== · ==คำคู่ให้นึกเป็นก้อน== · ==ข้อน้ำเสียงถามว่าหมายความตามตัวอักษรไหม== · ++แบ่งเวลาให้ครบทุกส่วน++"
       examples:
         - {en: "It worked, <k>albeit</k> slowly.", th: "albeit + วลีสั้น"}
         - {en: "We must <k>take steps</k> to ...", th: "คำคู่ตายตัว"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความยาวและฟังปนกัน
     lesson:
-      rule_th: "บทความยาวระดับนี้ ==ประโยคแรกและประโยคสุดท้ายของแต่ละย่อหน้า== บอกโครงทั้งหมด อ่านคำถามก่อนแล้วกลับไปหาคำตอบ ส่วนข้ออนุมานต้อง ++ชี้ประโยคหลักฐานได้++"
+      rule_th: "บทความยาว ==อ่านประโยคแรกและสุดท้ายของย่อหน้า== · ==อ่านคำถามก่อนแล้วกลับไปหา== · ++ข้ออนุมานต้องชี้ประโยคหลักฐานได้++"
       examples:
         - {en: "<k>Yet</k> the speed and ease ... also carry costs.", th: "ประเด็นหลักของบท"}
         - {en: "<k>Less visible</k> are the effects on workers.", th: "==ย่อหน้าใหม่ ประเด็นใหม่=="}

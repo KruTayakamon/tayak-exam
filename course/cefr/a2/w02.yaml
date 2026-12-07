@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: a an the และพหูพจน์
     lesson:
-      rule_th: "นามนับได้ชิ้นเดียว ==ต้องมี a หรือ an เสมอ== an ใช้เมื่อเสียงแรกเป็นสระ ++พูดถึงชิ้นที่รู้กันแล้วใช้ the++ ถ้ามีหลายชิ้นเติม -s"
+      rule_th: "นามนับได้ชิ้นเดียว ==ต้องมี a หรือ an เสมอ== · ==an ใช้เมื่อเสียงแรกเป็นสระ== · ++ชิ้นที่รู้กันแล้วใช้ the++ · ++หลายชิ้นเติม -s++"
       examples:
         - {en: "I have <k>a</k> car and <k>an</k> old bike.", th: "ฉันมีรถหนึ่งคันกับจักรยานเก่าหนึ่งคัน"}
         - {en: "<k>The</k> car is red.", th: "==รถคันนั้นสีแดง (พูดถึงแล้ว)=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ของในห้องและตำแหน่ง 12 คำ
     lesson:
-      rule_th: "ของในห้องส่วนใหญ่เป็นนามนับได้ ใช้ a/an และเติม s ได้ ==ยกเว้น paper (กระดาษ) นับไม่ได้== ++อยากนับใช้ a sheet of paper++"
+      rule_th: "ของในห้องส่วนใหญ่ ==นับได้ ใช้ a/an และเติม s== · แต่ ~~paper (กระดาษ) นับไม่ได้~~ · อยากนับ ++ใช้ a sheet of paper++"
       examples:
         - {en: "There is a <k>clock</k> on the wall.", th: "มีนาฬิกาอยู่บนผนัง"}
         - {en: "My <k>bag</k> is <k>under</k> the <k>desk</k>.", th: "==กระเป๋าอยู่ใต้โต๊ะ=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: มีอะไร อยู่ตรงไหน
     lesson:
-      rule_th: "บอกว่ามีอะไรอยู่ที่ไหน ใช้ ==There is (ชิ้นเดียว)== / There are (หลายชิ้น) แล้วตามด้วย ++คำบอกตำแหน่ง in on under next to++ near behind"
+      rule_th: "บอกว่ามีอะไร ==There is + ชิ้นเดียว== · ==There are + หลายชิ้น== · แล้วตามด้วย ++คำบอกตำแหน่ง in on under near++"
       examples:
         - {en: "<k>There is</k> a pharmacy <k>next to</k> the bank.", th: "มีร้านขายยาอยู่ข้างธนาคาร"}
         - {en: "<k>There are</k> two cafés <k>near</k> my office.", th: "==มีร้านกาแฟสองร้านใกล้ที่ทำงาน=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านป้ายในอาคาร และฟังการบอกทาง
     lesson:
-      rule_th: "ป้ายสั้น ๆ มักมี ==คำสั่ง (Please... / No...) หรือสถานที่== ++อ่านคำถามก่อนแล้วหาป้ายที่ตรง++"
+      rule_th: "ป้ายสั้น ๆ มักเป็น ==คำสั่ง Please... / No...== · หรือ ==ชื่อสถานที่== · ++อ่านคำถามก่อนแล้วหาป้ายที่ตรง++"
       examples:
         - {en: "<k>Please</k> wash your cup.", th: "ช่วยล้างแก้วด้วย"}
         - {en: "<k>No parking</k> in front of the door.", th: "==ห้ามจอดหน้าประตู=="}

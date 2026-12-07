@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: แม้ว่า ในขณะที่ อย่างไรก็ตาม
     lesson:
-      rule_th: "ดูว่าคำที่ตามมาเป็นอะไร ==despite / in spite of + คำนาม หรือ -ing== · ++although++ / even though / whereas + ประโยค · ขึ้นประโยคใหม่ใช้ However, / Nevertheless,"
+      rule_th: "ดูว่าตามด้วยอะไร ==despite / in spite of + นาม หรือ -ing== · ==although / whereas + ประโยค== · ++ขึ้นประโยคใหม่ However, / Nevertheless,++"
       examples:
         - {en: "<k>Despite</k> the rain, the festival went ahead.", th: "==ตามด้วยคำนาม=="}
         - {en: "<k>Although</k> it was raining, ...", th: "ตามด้วยประโยค"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การโต้แย้ง 12 คำ
     lesson:
-      rule_th: "คำเชื่อมบอกทิศทางของเหตุผล ==moreover (ทิศเดียวกัน)== · nevertheless (แย้ง) · consequently (ผล) ++คำนาม perspective++ (มุมมองคน) กับ aspect (แง่มุมของเรื่อง) ต่างกัน"
+      rule_th: "ทิศทางเหตุผล ==moreover = ทิศเดียวกัน== · ==nevertheless = แย้ง== · ==consequently = ผล== · ++perspective = มุมมองคน++ · ++aspect = แง่มุมของเรื่อง++"
       examples:
         - {en: "<k>Moreover</k>, the rent is reasonable.", th: "เพิ่มข้อดี"}
         - {en: "<k>Consequently</k>, many people were late.", th: "==ผลที่ตามมา=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ยิ่งไปกว่านั้น ดังนั้น เพื่อ
     lesson:
-      rule_th: "จุดประสงค์ ==to / so as to / in order to + กริยา== · ++so that + ประโยค (มัก can/could)++ · ผล Therefore, / As a result, · เพิ่มเติม Furthermore, · ปฏิเสธจุดประสงค์ so as not to"
+      rule_th: "จุดประสงค์ ==to / so as to / in order to + กริยา== · ==so that + ประโยค (มัก can/could)== · ++ผล Therefore, / As a result,++ · ++ปฏิเสธจุดประสงค์ so as not to++"
       examples:
         - {en: "I left early <k>so that</k> I could avoid traffic.", th: "จุดประสงค์ + ประโยค"}
         - {en: "Speak quietly <k>so as not to</k> wake the baby.", th: "==ปฏิเสธจุดประสงค์=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความสองด้านและฟังการโต้วาที
     lesson:
-      rule_th: "บทความสองด้านเรียง ==ข้อสนับสนุน → ข้อคัดค้าน== → ความเห็นผู้เขียน คำเชื่อมบอกว่ากำลังเปลี่ยนข้าง ++Nevertheless / However = เปลี่ยนข้าง++ · Moreover = ข้างเดิม"
+      rule_th: "บทความสองด้าน ==ข้อสนับสนุน → ข้อคัดค้าน== · ==→ ความเห็นผู้เขียน== · ++Nevertheless / However = เปลี่ยนข้าง++ · ++Moreover = ข้างเดิม++"
       examples:
         - {en: "<k>Supporters</k> of a ban make three arguments.", th: "ฝ่ายสนับสนุน"}
         - {en: "<k>Nevertheless</k>, there are strong arguments on the other side.", th: "==เปลี่ยนข้าง=="}

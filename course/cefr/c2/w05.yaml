@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: การละและคำแทน
     lesson:
-      rule_th: "เจ้าของภาษาไม่พูดซ้ำ ==ละส่วนที่ซ้ำแต่คงกริยาช่วยไว้== (he said he would, and he did) · ++ใช้คำแทน so / not / one / do so++ · ทางการละกริยาด้วยจุลภาค (the first is cheaper; the second, faster)"
+      rule_th: "ไม่พูดซ้ำ ==ละส่วนที่ซ้ำแต่คงกริยาช่วย== (he said he would, and he did) · ==ใช้คำแทน so / not / one / do so== · ++ทางการละกริยาด้วยจุลภาค++ (the second, faster)"
       examples:
         - {en: "Somchai ordered the fish, and his wife the chicken.", th: "==gapping ละกริยา=="}
         - {en: "We were asked to cut costs, and we have <k>done so</k>.", th: "do so ทางการ"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การอ้างอิงและการเชื่อมโยง 12 คำ
     lesson:
-      rule_th: "คำชุดนี้ช่วยผูกข้อความยาว ==ชี้ย้อน aforementioned== · erstwhile · respective ++ชี้ไปข้างหน้าหรือผล ensuing++ · thereafter · hence · whereupon และระบุให้ชัด namely · chiefly · per se · in lieu of"
+      rule_th: "คำผูกข้อความยาว ==ชี้ย้อน aforementioned · erstwhile== · ==ชี้ต่อหรือผล ensuing · hence== · ==thereafter · whereupon== · ++ระบุให้ชัด namely · chiefly++ · ++per se · in lieu of++"
       examples:
         - {en: "the <k>aforementioned</k> problems", th: "ที่กล่าวข้างต้น"}
         - {en: "their <k>respective</k> offices", th: "==ของแต่ละคน=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ผูกเรื่องในข้อความยาว
     lesson:
-      rule_th: "ข้อความยาวผูกกันด้วย ==this / these + คำนามสรุป (this measure== · these concerns) และ ++the former / the latter++ คำนามสรุปที่ดีไม่ใช่แค่แทนคำ แต่ตีความด้วย เช่น this haste · this success"
+      rule_th: "ผูกข้อความด้วย ==this / these + นามสรุป== · ==the former / the latter== · ++นามสรุปที่ดีตีความด้วย++ (this haste · this success)"
       examples:
         - {en: "<k>This measure</k> has since been copied.", th: "==this + คำนามสรุป=="}
         - {en: "<k>The latter</k> were more concerned ...", th: "ตัวหลัง"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความยาวที่ผูกย่อหน้าและฟังการอภิปราย
     lesson:
-      rule_th: "ข้อสอบเรียงหรือเติมย่อหน้าทดสอบ ==สายการอ้างอิงระหว่างย่อหน้า== ++มองหาคำชี้ย้อน (such++ · these · the aforementioned) ที่ต้นย่อหน้า แล้วถามว่ามันชี้ไปที่อะไรในย่อหน้าก่อน"
+      rule_th: "ข้อเรียงหรือเติมย่อหน้าทดสอบ ==สายการอ้างอิงระหว่างย่อหน้า== · มองหา ==such · these · the aforementioned== · ++ถามว่าชี้ไปที่อะไรในย่อหน้าก่อน++"
       examples:
         - {en: "<k>Such exceptions</k> highlight ...", th: "ชี้ย้อนไปตัวอย่างก่อนหน้า"}
         - {en: "<k>It is in these moments</k> that ...", th: "==ชี้ย้อนไปสถานการณ์ที่เพิ่งพูด=="}

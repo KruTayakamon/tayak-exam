@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ความต่างเล็กน้อยของ modal
     lesson:
-      rule_th: "ระดับ C2 ไม่ได้ถามว่า modal ไหนถูกไวยากรณ์ แต่ถามว่า ==สื่อความหมายแฝงอะไร== · ++will++ / would = นิสัยประจำ (ลงเสียงหนัก = รำคาญ) · may well = น่าจะเกิดมาก · might as well = ไหน ๆ ก็... · shall = หน้าที่ในเอกสารทางการ"
+      rule_th: "ระดับนี้ถามว่า modal ==สื่อความหมายแฝงอะไร== · will / would ==นิสัยประจำ (เน้นเสียง = รำคาญ)== · ==may well = น่าจะเกิดมาก== · ++might as well = ไหน ๆ ก็...++ · ++shall = หน้าที่ในเอกสารทางการ++"
       examples:
         - {en: "He <k>will</k> sit there for hours.", th: "นิสัยประจำตอนนี้"}
         - {en: "Rates <k>may well</k> rise again.", th: "==น่าจะเกิดมาก=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ความหมายและการตีความ 12 คำ
     lesson:
-      rule_th: "คำศัพท์ชุดนี้ใช้พูดถึงภาษาเอง ==ascertain (หาความจริง)== · construe (ตีความ) · elucidate (อธิบายให้กระจ่าง) และ ++คู่ตรงข้าม equivocal++ (กำกวม) กับ unequivocal (ชัดเจน)"
+      rule_th: "ศัพท์ที่พูดถึงภาษา ==ascertain = หาความจริง== · ==construe = ตีความ== · ==elucidate = อธิบายให้กระจ่าง== · ++equivocal = กำกวม++ · ++unequivocal = ชัดเจน++"
       examples:
         - {en: "We need to <k>ascertain</k> the facts.", th: "สืบหาให้แน่ชัด"}
         - {en: "Her silence was <k>construed as</k> agreement.", th: "==ถูกตีความว่า=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: เวลาในประโยคซ้อน
     lesson:
-      rule_th: "กติกาเลื่อน tense ไม่ใช่กติกาตายตัว ==เรื่องที่ยังเป็นจริงไม่ต้องเลื่อน== · ++อนาคตมองจากอดีตใช้ would / was to++ · แผนที่ล้มใช้ was to have + ช่อง 3 · หลัง as if / it's time / would rather ใช้อดีตเพื่อบอกความไม่จริง"
+      rule_th: "เลื่อน tense ไม่ใช่กติกาตายตัว ==เรื่องที่ยังจริงไม่ต้องเลื่อน== · ==อนาคตมองจากอดีต would / was to== · ==แผนที่ล้ม was to have + ช่อง 3== · หลัง as if / it's time / would rather ++อดีต = ไม่จริง++"
       examples:
         - {en: "She said she <k>is moving</k> to Lisbon next year.", th: "==แผนยังเป็นจริง ไม่เลื่อน=="}
         - {en: "I had no idea she <k>would become</k> my partner.", th: "อนาคตในอดีต"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านความเรียงเรื่องความกำกวมและฟังบรรยายวิชาการ
     lesson:
-      rule_th: "ความเรียงเชิงความคิดมักเริ่มด้วย ==ความเชื่อทั่วไปที่ผู้เขียนจะโต้แย้ง== (We are often told ...) ++จุดยืนจริงอยู่ในย่อหน้าที่มี The point++, rather, is ... และผู้เขียนมักกันไม่ให้ผู้อ่านสรุปเกินด้วย None of this is to suggest ..."
+      rule_th: "ความเรียงเชิงความคิด ==เปิดด้วยความเชื่อทั่วไปที่จะโต้แย้ง== · ==จุดยืนจริงอยู่หลัง The point, rather, is== · None of this is to suggest ++กันไม่ให้สรุปเกิน++"
       examples:
         - {en: "<k>We are often told</k> that ...", th: "ความเชื่อที่จะโต้แย้ง"}
         - {en: "<k>None of this is to suggest</k> that clarity is overrated.", th: "==กันไม่ให้สรุปเกิน=="}

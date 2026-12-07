@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: กลับลำดับเพื่อเน้น
     lesson:
-      rule_th: "ขึ้นต้นด้วยคำปฏิเสธหรือคำจำกัด ==กลับลำดับแบบคำถาม (กริยาช่วย + ประธาน)== · ++So + adj / Such + be ขึ้นต้น กลับ be++ · คำบอกสถานที่ขึ้นต้นกลับกริยาหลักได้เลย (Down came the rain) แต่สรรพนามไม่กลับ"
+      rule_th: "ขึ้นต้นด้วยคำปฏิเสธหรือคำจำกัด ==กลับลำดับแบบคำถาม (กริยาช่วย + ประธาน)== · ==So + adj / Such + be ขึ้นต้น กลับ be== · ++คำบอกที่ขึ้นต้น กลับกริยาหลักได้++ (Down came the rain) · ~~แต่สรรพนามไม่กลับ~~"
       examples:
         - {en: "<k>So strong was</k> the wind that ...", th: "so + adj + be"}
         - {en: "<k>Such was</k> the demand that ...", th: "==such + be=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การเน้นและความสำคัญ 12 คำ
     lesson:
-      rule_th: "คำศัพท์ชุดนี้ช่วยให้ข้อเขียนมีน้ำหนัก แยก ==กริยา galvanise (กระตุ้นคน)== · underscore (เน้นย้ำ) · encapsulate (สรุปแก่น) และ ++คุณศัพท์ที่มีคู่คำตายตัว salient points++ · stark contrast · sweeping changes · pivotal moment"
+      rule_th: "กริยาให้น้ำหนัก ==galvanise = กระตุ้นคน== · ==underscore = เน้นย้ำ== · ==encapsulate = สรุปแก่น== · คู่คำตายตัว ++salient points · stark contrast++ · ++sweeping changes · pivotal moment++"
       examples:
         - {en: "The disaster <k>galvanised</k> people into action.", th: "กระตุ้นให้ลงมือ"}
         - {en: "a <k>stark</k> contrast", th: "==ชัดอย่างโหดร้าย=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: จัดข้อมูลในประโยค
     lesson:
-      rule_th: "ผู้อ่านเจ้าของภาษาคาดว่า ==ข้อมูลเดิมไว้ต้น ข้อมูลใหม่ไว้ท้าย== และส่วนยาวหนักไว้ท้าย เราเลือก ++passive cleft หรือ fronting++ เพื่อจัดลำดับนี้ ไม่ใช่เพราะไวยากรณ์บังคับ"
+      rule_th: "ผู้อ่านคาดว่า ==ข้อมูลเดิมไว้ต้น ข้อมูลใหม่ไว้ท้าย== · ==ส่วนยาวหนักไว้ท้าย== · เลือก passive · cleft · fronting ++เพื่อจัดลำดับนี้++ · ไม่ใช่เพราะไวยากรณ์บังคับ"
       examples:
         - {en: "<k>The new designer</k> was recommended by our client.", th: "ข้อมูลเดิมขึ้นต้น"}
         - {en: "<k>It</k> surprised everyone <k>that</k> he resigned.", th: "==ส่วนยาวไปท้าย=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทบรรณาธิการและฟังสุนทรพจน์
     lesson:
-      rule_th: "บทบรรณาธิการใช้โวหารเน้นเพื่อชักจูง ==inversion (Rarely does ...)== · ประโยคซ้ำโครงสร้าง (For a child ... For an elderly ... ) · ประโยคสั้นตบท้าย ++คำถามมักถามจุดประสงค์ของโวหารเหล่านี้++"
+      rule_th: "บทบรรณาธิการใช้โวหารชักจูง ==inversion (Rarely does ...)== · ==ประโยคซ้ำโครงสร้าง== (For a child ... For ...) · ==ประโยคสั้นตบท้าย== · ++คำถามมักถามจุดประสงค์ของโวหาร++"
       examples:
         - {en: "<k>Nothing could be further from the truth.</k>", th: "ปฏิเสธอย่างหนักแน่น"}
         - {en: "<k>For a child ... For an elderly resident ... For a job seeker ...</k>", th: "==ซ้ำโครงสร้างเพื่อสร้างน้ำหนัก=="}

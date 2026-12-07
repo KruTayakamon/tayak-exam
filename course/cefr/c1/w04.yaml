@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ข้อเรียกร้องและข้อเสนอแบบทางการ
     lesson:
-      rule_th: "หลังคำเรียกร้องอย่าง recommend insist demand และ It is vital that ใช้ ==กริยารูปเดิมไม่ผันเลย== ไม่เติม s ไม่เปลี่ยนเป็นอดีต รูปถูกกระทำใช้ ++be + ช่อง 3++"
+      rule_th: "หลัง ==recommend / insist / demand that== · และ ==It is vital that== · ==ใช้กริยารูปเดิมไม่ผัน== · ~~ไม่เติม s ไม่เป็นอดีต~~ · ++ถูกกระทำใช้ be + ช่อง 3++"
       examples:
         - {en: "The doctor recommended that he <k>walk</k> slowly.", th: "ไม่ใช่ walks หรือ walked"}
         - {en: "It is vital that every passenger <k>wear</k> a seat belt.", th: "==ไม่เติม s== แม้ประธานเอกพจน์"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ภาษาทางการและองค์กร 12 คำ
     lesson:
-      rule_th: "ศัพท์ชุดนี้เจอในสัญญา ระเบียบ และจดหมายราชการ จำเป็นวลี ==at someone's discretion== · the onus is on · in compliance with และ ++notwithstanding ใช้แทน despite++ ในภาษาทางการ"
+      rule_th: "ศัพท์สัญญาและระเบียบ ==at someone's discretion== · ==the onus is on== · ==in compliance with== · ++notwithstanding = despite (ทางการ)++"
       examples:
         - {en: "The contract <k>stipulates</k> payment within 30 days.", th: "ระบุเป็นเงื่อนไข"}
         - {en: "Refunds are <k>at the manager's discretion</k>.", th: "==แล้วแต่ดุลยพินิจ=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: เปลี่ยนกริยาเป็นนาม
     lesson:
-      rule_th: "งานเขียนทางการชอบ ==พูดเป็นนามแทนเป็นประโยค== เช่น because sales fell → due to a fall in sales ทำให้กระชับและดูเป็นกลาง และ ++กริยา + คำวิเศษณ์ → คุณศัพท์ + นาม++"
+      rule_th: "ทางการชอบ ==พูดเป็นนามแทนประโยค== · because sales fell ==→ due to a fall in sales== · ++กริยา + วิเศษณ์ → คุณศัพท์ + นาม++"
       examples:
         - {en: "They built the bridge. → <k>The construction</k> of the bridge ...", th: "กริยาเป็นนาม + of"}
         - {en: "Prices rose sharply. → <k>a sharp rise</k> in prices", th: "==คำวิเศษณ์กลายเป็นคุณศัพท์=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านระเบียบทางการและฟังแถลงการณ์
     lesson:
-      rule_th: "เอกสารทางการซ่อนสาระไว้ใน ==เงื่อนไขและข้อยกเว้น== (provided that · with the exception of · notwithstanding) และ ++shall = ต้อง++ ไม่ใช่ จะ"
+      rule_th: "เอกสารทางการซ่อนสาระใน ==เงื่อนไขและข้อยกเว้น== · ==provided that · with the exception of== · ++shall = ต้อง ไม่ใช่ จะ++"
       examples:
         - {en: "<k>with the exception of</k> festival markets", th: "ข้อยกเว้น"}
         - {en: "<k>provided that</k> written reasons are given", th: "==เงื่อนไขที่ต้องมี=="}

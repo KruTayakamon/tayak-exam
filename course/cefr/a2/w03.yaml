@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ทำเป็นประจำ
     lesson:
-      rule_th: "เรื่องที่ทำเป็นประจำใช้กริยารูปเดิม ==แต่ he she it ต้องเติม -s== ++ปฏิเสธใช้ don't++ / doesn't แล้วกริยากลับเป็นรูปเดิม"
+      rule_th: "เรื่องที่ทำประจำ ==ใช้กริยารูปเดิม== · แต่ ==he she it ต้องเติม -s== · ปฏิเสธ ++don't / doesn't + กริยารูปเดิม++"
       examples:
         - {en: "I <k>work</k> in a bank.", th: "ฉันทำงานที่ธนาคาร"}
         - {en: "She <k>works</k> in a hospital.", th: "==เธอทำงานที่โรงพยาบาล (เติม s)=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ช่วงเวลาและความถี่ 12 คำ
     lesson:
-      rule_th: "ช่วงเวลาของวันใช้ ==in the morning / afternoon / evening== แต่กลางคืนใช้ ++at night++ คำบอกความถี่เรียงจากมากไปน้อย always usually often sometimes"
+      rule_th: "ช่วงของวัน ==in the morning / afternoon / evening== · กลางคืนใช้ ==at night== · ความถี่จากมากไปน้อย ++always usually often sometimes++"
       examples:
         - {en: "I jog <k>in the morning</k>.", th: "ฉันวิ่งตอนเช้า"}
         - {en: "She <k>always</k> starts work <k>early</k>.", th: "==เธอเริ่มงานแต่เช้าเสมอ=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: ถามกิจวัตร และบ่อยแค่ไหน
     lesson:
-      rule_th: "ถามกิจวัตรใช้ ==Do you...? / Does she...?== แล้วกริยาเป็นรูปเดิม คำบอกความถี่ ++วางหน้ากริยาหลัก++ แต่วางหลัง am is are"
+      rule_th: "ถามกิจวัตร ==Do you...? / Does she...?== · หลัง do/does ==กริยาเป็นรูปเดิม== · คำบอกความถี่ ++วางหน้ากริยาหลัก++ · แต่ ++วางหลัง am is are++"
       examples:
         - {en: "<k>Do</k> you work on Saturdays?", th: "คุณทำงานวันเสาร์ไหม"}
         - {en: "Where <k>does</k> she live?", th: "==เธออยู่ที่ไหน=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านตารางกิจวัตรของคนทำงาน และฟังการเล่ากิจวัตร
     lesson:
-      rule_th: "บทเล่ากิจวัตรเรียงตามเวลา ==หาคำบอกเวลา at five, in the evening== ++เพื่อจับว่าแต่ละกิจกรรมเกิดตอนไหน++"
+      rule_th: "บทเล่ากิจวัตรเรียงตามเวลา ==หาคำบอกเวลาก่อน at five, in the evening== · ++แล้วจับว่าแต่ละกิจกรรมเกิดตอนไหน++"
       examples:
         - {en: "She gets up <k>at four thirty</k>.", th: "เธอตื่นตีสี่ครึ่ง"}
         - {en: "She <k>usually</k> has lunch at eleven.", th: "==ปกติเธอกินข้าวเที่ยงตอนสิบเอ็ดโมง=="}

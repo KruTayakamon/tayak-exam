@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: นับได้ นับไม่ได้
     lesson:
-      rule_th: "นามนับไม่ได้ (water rice milk bread) ==ไม่ใช้ a/an และไม่เติม s== ++บอกเล่าใช้ some ปฏิเสธและคำถามใช้ any++"
+      rule_th: "นามนับไม่ได้ (water rice milk) ==ไม่ใช้ a/an ไม่เติม s== · บอกเล่า ==ใช้ some== · ปฏิเสธและคำถาม ++ใช้ any++"
       examples:
         - {en: "We need <k>some</k> eggs.", th: "เราต้องการไข่หน่อย"}
         - {en: "There isn't <k>any</k> milk.", th: "==ไม่มีนมเลย=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์อาหารและตลาด 12 คำ
     lesson:
-      rule_th: "คำอาหารหลายคำ ==นับไม่ได้ เช่น rice water milk bread== ++ส่วน egg fruit vegetable ใช้นับได้++"
+      rule_th: "คำอาหาร ==นับไม่ได้ rice water milk bread== · ++นับได้ egg fruit vegetable++"
       examples:
         - {en: "I buy <k>vegetables</k> at the <k>market</k>.", th: "ฉันซื้อผักที่ตลาด"}
         - {en: "This mango is <k>cheap</k>.", th: "==มะม่วงลูกนี้ถูก=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: เท่าไร และขออย่างสุภาพ
     lesson:
-      rule_th: "ถามราคาใช้ ==How much== ถามจำนวนของนับได้ใช้ How many ++สั่งของสุภาพใช้ I'd like... please++"
+      rule_th: "ถามราคา ==How much== · ถามจำนวนของนับได้ ==How many== · สั่งของสุภาพ ++I'd like ..., please++"
       examples:
         - {en: "<k>How much</k> is this?", th: "อันนี้ราคาเท่าไร"}
         - {en: "<k>How many</k> people are there?", th: "==มีกี่คน=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านรายการซื้อของและป้ายราคา และฟังการสั่งอาหาร
     lesson:
-      rule_th: "ป้ายราคามักบอกหน่วยด้วย ==a kilo · each · a bottle== ++ต้องคูณจำนวนก่อนตอบ++"
+      rule_th: "ป้ายราคามักบอกหน่วย ==a kilo · each · a bottle== · ++คูณจำนวนก่อนตอบทุกครั้ง++"
       examples:
         - {en: "Eggs — 5 baht <k>each</k>", th: "ไข่ฟองละ 5 บาท"}
         - {en: "Rice — 40 baht <k>a kilo</k>", th: "==ข้าวกิโลละ 40 บาท=="}

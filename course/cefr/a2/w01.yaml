@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ครอบครัวและคน 12 คำ
     lesson:
-      rule_th: "ภาษาอังกฤษ ==ไม่แยกพี่กับน้อง== brother คือพี่ชายหรือน้องชาย sister คือพี่สาวหรือน้องสาว ++ถ้าอยากบอกให้ชัดใช้ older / younger++"
+      rule_th: "ภาษาอังกฤษ ==ไม่แยกพี่กับน้อง== · ==brother = พี่ชายหรือน้องชาย== · ==sister = พี่สาวหรือน้องสาว== · อยากบอกให้ชัด ++ใช้ older / younger++"
       examples:
         - {en: "My <k>older sister</k> is a teacher.", th: "พี่สาวของฉันเป็นครู"}
         - {en: "He is my <k>best friend</k>.", th: "==เขาเป็นเพื่อนสนิทของฉัน=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: ของใคร และ have/has
     lesson:
-      rule_th: "บอกว่าเป็นของใคร ใช้ ==my your his her our their== วางหน้าคำนาม หรือใช้ชื่อ + 's have ใช้กับ I you we they ส่วน ++he she it ใช้ has++"
+      rule_th: "บอกว่าเป็นของใคร ==my your his her our their + คำนาม== · หรือ ==ชื่อ + 's== (Nok's bag) · ==I you we they ใช้ have== · ++he she it ใช้ has++"
       examples:
         - {en: "<k>Her</k> husband is a pilot.", th: "สามีของเธอเป็นนักบิน"}
         - {en: "This is <k>Lek's</k> phone.", th: "==นี่คือโทรศัพท์ของเล็ก=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านบัตรแนะนำพนักงานใหม่ และฟังการแนะนำตัว
     lesson:
-      rule_th: "อ่านข้อความแนะนำคน ==หาคำตอบของ who / what / where ก่อน== ++ชื่อ อายุ งาน ที่อยู่ มักอยู่ย่อหน้าแรก++"
+      rule_th: "อ่านข้อความแนะนำคน ==หาคำตอบ who / what / where ก่อน== · ++ชื่อ อายุ งาน ที่อยู่ มักอยู่ย่อหน้าแรก++"
       examples:
         - {en: "<k>Please welcome</k> Anong, our new receptionist.", th: "ประโยคเปิดของการแนะนำคน"}
         - {en: "She <k>is from</k> Lampang.", th: "==บอกบ้านเกิด=="}

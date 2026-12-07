@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: น่าจะ อาจจะ ไม่น่าใช่
     lesson:
-      rule_th: "คาดเดาจากหลักฐาน ==must = ใช่แน่ ๆ== · might/could = อาจจะ · ++can't = ไม่ใช่แน่ ๆ++ (ห้ามใช้ mustn't เพราะแปลว่าห้าม)"
+      rule_th: "คาดเดาจากหลักฐาน ==must = ใช่แน่ ๆ== · ==might / could = อาจจะ== · ==can't = ไม่ใช่แน่ ๆ== · ~~ห้ามใช้ mustn't เพราะแปลว่าห้าม~~"
       examples:
         - {en: "She worked twelve hours. She <k>must</k> be tired.", th: "มั่นใจว่าใช่"}
         - {en: "Mai <k>might</k> be in the canteen.", th: "อาจจะ ไม่แน่ใจ"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์อาชีพและการทำงาน 12 คำ
     lesson:
-      rule_th: "ศัพท์วันนี้ใช้คุยเรื่องงานและสัมภาษณ์ ระวัง ==employee (ลูกจ้าง) กับ employer== และคำที่ตามด้วยบุพบทต่างกัน ++determined to · capable of++"
+      rule_th: "ศัพท์งาน ==employee = ลูกจ้าง · employer = นายจ้าง== · บุพบทต่างกัน ++determined to · capable of++"
       examples:
         - {en: "She wants a <k>career</k> in marketing.", th: "เส้นทางอาชีพ"}
         - {en: "He got a <k>promotion</k> to team leader.", th: "เลื่อนตำแหน่ง"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ทบทวนปนกัน
     lesson:
-      rule_th: "สัปดาห์สุดท้ายให้จับ ==คำสัญญาณ== แล้วเลือกโครงสร้าง ส่วน question tag ใช้กฎเดียว ++บอกเล่า → ปฏิเสธ · ปฏิเสธ → บอกเล่า++"
+      rule_th: "สัปดาห์สุดท้าย ==จับคำสัญญาณแล้วเลือกโครงสร้าง== · question tag ==บอกเล่า → tag ปฏิเสธ== · ++ปฏิเสธ → tag บอกเล่า++"
       examples:
         - {en: "You're from Chiang Rai, <k>aren't you</k>?", th: "บอกเล่า → tag ปฏิเสธ"}
         - {en: "She doesn't eat meat, <k>does she</k>?", th: "ปฏิเสธ → tag บอกเล่า"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านและฟังปนกัน
     lesson:
-      rule_th: "อ่านเรื่องเล่าชีวิตให้แบ่ง ==ก่อน → จุดเปลี่ยน → ตอนนี้ → คำแนะนำ== คำถามมักถามทีละช่วง ส่วนข้อฟังให้จับ ++คำบอกความมั่นใจและเวลา++"
+      rule_th: "เรื่องเล่าชีวิตแบ่ง ==ก่อน → จุดเปลี่ยน → ตอนนี้ → คำแนะนำ== · ข้อฟัง ++จับคำบอกความมั่นใจและเวลา++"
       examples:
         - {en: "For eight years, Ploy <k>worked</k> as a bank clerk.", th: "ก่อน"}
         - {en: "Two years ago, she made the <k>decision</k> to leave.", th: "==จุดเปลี่ยน=="}

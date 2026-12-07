@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ไม่ฟันธง
     lesson:
-      rule_th: "คนเก่งระดับนี้ ==ไม่พูดเกินหลักฐาน== ใช้ suggest แทน prove · It would appear that แทน It is · และ ++passive reporting++ เพื่อรายงานสิ่งที่คนอื่นพูดโดยไม่รับรองเอง"
+      rule_th: "==ไม่พูดเกินหลักฐาน== · ==suggest แทน prove== · ==It would appear that แทน It is== · ++passive reporting รายงานโดยไม่รับรองเอง++"
       examples:
         - {en: "The results <k>suggest</k> a link.", th: "ไม่ใช่ prove"}
         - {en: "<k>It would appear that</k> the policy has failed.", th: "ดูเหมือนว่า"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์หลักฐานและความน่าเชื่อถือ 12 คำ
     lesson:
-      rule_th: "ศัพท์ชุดนี้ใช้ประเมินข้ออ้าง แยก ==discrepancy (สองชุดไม่ตรงกัน)== กับ anomaly (สิ่งผิดปกติ) และ ++plausible ฟังขึ้น · credible น่าเชื่อถือ++"
+      rule_th: "ศัพท์ประเมินข้ออ้าง ==discrepancy = สองชุดไม่ตรงกัน== · ==anomaly = สิ่งผิดปกติ== · ++plausible = ฟังขึ้น++ · ++credible = น่าเชื่อถือ++"
       examples:
         - {en: "Her story was <k>plausible</k> but not proven.", th: "ฟังขึ้น"}
         - {en: "The link is <k>tenuous</k>.", th: "เชื่อมโยงกันอ่อน ๆ"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: เงื่อนไขระดับสูง
     lesson:
-      rule_th: "นอกจาก if ยังมี ==But for + คำนาม== · Supposing · were to · provided that · in case และ ++mixed conditional++ ที่อดีตส่งผลถึงปัจจุบัน หรือนิสัยตอนนี้ส่งผลต่ออดีต"
+      rule_th: "นอกจาก if ==But for + คำนาม== · ==Supposing · were to== · ==provided that · in case== · ++mixed conditional อดีตส่งผลถึงตอนนี้++"
       examples:
         - {en: "<k>But for</k> your help, I'd have got lost.", th: "ถ้าไม่มีความช่วยเหลือของคุณ"}
         - {en: "If I <k>had studied</k> medicine, I <k>would be</k> a doctor now.", th: "==อดีต → ผลตอนนี้=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทวิเคราะห์งานวิจัยและฟังสัมมนา
     lesson:
-      rule_th: "แยกให้ขาดระหว่าง ==ความสัมพันธ์กับเหตุและผล== (correlation กับ cause) บทวิเคราะห์ที่ดีจะบอกว่าผลวิจัยพิสูจน์อะไรได้ และ ++พิสูจน์อะไรไม่ได้++"
+      rule_th: "แยกให้ขาด ==ความสัมพันธ์ (correlation)== · ==กับเหตุและผล (cause)== · บทวิเคราะห์ที่ดีบอก ++พิสูจน์อะไรได้ และอะไรไม่ได้++"
       examples:
         - {en: "The difference is <k>statistically real, but small</k>.", th: "ยอมรับแต่จำกัดขอบเขต"}
         - {en: "One <k>plausible</k> explanation is ... Yet there are others.", th: "==มีคำอธิบายอื่นได้=="}

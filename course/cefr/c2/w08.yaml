@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: คำที่ใช้คู่กันอย่างแม่นยำ
     lesson:
-      rule_th: "ระดับ C2 แยกกันที่ ==คู่คำ (collocation)== ไม่ใช่ไวยากรณ์ คำพ้องหลายคำแทนกันได้ไม่ทุกคู่ (a big / serious / grave mistake แต่ไม่ใช่ a tall mistake) ++จำคำเป็นก้อน++ กริยา + นาม และคุณศัพท์ + นาม"
+      rule_th: "ระดับนี้แยกกันที่ ==คู่คำ (collocation) ไม่ใช่ไวยากรณ์== · ==คำพ้องแทนกันไม่ได้ทุกคู่== (a grave mistake ~~ไม่ใช่ a tall mistake~~) · ++จำเป็นก้อน กริยา + นาม · คุณศัพท์ + นาม++"
       examples:
         - {en: "<k>issue</k> an apology", th: "ทางการ"}
         - {en: "<k>exercise</k> caution", th: "==ใช้ความระมัดระวัง=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์กริยาทางการ 12 คำ
     lesson:
-      rule_th: "กริยาทางการชุดนี้มีคู่คำตายตัว ==ผลดี reap / garner · ผลเสีย incur== · ++มอบให้ confer / bestow on · เก็บ levy on++ · ความคิด harbour (เก็บไว้ในใจ) espouse (ยึดถือ) instil (ปลูกฝัง)"
+      rule_th: "กริยาทางการคู่คำตายตัว ==ผลดี reap / garner · ผลเสีย incur== · ==มอบ confer / bestow on · เก็บ levy on== · ++ความคิด harbour · espouse · instil++"
       examples:
         - {en: "<k>reap</k> the benefits", th: "ได้ผลดี"}
         - {en: "<k>incur</k> a fee", th: "==ต้องเสียค่าใช้จ่าย=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: กริยาวลีหลายความหมายและวลีบุพบทตายตัว
     lesson:
-      rule_th: "กริยาวลีหนึ่งคำมีหลายความหมาย ==ดูประธานและบริบท== (pick up = ไปรับ · เก็บ · ซึมซับ · ดีขึ้น) · ++งานเขียนทางการมักใช้คำเดี่ยวแทนกริยาวลี++ (find out → ascertain · put off → postpone) · วลีบุพบทตายตัวต้องจำ (at risk of · in accordance with)"
+      rule_th: "กริยาวลีหลายความหมาย ==ดูประธานและบริบท== (pick up = ไปรับ · ซึมซับ · ดีขึ้น) · ==ทางการใช้คำเดี่ยวแทน== (find out → ascertain) · ++วลีบุพบท at risk of · in accordance with++"
       examples:
         - {en: "Sales usually <k>pick up</k> in December.", th: "ดีขึ้น"}
         - {en: "The plan didn't <k>come off</k>.", th: "==สำเร็จ=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านรายงานประจำปีและฟังสัมภาษณ์เชิงลึก
     lesson:
-      rule_th: "รายงานประจำปีขององค์กรเรียง ==ความสำเร็จ → ปัญหา → การแก้ไข → แผนต่อไป== และ ++ใช้ภาษาที่ลดความรุนแรงของปัญหา++ (tempered by challenges · not without cost) คำถามมักถามข้อเท็จจริงที่ซ่อนในภาษาสุภาพ"
+      rule_th: "รายงานประจำปี ==สำเร็จ → ปัญหา → การแก้ → แผนต่อไป== · ==ใช้ภาษาลดความรุนแรงของปัญหา== (not without cost) · ++คำถามถามข้อเท็จจริงที่ซ่อนในภาษาสุภาพ++"
       examples:
         - {en: "a year of achievement, <k>tempered by</k> real challenges", th: "ยอมรับปัญหาอย่างนุ่ม"}
         - {en: "<k>has not come without cost</k>", th: "==มีค่าใช้จ่ายตามมา=="}

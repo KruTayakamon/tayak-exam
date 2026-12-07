@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ชี้ว่าส่วนไหนสำคัญ
     lesson:
-      rule_th: "แยกประโยคเป็นสองท่อนเพื่อ ==ชี้นิ้วไปที่ส่วนสำคัญ== ใส่สิ่งที่เน้นไว้ใน It was ... that หรือหลัง ++What ... is++"
+      rule_th: "แยกประโยคเพื่อ ==ชี้ไปที่ส่วนสำคัญ== · ==It was ... that== · ++What ... is ...++"
       examples:
         - {en: "<k>It was</k> my sister <k>who</k> told me.", th: "เน้นว่าเป็นพี่สาว ไม่ใช่คนอื่น"}
         - {en: "<k>What</k> I need <k>is</k> a holiday.", th: "สิ่งที่ต้องการคือ..."}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การพัฒนาและสนับสนุน 12 คำ
     lesson:
-      rule_th: "ศัพท์ชุดนี้ใช้คุยเรื่ององค์กรและการพัฒนาคน แยก ==foster/cultivate (บ่มเพาะ)== ออกจาก streamline (ทำให้คล่องตัว) และจำว่า ++advocate for · endeavour to++"
+      rule_th: "ศัพท์องค์กร ==foster / cultivate = บ่มเพาะ== · ==streamline = ทำให้คล่องตัว== · ++advocate for · endeavour to++"
       examples:
         - {en: "Feedback <k>fosters</k> trust.", th: "บ่มเพาะให้เกิด"}
         - {en: "The app will <k>streamline</k> the process.", th: "ทำให้ขั้นตอนกระชับ"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ย้ายมาไว้หน้า และเน้นด้วย do
     lesson:
-      rule_th: "เน้นได้อีกสามแบบ ==do/does/did + กริยารูปเดิม== (ยืนยันว่าทำจริง) · ย้ายกรรมขึ้นหน้าเพื่อเปรียบเทียบ · ++So/Such ขึ้นต้นแล้วสลับลำดับ++"
+      rule_th: "เน้นได้อีกสามแบบ ==do/does/did + กริยา = ยืนยันว่าจริง== · ==ย้ายกรรมขึ้นหน้าเพื่อเปรียบเทียบ== · ++So / Such ขึ้นต้นแล้วสลับลำดับ++"
       examples:
         - {en: "I <k>do</k> want to help.", th: "อยากช่วยจริง ๆ นะ"}
         - {en: "She <k>did</k> apologise in the end.", th: "==did + กริยารูปเดิม== ไม่ใช่ did apologised"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทความภาวะผู้นำและฟังการอภิปราย
     lesson:
-      rule_th: "ผู้เขียนและผู้พูดระดับนี้ ==ใช้โครงสร้างเน้นเพื่อชี้ประเด็นหลัก== เวลาอ่านให้สังเกต It is precisely ... that และ What they did was ส่วนในการอภิปราย ++It's not X, it's Y++ บอกว่าผู้พูดแย้งอะไร"
+      rule_th: "==โครงสร้างเน้นชี้ประเด็นหลัก== · สังเกต ==It is precisely ... that== · ==What they did was ...== · ++It's not X, it's Y บอกว่าแย้งอะไร++"
       examples:
         - {en: "<k>It is precisely</k> this image <k>that</k> leads ...", th: "ประเด็นที่ผู้เขียนวิจารณ์"}
         - {en: "<k>What they did was</k> delay decisions.", th: "==สิ่งที่ผู้นำเงียบทำจริง=="}

@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: อดีตของ be
     lesson:
-      rule_th: "อดีตของ am is are มีแค่ 2 คำ ==I he she it ใช้ was== · you we they ใช้ were ++there is กลายเป็น there was++"
+      rule_th: "อดีตของ am is are ==I he she it ใช้ was== · ==you we they ใช้ were== · ++there is → there was++"
       examples:
         - {en: "I <k>was</k> at home yesterday.", th: "เมื่อวานฉันอยู่บ้าน"}
         - {en: "They <k>were</k> tired.", th: "==พวกเขาเหนื่อย=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์เที่ยวและอากาศ 12 คำ
     lesson:
-      rule_th: "กริยาเที่ยวหลายคำต้องมีคำบุพบท ==wait for · arrive in/at== ++ส่วน visit และ enjoy ตามด้วยกรรมเลย++"
+      rule_th: "บางกริยาต้องมีคำบุพบท ==wait for== · ==arrive in / at== · แต่ ++visit และ enjoy ตามด้วยกรรมเลย++"
       examples:
         - {en: "We <k>arrived in</k> Phuket at noon.", th: "เราถึงภูเก็ตตอนเที่ยง"}
         - {en: "I <k>waited for</k> you for an hour.", th: "==ฉันรอคุณชั่วโมงหนึ่ง=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: เล่าเรื่องที่จบแล้ว
     lesson:
-      rule_th: "อดีตของกริยาปกติ ==เติม -ed ทุกประธาน ไม่ต้องเติม s== ++ระวังการสะกด study → studied++ · stop → stopped"
+      rule_th: "อดีตกริยาปกติ ==เติม -ed ทุกประธาน ไม่เติม s== · ระวังสะกด ++study → studied++ · ++stop → stopped++"
       examples:
         - {en: "I <k>visited</k> my parents.", th: "ฉันไปเยี่ยมพ่อแม่"}
         - {en: "She <k>studied</k> English last year.", th: "==ปีที่แล้วเธอเรียนอังกฤษ=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านโปสการ์ดจากวันหยุด และฟังเรื่องสุดสัปดาห์
     lesson:
-      rule_th: "โปสการ์ดเล่าเรื่องตามวัน ==หาชื่อวัน (on Friday, on Sunday) ก่อน== ++แล้วดูว่าวันนั้นทำอะไร++"
+      rule_th: "โปสการ์ดเล่าตามวัน ==หาชื่อวันก่อน on Friday, on Sunday== · ++แล้วดูว่าวันนั้นทำอะไร++"
       examples:
         - {en: "We arrived <k>on Friday</k> afternoon.", th: "เราถึงวันศุกร์ตอนบ่าย"}
         - {en: "<k>On Sunday</k> it rained.", th: "==วันอาทิตย์ฝนตก=="}

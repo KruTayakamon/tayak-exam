@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ย่อประโยคระดับสูง
     lesson:
-      rule_th: "ตัดประธานและคำเชื่อมออกได้เมื่อ ==ประธานสองท่อนเป็นคนเดียวกัน== ทำเสร็จก่อนใช้ Having + ช่อง 3 ถูกกระทำใช้ช่อง 3 และ ++ประธานของประโยคหลักต้องเป็นผู้ทำ++ เสมอ"
+      rule_th: "ย่อได้เมื่อ ==ประธานสองท่อนเป็นคนเดียวกัน== · ==ทำเสร็จก่อน ใช้ Having + ช่อง 3== · ==ถูกกระทำ ใช้ช่อง 3== · ~~ประธานประโยคหลักต้องเป็นผู้ทำ~~"
       examples:
         - {en: "<k>Having sent</k> the email, she realised her mistake.", th: "ส่งก่อน แล้วค่อยรู้ตัว"}
         - {en: "<k>Built</k> in 1890, the hotel is the oldest on the street.", th: "โรงแรมถูกสร้าง"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การสรุปและนำเสนอความคิด 12 คำ
     lesson:
-      rule_th: "แยกคู่ทิศทางตรงข้าม ==elicit กับ disseminate== (ดึงข้อมูลเข้า กับ กระจายออก) และจำว่า ++digress ไม่มีกรรม++"
+      rule_th: "ทิศทางตรงข้าม ==elicit = ดึงข้อมูลเข้า== · ==disseminate = กระจายออก== · ++digress ไม่มีกรรม++ · ++succinct = กระชับ++"
       examples:
         - {en: "Please be <k>succinct</k>.", th: "พูดให้สั้นกระชับ"}
         - {en: "Sorry, I <k>digressed</k>.", th: "ออกนอกเรื่อง ไม่มีกรรม"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: ละและแทน
     lesson:
-      rule_th: "คนเก่งภาษา ==ไม่พูดซ้ำสิ่งที่พูดไปแล้ว== ใช้ so/neither + กริยาช่วย · one/ones แทนคำนาม · ++do so แทนการกระทำ++ และ I hope so/not แทนทั้งประโยค"
+      rule_th: "==ไม่พูดซ้ำสิ่งที่พูดแล้ว== · ==so / neither + กริยาช่วย== · ==one / ones แทนคำนาม== · ++do so แทนการกระทำ++ · ++I hope so / not แทนทั้งประโยค++"
       examples:
         - {en: "\"I love it.\" \"<k>So do I</k>.\"", th: "เห็นด้วยแบบสั้น"}
         - {en: "Do you have any bigger <k>ones</k>?", th: "แทน shoes"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านบทวิจารณ์และฟังบรรยายที่อ้างอิงย้อน
     lesson:
-      rule_th: "บทวิจารณ์มักชมก่อนแล้วติ หรือติก่อนแล้วชม ==คำตัดสินจริงอยู่ในย่อหน้าสุดท้าย== และคำอย่าง the former · the latter · do so · such ++ชี้กลับไปหาสิ่งที่พูดไปแล้ว++ ต้องหาให้เจอ"
+      rule_th: "บทวิจารณ์ ==ชมแล้วติ หรือติแล้วชม== · ==คำตัดสินจริงอยู่ย่อหน้าสุดท้าย== · ++the former · the latter · such++ ชี้กลับสิ่งที่พูดแล้ว"
       examples:
         - {en: "<k>Less convincing</k> is the final third.", th: "สัญญาณการติ"}
         - {en: "<k>Nevertheless</k>, this is a pertinent book.", th: "==คำตัดสินโดยรวม=="}

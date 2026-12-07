@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: กำลังทำอยู่ แล้วมีอะไรแทรก
     lesson:
-      rule_th: "เล่าเรื่องในอดีตให้คิดเป็นหนัง ฉากหลังที่ ==กำลังเกิดอยู่ใช้ was/were + -ing== ส่วนเหตุการณ์ที่โผล่มาแทรกหรือเกิดเป็นจุด ๆ ใช้ ++past simple++"
+      rule_th: "เล่าอดีตให้คิดเป็นหนัง ==ฉากหลังที่กำลังเกิด ใช้ was/were + -ing== · ==เหตุการณ์ที่แทรกเข้ามา ใช้ past simple== · ++when + เหตุการณ์สั้น · while + ฉากยาว++"
       examples:
         - {en: "I <k>was cooking</k> when the phone <k>rang</k>.", th: "ทำกับข้าวคือฉากหลัง โทรศัพท์ดังคือเหตุการณ์แทรก"}
         - {en: "<k>While</k> we <k>were walking</k>, it started to rain.", th: "while ตามด้วย ==รูปกำลังทำ== บ่อยที่สุด"}
@@ -44,7 +44,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์เล่าเหตุการณ์และความรู้สึก 12 คำ
     lesson:
-      rule_th: "ศัพท์วันนี้ช่วยให้เล่าเรื่องมีชีวิต จุดสำคัญคือ ==คนรู้สึกใช้ -ed== (embarrassed, confused) แต่ ++สิ่งที่ทำให้รู้สึกใช้ -ing++"
+      rule_th: "ความรู้สึก ==คนที่รู้สึก ใช้ -ed== (embarrassed) · ==สิ่งที่ทำให้รู้สึก ใช้ -ing== (embarrassing) · ++accident = อุบัติเหตุ++ · ++situation = สถานการณ์++"
       examples:
         - {en: "I felt <k>embarrassed</k>.", th: "ฉันรู้สึกอาย คนรู้สึกใช้ -ed"}
         - {en: "<k>Suddenly</k> the lights went out.", th: "suddenly ทำให้เรื่องมีลุ้น"}
@@ -83,7 +83,7 @@ sessions:
     minutes: 20
     title_th: ก่อน หลัง จนกว่า และสิ่งที่เคยทำ
     lesson:
-      rule_th: "used to + กริยารูปเดิม = ==เคยทำในอดีต ตอนนี้ไม่แล้ว== ส่วน when, as soon as, until ที่พูดถึงอนาคต ++ใช้ปัจจุบัน ห้ามใส่ will++"
+      rule_th: "==used to + กริยารูปเดิม== · ==เคยทำในอดีต ตอนนี้ไม่แล้ว== · when / as soon as / until ที่เป็นอนาคต ++ใช้ปัจจุบัน ห้ามใส่ will++"
       examples:
         - {en: "I <k>used to</k> live in Hat Yai.", th: "เคยอยู่หาดใหญ่ ตอนนี้ย้ายแล้ว"}
         - {en: "<k>Did</k> you <k>use to</k> smoke?", th: "คำถามกับปฏิเสธ ==ตัด d ทิ้ง== เป็น use to"}
@@ -111,7 +111,7 @@ sessions:
     minutes: 20
     title_th: อ่านบันทึกเหตุการณ์และฟังเรื่องเล่า
     lesson:
-      rule_th: "อ่านหรือฟังเรื่องเล่า ให้จับ ==ใคร ทำอะไร เมื่อไร แล้วเกิดอะไรต่อ== คำอย่าง then, when, after, at first ++บอกลำดับเหตุการณ์++"
+      rule_th: "เรื่องเล่าให้จับ ==ใคร · ทำอะไร · เมื่อไร · แล้วเกิดอะไรต่อ== · ++then · when · after · at first บอกลำดับ++"
       examples:
         - {en: "<k>At first</k> I was embarrassed, but <k>after a few weeks</k> I felt confident.", th: "at first กับ after บอกว่าความรู้สึกเปลี่ยน"}
         - {en: "The team <k>immediately</k> checked the room upstairs.", th: "immediately บอกว่าทำทันทีหลังได้รับแจ้ง"}

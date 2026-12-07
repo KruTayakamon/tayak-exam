@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ตามด้วย -ing หรือ to
     lesson:
-      rule_th: "กริยาบางตัวชอบ ==-ing== บางตัวชอบ ++to + กริยา++ ต้องจำเป็นกลุ่ม และกฎที่ใช้ได้ทุกครั้งคือ หลังบุพบท (at, of, for, without) ใช้ -ing"
+      rule_th: "กริยาบางตัว ==ตามด้วย -ing== · บางตัว ==ตามด้วย to + กริยา== · หลังบุพบท at of for without ++ใช้ -ing เสมอ++"
       examples:
         - {en: "I <k>enjoy running</k>.", th: "enjoy + -ing"}
         - {en: "We <k>decided to buy</k> a car.", th: "decide + to"}
@@ -44,7 +44,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์อีเมลและงาน 12 คำ
     lesson:
-      rule_th: "ศัพท์วันนี้เจอในอีเมลทุกวัน ==กริยาวลีเปลี่ยนความหมายตามคำท้าย== เช่น ++put off (เลื่อน)++ กับ set up (ตั้ง) และ give up (เลิก)"
+      rule_th: "กริยาวลี ==ความหมายเปลี่ยนตามคำท้าย== · ==put off = เลื่อน== · ==set up = ตั้ง== · ++give up = เลิก++"
       examples:
         - {en: "I have <k>attached</k> the file.", th: "แนบไฟล์"}
         - {en: "We have to <k>put off</k> the meeting.", th: "==เลื่อนออกไป=="}
@@ -83,7 +83,7 @@ sessions:
     minutes: 20
     title_th: กริยาวลี และขออย่างสุภาพ
     lesson:
-      rule_th: "ขอร้องให้สุภาพที่สุดใช้ ==Would you mind + -ing?== และตอบรับด้วย ++No, not at all++ ส่วนกริยาวลีที่มี it ให้วาง it ไว้ตรงกลาง"
+      rule_th: "ขอร้องสุภาพที่สุด ==Would you mind + -ing?== · ตอบรับด้วย ==No, not at all== · ++กริยาวลีที่มี it วาง it ไว้ตรงกลาง++"
       examples:
         - {en: "<k>Would you mind closing</k> the window?", th: "สุภาพมาก"}
         - {en: "\"Would you mind waiting?\" \"<k>No, not at all.</k>\"", th: "==ตอบ No = ยินดี=="}
@@ -111,7 +111,7 @@ sessions:
     minutes: 20
     title_th: อ่านอีเมลทางการและฟังข้อความเสียง
     lesson:
-      rule_th: "อีเมลทางการมีโครงเดิมเสมอ ==เหตุผล → ปัญหา → ทางเลือก → คำขอ== คำถามเรื่องกำหนดเวลาอยู่ท้าย ++by + วันที่++"
+      rule_th: "อีเมลทางการ ==เหตุผล → ปัญหา → ทางเลือก → คำขอ== · ++กำหนดเวลาอยู่ท้าย by + วันที่++"
       examples:
         - {en: "We are writing to <k>let you know</k> that ...", th: "เหตุผลที่เขียน"}
         - {en: "<k>Unfortunately</k>, the chairs will not be ready.", th: "ปัญหา"}

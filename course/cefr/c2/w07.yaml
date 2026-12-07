@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: สำนวนและคู่คำตายตัว
     lesson:
-      rule_th: "สำนวนเป็นก้อนตายตัว ==เปลี่ยนคำหรือสลับลำดับไม่ได้== (bury the hatchet ไม่ใช่ bury the sword) · ++ระดับ C2 ต้องรู้ว่าเมื่อไรไม่ควรใช้++ สำนวนภาษาพูดไม่เหมาะกับรายงานทางการ"
+      rule_th: "สำนวนเป็นก้อนตายตัว ==เปลี่ยนคำหรือสลับลำดับไม่ได้== · ~~bury the hatchet ไม่ใช่ bury the sword~~ · ++รู้ว่าเมื่อไรไม่ควรใช้++ · สำนวนพูดไม่เหมาะกับรายงานทางการ"
       examples:
         - {en: "They decided to <k>bury the hatchet</k>.", th: "คืนดีกัน"}
         - {en: "<k>By and large</k>, it went well.", th: "==คู่คำตายตัว โดยรวม=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ภาษาเชิงวรรณศิลป์ 12 คำ
     lesson:
-      rule_th: "คำศัพท์ชุดนี้ใช้พูดถึงภาษาและวรรณกรรม ==ชนิดของการเปรียบ analogy== · allegory · paradox · irony · hyperbole และ ++คุณศัพท์ประเมินงานเขียน evocative++ (บวก) กับ hackneyed (ลบ)"
+      rule_th: "ศัพท์ภาษาและวรรณกรรม ==analogy · allegory · paradox== · ==irony · hyperbole== · ++evocative = ชวนให้เห็นภาพ (บวก)++ · ~~hackneyed = ซ้ำซาก (ลบ)~~"
       examples:
         - {en: "the <k>quintessential</k> London scene", th: "ต้นแบบสมบูรณ์"}
         - {en: "<k>hackneyed</k> phrases", th: "==ซ้ำซากจนจืด=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: อุปลักษณ์ การเปรียบ และการเสียดสี
     lesson:
-      rule_th: "ตีความภาษาเชิงเปรียบด้วยคำถามเดียว ==สองสิ่งนี้มีอะไรร่วมกัน== · ++metaphor (A คือ B)++ · simile (A เหมือน B) · personification (ให้สิ่งของทำกริยาของคน) · ประชด = คำพูดตรงข้ามกับสถานการณ์"
+      rule_th: "ตีความภาษาเปรียบ ==ถามว่าสองสิ่งมีอะไรร่วมกัน== · ==metaphor A คือ B · simile A เหมือน B== · ==personification ให้สิ่งของทำแบบคน== · ++ประชด = คำพูดตรงข้ามสถานการณ์++"
       examples:
         - {en: "The office was <k>a zoo</k>.", th: "metaphor วุ่นวาย"}
         - {en: "Her voice was <k>as smooth as silk</k>.", th: "==simile=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านความเรียงเชิงวรรณศิลป์และฟังเรื่องเล่าที่มีอารมณ์ขัน
     lesson:
-      rule_th: "ความเรียงเชิงวรรณศิลป์ ==ใช้ภาพเปรียบหลักภาพเดียวตลอดเรื่อง== (สวนกับกล่องอีเมล) ++คำถามมักถามว่าภาพเปรียบสื่ออะไร++ ไม่ใช่ข้อเท็จจริงตามตัวอักษร"
+      rule_th: "ความเรียงวรรณศิลป์ ==ใช้ภาพเปรียบหลักภาพเดียวตลอดเรื่อง== (สวนกับกล่องอีเมล) · ++คำถามถามว่าภาพเปรียบสื่ออะไร++ · ไม่ใช่ข้อเท็จจริงตามตัวอักษร"
       examples:
         - {en: "a field in which every <k>weed</k> you pull is replaced", th: "อีเมล = วัชพืช"}
         - {en: "<k>These are not idle metaphors.</k>", th: "==ผู้เขียนบอกให้ตีความ=="}

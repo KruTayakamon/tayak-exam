@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: passive ทุกรูป
     lesson:
-      rule_th: "passive = ==be (รูปตาม tense) + ช่อง 3== เปลี่ยนแค่ be ส่วนช่อง 3 คงเดิม · หลัง modal ใช้ ++be + ช่อง 3++ · หลังกริยาที่ตามด้วย -ing หรือ to ใช้ being / to be + ช่อง 3"
+      rule_th: "passive ==be (ตาม tense) + ช่อง 3== · ~~เปลี่ยนแค่ be ช่อง 3 คงเดิม~~ · หลัง modal ==be + ช่อง 3== · หลัง -ing / to ++ใช้ being / to be + ช่อง 3++"
       examples:
         - {en: "The bridge <k>is being built</k>.", th: "กำลังถูกสร้าง"}
         - {en: "The results <k>have been sent</k>.", th: "ถูกส่งไปแล้ว"}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การประเมิน 12 คำ
     lesson:
-      rule_th: "คำศัพท์การประเมินแบ่งเป็น ==กริยา== (assess evaluate analyse identify estimate indicate) กับคำนาม ++criteria feedback outcome evidence++ ระวังคำนามนับไม่ได้"
+      rule_th: "ศัพท์ประเมิน ==กริยา assess · evaluate · analyse== · ==identify · estimate · indicate== · ++นาม criteria · feedback · outcome++ · ~~evidence feedback นับไม่ได้~~"
       examples:
         - {en: "We <k>evaluated</k> the scheme after a year.", th: "ประเมินคุณค่า"}
         - {en: "There is no <k>evidence</k> that it works.", th: "==evidence นับไม่ได้=="}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: มีผู้กล่าวว่า และให้คนอื่นทำ
     lesson:
-      rule_th: "==It is said that + ประโยค== หรือ ++คน + is said to + กริยา++ (เกิดในอดีตใช้ to have + ช่อง 3) · ให้คนอื่นทำให้ใช้ have/get + สิ่งของ + ช่อง 3"
+      rule_th: "==It is said that + ประโยค== · ==คน + is said to + กริยา== · ++เกิดในอดีตใช้ to have + ช่อง 3++ · ++ให้คนอื่นทำ have/get + ของ + ช่อง 3++"
       examples:
         - {en: "<k>It is said that</k> the market will close.", th: "มีผู้กล่าวว่า"}
         - {en: "The temple <k>is believed to have been</k> built in 1400.", th: "==เชื่อกันว่าสร้างในอดีต=="}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านสรุปผลการประเมินและฟังการบรรยายข้อมูล
     lesson:
-      rule_th: "สรุปผลการประเมินเรียงเป็น ==เกณฑ์ทีละข้อ== แต่ละข้อมีตัวเลขเทียบกับที่คาด ++คำตอบมักอยู่ในประโยค passive++ เช่น is not considered significant"
+      rule_th: "สรุปผลการประเมิน ==เรียงตามเกณฑ์ทีละข้อ== · ==แต่ละข้อมีตัวเลขเทียบกับที่คาด== · ++คำตอบมักอยู่ในประโยค passive++"
       examples:
         - {en: "The scheme was evaluated using three <k>criteria</k>.", th: "บอกเกณฑ์"}
         - {en: "45,000 trips, <k>compared with</k> an estimate of 30,000", th: "==เทียบกับที่คาด=="}

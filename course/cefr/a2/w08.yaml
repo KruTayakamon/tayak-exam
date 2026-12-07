@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: กริยาไม่ปกติ
     lesson:
-      rule_th: "กริยาที่ใช้บ่อยที่สุดหลายคำ ==ไม่เติม -ed แต่เปลี่ยนรูป== ++ต้องจำเป็นคู่ go–went · have–had++"
+      rule_th: "กริยาที่ใช้บ่อยหลายคำ ==ไม่เติม -ed แต่เปลี่ยนรูป== · ++จำเป็นคู่ go–went · have–had++"
       examples:
         - {en: "We <k>went</k> to Khao Yai.", th: "เราไปเขาใหญ่"}
         - {en: "I <k>had</k> a strange dream.", th: "==ฉันฝันแปลก ๆ=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์ปัญหาและความผิดพลาด 12 คำ
     lesson:
-      rule_th: "คำศัพท์ชุดนี้หลายคำเป็นกริยาไม่ปกติ ==forget–forgot== · leave–left · catch–caught · spend–spent · pay–paid ++และ make a mistake ไม่ใช้ do++"
+      rule_th: "ศัพท์ชุดนี้หลายคำเปลี่ยนรูป ==forget–forgot · leave–left== · ==catch–caught · spend–spent== · ==pay–paid== · ~~ทำผิดใช้ make a mistake ไม่ใช่ do~~"
       examples:
         - {en: "I <k>forgot</k> my keys.", th: "ฉันลืมกุญแจ"}
         - {en: "We <k>missed</k> the bus.", th: "==เราตกรถเมล์=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: ไม่ได้ทำ และถามอดีต
     lesson:
-      rule_th: "ปฏิเสธและคำถามในอดีตใช้ did ==แล้วกริยากลับเป็นรูปเดิม== ++didn't go · Did you go? (ไม่ใช่ went)++"
+      rule_th: "ปฏิเสธและคำถามอดีต ==ใช้ did== · ==แล้วกริยากลับเป็นรูปเดิม== · ++didn't go · Did you go?++ (ไม่ใช่ went)"
       examples:
         - {en: "I <k>didn't have</k> breakfast.", th: "ฉันไม่ได้กินข้าวเช้า"}
         - {en: "<k>Did</k> you <k>go</k> to the meeting?", th: "==คุณไปประชุมไหม=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านบันทึกประจำวันสั้น และฟังถามตอบเรื่องเมื่อวาน
     lesson:
-      rule_th: "บันทึกประจำวันเล่าเรียงตามเวลา ==ใช้คำว่า then== · at lunch · in the evening ++เป็นจุดเปลี่ยนช่วงเวลา++"
+      rule_th: "บันทึกประจำวันเรียงตามเวลา ==then · at lunch · in the evening== · ++คือจุดเปลี่ยนช่วงเวลา++"
       examples:
         - {en: "I <k>missed</k> the bus.", th: "ฉันตกรถเมล์"}
         - {en: "<k>Then</k> I opened my bag.", th: "==จากนั้นฉันเปิดกระเป๋า=="}

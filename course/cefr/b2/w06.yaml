@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: อยากให้เป็น
     lesson:
-      rule_th: "หลัง wish ให้ ==ถอยเวลาไปหนึ่งขั้น== ตอนนี้ใช้อดีต · อดีตใช้ had + ช่อง 3 · ++บ่นพฤติกรรมคนอื่นใช้ wish + would++ · It's time และ I'd rather + คนอื่น ก็ตามด้วยอดีต"
+      rule_th: "หลัง wish ==ถอยเวลาไปหนึ่งขั้น== · ==ตอนนี้ใช้อดีต · อดีตใช้ had + ช่อง 3== · ++บ่นพฤติกรรมคนอื่น wish + would++ · ++It's time / I'd rather + คน + อดีต++"
       examples:
         - {en: "I wish I <k>had</k> more time.", th: "ตอนนี้ไม่มีเวลา"}
         - {en: "I wish I <k>hadn't sent</k> that email.", th: "==เสียดายอดีต=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์การตีความ 12 คำ
     lesson:
-      rule_th: "แยก ==imply (ผู้พูดบอกเป็นนัย)== กับ ++interpret (ผู้ฟังตีความ)++ · คำนามหลายคำมาพร้อมคำบุพบท a reputation for · in conflict over · speculate about"
+      rule_th: "==imply = ผู้พูดบอกเป็นนัย== · ==interpret = ผู้ฟังตีความ== · ++a reputation for · in conflict over++ · ++speculate about++"
       examples:
         - {en: "She <k>implied</k> that I'm always late.", th: "==พูดเป็นนัย=="}
         - {en: "How do you <k>interpret</k> these results?", th: "ตีความ"}
@@ -82,7 +82,7 @@ sessions:
     minutes: 20
     title_th: น่าจะ...ไปแล้ว ควรจะ...แต่ไม่ได้
     lesson:
-      rule_th: "modal + have + ช่อง 3 ใช้กับอดีต ==must have (มั่นใจว่าเกิด)== · can't have (มั่นใจว่าไม่เกิด) · might have (อาจ) และ ++should have (ควรทำแต่ไม่ได้ทำ)++ · needn't have (ทำแล้วแต่ไม่จำเป็น)"
+      rule_th: "modal + have + ช่อง 3 ==must have = มั่นใจว่าเกิด== · ==can't have = มั่นใจว่าไม่เกิด== · ==might have = อาจ== · ++should have = ควรทำแต่ไม่ได้ทำ++ · ++needn't have = ทำแล้วแต่ไม่จำเป็น++"
       examples:
         - {en: "The ground is wet. It <k>must have rained</k>.", th: "==มั่นใจจากหลักฐาน=="}
         - {en: "She <k>can't have seen</k> it. Her phone was off.", th: "เป็นไปไม่ได้"}
@@ -110,7 +110,7 @@ sessions:
     minutes: 20
     title_th: อ่านจดหมายถึงบรรณาธิการและฟังการคาดเดา
     lesson:
-      rule_th: "จดหมายถึงบรรณาธิการบอกจุดยืนตั้งแต่ย่อหน้าแรก แล้วให้เหตุผล ==คำถามเรื่องน้ำเสียงดูจากคำสุภาพ== ++I am afraid++ · I am not suggesting · I find this hard to believe = ไม่เห็นด้วยแบบสุภาพ"
+      rule_th: "จดหมายถึงบรรณาธิการ ==บอกจุดยืนตั้งแต่ย่อหน้าแรก== · น้ำเสียง ==ดูจากคำสุภาพ== · ไม่เห็นด้วยแบบสุภาพ ++I am afraid ...++ · ++I find this hard to believe++"
       examples:
         - {en: "The article <k>implied</k> that ...", th: "บอกสิ่งที่ไม่เห็นด้วย"}
         - {en: "<k>I am not suggesting</k> that ...", th: "==ปฏิเสธข้อกล่าวหาอย่างสุภาพ=="}

@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: ต้อง ไม่ต้อง ห้าม ได้
     lesson:
-      rule_th: "สองคำนี้หน้าตาคล้ายแต่ความหมายตรงข้าม ==mustn't = ห้าม== ส่วน ++don't have to = ไม่จำเป็นต้อง++ ทำก็ได้ไม่ทำก็ได้ และเล่าอดีตใช้ had to"
+      rule_th: "==mustn't = ห้าม== · ==don't have to = ไม่จำเป็น ทำหรือไม่ก็ได้== · ++เล่าอดีตใช้ had to++"
       examples:
         - {en: "You <k>mustn't</k> smoke here.", th: "ห้ามสูบ"}
         - {en: "You <k>don't have to</k> pay now.", th: "ไม่ต้องจ่ายตอนนี้ก็ได้"}
@@ -44,7 +44,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์เอกสารและระเบียบ 12 คำ
     lesson:
-      rule_th: "ศัพท์วันนี้เจอในอีเมลทางการและแบบฟอร์ม ระวังคู่ ==apply (กริยา) กับ application (คำนาม)== และ ++responsible กับ responsibility++ ต้องเลือกให้ตรงตำแหน่ง"
+      rule_th: "ศัพท์ทางการ ==apply (กริยา) · application (นาม)== · ==responsible (คุณศัพท์)== · ==responsibility (นาม)== · ++เลือกให้ตรงตำแหน่งในประโยค++"
       examples:
         - {en: "I <k>applied</k> for the job. My <k>application</k> was accepted.", th: "กริยา apply คำนาม application"}
         - {en: "Please <k>submit</k> the form by Friday.", th: "submit = ยื่นส่ง ทางการ"}
@@ -83,7 +83,7 @@ sessions:
     minutes: 20
     title_th: ถูกทำ (passive)
     lesson:
-      rule_th: "เวลาสนใจ ==สิ่งที่ถูกกระทำ== มากกว่าคนทำ ใช้ ++be + กริยาช่อง 3++ ปัจจุบันใช้ is/are อดีตใช้ was/were อยากบอกคนทำใส่ by"
+      rule_th: "สนใจ ==สิ่งที่ถูกกระทำ ใช้ be + ช่อง 3== · ==ปัจจุบัน is/are · อดีต was/were== · ++อยากบอกคนทำใส่ by++"
       examples:
         - {en: "English <k>is spoken</k> in many countries.", th: "ภาษาถูกพูด"}
         - {en: "This temple <k>was built</k> 400 years ago.", th: "อดีตใช้ was + ช่อง 3"}
@@ -111,7 +111,7 @@ sessions:
     minutes: 20
     title_th: อ่านระเบียบและฟังประกาศ
     lesson:
-      rule_th: "อ่านระเบียบให้แยกเป็นสามกลุ่ม ==ต้องทำ ห้ามทำ ทำได้== แล้วดู ++ตัวเลขเงื่อนไข++ เช่น at least one day before เพราะคำถามมักถามตรงนั้น"
+      rule_th: "ระเบียบแยกสามกลุ่ม ==ต้องทำ · ห้ามทำ · ทำได้== · แล้วดู ++ตัวเลขเงื่อนไข++ เช่น at least one day before"
       examples:
         - {en: "Rooms <k>must be booked</k> at least one day before.", th: "ต้องทำ + เงื่อนไขเวลา"}
         - {en: "Food <k>is not allowed</k>, but you <k>may</k> bring drinks.", th: "ห้ามอย่างหนึ่ง แต่ ==อีกอย่างทำได้=="}

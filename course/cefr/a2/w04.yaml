@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: เมื่อไร กี่โมง
     lesson:
-      rule_th: "บอกเวลาใช้ 3 คำนี้ ==at + เวลา · on + วัน · in + เดือน== ++ถามใช้ what when where who how++"
+      rule_th: "บอกเวลาจำ 3 คำ ==at + เวลา== · ==on + วัน== · ==in + เดือน / ปี== · ถามใช้ ++what when where who how++"
       examples:
         - {en: "The class starts <k>at</k> nine.", th: "คลาสเริ่มเก้าโมง"}
         - {en: "I'm free <k>on</k> Friday.", th: "==ฉันว่างวันศุกร์=="}
@@ -43,7 +43,7 @@ sessions:
     minutes: 20
     title_th: คำศัพท์วันเวลาและบทเรียน 12 คำ
     lesson:
-      rule_th: "today tomorrow ==ใช้ได้เลยไม่ต้องมีคำบุพบท== ++ส่วน weekend ใช้ at the weekend++"
+      rule_th: "==today tomorrow yesterday== · ==ใช้ได้เลย ไม่ต้องมีคำบุพบท== · ส่วนสุดสัปดาห์ ++ใช้ at the weekend++"
       examples:
         - {en: "I'm busy <k>today</k>, but I'm free <k>tomorrow</k>.", th: "วันนี้ยุ่ง แต่พรุ่งนี้ว่าง"}
         - {en: "The <k>timetable</k> is on the wall.", th: "==ตารางเวลาอยู่บนผนัง=="}
@@ -81,7 +81,7 @@ sessions:
     minutes: 20
     title_th: ทำได้ ทำไม่ได้ และคำสั่ง
     lesson:
-      rule_th: "can ใช้บอกความสามารถและขออนุญาต ==can + กริยารูปเดิม ไม่เติม s== ++คำสั่งใช้กริยาขึ้นต้น ห้ามใช้ Don't++"
+      rule_th: "can ใช้บอก ==ความสามารถ และขออนุญาต== · ==can + กริยารูปเดิม ไม่เติม s== · คำสั่ง ++ใช้กริยาขึ้นต้นประโยค++ · ห้ามทำ ++ใช้ Don't + กริยา++"
       examples:
         - {en: "She <k>can</k> swim.", th: "เธอว่ายน้ำได้"}
         - {en: "<k>Can</k> I sit here?", th: "==ขอนั่งตรงนี้ได้ไหม=="}
@@ -109,7 +109,7 @@ sessions:
     minutes: 20
     title_th: อ่านตารางเวลาประจำสัปดาห์ และฟังประกาศ
     lesson:
-      rule_th: "อ่านตาราง ==ไม่ต้องอ่านทุกบรรทัด== หาวันหรือกิจกรรมที่คำถามถาม แล้ว ++อ่านแค่แถวนั้น++"
+      rule_th: "อ่านตาราง ==ไม่ต้องอ่านทุกบรรทัด== · ==หาวันหรือกิจกรรมที่คำถามถาม== · ++แล้วอ่านแค่แถวนั้น++"
       examples:
         - {en: "THURSDAY — Cooking class, <k>6.30–8.30 p.m.</k>", th: "พฤหัสบดี ทำอาหาร หกโมงครึ่งถึงสองทุ่มครึ่ง"}
         - {en: "WEDNESDAY — <k>Closed</k>", th: "==วันพุธปิด=="}
