@@ -36,6 +36,14 @@ eq(E.pickReview(st, 10, 8, ['c']), ['b', 'e', 'a'], 'ไม่เอาข้อ
 eq([E.gapMode(null, 50, cfg), E.gapMode(45, 50, cfg), E.gapMode(43, 50, cfg), E.gapMode(20, 50, cfg)], ['normal', 'normal', 'comeback', 'replace'], 'โหมดตามช่วงที่หายไป');
 eq(E.projectFinish(72, 20, 0, cfg), 84, 'จังหวะมาตรฐาน 72 เซสชัน = 12 สัปดาห์');
 eq(E.projectFinish(72, 10, 0, cfg), 168, 'จังหวะเบา = 24 สัปดาห์'); eq(E.projectFinish(72, 40, 0, cfg), 42, 'จังหวะเร่ง = 6 สัปดาห์');
+eq(E.recentRate([], 20, 30, cfg), 0, 'ยังไม่เคยเรียน ความเร็วจริง = 0');
+const fast = [0, 1, 2, 3, 4, 5].map(() => ({ day_no: 30, kind: 'full' })).concat([{ day_no: 30, kind: 'short' }]);
+eq(E.recentRate(fast, 20, 30, cfg), 6 / 7, 'เรียน 6 เซสชันในวันเดียว หารด้วยช่วงขั้นต่ำ 7 วัน · ไม่นับเซสชันสั้น');
+const daily2 = []; for (let d = 17; d <= 30; d++) daily2.push({ day_no: d, kind: 'full' }, { day_no: d, kind: 'full' });
+eq(E.recentRate(daily2, 20, 30, cfg), 2, 'เรียนวันละ 2 เซสชันมา 14 วัน = 2 ต่อวัน');
+eq(E.recentRate(daily2, 10, 30, cfg), 1, 'จังหวะ 10 นาที เซสชันละครึ่งวันเรียน');
+eq(E.projectFinish(60, 20, 30, cfg, 2), 60, 'เรียนเร็วกว่าแผน วันจบเลื่อนเข้ามา');
+eq(E.projectFinish(72, 20, 0, cfg, 0.1), 84, 'เรียนช้ากว่าแผน วันจบไม่เลื่อนออกไป');
 
 // เป้ารายสัปดาห์
 const days = [mon - 14, mon - 13, mon - 12, mon - 11, mon - 10, mon - 7, mon - 6, mon - 5, mon - 4, mon - 2, mon, mon + 1];

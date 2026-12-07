@@ -1,7 +1,7 @@
 // โหมดสาธิต: "เซิร์ฟเวอร์จำลอง" ในเบราว์เซอร์ ใช้เครื่องยนต์ตัวเดียวกับของจริง เก็บสถานะใน localStorage
 // ใช้ทดสอบและให้บอสลองเล่นโดยไม่ต้องมีฐานข้อมูล · ข้อมูลเนื้อหา (มีเฉลย) มาจาก DEMO_DATA ที่ build ใส่ให้เฉพาะ dist-demo/ ห้าม deploy
 // พฤติกรรมต้องตรงกับ supabase/functions/exam-api (สัญญาเดียวกัน) เพื่อให้หน้าเว็บสลับไปของจริงได้โดยไม่แก้
-import { dayNo, srsUpdate, weekProgress, weekStart, projectFinish, readiness, placementEstimate } from './engine/engine.mjs';
+import { dayNo, srsUpdate, weekProgress, weekStart, projectFinish, recentRate, readiness, placementEstimate } from './engine/engine.mjs';
 import { buildSession, advancePointer, remainingSessions, startPointer, mockPlan } from './engine/assemble.mjs';
 import { grade, strip } from './engine/grade.mjs';
 import { quote, PRODUCTS } from './engine/pricing.mjs';
@@ -65,7 +65,7 @@ export const demoApi = {
       stars: s.stars || null,
       pointer, pace: en.pace, day: d, due: Object.values(s.states).filter((x) => x.due <= d).length,
       week: { ...weekProgress(days, d, cfgOf()), days: [0, 1, 2, 3, 4, 5, 6].map((i) => days.includes(w0 + i)), todayIndex: d - w0 },
-      readiness: ready, checkpoints: (s.cps || []).filter((c) => c.score).map((c) => ({ n: c.n, score: c.score })), access: { level: 'paid', full: true, short: true, checkpoint: true }, finish_day: projectFinish(remainingSessions(pointer), en.pace, d, cfgOf()),
+      readiness: ready, checkpoints: (s.cps || []).filter((c) => c.score).map((c) => ({ n: c.n, score: c.score })), access: { level: 'paid', full: true, short: true, checkpoint: true }, finish_day: projectFinish(remainingSessions(pointer), en.pace, d, cfgOf(), recentRate(s.sessions, en.pace, d, cfgOf())),
       full_sessions: s.sessions.filter((x) => x.kind === 'full').length,
       minutes: s.sessions.reduce((a, x) => a + (x.minutes || 0), 0),
       title: sess ? sess.title_th : null, theme: wk ? wk.theme_th : null, session_minutes: sess ? sess.minutes : 20,

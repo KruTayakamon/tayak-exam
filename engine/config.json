@@ -62,8 +62,12 @@
     "target_pct": 70
   },
   "caps_per_day": {
-    "sessions": 6,
+    "sessions": 12,
     "extra_items": 60,
     "distinct_items": 200
+  },
+  "finish": {
+    "window_days": 14,
+    "min_span": 7
   }
 }

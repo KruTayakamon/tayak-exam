@@ -13,7 +13,7 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient, type SupabaseClient } from "jsr:@supabase/supabase-js@2";
 import cfg from "../_shared/config.mjs";
-import { dayNo, placementEstimate, projectFinish, readiness, srsUpdate, weekProgress, weekStart, guaranteeEligible } from "../_shared/engine.mjs";
+import { dayNo, placementEstimate, projectFinish, readiness, recentRate, srsUpdate, weekProgress, weekStart, guaranteeEligible } from "../_shared/engine.mjs";
 import { advancePointer, buildSession, mockPlan, remainingSessions } from "../_shared/assemble.mjs";
 import { applyGuarantee, catalog, COURSES, studyAccess } from "../_shared/pricing.mjs";
 import { grade, strip } from "../_shared/grade.mjs";   // ตัวตรวจคำตอบตัวเดียวกับหน้าเว็บ
@@ -151,7 +151,7 @@ Deno.serve(async (req) => {
         title: ses?.title_th ?? null, theme: wb?.theme_th ?? null, session_minutes: ses?.minutes ?? 20, content_missing: !wb,
         minutes: (sess ?? []).reduce((a: number, x: Any) => a + (x.minutes || 0), 0),
         done_today: (sess ?? []).some((x: Any) => x.day_no === today && x.kind !== "short"),
-        finish_day: projectFinish(remainingSessions(pointer), en.pace, today, cfg),
+        finish_day: projectFinish(remainingSessions(pointer), en.pace, today, cfg, recentRate(sess ?? [], en.pace, today, cfg)),
         full_sessions: (sess ?? []).filter((s) => s.kind === "full").length,
         access_until: acc.level === "paid" ? Math.max(...ents.filter((e) => e.product === "cefr-all" || e.product === "cefr-" + course).map((e) => e.expires_at)) : null,
       });
@@ -160,7 +160,7 @@ Deno.serve(async (req) => {
     if (action === "session") {
       const kind = body.kind === "short" ? "short" : "full";
       if (kind === "full" && !acc.full) return json({ error: acc.level === "review" ? "trial_ended" : "no_access", access: acc }, 402);
-      const { count: nToday } = await admin.from("exam_sessions").select("id", { count: "exact", head: true }).eq("user_id", uid).eq("day_no", today);
+      const { count: nToday } = await admin.from("exam_sessions").select("id", { count: "exact", head: true }).eq("user_id", uid).eq("day_no", today);   // เรียนล่วงหน้าได้ไม่ต้องรอวันถัดไป · เพดานต่อวันมีไว้กันดูดคลัง
       if ((nToday ?? 0) >= cfg.caps_per_day.sessions) return json({ error: "daily_cap" }, 429);
       if (pointer.done && kind === "full") return json({ error: "course_done" }, 409);
       const wkBody = await weekBody(pointer.week);

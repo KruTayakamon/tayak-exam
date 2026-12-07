@@ -53,11 +53,24 @@ export function gapMode(lastDay, today, cfg) {
 }
 
 /** วันจบโดยประมาณ: คำนวณใหม่ทุกครั้ง ไม่เก็บ "หนี้" */
-export function projectFinish(remainingSessions, paceMin, today, cfg) {
+export function projectFinish(remainingSessions, paceMin, today, cfg, recent = 0) {
   const perDay = cfg.pace[String(paceMin)];
   if (!perDay) throw new Error('pace ไม่รู้จัก');
   if (remainingSessions <= 0) return today;
-  return today + Math.ceil((remainingSessions / perDay) * 7 / cfg.study_days_per_week);
+  const plan = Math.ceil((remainingSessions / perDay) * 7 / cfg.study_days_per_week);
+  if (!(recent > 0)) return today + plan;
+  return today + Math.min(plan, Math.ceil(remainingSessions / recent));   // เรียนเร็วกว่าแผน → วันจบเลื่อนเข้ามา · ช้ากว่าแผนไม่ดันวันจบออกไป
+}
+
+/** ความเร็วที่เรียนจริง (หน่วยเดียวกับ remainingSessions ต่อวันปฏิทิน) จากเซสชันเต็ม/ชุดย่อยในช่วง finish.window_days วันล่าสุด
+ * sessions = [{day_no, kind}] · หารด้วยช่วงตั้งแต่เซสชันแรกในหน้าต่าง (อย่างน้อย finish.min_span วัน) */
+export function recentRate(sessions, paceMin, today, cfg) {
+  const f = cfg.finish || { window_days: 14, min_span: 7 };
+  const s = (sessions || []).filter((x) => (x.kind === 'full' || x.kind === 'mock') && x.day_no > today - f.window_days && x.day_no <= today);
+  if (!s.length) return 0;
+  const first = Math.min(...s.map((x) => x.day_no));
+  const span = Math.min(f.window_days, Math.max(f.min_span, today - first + 1));
+  return (s.length * (paceMin === 10 ? 0.5 : 1)) / span;
 }
 
 /** ความคืบหน้ารายสัปดาห์ · days = เลขวันที่ทำเซสชันจบอย่างน้อย 1 (รวมเซสชันสั้น) */

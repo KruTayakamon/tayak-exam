@@ -137,9 +137,9 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   ok(sShort.mcq === wrongIds.length && (await p.textContent('#todayTitle')).includes('วันที่ 2'), 'เซสชันสั้นมีแต่ข้อทบทวน และไม่ขยับบทเรียน');
   st = await state(p); ok(wrongIds.every((id) => st.states[id].box === 2), 'ตอบถูกเมื่อถึงกำหนด เลื่อนเป็นขั้น 2');
 
-  const kinds = {};
+  const kinds = {}; let jumped = false;
   for (let d = 2; d <= 6; d++) {
-    await p.click('#startBtn'); await p.waitForSelector('#stepLabel');
+    if (!jumped) await p.click('#startBtn'); jumped = false; await p.waitForSelector('#stepLabel');
     if (d === 4) { await p.waitForSelector('[data-item], #nextBtn'); }
     if (d === 6) {                                                    // ชุดย่อยจับเวลาวันที่ 6: ข้อจากคลังสำรอง ตอบถูกทุกข้อ → เห็นคะแนนและเฉลย
       await p.waitForSelector('#mockStart'); ok((await p.textContent('#mockIntro')).includes('20 ข้อ 15 นาที'), 'ชุดย่อยวันที่ 6 มี 20 คะแนน 15 นาที');
@@ -156,7 +156,13 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
     }
     const k = await runSession(p); Object.assign(kinds, k);
     if (d === 5) await p.screenshot({ path: path.join(SHOTS, 'app_lab_close.png'), fullPage: true });
+    if (d === 3) {                                                    // เรียนล่วงหน้า: จากหน้าสรุปไปเซสชันถัดไปได้ทันที
+      ok(await p.$('#nextSess') !== null && (await p.textContent('#nextNote')).includes('ระยะเวลาใช้งานยังเท่าเดิม'), 'หน้าสรุปมีปุ่มไปเซสชันถัดไปเลย พร้อมบอกว่าสิทธิ์ใช้งานเท่าเดิม');
+      await p.click('#nextSess'); await p.waitForSelector('#stepLabel'); jumped = true;
+      ok((await state(p)).enrol.day === 4, 'กดไปเซสชันถัดไป บันทึกแล้วเปิดวันที่ 4 ทันที'); continue;
+    }
     await finish(p);
+    if (d === 2) ok((await p.textContent('#startBtn')).includes('เรียนเซสชันถัดไปต่อเลย') && await p.$('#aheadNote') !== null, 'เรียนครบวันนี้แล้ว หน้าวันนี้ชวนเรียนต่อล่วงหน้าได้');
   }
   ok(['mcq', 'type', 'cloze', 'read', 'listen', 'order'].every((k) => kinds[k]), `เล่นครบทุกชนิดข้อ ${JSON.stringify(kinds)}`);
   ok((await p.textContent('#todayTitle')).includes('วันที่ 1') && (await p.textContent('#view')).includes('สัปดาห์ 2'), 'จบสัปดาห์ 1 แล้วไปต่อสัปดาห์ 2 วันที่ 1');

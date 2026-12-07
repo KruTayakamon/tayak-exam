@@ -256,17 +256,23 @@ export async function openSession(root, kind, onExit) {
         body.appendChild(c);
       }
       const fin = el('<button class="btn" id="finishBtn">จบเซสชัน</button>');
-      fin.addEventListener('click', async () => {
-        fin.disabled = true; fin.textContent = 'กำลังบันทึก';
+      const nxt = s.kind === 'short' ? null : el('<button class="btn quiet" id="nextSess">ไปเซสชันถัดไปเลย</button>');
+      const save = async (b, label, then) => {
+        fin.disabled = true; if (nxt) nxt.disabled = true; b.textContent = 'กำลังบันทึก';
         const st = getStars(); st.stars += s.right; st.sessions++; st.best = Math.max(st.best, s.best || 0);
         if (s.total && s.right === s.total) st.perfect++; if (s.wrote) st.wrote++;
-        for (const b of bs) st.badges[b.k] = (st.badges[b.k] || 0) + 1;
+        for (const b2 of bs) st.badges[b2.k] = (st.badges[b2.k] || 0) + 1;
         const r = await flush({ kind: kindDone, minutes: mins }, st);
-        if (!r || r.error) { fin.disabled = false; fin.textContent = 'บันทึกไม่สำเร็จ แตะเพื่อลองใหม่'; return; }   // ไม่ล้างเซสชันจนกว่าเซิร์ฟเวอร์รับ
+        if (!r || r.error) { fin.disabled = false; if (nxt) nxt.disabled = false; b.textContent = 'บันทึกไม่สำเร็จ แตะเพื่อลองใหม่'; return; }   // ไม่ล้างเซสชันจนกว่าเซิร์ฟเวอร์รับ
         putStars(st);
-        clearSession(); onExit('done', { right: s.right, total: s.total, minutes: mins, kind: kindDone });
-      });
+        clearSession(); onExit(then, { right: s.right, total: s.total, minutes: mins, kind: kindDone, pointer: r.pointer });
+      };
+      fin.addEventListener('click', () => save(fin, 'จบเซสชัน', 'done'));
       body.appendChild(fin);
+      if (nxt) {
+        nxt.addEventListener('click', () => save(nxt, 'ไปเซสชันถัดไปเลย', 'next'));
+        body.append(nxt, el('<p class="small" id="nextNote">ยังมีแรงอยู่? เรียนต่อได้เลยไม่ต้องรอพรุ่งนี้ คอร์สจะจบเร็วขึ้น ส่วนระยะเวลาใช้งานยังเท่าเดิม</p>'));
+      }
     }
     window.scrollTo(0, 0);
   }

@@ -65,8 +65,10 @@ export async function viewToday(root, go) {
     if (st.stars) root.appendChild(el(`<a class="starchip" id="starChip" href="#results">⭐ ${st.stars} ดาว${st.perfect ? ` · 👑 ${st.perfect}` : ''}${st.best >= 5 ? ` · 🔥 ${st.best}` : ''}</a>`));
     const cpo = cpCard(h, true); if (cpo) root.appendChild(el(cpo));
     root.appendChild(el(`<div><p class="small"><a class="tag" id="courseTag" href="#course">${esc(CL())}</a> สัปดาห์ ${h.pointer.week} จาก 12 · ${esc(h.theme)}</p><h1 id="todayTitle">วันที่ ${h.pointer.day}: ${esc(h.title)}</h1></div>`));
-    const main = el(`<button class="btn" id="startBtn">${paused && paused.kind === 'full' ? 'ทำต่อจากที่ค้าง' : `เริ่มเซสชันวันนี้ · ${h.pace === 10 ? 10 : h.session_minutes} นาที`}</button>`);
+    const ahead = h.done_today && !(paused && paused.kind === 'full');
+    const main = el(`<button class="btn" id="startBtn">${paused && paused.kind === 'full' ? 'ทำต่อจากที่ค้าง' : `${ahead ? 'เรียนเซสชันถัดไปต่อเลย' : 'เริ่มเซสชันวันนี้'} · ${h.pace === 10 ? 10 : h.session_minutes} นาที`}</button>`);
     main.addEventListener('click', () => go('session-full'));
+    if (ahead) root.appendChild(el('<p class="small" id="aheadNote">วันนี้เรียนครบแล้ว ✓ จะพักก็ได้ หรือเรียนต่อล่วงหน้าก็ได้ ไม่ต้องรอพรุ่งนี้ คอร์สจะจบเร็วขึ้น ส่วนระยะเวลาใช้งานยังเท่าเดิม</p>'));
     root.appendChild(main);
   }
   const short = el(`<button class="btn quiet" id="shortBtn" ${h.due ? '' : 'disabled'}>${h.due ? `วันนี้ยุ่ง ทบทวน 5 นาที (${h.due} ข้อถึงกำหนด)` : 'ยังไม่มีข้อถึงกำหนดทบทวน'}</button>`);

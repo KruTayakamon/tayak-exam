@@ -46,7 +46,8 @@ async function render() {
   const main = el('<div class="screen" id="view"></div>'); app.appendChild(main);
   if (route.startsWith('session-')) {
     await openSession(main, route.slice(8), (why, info) => {
-      if (why === 'error') { if (info === 'trial_ended' || info === 'no_access') { go('buy'); return; } const MSG = { content_missing: 'บทเรียนนี้ยังไม่เปิด', daily_cap: 'วันนี้เรียนครบจำนวนเซสชันแล้ว พรุ่งนี้มาต่อนะ', no_session: 'กรุณาเข้าสู่ระบบอีกครั้ง' }; main.innerHTML = `<div class="note">${MSG[info] || `เปิดเซสชันไม่ได้ (${esc(String(info))})`}</div>`; main.appendChild(Object.assign(el('<button class="btn quiet">กลับหน้าวันนี้</button>'), { onclick: () => go('today') })); return; }
+      if (why === 'error') { if (info === 'trial_ended' || info === 'no_access') { go('buy'); return; } const MSG = { content_missing: 'บทเรียนนี้ยังไม่เปิด', daily_cap: 'วันนี้เรียนไปเยอะมากแล้ว พักสมองก่อน พรุ่งนี้มาต่อนะ', course_done: 'เรียนครบทั้งคอร์สแล้ว เก่งมาก! ทบทวนต่อได้จากหน้าวันนี้', no_session: 'กรุณาเข้าสู่ระบบอีกครั้ง' }; main.innerHTML = `<div class="note">${MSG[info] || `เปิดเซสชันไม่ได้ (${esc(String(info))})`}</div>`; main.appendChild(Object.assign(el('<button class="btn quiet">กลับหน้าวันนี้</button>'), { onclick: () => go('today') })); return; }
+      if (why === 'next' && !(info && info.pointer && info.pointer.done)) { go('session-full'); return; }
       go('today');
     });
     return;
