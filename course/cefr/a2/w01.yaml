@@ -15,7 +15,7 @@ sessions:
     minutes: 20
     title_th: am is are และสรรพนาม
     lesson:
-      rule_th: "จำง่าย ๆ ==I ใช้ am== · he she it ใช้ is · you we they ใช้ are ปฏิเสธก็แค่เติม not ++ถามก็ย้าย am/is/are ไปไว้หน้าสุด++"
+      rule_th: "จำง่าย ๆ ==I ใช้ am== · ==he she it ใช้ is== · ==you we they ใช้ are== · ปฏิเสธ ++เติม not หลัง am/is/are++ · คำถาม ++ย้าย am/is/are ไปไว้หน้าสุด++"
       examples:
         - {en: "I <k>am</k> a nurse.", th: "ฉันเป็นพยาบาล"}
         - {en: "She <k>is</k> my sister.", th: "==เธอเป็นพี่สาว/น้องสาวของฉัน=="}

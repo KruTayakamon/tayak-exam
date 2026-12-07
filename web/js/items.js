@@ -11,8 +11,22 @@ export function keepRich(s) {
   return rich(s).split(/(<[^>]+>|&[a-z#0-9]+;)/).map((seg) => {
     if (seg.startsWith('<')) { inMark += seg.startsWith('</') ? -1 : 1; return seg; }
     if (seg.startsWith('&') || inMark) return seg;
-    return seg.replace(/[A-Za-z][A-Za-z'’!?.\-]*(?:[ /+]+[A-Za-z][A-Za-z'’!?.\-]*)*/g, (w) => `<b class="kw">${w}</b>`);
+    return seg.replace(/(?:-(?=[A-Za-z]))?[A-Za-z][A-Za-z'’!?.\-]*(?:[ /+]+[A-Za-z][A-Za-z'’!?.\-]*)*/g, (w) => `<b class="kw">${w}</b>`);
   }).join('');
+}
+/** กติกาของบทเรียน: ถ้าแบ่งด้วย " · " เป็นหลักย่อย ≥3 ข้อที่มีภาษาไทยทุกข้อ แสดงทีละบรรทัด (ไม่แบ่งในไฮไลต์ และไม่แบ่งรายการคำศัพท์ล้วน) · คำอังกฤษเป็นป้ายสี */
+export function ruleHtml(s) {
+  const t = String(s ?? ''), segs = []; let cur = '', open = null;
+  for (let i = 0; i < t.length; i++) {
+    const two = t.slice(i, i + 2);
+    if (two === '==' || two === '++' || two === '~~') { if (!open) open = two; else if (open === two) open = null; cur += two; i++; continue; }
+    if (!open && t.startsWith(' · ', i)) { segs.push(cur); cur = ''; i += 2; continue; }
+    cur += t[i];
+  }
+  segs.push(cur);
+  const thai = (x) => /[\u0E00-\u0E7F]/.test(x);
+  if (segs.length < 3 || !segs.every(thai)) return keepRich(t);
+  return segs.map((x) => `<span class="rl">${keepRich(x.trim())}</span>`).join('');
 }
 export const keepBox = (text, title = 'หลักที่ควรจำ') => `<div class="keep"><span class="keep-t">💡 ${title}</span><p>${keepRich(text)}</p></div>`;
 const NOTE_TH = { pin: 'จำให้แม่น', warn: 'ระวังตรงนี้', tip: 'ทริกจำ', use: 'เอาไปใช้เลย' };

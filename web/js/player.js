@@ -2,7 +2,7 @@
 // สเปก: docs/cefr/01_course_design.md ข้อ 3.1 และ docs/cefr/07_web_app.md
 import { api } from './api.js';
 import { getSession, putSession, clearSession, getQueue, pushEvent, dropEvents, newId, getStars, putStars } from './store.js';
-import { renderItem, el, esc, mark, rich, notesHtml, say, canSay, spk, spkThai, keepBox } from './items.js';
+import { renderItem, el, esc, mark, rich, notesHtml, say, canSay, spk, spkThai, keepBox, keepRich, ruleHtml } from './items.js';
 import { lookupTip } from './lookup.js';
 import { timedSet } from './checkpoint.js';
 import { grade } from './engine/grade.mjs';
@@ -132,7 +132,7 @@ export async function openSession(root, kind, onExit) {
       body.appendChild(page);
       const tip = lookupTip(); if (tip) body.insertBefore(el(tip), page);
       const outer = body; { const body = page;
-      body.appendChild(el(`<h2 class="rule">${rich(L.rule_th)}</h2>`));
+      body.appendChild(el(`<h2 class="rule">${ruleHtml(L.rule_th)}</h2>`));   // คำภาษาอังกฤษในกติกาเป็นป้ายสีอัตโนมัติ ให้เห็นทุกหลัก ไม่ใช่แค่ส่วนที่ไฮไลต์
       const th = spkThai([L.rule_th, L.thai_trap ? L.thai_trap.intro_th : '', ...(L.notes || []).map((n) => n.th)].join(' . '));
       if (th) body.appendChild(th);
       const exs = el('<div class="card lined"></div>');

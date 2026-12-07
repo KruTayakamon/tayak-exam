@@ -181,7 +181,7 @@ def main():
                 if not L.get('rule_th'): err(where, 'บทเรียนต้องมี rule_th (กติกา 1–2 บรรทัด)')
                 if len(L.get('examples', [])) < 3: err(where, 'บทเรียนต้องมีตัวอย่างอย่างน้อย 3 ประโยค')
                 if not L.get('thai_trap'): err(where, 'บทเรียนต้องมี thai_trap (จุดที่คนไทยพลาดบ่อย)')
-                if L.get('rule_th'): check_voice(f'{where} rule_th', L['rule_th'])
+                if L.get('rule_th'): check_voice(f'{where} rule_th', L['rule_th'], max_hl=5)   # กติกาของบทเรียนเน้นได้ทุกหลัก (บอส 7 ธ.ค.: "ควรเน้นหลักการให้ครบ")
                 for x in L.get('examples', []): check_voice(f'{where} ตัวอย่าง', x.get('th', ''), max_hl=1); check_voice(f'{where} ตัวอย่าง en', re.sub(r'</?k>', '', x.get('en', '')), allow_hl=False)
                 if L.get('thai_trap'): check_voice(f'{where} thai_trap', L['thai_trap'].get('intro_th', ''))
                 notes = L.get('notes', [])

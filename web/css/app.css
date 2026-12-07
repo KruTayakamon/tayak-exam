@@ -171,6 +171,11 @@ a.btn{text-decoration:none} a{color:var(--accent)}
 .keep p{margin:0;font-size:.98rem;line-height:1.75;color:#3A3320}
 .kw{font-family:var(--en);font-weight:600;background:#D7F0FF;color:#0D4F86;border-radius:6px;padding:0 5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .keep .kw:nth-of-type(3n+2){background:#E2F7D9;color:#246B1E}
+h2.rule .kw{font-weight:600}
+h2.rule .rl{display:block;position:relative;padding-left:18px;margin:2px 0}
+h2.rule .rl::before{content:"•";position:absolute;left:2px;color:var(--day,var(--accent));font-weight:700}
+h2.rule .kw:nth-of-type(3n+2){background:#E2F7D9;color:#246B1E}
+h2.rule .kw:nth-of-type(3n){background:#F0E3FF;color:#5B2D9E}
 .keep .kw:nth-of-type(3n){background:#F0E3FF;color:#5B2D9E}
 .keep .hl{color:#3A3320}
 .cheer{display:flex;align-items:center;gap:12px;border-radius:16px;padding:12px 14px;animation:cheerIn .45s cubic-bezier(.2,1.6,.4,1) both}
@@ -208,9 +213,9 @@ a.btn{text-decoration:none} a{color:var(--accent)}
 @keyframes popStar{0%{transform:scale(0) rotate(-30deg)}60%{transform:scale(1.35) rotate(10deg)}100%{transform:none}}
 @media (prefers-reduced-motion:reduce){.cheer,.combo,.badge,.pop{animation:none}}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .kw{background:#16364F;color:#9FD3FF}
-  :root:not([data-theme="light"]) .keep .kw:nth-of-type(3n+2){background:#1E3B1A;color:#A8E39B} :root:not([data-theme="light"]) .keep .kw:nth-of-type(3n){background:#33224F;color:#D2B8FF} }
+  :root:not([data-theme="light"]) .keep .kw:nth-of-type(3n+2),:root:not([data-theme="light"]) h2.rule .kw:nth-of-type(3n+2){background:#1E3B1A;color:#A8E39B} :root:not([data-theme="light"]) .keep .kw:nth-of-type(3n),:root:not([data-theme="light"]) h2.rule .kw:nth-of-type(3n){background:#33224F;color:#D2B8FF} }
 :root[data-theme="dark"] .kw{background:#16364F;color:#9FD3FF}
-:root[data-theme="dark"] .keep .kw:nth-of-type(3n+2){background:#1E3B1A;color:#A8E39B} :root[data-theme="dark"] .keep .kw:nth-of-type(3n){background:#33224F;color:#D2B8FF}
+:root[data-theme="dark"] .keep .kw:nth-of-type(3n+2),:root[data-theme="dark"] h2.rule .kw:nth-of-type(3n+2){background:#1E3B1A;color:#A8E39B} :root[data-theme="dark"] .keep .kw:nth-of-type(3n),:root[data-theme="dark"] h2.rule .kw:nth-of-type(3n){background:#33224F;color:#D2B8FF}
 
 /* แผงเจ้าของ: แท็บเนื้อหา */
 .wkrow{display:flex;flex-direction:column;gap:4px;text-align:left;width:100%;font:inherit;color:inherit;cursor:pointer}
