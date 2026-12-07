@@ -1,4 +1,4 @@
-# โพสต์สัปดาห์ 7–13 ธ.ค. 2569 · บอส 7 ธ.ค.: "เตรียมโพสต์ใหม่ 1 สัปดาห์ เริ่มวันจันทร์ ใน comment ให้มีคำตอบด้วย" · draft รอบอสอนุมัติ
+# โพสต์สัปดาห์ 7–13 ธ.ค. 2569 · บอส 7 ธ.ค.: "เตรียมโพสต์ใหม่ 1 สัปดาห์ ..." · อนุมัติโดยบอส 7 ธ.ค. ("เปิด")
 # คอมเมนต์แรกสร้างอัตโนมัติจาก tools/make_posts.py (เฉลย + ลิงก์ + comment_note ใน marketing/config.yaml)
 # หัวข้อผสม A2–B1 ให้คนเพิ่งรู้จักเข้ามาได้ง่าย · ไม่ใช้ข้อจากคลังที่ขาย · บริบทผู้ใหญ่ทั่วไป
 # ลำดับ: จ. quiz · อ. word · พ. trap · พฤ. quiz · ศ. class · ส. tip · อา. recap
@@ -7,7 +7,7 @@
   type: quiz
   course: b1
   topic: indirect-questions
-  status: draft
+  status: approved
   head: "โจทย์วันจันทร์ · ถามทางให้สุภาพ"
   stem: "Excuse me, could you tell me where ____?"
   choices:
@@ -46,7 +46,7 @@
   type: word
   course: b1
   topic: work-vocabulary
-  status: draft
+  status: approved
   head: "คำศัพท์ที่ทำงาน · เลื่อนนัดแบบมืออาชีพ"
   word: postpone
   pos: (verb)
@@ -84,7 +84,7 @@
   type: trap
   course: a2
   topic: agree
-  status: draft
+  status: approved
   head: "จุดที่คนไทยพลาดบ่อย"
   wrong: I am agree with you.
   right: I agree with you.
@@ -120,7 +120,7 @@
   type: quiz
   course: b1
   topic: verb-ing
-  status: draft
+  status: approved
   head: "โจทย์วันพฤหัส · ปิดอีเมลให้ถูก"
   stem: I'm looking forward to ____ from you soon.
   choices:
@@ -159,7 +159,7 @@
   type: class
   course: b1
   topic: online-meetings
-  status: draft
+  status: approved
   head: "3 ประโยคประชุมออนไลน์ ใช้ได้ทันที"
   lines:
     - {en: "Sorry, you're on mute.", th: "ขอโทษนะ ไมค์คุณปิดอยู่"}
@@ -196,7 +196,7 @@
   type: tip
   course: a2
   topic: make-do
-  status: draft
+  status: approved
   head: "เทคนิค 30 วินาที · make หรือ do"
   note: "สร้างของใหม่ใช้ ==make== · ทำงานหรือหน้าที่ใช้ ++do++"
   lines:
@@ -233,7 +233,7 @@
   type: recap
   course: b1
   topic: weekly-recap
-  status: draft
+  status: approved
   head: "สรุปสัปดาห์นี้ · เฉลยโจทย์"
   note: "เฉลยวันจันทร์ ==the station is== · วันพฤหัส ==hearing== · ลองวัดระดับฟรี 20 นาที"
   caption: "สัปดาห์นี้เราฝึกถามแบบสุภาพ เลื่อนนัด agree make do และประโยคประชุมออนไลน์\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}"
