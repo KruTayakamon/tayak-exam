@@ -1,7 +1,7 @@
 /* CEFR for You · ระบบภาพจากต้นแบบ design/cefr_prototype.html · ห้ามใช้ text-shadow กับข้อความไทย */
 /* layout: a single phone-width column (max 440px); one screen visible at a time, picked from a screen index at the top */
 :root{
-  --hl-y:#FFE873; --hl-g:#B9EFC5; --hl-p:#FFC9D6; --note:#FFF6C2; --note-ink:#3A3320; --tape:#F2A65A; --paper:#F5F7F8; --card:#FFFFFF; --ink:#12233F; --ink2:#51607A; --line:#D7DEE6;
+  --hl-y:#FFE873; --hl-g:#B9EFC5; --hl-p:#FFC9D6; --hl-b:#BFE3FF; --hl-o:#FFD3A8; --hl-v:#E3D2FF; --note:#FFF6C2; --note-ink:#3A3320; --tape:#F2A65A; --paper:#F5F7F8; --card:#FFFFFF; --ink:#12233F; --ink2:#51607A; --line:#D7DEE6;
   --accent:#0B6B5B; --accent-ink:#FFFFFF; --accent-soft:#DDEFEA;
   --ok:#17794A; --ok-soft:#E1F3E8; --bad:#B3372F; --bad-soft:#FBE6E3; --warn:#8A5A00; --warn-soft:#FFF1D2;
   --ui:"IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;
@@ -9,11 +9,11 @@
   --fs:17px;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --hl-y:#6B5A00; --hl-g:#1F5A33; --hl-p:#6E2540; --note:#3B3414; --note-ink:#F4EBC2; --tape:#B9722F; --paper:#0E1622; --card:#172233; --ink:#E9EEF5; --ink2:#A3B1C6; --line:#2B3A50;
+  --hl-y:#6B5A00; --hl-g:#1F5A33; --hl-p:#6E2540; --hl-b:#1B4466; --hl-o:#6B3A12; --hl-v:#43296E; --note:#3B3414; --note-ink:#F4EBC2; --tape:#B9722F; --paper:#0E1622; --card:#172233; --ink:#E9EEF5; --ink2:#A3B1C6; --line:#2B3A50;
   --accent:#4FC3A9; --accent-ink:#06261F; --accent-soft:#143A34;
   --ok:#6FD39B; --ok-soft:#143524; --bad:#FF9288; --bad-soft:#40201D; --warn:#F2C56B; --warn-soft:#3A2E12; color-scheme:dark } }
 :root[data-theme="dark"]{
-  --hl-y:#6B5A00; --hl-g:#1F5A33; --hl-p:#6E2540; --note:#3B3414; --note-ink:#F4EBC2; --tape:#B9722F; --paper:#0E1622; --card:#172233; --ink:#E9EEF5; --ink2:#A3B1C6; --line:#2B3A50;
+  --hl-y:#6B5A00; --hl-g:#1F5A33; --hl-p:#6E2540; --hl-b:#1B4466; --hl-o:#6B3A12; --hl-v:#43296E; --note:#3B3414; --note-ink:#F4EBC2; --tape:#B9722F; --paper:#0E1622; --card:#172233; --ink:#E9EEF5; --ink2:#A3B1C6; --line:#2B3A50;
   --accent:#4FC3A9; --accent-ink:#06261F; --accent-soft:#143A34;
   --ok:#6FD39B; --ok-soft:#143524; --bad:#FF9288; --bad-soft:#40201D; --warn:#F2C56B; --warn-soft:#3A2E12; color-scheme:dark }
 *{box-sizing:border-box}
@@ -108,6 +108,9 @@ html[data-fs="1"]{--fs:19px} html[data-fs="2"]{--fs:21px}
 .hl.y{background:linear-gradient(transparent 12%,var(--hl-y) 12%,var(--hl-y) 92%,transparent 92%)}
 .hl.g{background:linear-gradient(transparent 12%,var(--hl-g) 12%,var(--hl-g) 92%,transparent 92%)}
 .hl.p{background:linear-gradient(transparent 12%,var(--hl-p) 12%,var(--hl-p) 92%,transparent 92%)}
+.hl.b{background:linear-gradient(transparent 12%,var(--hl-b) 12%,var(--hl-b) 92%,transparent 92%)}
+.hl.o{background:linear-gradient(transparent 12%,var(--hl-o) 12%,var(--hl-o) 92%,transparent 92%)}
+.hl.v{background:linear-gradient(transparent 12%,var(--hl-v) 12%,var(--hl-v) 92%,transparent 92%)}
 .why .hl,.small .hl{color:var(--ink)}
 h2.rule{font-weight:500;line-height:1.7}
 .stickies{display:flex;flex-direction:column;gap:16px;padding:8px 4px}

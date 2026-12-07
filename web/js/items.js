@@ -25,9 +25,11 @@ export function ruleHtml(s) {
   }
   segs.push(cur);
   const thai = (x) => /[\u0E00-\u0E7F]/.test(x);
-  if (segs.length < 3 || !segs.every(thai)) return keepRich(t);
-  return segs.map((x) => `<span class="rl">${keepRich(x.trim())}</span>`).join('');
+  const html = segs.length < 3 || !segs.every(thai) ? keepRich(t) : segs.map((x) => `<span class="rl">${keepRich(x.trim())}</span>`).join('');
+  let n = 0;                                               // ไฮไลต์ในกติกาหมุนสีทีละจุด ให้แต่ละหลักเด่นต่างกัน (บอส 7 ธ.ค. "ใช้สีให้หลากหลาย")
+  return html.replace(/<mark class="hl [ygp]">/g, () => `<mark class="hl ${RULE_HL[n++ % RULE_HL.length]}">`);
 }
+const RULE_HL = ['y', 'g', 'b', 'p', 'v', 'o'];
 export const keepBox = (text, title = 'หลักที่ควรจำ') => `<div class="keep"><span class="keep-t">💡 ${title}</span><p>${keepRich(text)}</p></div>`;
 const NOTE_TH = { pin: 'จำให้แม่น', warn: 'ระวังตรงนี้', tip: 'ทริกจำ', use: 'เอาไปใช้เลย' };
 /** โน้ตแปะของบทเรียน · notes = [{kind, th}] */
