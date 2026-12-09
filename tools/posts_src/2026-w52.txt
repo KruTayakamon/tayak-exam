@@ -1,0 +1,167 @@
+# โพสต์สัปดาห์ 21–27 ธ.ค. 2569 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย") · ช่วงปีใหม่
+
+@ quiz a2 borrow-lend | โจทย์วันจันทร์ · ขอยืมของเพื่อน
+stem: Can you ____ me your pen, please?
+= lend | ให้คนอื่นยืม ใช้ ==lend someone something==
+- borrow | borrow แปลว่ายืมมาจากคนอื่น ใช้ว่า Can I borrow your pen?
+- rent | rent ใช้กับการเช่าที่ต้องจ่ายเงิน
+- give back | give back แปลว่าคืน ยังไม่ได้ยืมเลย
+cap: ขอยืมปากกาเพื่อนเป็นภาษาอังกฤษ คนไทยสลับสองคำนี้บ่อยมาก\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q Can I ____ your umbrella? It's raining.
+= borrow | เราเป็นคนยืมมา ใช้ ==Can I borrow==
+- lend | lend ใช้เมื่อเราเป็นคนให้ยืม
+- loan to | loan to ต้องมีคนรับตามหลัง ประโยคนี้ไม่ตรง
+- take back | take back แปลว่าเอาคืน
+Q My sister ____ me some money last month.
+= lent | ให้ยืมในอดีต lend เปลี่ยนเป็น ==lent==
+- lended | lend ไม่เติม -ed รูปอดีตคือ lent
+- borrowed | borrowed me ผิด เพราะ borrow ไม่มีคนรับตามหลัง
+- borrow | ต้องเป็นรูปอดีตเพราะมี last month
+Q I borrowed this book ____ the library.
+= from | ยืมมาจากที่ไหน ใช้ ==borrow from==
+- to | to ใช้กับ lend เช่น lend it to someone
+- of | borrow of ไม่ใช้ในภาษาอังกฤษ
+- by | by ไม่ได้บอกว่ายืมมาจากใคร
+Q Could you lend ____ your car this weekend?
+= me | หลัง lend ใส่ ==คนที่ได้ยืม== ก่อน
+- to me | lend to me your car เรียงผิด ต้องเป็น lend your car to me
+- for me | lend for me ไม่ใช่โครงสร้างที่ใช้
+- I | หลังกริยาต้องใช้ me ไม่ใช่ I
+
+@ word a2 celebrations | คำศัพท์เทศกาล · ฉลองปีใหม่
+word: celebrate
+pos: (verb)
+th: ฉลอง เฉลิมฉลอง
+ex: We celebrate New Year with our family every year.
+exth: เราฉลองปีใหม่กับครอบครัวทุกปี
+cap: ใกล้ปีใหม่แล้ว คำนี้ใช้ได้ทั้งงานเลี้ยง วันเกิด และความสำเร็จเล็ก ๆ\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}
+Q Let's go out for dinner to ____ your new job!
+= celebrate | ฉลองเรื่องดี ใช้ ==celebrate==
+- congratulate | congratulate ใช้กับคน เช่น congratulate you
+- enjoy | enjoy your new job แปลว่าขอให้สนุก ไม่ใช่ฉลอง
+- welcome | welcome ใช้ต้อนรับคนหรือของ ไม่ใช่งานใหม่
+Q They had a big ____ for their 10th wedding anniversary.
+= celebration | หลัง a big ต้องเป็น ==คำนาม celebration==
+- celebrate | celebrate เป็นกริยา ใช้หลัง a big ไม่ได้
+- celebrated | celebrated เป็นคุณศัพท์หรืออดีต ไม่ใช่คำนาม
+- celebrating | -ing ใช้เป็นคำนามนับได้หลัง a ไม่ได้
+Q "I passed my driving test!" "____!"
+= Congratulations | ยินดีกับคนอื่น ใช้ ==Congratulations==
+- Celebrate | celebrate เป็นคำสั่งให้ฉลอง ไม่ใช่คำแสดงความยินดี
+- Cheers | cheers ใช้ตอนชนแก้ว หรือขอบคุณแบบสบาย ๆ
+- Happy | happy เดี่ยว ๆ ไม่ใช่คำแสดงความยินดี
+Q How do you usually celebrate ____?
+= New Year | celebrate ตามด้วย ==สิ่งที่ฉลอง== ได้เลย ไม่ต้องมีบุพบท
+- for New Year | celebrate ไม่ต้องมี for
+- on New Year | ถามว่าฉลองอะไร ไม่ได้ถามว่าวันไหน
+- with New Year | with ใช้กับคนที่ฉลองด้วย
+
+@ trap a2 bored-boring | จุดที่คนไทยพลาดบ่อย
+wrong: I'm boring. Let's go out.
+right: I'm bored. Let's go out.
+note: รู้สึกเบื่อ ใช้ ==bored== · ส่วน ++boring++ แปลว่าน่าเบื่อ (คนหรือสิ่งที่ทำให้คนอื่นเบื่อ)
+cap: พูดว่า I'm boring เท่ากับบอกว่าตัวเองเป็นคนน่าเบื่อ ระวังให้ดี\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}
+Q The film was so ____ that I fell asleep.
+= boring | หนังเป็นสิ่งที่ทำให้เบื่อ ใช้ ==boring==
+- bored | bored ใช้กับคนที่รู้สึกเบื่อ ไม่ใช่หนัง
+- bore | bore เป็นกริยาหรือคำนาม ใช้หลัง so ไม่ได้
+- boredom | boredom เป็นคำนาม ใช้หลัง so ไม่ได้
+Q I was really ____ when I heard the news.
+= surprised | คนที่รู้สึกแปลกใจ ใช้ ==surprised==
+- surprising | surprising ใช้กับข่าวหรือสิ่งที่ทำให้แปลกใจ
+- surprise | surprise เป็นคำนามหรือกริยา ใช้หลัง was really ไม่ได้
+- surprisingly | เป็นคำวิเศษณ์ ใช้แทนคุณศัพท์ไม่ได้
+Q This exercise is very ____. I don't understand it.
+= confusing | แบบฝึกหัดทำให้งง ใช้ ==confusing==
+- confused | confused ใช้กับคนที่งง
+- confuse | confuse เป็นกริยา ใช้หลัง very ไม่ได้
+- confusion | confusion เป็นคำนาม ใช้หลัง very ไม่ได้
+Q Are you ____ in learning Japanese?
+= interested | คนที่สนใจ ใช้ ==interested in==
+- interesting | interesting แปลว่าน่าสนใจ ใช้กับเรื่องหรือสิ่งของ
+- interest | interest เป็นคำนามหรือกริยา ใช้หลัง are you แบบนี้ไม่ได้
+- interestingly | เป็นคำวิเศษณ์ ใช้แทนคุณศัพท์ไม่ได้
+
+@ quiz a2 first-conditional | โจทย์วันพฤหัส · ข้อไหนถูก
+stem: If it rains tomorrow, we ____ at home.
+= will stay | ถ้าเงื่อนไขเป็นไปได้จริง ใช้ ==If + ปัจจุบัน, will + กริยา==
+- stay | ผลในอนาคตต้องมี will ใช้ stay เปล่า ๆ ไม่ได้
+- stayed | stayed เป็นอดีต ไม่ตรงกับ tomorrow
+- would stayed | หลัง would ใช้กริยารูปเดิม และไม่ใช้กับเงื่อนไขแบบนี้
+cap: วางแผนเที่ยวปีใหม่แต่กลัวฝนตก ประโยค if แบบนี้ใช้บ่อยทุกวัน\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q If you ____ early, you'll get a good seat.
+= arrive | หลัง if ใช้ ==ปัจจุบัน== แม้จะหมายถึงอนาคต
+- will arrive | หลัง if ไม่ใส่ will
+- arrived | arrived เป็นอดีต ไม่ตรงกับเงื่อนไขในอนาคต
+- arriving | arriving ใช้เป็นกริยาหลักเดี่ยว ๆ ไม่ได้
+Q We'll miss the bus ____ we hurry.
+= unless | unless = ==ถ้าไม่== ถ้าไม่รีบก็พลาดรถ
+- if | if we hurry แปลว่าถ้ารีบแล้วจะพลาด ความหมายกลับกัน
+- so | so บอกผล ไม่ใช่เงื่อนไข
+- because | because บอกเหตุผล ไม่ใช่เงื่อนไข
+Q If she calls, I ____ you know.
+= will let | ผลในอนาคต ใช้ ==will + กริยารูปเดิม==
+- let | ขาด will ฟังเหมือนทำเป็นประจำ
+- will to let | หลัง will ไม่มี to
+- would let | would ใช้กับเรื่องสมมติ แต่ประโยคนี้เป็นไปได้จริง
+Q What will you do if the shop ____ closed?
+= is | หลัง if ใช้ปัจจุบัน shop เป็นเอกพจน์ใช้ ==is==
+- will be | หลัง if ไม่ใส่ will
+- are | the shop เป็นเอกพจน์ ใช้ are ไม่ได้
+- be | be เปล่า ๆ ใช้หลัง if แบบนี้ไม่ได้
+
+@ class a2 holiday-wishes | 3 ประโยคอวยพรปีใหม่ ส่งได้ทันที
+L Happy New Year! | สวัสดีปีใหม่
+L Wishing you a happy and healthy year ahead. | ขอให้ปีหน้ามีความสุขและแข็งแรง
+L Thank you for all your help this year. | ขอบคุณที่ช่วยเหลือกันมาตลอดปีนี้
+cap: ส่งการ์ดหรือข้อความปีใหม่ให้เพื่อนต่างชาติ เพื่อนร่วมงาน หรือลูกค้า ใช้ 3 ประโยคนี้ได้เลย\nฟังเสียงอ่านแล้วฝึกต่อ {link}
+Q "Happy New Year!" "Thanks, ____!"
+= you too | ตอบคำอวยพรสั้น ๆ ใช้ ==you too==
+- me too | me too แปลว่าฉันก็ด้วย ไม่ใช่การอวยพรกลับ
+- same me | same me ไม่ใช้ในภาษาอังกฤษ
+- also you | also you ไม่ใช่วิธีตอบที่ใช้กัน
+Q Wishing you ____ in the new year.
+= all the best | อวยพรทั่วไป ใช้ ==all the best==
+- the all best | เรียงคำผิด ต้องเป็น all the best
+- best all | best all ไม่ใช้ในภาษาอังกฤษ
+- very best all | เรียงคำผิดและเกินจำเป็น
+Q Thank you ____ your support this year.
+= for | ขอบคุณสำหรับอะไร ใช้ ==thank you for==
+- about | thank you about ไม่ใช้ในภาษาอังกฤษ
+- of | thank you of ไม่ใช้ในภาษาอังกฤษ
+- with | with ไม่ใช้บอกสิ่งที่ขอบคุณ
+Q I hope ____ a wonderful holiday.
+= you have | หลัง hope ใช้ประโยคเต็ม ==you have==
+- you having | หลัง hope ต้องเป็นประธาน + กริยา
+- you to have | hope ไม่ใช้โครงสร้าง hope you to
+- having you | เรียงผิดและไม่มีกริยาหลัก
+
+@ tip a2 say-tell | เทคนิค 30 วินาที · say หรือ tell
+note: tell ต้องมี ==คนฟัง== ตามหลัง (tell me) · say ไม่ต้องมี (say hello)
+L She told me the news. | tell + คน + เรื่อง
+L He said that he was tired. | say + สิ่งที่พูด
+cap: say กับ tell แปลว่าบอกเหมือนกัน แต่วางคนละแบบ ดูแค่ว่ามีคนฟังตามหลังไหม\nลองใช้เทคนิคนี้ 4 ข้อ {link}
+Q Can you ____ me your phone number?
+= tell | มีคนฟัง me ตามหลัง ใช้ ==tell==
+- say | say me ไม่ใช้ในภาษาอังกฤษ
+- speak | speak ไม่ตามด้วยคนและข้อมูลแบบนี้
+- talk | talk ไม่ตามด้วยคนแล้วตามด้วยข้อมูล
+Q He ____ goodbye and left.
+= said | พูดคำว่าลาก่อน ใช้ ==say goodbye==
+- told | tell goodbye ไม่ใช้ในภาษาอังกฤษ
+- talked | talked goodbye ไม่ใช้
+- spoke | spoke goodbye ไม่ใช้
+Q Please ____ the truth.
+= tell | สำนวนตายตัว ==tell the truth==
+- say | say the truth ไม่ใช่สำนวนที่ใช้กัน
+- speak | speak the truth มีแต่เป็นภาษาเก่าและเป็นทางการ
+- talk | talk the truth ไม่ใช้
+Q She ____ that the meeting was cancelled.
+= said | ไม่มีคนฟังตามหลัง ใช้ ==said that==
+- told | told ต้องมีคนฟัง เช่น told us that
+- talked | talked ไม่ตามด้วย that แบบนี้
+- spoke | spoke ไม่ตามด้วย that แบบนี้
+
+@ recap a2 weekly-recap | สรุปสัปดาห์นี้ · เฉลยโจทย์
+note: เฉลยวันจันทร์ ==lend== · วันพฤหัส ==will stay== · ลองวัดระดับฟรี 20 นาที
+cap: สัปดาห์นี้เราฝึก lend/borrow คำว่า celebrate bored/boring ประโยค if อวยพรปีใหม่ และ say/tell\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}

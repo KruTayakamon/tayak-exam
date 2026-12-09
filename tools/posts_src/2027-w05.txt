@@ -1,0 +1,167 @@
+# โพสต์สัปดาห์ 1–7 ก.พ. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+@ quiz b1 although-despite | โจทย์วันจันทร์ · ถึงแม้ว่า
+stem: ____ it was raining, we went for a walk.
+= Although | ตามด้วยประโยคเต็ม ใช้ ==Although + ประธาน + กริยา==
+- Despite | despite ตามด้วยคำนามหรือ -ing ไม่ใช่ประโยคเต็ม
+- Because | because บอกเหตุผล ความหมายไม่เข้ากัน
+- However | however ไม่ใช้เชื่อมสองส่วนในประโยคเดียวแบบนี้
+cap: "ถึงแม้ว่า" มีหลายคำ แต่ตามด้วยของต่างกัน เลือกผิดประโยคพังทั้งประโยค\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q ____ the traffic, we arrived on time.
+= Despite | ตามด้วยคำนาม ใช้ ==Despite + คำนาม==
+- Although | although ต้องตามด้วยประโยคเต็ม
+- Even | even เดี่ยว ๆ ไม่ใช่คำเชื่อม ต้องเป็น even though
+- But | but ไม่วางต้นประโยคแบบนี้
+Q She passed the test ____ she didn't study much.
+= even though | ตามด้วยประโยคเต็ม ใช้ ==even though==
+- in spite of | in spite of ตามด้วยคำนามหรือ -ing
+- despite | despite ตามด้วยคำนามหรือ -ing
+- so | so บอกผล ความหมายไม่เข้ากัน
+Q In spite of ____ tired, he kept working.
+= being | หลัง in spite of ใช้ ==-ing==
+- he was | หลัง in spite of ไม่ใช้ประโยคเต็ม
+- be | หลังบุพบทต้องเติม -ing
+- to be | หลังบุพบทไม่ใช้ to + กริยา
+Q The hotel was cheap. ____, it was very clean.
+= However | ขึ้นประโยคใหม่ ใช้ ==However,==
+- Although | although ใช้ขึ้นต้นประโยคใหม่ที่มีลูกน้ำแบบนี้ไม่ได้
+- Despite | despite ต้องตามด้วยคำนาม
+- Even though | even though ต้องตามด้วยประโยค ไม่ใช่ลูกน้ำ
+
+@ word b1 afford | คำศัพท์เรื่องเงิน · มีเงินพอ
+word: afford
+pos: (verb)
+th: มีเงินพอจะซื้อหรือจ่ายได้
+ex: I can't afford a new car this year.
+exth: ปีนี้ฉันยังไม่มีเงินพอซื้อรถใหม่
+cap: ต้นเดือนเงินเดือนออก ปลายเดือนพูดคำนี้บ่อย มักใช้คู่กับ can หรือ can't\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}
+Q We can't afford ____ on holiday this year.
+= to go | หลัง afford ใช้ ==to + กริยา==
+- going | afford ไม่ตามด้วย -ing
+- go | ขาด to หลัง afford
+- for going | afford ไม่ใช้ for ตามหลัง
+Q The tickets are too expensive. I can't ____ them.
+= afford | มีเงินไม่พอซื้อ ใช้ ==can't afford==
+- pay | pay them แปลว่าจ่ายเงินให้คน ไม่ใช่ซื้อตั๋ว
+- spend | spend them ผิดความหมาย
+- cost | cost ใช้กับราคาของ ไม่ใช่คนซื้อ
+Q This phone is ____ for most students.
+= affordable | ราคาจ่ายไหว ใช้ ==affordable==
+- afford | afford เป็นกริยา ใช้หลัง is ไม่ได้
+- affording | affording ไม่ใช้เป็นคุณศัพท์
+- afforded | afforded ไม่ใช้ความหมายราคาไม่แพง
+Q How much did the bag ____?
+= cost | ถามราคา ใช้ ==How much did it cost==
+- afford | afford ใช้กับคนที่มีเงิน ไม่ใช่ราคาของ
+- pay | the bag ไม่ได้เป็นคนจ่าย
+- price | price เป็นคำนาม ใช้หลัง did ไม่ได้
+
+@ trap b1 return-back | จุดที่คนไทยพลาดบ่อย
+wrong: I'll return back the book tomorrow.
+right: I'll return the book tomorrow.
+note: return แปลว่า ==คืน / กลับ== อยู่แล้ว ไม่ต้องมี ~~back~~ ซ้ำ
+cap: ภาษาไทยพูดว่า "เอาคืนกลับ" ได้ แต่ return มีความหมายกลับอยู่ในตัวแล้ว\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}
+Q When will you ____ from Japan?
+= return | กลับมา ใช้ ==return from== ไม่ต้องมี back
+- return back | return มีความหมายกลับอยู่แล้ว back ซ้ำ
+- back return | เรียงคำผิดและซ้ำความหมาย
+- returning back | ซ้ำความหมาย และหลัง will ใช้กริยารูปเดิม
+Q Please ____ the form by Friday.
+= return | ส่งคืนแบบฟอร์ม ใช้ ==return the form==
+- return back | ไม่ต้องมี back ซ้ำ
+- turn back | turn back แปลว่าหันกลับหรือย้อนทาง
+- go back | go back the form ผิดโครงสร้าง
+Q Let's ____ to the main topic.
+= go back | กลับไปที่หัวข้อ ใช้ ==go back to==
+- return back | ไม่ต้องมี back หลัง return
+- come back again | again ซ้ำความหมายกับ come back
+- repeat back | repeat back ไม่ใช่ความหมายกลับไปที่หัวข้อ
+Q Could you ____ that, please? I didn't hear.
+= repeat | พูดอีกครั้ง ใช้ ==repeat==
+- repeat again | repeat แปลว่าพูดซ้ำอยู่แล้ว again ซ้ำ
+- say back | say back ไม่ใช้ในความหมายนี้
+- return | return ไม่ได้แปลว่าพูดซ้ำ
+
+@ quiz b1 question-tags | โจทย์วันพฤหัส · ใช่ไหม
+stem: You're coming to the party, ____?
+= aren't you | ประโยคบอกเล่า หางคำถามเป็น ==ปฏิเสธ== และใช้กริยาช่วยเดิม
+- don't you | ประโยคใช้ are ไม่ใช่ do
+- isn't it | ประธานคือ you ไม่ใช่ it
+- are you | ประโยคบอกเล่า หางคำถามต้องเป็นปฏิเสธ
+cap: ท้ายประโยคแบบ "ใช่ไหม" ภาษาอังกฤษไม่ได้ใช้คำเดียวทุกประโยค\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q She works in a bank, ____?
+= doesn't she | ประโยคใช้ works ไม่มีกริยาช่วย หางคำถามใช้ ==doesn't she==
+- isn't she | ไม่มี is ในประโยคหลัก
+- don't she | she ต้องใช้ doesn't
+- does she | ประโยคบอกเล่า หางคำถามต้องเป็นปฏิเสธ
+Q They didn't call, ____?
+= did they | ประโยคปฏิเสธ หางคำถามเป็น ==บอกเล่า==
+- didn't they | ประโยคปฏิเสธแล้ว หางคำถามต้องเป็นบอกเล่า
+- do they | ต้องเป็นอดีตให้ตรงกับ didn't
+- were they | ประโยคใช้ did ไม่ใช่ were
+Q You can drive, ____?
+= can't you | ประโยคใช้ can หางคำถามใช้ ==can't you==
+- don't you | ประโยคใช้ can ไม่ใช่ do
+- can you | ประโยคบอกเล่า หางคำถามต้องเป็นปฏิเสธ
+- aren't you | ประโยคไม่มี are
+Q It's a beautiful day, ____?
+= isn't it | ประโยคใช้ is ประธาน it หางคำถาม ==isn't it==
+- doesn't it | ประโยคใช้ is ไม่ใช่ does
+- isn't this | หางคำถามใช้สรรพนาม it ไม่ใช่ this
+- is it | ประโยคบอกเล่า หางคำถามต้องเป็นปฏิเสธ
+
+@ class a2 small-talk | 3 ประโยคชวนคุยเล็ก ๆ ก่อนเข้าเรื่อง
+L How was your weekend? | สุดสัปดาห์เป็นอย่างไรบ้าง
+L It's really hot today, isn't it? | วันนี้ร้อนมากเลยเนอะ
+L Have you been busy lately? | ช่วงนี้ยุ่งไหม
+cap: ก่อนประชุมหรือเจอลูกค้า คุยเล็ก ๆ สักประโยคทำให้บรรยากาศสบายขึ้น\nฟังเสียงอ่านแล้วฝึกต่อ {link}
+Q "How was your weekend?" "It was great, ____."
+= thanks | ตอบแล้วขอบคุณสั้น ๆ ใช้ ==thanks==
+- welcome | welcome ใช้ตอบคำขอบคุณ ไม่ใช่ตอบคำถาม
+- please | please ใช้ตอนขอ ไม่ใช่ตอนตอบ
+- sorry | sorry ใช้ขอโทษ ไม่เข้ากับข่าวดี
+Q What did you do ____ the weekend?
+= at | ช่วงสุดสัปดาห์ (แบบอังกฤษ) ใช้ ==at the weekend== หรือ on the weekend
+- in | in the weekend ไม่ใช้ในภาษาอังกฤษทั่วไป
+- during of | during ไม่มี of ตามหลัง
+- since | since ใช้บอกจุดเริ่มต้นของช่วงเวลา
+Q Nice to see you ____!
+= again | ดีใจที่ได้เจออีกครั้ง ใช้ ==again==
+- ago | ago ต้องมีช่วงเวลานำหน้า เช่น two days ago
+- more | see you more ไม่ใช้ในความหมายนี้
+- twice | twice แปลว่าสองครั้ง ฟังแปลก
+Q How long have you ____ here?
+= worked | เริ่มในอดีตถึงตอนนี้ ใช้ ==have + worked==
+- work | หลัง have ต้องใช้กริยาช่อง 3
+- working | ขาด been ระหว่าง have กับ working
+- works | หลัง have ไม่ใช้รูปเติม s
+
+@ tip b1 another-other | เทคนิค 30 วินาที · another หรือ other
+note: ==another + เอกพจน์== (อีกหนึ่ง) · ++other + พหูพจน์++ (อื่น ๆ)
+L Can I have another cup of tea? | ขอชาอีกถ้วยได้ไหม
+L Other people think it's too expensive. | คนอื่น ๆ คิดว่าแพงเกินไป
+cap: another กับ other ดูเหมือนกัน แต่ตามด้วยคำนามต่างกัน\nลองใช้เทคนิคนี้ 4 ข้อ {link}
+Q Would you like ____ piece of cake?
+= another | อีกหนึ่งชิ้น เอกพจน์ ใช้ ==another==
+- other | other ไม่ใช้กับเอกพจน์ที่ไม่มี the
+- others | others ใช้แทนคำนาม ไม่มีคำนามตามหลัง
+- more | more piece ผิด ต้องเป็น more cake หรือ another piece
+Q Do you have any ____ colours?
+= other | หลัง any + พหูพจน์ ใช้ ==other==
+- another | another ไม่ใช้กับพหูพจน์
+- others | others ไม่มีคำนามตามหลัง
+- else | else ไม่วางหน้าคำนามแบบนี้
+Q Some people like coffee, and ____ prefer tea.
+= others | ใช้แทนคนอื่น ๆ ไม่มีคำนามตาม ใช้ ==others==
+- other | other ต้องมีคำนามตามหลัง
+- another | another ใช้กับเอกพจน์
+- the another | ไม่ใช้ the หน้า another
+Q I have two sisters. One is a nurse, and ____ is a teacher.
+= the other | อีกคนที่เหลือจากสองคน ใช้ ==the other==
+- another | another ใช้เมื่อยังมีอีกหลายตัวเลือก
+- other | ต้องมี the เพราะเหลือแค่คนเดียว
+- others | others เป็นพหูพจน์ ไม่ตรงกับ is
+
+@ recap b1 weekly-recap | สรุปสัปดาห์นี้ · เฉลยโจทย์
+note: เฉลยวันจันทร์ ==Although== · วันพฤหัส ==aren't you== · ลองวัดระดับฟรี 20 นาที
+cap: สัปดาห์นี้เราฝึก although/despite คำว่า afford return ไม่ต้องมี back หางคำถาม ชวนคุยเล็ก ๆ และ another/other\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}

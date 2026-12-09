@@ -1,0 +1,167 @@
+# โพสต์สัปดาห์ 18–24 ม.ค. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+@ quiz b1 too-enough | โจทย์วันจันทร์ · มากไปหรือพอดี
+stem: This bag is ____ heavy for me to carry.
+= too | มากเกินไปจนทำไม่ได้ ใช้ ==too + คุณศัพท์==
+- enough | enough วางหลังคุณศัพท์ และแปลว่าพอ
+- very | very ไม่ได้บอกว่าเกินจนทำไม่ได้ ใช้กับ for me to ไม่ได้
+- so | so heavy ต้องตามด้วย that ไม่ใช่ for me to
+cap: บอกว่า "หนักเกินไป" หรือ "ใหญ่พอ" ตำแหน่งคำสำคัญมาก\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q He isn't ____ to drive a car.
+= old enough | enough วาง ==หลังคุณศัพท์==
+- enough old | enough ต้องวางหลังคุณศัพท์
+- too old | ความหมายกลับกัน ไม่เข้ากับ isn't
+- very old | very old to drive ไม่ใช้โครงสร้างนี้
+Q We don't have ____ chairs for everyone.
+= enough | enough วาง ==หน้าคำนาม==
+- too | too ไม่วางหน้าคำนามแบบนี้
+- too many | too many ไม่เข้ากับ don't have
+- very | very ไม่ใช้หน้าคำนาม
+Q The coffee is too hot ____.
+= to drink | หลัง too + คุณศัพท์ ใช้ ==to + กริยา==
+- for drink | for ไม่ตามด้วยกริยารูปเดิม
+- drinking | ต้องเป็น to + กริยา
+- that drink | that ต้องตามด้วยประโยคเต็ม
+Q She speaks ____ for everyone to hear.
+= clearly enough | enough วาง ==หลังคำวิเศษณ์==
+- enough clearly | enough ต้องวางหลังคำวิเศษณ์
+- too clearly | ไม่ได้มีปัญหาว่าชัดเกินไป
+- clear enough | ขยายกริยา speaks ต้องใช้คำวิเศษณ์ clearly
+
+@ word b1 suggest | คำศัพท์ประชุม · เสนอแนะ
+word: suggest
+pos: (verb)
+th: เสนอ แนะนำ
+ex: I suggest starting the meeting at nine.
+exth: ผมขอเสนอให้เริ่มประชุมเก้าโมง
+cap: suggest ใช้บ่อยในที่ประชุม แต่ตามด้วย to + กริยาไม่ได้ ดูโครงสร้างที่ถูก\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}
+Q She suggested ____ a taxi.
+= taking | หลัง suggest ใช้ ==กริยา + -ing==
+- to take | suggest ไม่ตามด้วย to + กริยา
+- take | หลัง suggested ต้องเป็น -ing หรือ that + ประโยค
+- took | หลัง suggested ไม่ใช้รูปอดีตซ้ำ
+Q I suggest ____ you call the hotel first.
+= that | suggest + ==that + ประโยค== ก็ใช้ได้
+- to | suggest to you call ผิดโครงสร้าง
+- for | suggest for ไม่ใช้กัน
+- what | what ทำให้เป็นคำถาม ไม่ใช่ข้อเสนอ
+Q Do you have any ____ for the new project?
+= suggestions | คำนาม ข้อเสนอแนะ ==suggestions==
+- suggests | suggests เป็นกริยา ใช้หลัง any ไม่ได้
+- suggest | suggest เป็นกริยา ใช้หลัง any ไม่ได้
+- suggesting | ใช้เป็นคำนามนับได้หลัง any ไม่ได้
+Q Can you ____ a good restaurant near here?
+= recommend | แนะนำร้าน ใช้ ==recommend + สิ่งของ==
+- suggest me | suggest me ผิด ต้องเป็น suggest to me
+- advise | advise ใช้แนะนำคนให้ทำ ไม่ใช่แนะนำร้าน
+- introduce | introduce แปลว่าแนะนำให้รู้จัก
+
+@ trap b1 discuss | จุดที่คนไทยพลาดบ่อย
+wrong: Let's discuss about the plan.
+right: Let's discuss the plan.
+note: discuss ตามด้วยเรื่องได้เลย ==ไม่มี about== · ถ้าใช้ about ให้ใช้ ++talk about++
+cap: ภาษาไทย "พูดคุยเกี่ยวกับ" ทำให้เผลอใส่ about ซ้ำ\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}
+Q We need to ____ the budget.
+= discuss | discuss ตามด้วย ==เรื่องที่คุย== ทันที
+- discuss about | discuss ไม่ใช้ about ตามหลัง
+- talk | talk the budget ผิด ต้องเป็น talk about
+- speak | speak the budget ผิด
+Q Can we talk ____ it tomorrow?
+= about | talk ใช้ ==talk about==
+- on | talk on ใช้กับการบรรยายหัวข้อ ไม่ใช่คุยกัน
+- to | talk to ตามด้วยคน ไม่ใช่เรื่อง
+- at | talk at ไม่ใช้ความหมายนี้
+Q Please ____ me when you arrive.
+= call | call ตามด้วยคนทันที ==call me==
+- call to | call to me ไม่ใช่วิธีบอกให้โทรหา
+- phone to | phone to me ไม่ใช้ในภาษาอังกฤษ
+- contact with | contact ไม่ใช้ with ตามหลัง
+Q He ____ the room quietly.
+= entered | enter ตามด้วยสถานที่ทันที ==entered the room==
+- entered into | enter into ใช้กับข้อตกลง ไม่ใช่ห้อง
+- entered to | enter ไม่ใช้ to ตามหลัง
+- went the room | ขาด into หลัง went
+
+@ quiz b1 deduction-must | โจทย์วันพฤหัส · เดาจากหลักฐาน
+stem: The lights are off. They ____ be at home.
+= can't | มั่นใจว่าไม่ใช่ ใช้ ==can't be==
+- mustn't | mustn't แปลว่าห้าม ไม่ใช้กับการเดา
+- don't | don't be เป็นคำสั่ง ไม่ใช่การเดา
+- shouldn't | shouldn't เป็นคำแนะนำ ไม่ใช่การเดา
+cap: เห็นหลักฐานแล้วเดา "ต้องใช่แน่ ๆ" หรือ "ไม่ใช่แน่ ๆ" ภาษาอังกฤษพูดอย่างไร\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q She's been working all day. She ____ be tired.
+= must | มั่นใจว่าใช่ ใช้ ==must be==
+- can | can be tired แปลว่าบางครั้งเหนื่อยได้ ไม่ใช่การเดา
+- should | should be tired ฟังเหมือนบอกว่าควรเหนื่อย
+- has | has be ผิดโครงสร้าง
+Q That ____ be Tom. He's in Japan this week.
+= can't | มีหลักฐานว่าไม่ใช่ ใช้ ==can't be==
+- must | หลักฐานบอกว่าไม่ใช่ จึงใช้ must ไม่ได้
+- mustn't | mustn't แปลว่าห้าม
+- isn't must | ผิดโครงสร้าง ไม่ใช้ is คู่กับ must
+Q I'm not sure. It ____ be in the car.
+= might | ไม่แน่ใจ ใช้ ==might be==
+- must | must บอกว่ามั่นใจมาก ไม่ตรงกับ not sure
+- can't | can't บอกว่ามั่นใจว่าไม่ใช่
+- is | is บอกว่าแน่นอน ไม่ตรงกับ not sure
+Q You ____ be hungry after that long walk.
+= must | มีเหตุผลชัดว่าน่าจะหิว ใช้ ==must be==
+- can't | ความหมายกลับกัน เดินไกลแล้วน่าจะหิว
+- mustn't | mustn't แปลว่าห้าม
+- don't | don't be hungry เป็นคำสั่ง
+
+@ class a2 shopping-returns | 3 ประโยคเปลี่ยนหรือคืนของ
+L Can I try this on? | ขอลองได้ไหมคะ/ครับ
+L Do you have this in a smaller size? | มีไซซ์เล็กกว่านี้ไหมคะ/ครับ
+L I'd like to return this, please. | ขอคืนสินค้านี้ค่ะ/ครับ
+cap: ช่วงลดราคาต้นปี ซื้อของแล้วไม่พอดี ใช้ 3 ประโยคนี้ที่ร้านได้เลย\nฟังเสียงอ่านแล้วฝึกต่อ {link}
+Q Can I ____ these shoes on?
+= try | ลองสวม ใช้ ==try on==
+- test | test ใช้กับเครื่องหรือการทดสอบ
+- wear | wear on ไม่ใช้ในความหมายลอง
+- fit | fit on ไม่ใช้ในความหมายขอลองสวม
+Q Do you have this ____ blue?
+= in | มีสีนี้ไหม ใช้ ==in + สี==
+- with | with blue ไม่ใช้บอกสีของสินค้า
+- on | on blue ไม่ใช้ในภาษาอังกฤษ
+- by | by blue ไม่ใช้ในภาษาอังกฤษ
+Q It's too big. Can I ____ it for a smaller one?
+= exchange | เปลี่ยนเป็นชิ้นอื่น ใช้ ==exchange it for==
+- give back | give back แปลว่าคืนเฉย ๆ ไม่ได้เปลี่ยนเป็นชิ้นอื่น
+- change to | change to it ผิดโครงสร้าง
+- replace for | replace for ไม่ใช้ในภาษาอังกฤษ
+Q Here's my ____. I paid yesterday.
+= receipt | ใบเสร็จ ใช้ ==receipt==
+- recipe | recipe แปลว่าสูตรอาหาร
+- receive | receive เป็นกริยา แปลว่าได้รับ
+- ticket | ticket แปลว่าตั๋ว ไม่ใช่ใบเสร็จ
+
+@ tip b1 already-yet | เทคนิค 30 วินาที · already หรือ yet
+note: ทำแล้ว ใช้ ==already== (ประโยคบอกเล่า) · ยังไม่ / แล้วหรือยัง ใช้ ++yet++ (ปฏิเสธและคำถาม)
+L I've already sent the email. | ฉันส่งอีเมลไปแล้ว
+L Have you finished yet? | ทำเสร็จหรือยัง
+cap: already กับ yet แปลว่า "แล้ว" ทั้งคู่ แต่อยู่คนละประโยค\nลองใช้เทคนิคนี้ 4 ข้อ {link}
+Q I haven't eaten lunch ____.
+= yet | ประโยคปฏิเสธ ใช้ ==yet== ท้ายประโยค
+- already | already ใช้ในประโยคบอกเล่า
+- still | still วางหน้า haven't ไม่ใช่ท้ายประโยค
+- ever | ever ใช้ในคำถาม ไม่ใช้แบบนี้
+Q She has ____ left the office.
+= already | ทำไปแล้ว ประโยคบอกเล่า ใช้ ==already==
+- yet | yet ไม่วางตรงนี้ในประโยคบอกเล่า
+- ever | has ever left ไม่ใช้บอกว่าออกไปแล้ว
+- still | still left ไม่เข้ากับ has
+Q Has the parcel arrived ____?
+= yet | ถามว่าแล้วหรือยัง ใช้ ==yet==
+- already | already ในคำถามแสดงความแปลกใจ ไม่ใช่คำถามทั่วไป
+- still | still ใช้ถามว่ายังอยู่ไหม
+- just | just ไม่วางท้ายคำถามแบบนี้
+Q "Do you want to see the film?" "No, I've ____ seen it."
+= already | ดูไปแล้ว ใช้ ==already==
+- yet | yet ไม่ใช้ในประโยคบอกเล่าแบบนี้
+- still | still seen ไม่เข้ากับ have
+- ever | I've ever seen ไม่ใช้บอกว่าดูแล้ว
+
+@ recap b1 weekly-recap | สรุปสัปดาห์นี้ · เฉลยโจทย์
+note: เฉลยวันจันทร์ ==too== · วันพฤหัส ==can't== · ลองวัดระดับฟรี 20 นาที
+cap: สัปดาห์นี้เราฝึก too/enough คำว่า suggest discuss ไม่มี about การเดาด้วย must/can't เปลี่ยนคืนของ และ already/yet\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}

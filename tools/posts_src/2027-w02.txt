@@ -1,0 +1,167 @@
+# โพสต์สัปดาห์ 11–17 ม.ค. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+@ quiz b1 passive-past | โจทย์วันจันทร์ · ใครสร้าง ไม่สำคัญ
+stem: This temple ____ more than 200 years ago.
+= was built | สิ่งของถูกกระทำในอดีต ใช้ ==was/were + กริยาช่อง 3==
+- built | built ทำให้ฟังเหมือนวัดสร้างตัวเอง
+- was build | หลัง was ต้องใช้กริยาช่อง 3 คือ built
+- is built | is เป็นปัจจุบัน ไม่ตรงกับ 200 years ago
+cap: พาเพื่อนต่างชาติเที่ยววัด อยากเล่าประวัติให้ฟัง ประโยคแบบนี้ใช้บ่อยมาก\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q English ____ in many countries.
+= is spoken | เรื่องทั่วไปในปัจจุบัน ใช้ ==is + กริยาช่อง 3==
+- speaks | ภาษาพูดเองไม่ได้ ต้องเป็นประโยคถูกกระทำ
+- is speaking | ภาษาไม่ได้กำลังพูดอะไร
+- spoken | ขาดกริยา is หน้ากริยาช่อง 3
+Q The letters ____ yesterday morning.
+= were sent | หลายฉบับในอดีต ใช้ ==were + sent==
+- was sent | the letters เป็นพหูพจน์ ใช้ were
+- were send | หลัง were ใช้กริยาช่อง 3 คือ sent
+- sent | ไม่ได้บอกว่าใครส่ง ต้องเป็นประโยคถูกกระทำ
+Q My phone ____ while I was on the train.
+= was stolen | โทรศัพท์ถูกขโมย ใช้ ==was stolen==
+- stole | stole ทำให้ฟังเหมือนโทรศัพท์เป็นขโมย
+- was stealing | ฟังเหมือนโทรศัพท์กำลังขโมยของ
+- is stolen | ต้องเป็นอดีตให้ตรงกับ was on the train
+Q The meeting room ____ every evening.
+= is cleaned | ทำเป็นประจำ ใช้ ==is + กริยาช่อง 3==
+- cleans | ห้องทำความสะอาดตัวเองไม่ได้
+- is cleaning | ห้องไม่ได้กำลังทำความสะอาดอะไร
+- was cleaned | every evening บอกว่าทำเป็นประจำ ใช้ปัจจุบัน
+
+@ word b1 convenient | คำศัพท์นัดหมาย · สะดวก
+word: convenient
+pos: (adjective)
+th: สะดวก เหมาะ
+ex: Is Tuesday afternoon convenient for you?
+exth: วันอังคารตอนบ่ายสะดวกไหมคะ/ครับ
+cap: ถามว่า "สะดวกไหม" คนไทยมักพูดผิดเป็น Are you convenient? มาดูวิธีที่ถูก\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}
+Q What time is ____ for you?
+= convenient | เวลาเป็นสิ่งที่สะดวก ใช้ ==สิ่งของ + is convenient for you==
+- comfortable | comfortable ใช้กับความสบายของร่างกาย
+- convenience | convenience เป็นคำนาม ใช้หลัง is แบบนี้ไม่ได้
+- conveniently | เป็นคำวิเศษณ์ ใช้หลัง is ไม่ได้
+Q There's a ____ store near my house.
+= convenience | ร้านสะดวกซื้อ ใช้ ==convenience store==
+- convenient | ชื่อร้านแบบนี้ใช้คำนาม ไม่ใช่คุณศัพท์
+- conveniently | เป็นคำวิเศษณ์ ใช้หน้าคำนามไม่ได้
+- comfort | comfort store ไม่ใช่ร้านสะดวกซื้อ
+Q The hotel is ____ located near the station.
+= conveniently | ขยายกริยา located ใช้ ==conveniently==
+- convenient | หน้ากริยาช่อง 3 ต้องใช้คำวิเศษณ์
+- convenience | เป็นคำนาม ใช้ขยายกริยาไม่ได้
+- comfortably | comfortably located ไม่ใช่สำนวนที่ใช้
+Q If it's ____ for you, we can meet online.
+= more convenient | สะดวกกว่า ใช้ ==more convenient==
+- convenienter | คำยาวไม่เติม -er
+- most convenient | ไม่มีอะไรเทียบหลายอย่าง และขาด the
+- more convenience | ต้องเป็นคุณศัพท์หลัง is
+
+@ trap a2 he-doesnt | จุดที่คนไทยพลาดบ่อย
+wrong: He don't like spicy food.
+right: He doesn't like spicy food.
+note: ประธานเอกพจน์ he she it ใช้ ==doesn't== · กริยาหลังจากนั้นเป็น ++รูปเดิม++
+cap: ฟังเพลงฝรั่งได้ยิน He don't บ่อย แต่ในงานเขียนและการสอบต้องเป็น doesn't\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}
+Q My boss ____ drink coffee.
+= doesn't | ประธานเอกพจน์ ใช้ ==doesn't==
+- don't | don't ใช้กับ I you we they
+- isn't | isn't drink ผิด ไม่ใช้ is กับกริยารูปเดิม
+- not | ขาดกริยาช่วย ต้องเป็น doesn't
+Q ____ your sister live in Bangkok?
+= Does | ถามประธานเอกพจน์ ใช้ ==Does==
+- Do | do ใช้กับ I you we they
+- Is | is live ผิด ไม่ใช้ is กับกริยารูปเดิม
+- Has | has live ผิดโครงสร้าง
+Q She doesn't ____ meat.
+= eat | หลัง doesn't ใช้ ==กริยารูปเดิม==
+- eats | หลัง doesn't ไม่เติม s ซ้ำ
+- eating | หลัง doesn't ไม่ใช้ -ing
+- ate | หลัง doesn't ไม่ใช้รูปอดีต
+Q The shop ____ open on Sundays.
+= doesn't | ร้านเป็นเอกพจน์ ใช้ ==doesn't==
+- don't | the shop เป็นเอกพจน์ ใช้ don't ไม่ได้
+- aren't | the shop เป็นเอกพจน์ และ aren't ใช้กับพหูพจน์
+- not | ขาดกริยาช่วย ต้องเป็น doesn't
+
+@ quiz b1 should-must | โจทย์วันพฤหัส · คำแนะนำหรือกฎ
+stem: You look tired. You ____ go to bed early tonight.
+= should | ให้คำแนะนำ ใช้ ==should + กริยารูปเดิม==
+- must to | หลัง must ไม่มี to
+- should to | หลัง should ไม่มี to
+- have | have go ผิด ต้องเป็น have to go
+cap: แนะนำเพื่อนกับบอกกฎ ใช้คำต่างกัน เลือกผิดฟังแข็งเกินไป\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q Passengers ____ wear a seatbelt. It's the law.
+= must | กฎที่ต้องทำ ใช้ ==must==
+- should | should เป็นแค่คำแนะนำ เบาเกินไปสำหรับกฎหมาย
+- can | can แปลว่าทำได้ ไม่ใช่ต้องทำ
+- might | might แปลว่าอาจจะ
+Q You ____ pay. It's free.
+= don't have to | ไม่จำเป็นต้องทำ ใช้ ==don't have to==
+- mustn't | mustn't แปลว่าห้ามทำ ความหมายต่างกันมาก
+- shouldn't to | หลัง shouldn't ไม่มี to
+- haven't | haven't pay ผิดโครงสร้าง
+Q You ____ smoke here. It's not allowed.
+= mustn't | ห้ามทำ ใช้ ==mustn't==
+- don't have to | don't have to แปลว่าไม่จำเป็น ไม่ใช่ห้าม
+- needn't to | หลัง needn't ไม่มี to
+- shouldn't to | หลัง shouldn't ไม่มี to
+Q Do you think I ____ call her?
+= should | ขอคำแนะนำ ใช้ ==should==
+- must to | หลัง must ไม่มี to
+- ought | ought ต้องมี to ตามหลัง
+- have | have call ผิด ต้องเป็น have to call
+
+@ class b1 asking-for-help | 3 ประโยคขอความช่วยเหลือที่ทำงาน
+L Could you give me a hand with this? | ช่วยหน่อยได้ไหมคะ/ครับ
+L Do you have a minute? | ว่างสักครู่ไหมคะ/ครับ
+L Sorry to bother you, but I have a question. | ขอโทษที่รบกวน มีเรื่องจะถามค่ะ/ครับ
+cap: ขอให้เพื่อนร่วมงานช่วยแบบสุภาพ ไม่สั่ง ไม่เกรงใจจนพูดไม่ออก\nฟังเสียงอ่านแล้วฝึกต่อ {link}
+Q Could you ____ me with this box?
+= help | ขอให้ช่วย ใช้ ==help someone with something==
+- support | support ใช้กับการสนับสนุน ไม่ใช่ช่วยยกของ
+- assist to | หลัง assist ไม่ใช้ to แบบนี้
+- helping | หลัง could you ใช้กริยารูปเดิม
+Q Sorry to ____ you, but where is the printer?
+= bother | ขอโทษที่รบกวน ใช้ ==sorry to bother you==
+- disturbing | หลัง to ใช้กริยารูปเดิม
+- annoyed | annoyed ไม่ใช่สำนวนขอโทษที่รบกวน
+- trouble with | trouble with you ไม่ใช่โครงสร้างที่ใช้
+Q Would you mind ____ this for me?
+= checking | หลัง would you mind ใช้ ==-ing==
+- to check | mind ไม่ตามด้วย to + กริยา
+- check | หลัง mind ต้องเติม -ing
+- checked | หลัง mind ไม่ใช้รูปอดีต
+Q Thanks, I really ____ it.
+= appreciate | ขอบคุณจริง ๆ ใช้ ==I really appreciate it==
+- thank | thank it ไม่ใช้ในภาษาอังกฤษ
+- grateful | grateful เป็นคุณศัพท์ ต้องเป็น I'm grateful
+- welcome | welcome ใช้ตอบคำขอบคุณ
+
+@ tip a2 a-an-sound | เทคนิค 30 วินาที · a หรือ an
+note: เลือกจาก ==เสียง== ไม่ใช่ตัวอักษร · an hour (h ไม่ออกเสียง) · ++a university++ (ขึ้นต้นเสียง ยู)
+L I waited for an hour. | ฉันรอหนึ่งชั่วโมง
+L She is a university student. | เธอเป็นนักศึกษามหาวิทยาลัย
+cap: ครูสอนว่าหน้าสระใช้ an แต่บางคำดูแค่ตัวอักษรแล้วพลาด\nลองใช้เทคนิคนี้ 4 ข้อ {link}
+Q It was ____ honour to meet you.
+= an | honour ไม่ออกเสียง h ขึ้นต้นด้วยเสียงสระ ใช้ ==an==
+- a | ฟังที่เสียง ไม่ใช่ตัวอักษร h
+- any | any ไม่ใช้กับคำนามเอกพจน์ในประโยคบอกเล่า
+- one | one honour ไม่ใช้ในสำนวนนี้
+Q He has ____ useful app for learning words.
+= a | useful ขึ้นต้นด้วยเสียง ยู ใช้ ==a==
+- an | แม้ขึ้นต้นด้วย u แต่เสียงเป็น ยู ใช้ a
+- some | some useful app ผิด app เป็นเอกพจน์
+- any | any ไม่ใช้ในประโยคบอกเล่าแบบนี้
+Q Can I have ____ orange juice, please?
+= an | orange ขึ้นต้นด้วยเสียงสระ ใช้ ==an==
+- a | หน้าเสียงสระใช้ an
+- many | orange juice นับเป็นแก้วเดียว ไม่ใช้ many
+- one an | ซ้อนคำผิดไวยากรณ์
+Q She works for ____ European company.
+= a | European ขึ้นต้นด้วยเสียง ยู ใช้ ==a==
+- an | ตัวแรกเป็น E แต่เสียงเป็น ยู ใช้ a
+- the | ยังไม่รู้ว่าบริษัทไหน ใช้ a
+- some | company เป็นเอกพจน์ ใช้ some ไม่ได้
+
+@ recap a2 weekly-recap | สรุปสัปดาห์นี้ · เฉลยโจทย์
+note: เฉลยวันจันทร์ ==was built== · วันพฤหัส ==should== · ลองวัดระดับฟรี 20 นาที
+cap: สัปดาห์นี้เราฝึกประโยคถูกกระทำ คำว่า convenient doesn't should/must ขอความช่วยเหลือ และ a/an\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}

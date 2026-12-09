@@ -1,0 +1,236 @@
+# โพสต์สัปดาห์ 21–27 ธ.ค. 2569 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย") · ช่วงปีใหม่
+
+- id: mk-quiz-0010
+  type: quiz
+  course: a2
+  topic: borrow-lend
+  status: approved
+  head: "โจทย์วันจันทร์ · ขอยืมของเพื่อน"
+  stem: "Can you ____ me your pen, please?"
+  choices:
+    - {t: "lend", why: "ให้คนอื่นยืม ใช้ ==lend someone something=="}
+    - {t: "borrow", why: "borrow แปลว่ายืมมาจากคนอื่น ใช้ว่า Can I borrow your pen?"}
+    - {t: "rent", why: "rent ใช้กับการเช่าที่ต้องจ่ายเงิน"}
+    - {t: "give back", why: "give back แปลว่าคืน ยังไม่ได้ยืมเลย"}
+  caption: "ขอยืมปากกาเพื่อนเป็นภาษาอังกฤษ คนไทยสลับสองคำนี้บ่อยมาก\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "Can I ____ your umbrella? It's raining."
+      choices:
+        - {t: "borrow", why: "เราเป็นคนยืมมา ใช้ ==Can I borrow=="}
+        - {t: "lend", why: "lend ใช้เมื่อเราเป็นคนให้ยืม"}
+        - {t: "loan to", why: "loan to ต้องมีคนรับตามหลัง ประโยคนี้ไม่ตรง"}
+        - {t: "take back", why: "take back แปลว่าเอาคืน"}
+    - stem: "My sister ____ me some money last month."
+      choices:
+        - {t: "lent", why: "ให้ยืมในอดีต lend เปลี่ยนเป็น ==lent=="}
+        - {t: "lended", why: "lend ไม่เติม -ed รูปอดีตคือ lent"}
+        - {t: "borrowed", why: "borrowed me ผิด เพราะ borrow ไม่มีคนรับตามหลัง"}
+        - {t: "borrow", why: "ต้องเป็นรูปอดีตเพราะมี last month"}
+    - stem: "I borrowed this book ____ the library."
+      choices:
+        - {t: "from", why: "ยืมมาจากที่ไหน ใช้ ==borrow from=="}
+        - {t: "to", why: "to ใช้กับ lend เช่น lend it to someone"}
+        - {t: "of", why: "borrow of ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "by", why: "by ไม่ได้บอกว่ายืมมาจากใคร"}
+    - stem: "Could you lend ____ your car this weekend?"
+      choices:
+        - {t: "me", why: "หลัง lend ใส่ ==คนที่ได้ยืม== ก่อน"}
+        - {t: "to me", why: "lend to me your car เรียงผิด ต้องเป็น lend your car to me"}
+        - {t: "for me", why: "lend for me ไม่ใช่โครงสร้างที่ใช้"}
+        - {t: "I", why: "หลังกริยาต้องใช้ me ไม่ใช่ I"}
+
+- id: mk-word-0005
+  type: word
+  course: a2
+  topic: celebrations
+  status: approved
+  head: "คำศัพท์เทศกาล · ฉลองปีใหม่"
+  word: "celebrate"
+  pos: "(verb)"
+  th: "ฉลอง เฉลิมฉลอง"
+  example: "We celebrate New Year with our family every year."
+  example_th: "เราฉลองปีใหม่กับครอบครัวทุกปี"
+  caption: "ใกล้ปีใหม่แล้ว คำนี้ใช้ได้ทั้งงานเลี้ยง วันเกิด และความสำเร็จเล็ก ๆ\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}"
+  more:
+    - stem: "Let's go out for dinner to ____ your new job!"
+      choices:
+        - {t: "celebrate", why: "ฉลองเรื่องดี ใช้ ==celebrate=="}
+        - {t: "congratulate", why: "congratulate ใช้กับคน เช่น congratulate you"}
+        - {t: "enjoy", why: "enjoy your new job แปลว่าขอให้สนุก ไม่ใช่ฉลอง"}
+        - {t: "welcome", why: "welcome ใช้ต้อนรับคนหรือของ ไม่ใช่งานใหม่"}
+    - stem: "They had a big ____ for their 10th wedding anniversary."
+      choices:
+        - {t: "celebration", why: "หลัง a big ต้องเป็น ==คำนาม celebration=="}
+        - {t: "celebrate", why: "celebrate เป็นกริยา ใช้หลัง a big ไม่ได้"}
+        - {t: "celebrated", why: "celebrated เป็นคุณศัพท์หรืออดีต ไม่ใช่คำนาม"}
+        - {t: "celebrating", why: "-ing ใช้เป็นคำนามนับได้หลัง a ไม่ได้"}
+    - stem: "\"I passed my driving test!\" \"____!\""
+      choices:
+        - {t: "Congratulations", why: "ยินดีกับคนอื่น ใช้ ==Congratulations=="}
+        - {t: "Celebrate", why: "celebrate เป็นคำสั่งให้ฉลอง ไม่ใช่คำแสดงความยินดี"}
+        - {t: "Cheers", why: "cheers ใช้ตอนชนแก้ว หรือขอบคุณแบบสบาย ๆ"}
+        - {t: "Happy", why: "happy เดี่ยว ๆ ไม่ใช่คำแสดงความยินดี"}
+    - stem: "How do you usually celebrate ____?"
+      choices:
+        - {t: "New Year", why: "celebrate ตามด้วย ==สิ่งที่ฉลอง== ได้เลย ไม่ต้องมีบุพบท"}
+        - {t: "for New Year", why: "celebrate ไม่ต้องมี for"}
+        - {t: "on New Year", why: "ถามว่าฉลองอะไร ไม่ได้ถามว่าวันไหน"}
+        - {t: "with New Year", why: "with ใช้กับคนที่ฉลองด้วย"}
+
+- id: mk-trap-0006
+  type: trap
+  course: a2
+  topic: bored-boring
+  status: approved
+  head: "จุดที่คนไทยพลาดบ่อย"
+  wrong: "I'm boring. Let's go out."
+  right: "I'm bored. Let's go out."
+  note: "รู้สึกเบื่อ ใช้ ==bored== · ส่วน ++boring++ แปลว่าน่าเบื่อ (คนหรือสิ่งที่ทำให้คนอื่นเบื่อ)"
+  caption: "พูดว่า I'm boring เท่ากับบอกว่าตัวเองเป็นคนน่าเบื่อ ระวังให้ดี\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}"
+  more:
+    - stem: "The film was so ____ that I fell asleep."
+      choices:
+        - {t: "boring", why: "หนังเป็นสิ่งที่ทำให้เบื่อ ใช้ ==boring=="}
+        - {t: "bored", why: "bored ใช้กับคนที่รู้สึกเบื่อ ไม่ใช่หนัง"}
+        - {t: "bore", why: "bore เป็นกริยาหรือคำนาม ใช้หลัง so ไม่ได้"}
+        - {t: "boredom", why: "boredom เป็นคำนาม ใช้หลัง so ไม่ได้"}
+    - stem: "I was really ____ when I heard the news."
+      choices:
+        - {t: "surprised", why: "คนที่รู้สึกแปลกใจ ใช้ ==surprised=="}
+        - {t: "surprising", why: "surprising ใช้กับข่าวหรือสิ่งที่ทำให้แปลกใจ"}
+        - {t: "surprise", why: "surprise เป็นคำนามหรือกริยา ใช้หลัง was really ไม่ได้"}
+        - {t: "surprisingly", why: "เป็นคำวิเศษณ์ ใช้แทนคุณศัพท์ไม่ได้"}
+    - stem: "This exercise is very ____. I don't understand it."
+      choices:
+        - {t: "confusing", why: "แบบฝึกหัดทำให้งง ใช้ ==confusing=="}
+        - {t: "confused", why: "confused ใช้กับคนที่งง"}
+        - {t: "confuse", why: "confuse เป็นกริยา ใช้หลัง very ไม่ได้"}
+        - {t: "confusion", why: "confusion เป็นคำนาม ใช้หลัง very ไม่ได้"}
+    - stem: "Are you ____ in learning Japanese?"
+      choices:
+        - {t: "interested", why: "คนที่สนใจ ใช้ ==interested in=="}
+        - {t: "interesting", why: "interesting แปลว่าน่าสนใจ ใช้กับเรื่องหรือสิ่งของ"}
+        - {t: "interest", why: "interest เป็นคำนามหรือกริยา ใช้หลัง are you แบบนี้ไม่ได้"}
+        - {t: "interestingly", why: "เป็นคำวิเศษณ์ ใช้แทนคุณศัพท์ไม่ได้"}
+
+- id: mk-quiz-0011
+  type: quiz
+  course: a2
+  topic: first-conditional
+  status: approved
+  head: "โจทย์วันพฤหัส · ข้อไหนถูก"
+  stem: "If it rains tomorrow, we ____ at home."
+  choices:
+    - {t: "will stay", why: "ถ้าเงื่อนไขเป็นไปได้จริง ใช้ ==If + ปัจจุบัน, will + กริยา=="}
+    - {t: "stay", why: "ผลในอนาคตต้องมี will ใช้ stay เปล่า ๆ ไม่ได้"}
+    - {t: "stayed", why: "stayed เป็นอดีต ไม่ตรงกับ tomorrow"}
+    - {t: "would stayed", why: "หลัง would ใช้กริยารูปเดิม และไม่ใช้กับเงื่อนไขแบบนี้"}
+  caption: "วางแผนเที่ยวปีใหม่แต่กลัวฝนตก ประโยค if แบบนี้ใช้บ่อยทุกวัน\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "If you ____ early, you'll get a good seat."
+      choices:
+        - {t: "arrive", why: "หลัง if ใช้ ==ปัจจุบัน== แม้จะหมายถึงอนาคต"}
+        - {t: "will arrive", why: "หลัง if ไม่ใส่ will"}
+        - {t: "arrived", why: "arrived เป็นอดีต ไม่ตรงกับเงื่อนไขในอนาคต"}
+        - {t: "arriving", why: "arriving ใช้เป็นกริยาหลักเดี่ยว ๆ ไม่ได้"}
+    - stem: "We'll miss the bus ____ we hurry."
+      choices:
+        - {t: "unless", why: "unless = ==ถ้าไม่== ถ้าไม่รีบก็พลาดรถ"}
+        - {t: "if", why: "if we hurry แปลว่าถ้ารีบแล้วจะพลาด ความหมายกลับกัน"}
+        - {t: "so", why: "so บอกผล ไม่ใช่เงื่อนไข"}
+        - {t: "because", why: "because บอกเหตุผล ไม่ใช่เงื่อนไข"}
+    - stem: "If she calls, I ____ you know."
+      choices:
+        - {t: "will let", why: "ผลในอนาคต ใช้ ==will + กริยารูปเดิม=="}
+        - {t: "let", why: "ขาด will ฟังเหมือนทำเป็นประจำ"}
+        - {t: "will to let", why: "หลัง will ไม่มี to"}
+        - {t: "would let", why: "would ใช้กับเรื่องสมมติ แต่ประโยคนี้เป็นไปได้จริง"}
+    - stem: "What will you do if the shop ____ closed?"
+      choices:
+        - {t: "is", why: "หลัง if ใช้ปัจจุบัน shop เป็นเอกพจน์ใช้ ==is=="}
+        - {t: "will be", why: "หลัง if ไม่ใส่ will"}
+        - {t: "are", why: "the shop เป็นเอกพจน์ ใช้ are ไม่ได้"}
+        - {t: "be", why: "be เปล่า ๆ ใช้หลัง if แบบนี้ไม่ได้"}
+
+- id: mk-class-0006
+  type: class
+  course: a2
+  topic: holiday-wishes
+  status: approved
+  head: "3 ประโยคอวยพรปีใหม่ ส่งได้ทันที"
+  lines:
+    - {en: "Happy New Year!", th: "สวัสดีปีใหม่"}
+    - {en: "Wishing you a happy and healthy year ahead.", th: "ขอให้ปีหน้ามีความสุขและแข็งแรง"}
+    - {en: "Thank you for all your help this year.", th: "ขอบคุณที่ช่วยเหลือกันมาตลอดปีนี้"}
+  caption: "ส่งการ์ดหรือข้อความปีใหม่ให้เพื่อนต่างชาติ เพื่อนร่วมงาน หรือลูกค้า ใช้ 3 ประโยคนี้ได้เลย\nฟังเสียงอ่านแล้วฝึกต่อ {link}"
+  more:
+    - stem: "\"Happy New Year!\" \"Thanks, ____!\""
+      choices:
+        - {t: "you too", why: "ตอบคำอวยพรสั้น ๆ ใช้ ==you too=="}
+        - {t: "me too", why: "me too แปลว่าฉันก็ด้วย ไม่ใช่การอวยพรกลับ"}
+        - {t: "same me", why: "same me ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "also you", why: "also you ไม่ใช่วิธีตอบที่ใช้กัน"}
+    - stem: "Wishing you ____ in the new year."
+      choices:
+        - {t: "all the best", why: "อวยพรทั่วไป ใช้ ==all the best=="}
+        - {t: "the all best", why: "เรียงคำผิด ต้องเป็น all the best"}
+        - {t: "best all", why: "best all ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "very best all", why: "เรียงคำผิดและเกินจำเป็น"}
+    - stem: "Thank you ____ your support this year."
+      choices:
+        - {t: "for", why: "ขอบคุณสำหรับอะไร ใช้ ==thank you for=="}
+        - {t: "about", why: "thank you about ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "of", why: "thank you of ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "with", why: "with ไม่ใช้บอกสิ่งที่ขอบคุณ"}
+    - stem: "I hope ____ a wonderful holiday."
+      choices:
+        - {t: "you have", why: "หลัง hope ใช้ประโยคเต็ม ==you have=="}
+        - {t: "you having", why: "หลัง hope ต้องเป็นประธาน + กริยา"}
+        - {t: "you to have", why: "hope ไม่ใช้โครงสร้าง hope you to"}
+        - {t: "having you", why: "เรียงผิดและไม่มีกริยาหลัก"}
+
+- id: mk-tip-0005
+  type: tip
+  course: a2
+  topic: say-tell
+  status: approved
+  head: "เทคนิค 30 วินาที · say หรือ tell"
+  note: "tell ต้องมี ==คนฟัง== ตามหลัง (tell me) · say ไม่ต้องมี (say hello)"
+  lines:
+    - {en: "She told me the news.", th: "tell + คน + เรื่อง"}
+    - {en: "He said that he was tired.", th: "say + สิ่งที่พูด"}
+  caption: "say กับ tell แปลว่าบอกเหมือนกัน แต่วางคนละแบบ ดูแค่ว่ามีคนฟังตามหลังไหม\nลองใช้เทคนิคนี้ 4 ข้อ {link}"
+  more:
+    - stem: "Can you ____ me your phone number?"
+      choices:
+        - {t: "tell", why: "มีคนฟัง me ตามหลัง ใช้ ==tell=="}
+        - {t: "say", why: "say me ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "speak", why: "speak ไม่ตามด้วยคนและข้อมูลแบบนี้"}
+        - {t: "talk", why: "talk ไม่ตามด้วยคนแล้วตามด้วยข้อมูล"}
+    - stem: "He ____ goodbye and left."
+      choices:
+        - {t: "said", why: "พูดคำว่าลาก่อน ใช้ ==say goodbye=="}
+        - {t: "told", why: "tell goodbye ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "talked", why: "talked goodbye ไม่ใช้"}
+        - {t: "spoke", why: "spoke goodbye ไม่ใช้"}
+    - stem: "Please ____ the truth."
+      choices:
+        - {t: "tell", why: "สำนวนตายตัว ==tell the truth=="}
+        - {t: "say", why: "say the truth ไม่ใช่สำนวนที่ใช้กัน"}
+        - {t: "speak", why: "speak the truth มีแต่เป็นภาษาเก่าและเป็นทางการ"}
+        - {t: "talk", why: "talk the truth ไม่ใช้"}
+    - stem: "She ____ that the meeting was cancelled."
+      choices:
+        - {t: "said", why: "ไม่มีคนฟังตามหลัง ใช้ ==said that=="}
+        - {t: "told", why: "told ต้องมีคนฟัง เช่น told us that"}
+        - {t: "talked", why: "talked ไม่ตามด้วย that แบบนี้"}
+        - {t: "spoke", why: "spoke ไม่ตามด้วย that แบบนี้"}
+
+- id: mk-recap-0005
+  type: recap
+  course: a2
+  topic: weekly-recap
+  status: approved
+  head: "สรุปสัปดาห์นี้ · เฉลยโจทย์"
+  note: "เฉลยวันจันทร์ ==lend== · วันพฤหัส ==will stay== · ลองวัดระดับฟรี 20 นาที"
+  caption: "สัปดาห์นี้เราฝึก lend/borrow คำว่า celebrate bored/boring ประโยค if อวยพรปีใหม่ และ say/tell\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}"

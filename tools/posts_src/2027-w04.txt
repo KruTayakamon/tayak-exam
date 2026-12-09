@@ -1,0 +1,167 @@
+# โพสต์สัปดาห์ 25–31 ม.ค. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+@ quiz b1 reported-speech | โจทย์วันจันทร์ · เล่าว่าเขาพูดอะไร
+stem: She said that she ____ tired.
+= was | เล่าคำพูดในอดีต ถอยกาลหนึ่งขั้น ==is → was==
+- is | หลัง said มักถอยกาลเป็นอดีต
+- were | ประธาน she ใช้ was
+- has | has tired ผิดโครงสร้าง
+cap: เพื่อนพูดอะไรมา แล้วเราเล่าต่อให้คนอื่นฟัง ต้องเปลี่ยนรูปกริยาด้วย\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q He told me he ____ call me later.
+= would | will เปลี่ยนเป็น ==would== เมื่อเล่าต่อ
+- will | หลัง told มักถอย will เป็น would
+- can | can เปลี่ยนความหมายเป็นทำได้
+- is | is call ผิดโครงสร้าง
+Q "I can swim." → She said she ____ swim.
+= could | can เปลี่ยนเป็น ==could==
+- can | หลัง said มักถอย can เป็น could
+- could to | หลัง could ไม่มี to
+- able | ขาดทั้ง was และ to จึงไม่ครบประโยค
+Q They asked me where I ____.
+= lived | คำถามที่เล่าต่อ เรียงแบบประโยคบอกเล่า ==where I lived==
+- did I live | ไม่สลับเป็นรูปคำถามเมื่อเล่าต่อ
+- do I live | ไม่สลับเป็นรูปคำถาม และต้องถอยกาล
+- I live | มีประธาน I ซ้ำสองครั้ง และต้องถอยกาล
+Q She ____ me that the shop was closed.
+= told | มีคนฟังตามหลัง ใช้ ==told me==
+- said | said me ผิด ต้องเป็น said to me
+- spoke | spoke me ผิดโครงสร้าง
+- talked | talked me ผิดโครงสร้าง
+
+@ word b1 reliable | คำศัพท์งาน · ไว้ใจได้
+word: reliable
+pos: (adjective)
+th: เชื่อถือได้ ไว้ใจได้
+ex: She is a reliable colleague. She always finishes on time.
+exth: เธอเป็นเพื่อนร่วมงานที่ไว้ใจได้ ส่งงานตรงเวลาเสมอ
+cap: ชมเพื่อนร่วมงาน เขียนจดหมายแนะนำ หรือรีวิวสินค้า คำนี้ใช้ได้หมด\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}
+Q This car is old but very ____.
+= reliable | ใช้งานได้ไม่เสีย ไว้ใจได้ ใช้ ==reliable==
+- reliability | reliability เป็นคำนาม ใช้หลัง very ไม่ได้
+- rely | rely เป็นกริยา ใช้หลัง very ไม่ได้
+- relied | relied เป็นรูปอดีต ไม่ใช่คุณศัพท์
+Q You can ____ on him. He never lets people down.
+= rely | พึ่งพาได้ ใช้ ==rely on==
+- reliable | reliable เป็นคุณศัพท์ ใช้หลัง can ไม่ได้
+- trust | trust on ผิด trust ไม่ใช้ on
+- believe | believe on ผิด ต้องเป็น believe in และความหมายต่างกัน
+Q We need a ____ internet connection for the meeting.
+= stable | สัญญาณไม่หลุด ใช้ ==stable connection==
+- strict | strict แปลว่าเข้มงวด ใช้กับคนหรือกฎ
+- strong-minded | ใช้กับนิสัยคน ไม่ใช่สัญญาณ
+- reliably | เป็นคำวิเศษณ์ ใช้หน้าคำนามไม่ได้
+Q The news came from a ____ source.
+= reliable | แหล่งข่าวน่าเชื่อถือ ใช้ ==reliable source==
+- relying | relying source ไม่ใช้ในภาษาอังกฤษ
+- reliance | reliance เป็นคำนาม ใช้หน้าคำนามแบบนี้ไม่ได้
+- relied | relied source ไม่ใช้ในภาษาอังกฤษ
+
+@ trap b1 explain-to | จุดที่คนไทยพลาดบ่อย
+wrong: Can you explain me this word?
+right: Can you explain this word to me?
+note: explain ไม่ตามด้วยคนทันที · ใช้ ==explain something to someone==
+cap: อธิบายให้ฉันฟังหน่อย ภาษาไทยวางคนไว้ใกล้กริยา ภาษาอังกฤษไม่ได้\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}
+Q Could you explain the rules ____?
+= to us | อธิบายให้ใครฟัง ใช้ ==to + คน==
+- us | explain ไม่ตามด้วยคนโดยไม่มี to
+- for us | explain for us ไม่ใช่โครงสร้างที่ใช้
+- at us | explain at ไม่ใช้ในภาษาอังกฤษ
+Q Let me ____ how it works.
+= explain | อธิบายว่าทำงานอย่างไร ใช้ ==explain how==
+- explain you | explain ไม่ตามด้วยคนทันที
+- explain to | explain to how ผิดโครงสร้าง
+- explaining | หลัง let me ใช้กริยารูปเดิม
+Q She ____ the problem to her manager.
+= described | describe ใช้แบบเดียวกัน ==describe something to someone==
+- described her manager | วางคนหลังกริยาทันทีไม่ได้
+- said | said the problem to ไม่ใช่วิธีบอกปัญหา
+- told | told the problem to ไม่ใช้ ต้องเป็น told her manager about
+Q Can you ____ me the way to the station?
+= tell | tell ตามด้วยคนทันทีได้ ==tell me the way==
+- explain | explain me ผิด ต้องมี to
+- say | say ไม่ตามด้วยคนทันที ต้องเป็น say to me
+- describe | describe me ผิด ต้องมี to
+
+@ quiz b1 second-conditional | โจทย์วันพฤหัส · ถ้าฉันเป็นคุณ
+stem: If I ____ you, I would take the job.
+= were | ถ้าสมมติเรื่องที่ไม่จริง ใช้ ==If I were==
+- am | am ใช้กับเรื่องจริงในปัจจุบัน
+- will be | หลัง if ไม่ใช้ will
+- be | be เปล่า ๆ ใช้หลัง if I ไม่ได้
+cap: ให้คำแนะนำแบบนุ่ม ๆ ด้วยประโยค "ถ้าฉันเป็นคุณ" ใช้กันบ่อยมากในที่ทำงาน\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q If I had more time, I ____ learn Spanish.
+= would | ผลของเรื่องสมมติ ใช้ ==would + กริยารูปเดิม==
+- will | will ใช้กับเรื่องที่เป็นไปได้จริง
+- would to | หลัง would ไม่มี to
+- am | am learn ผิดโครงสร้าง
+Q What would you do if you ____ the lottery?
+= won | สมมติ ใช้ ==อดีต== หลัง if
+- win | win ใช้กับเงื่อนไขที่เป็นไปได้จริง
+- would win | หลัง if ไม่ใช้ would
+- will win | หลัง if ไม่ใช้ will
+Q She would travel more if she ____ so busy.
+= weren't | สมมติตรงข้ามความจริง ใช้ ==weren't==
+- isn't | isn't ใช้กับเรื่องจริง
+- won't be | หลัง if ไม่ใช้ will
+- doesn't | doesn't so busy ผิดโครงสร้าง
+Q If we lived near the sea, we ____ swim every day.
+= could | ทำได้ถ้าเป็นแบบนั้น ใช้ ==could + กริยารูปเดิม==
+- can | can ใช้กับเรื่องจริง ไม่ตรงกับ lived
+- could to | หลัง could ไม่มี to
+- will can | ไม่ใช้กริยาช่วยสองตัวติดกัน
+
+@ class b1 opinions-meetings | 3 ประโยคแสดงความเห็นในที่ประชุม
+L In my opinion, we should wait. | ในความเห็นของฉัน เราควรรอก่อน
+L I see your point, but I'm not sure. | เข้าใจที่คุณพูด แต่ฉันยังไม่แน่ใจ
+L Could I add something here? | ขอเสริมตรงนี้หน่อยได้ไหม
+cap: อยากพูดในที่ประชุมแต่ไม่กล้าแทรก ใช้ 3 ประโยคนี้ฟังสุภาพและมั่นใจ\nฟังเสียงอ่านแล้วฝึกต่อ {link}
+Q ____ my opinion, the plan is too expensive.
+= In | ในความเห็นของฉัน ใช้ ==In my opinion==
+- On | on my opinion ไม่ใช้ในภาษาอังกฤษ
+- For | for my opinion ไม่ใช้ในภาษาอังกฤษ
+- By | by my opinion ไม่ใช้ในภาษาอังกฤษ
+Q I ____ with you on this point.
+= agree | เห็นด้วย ใช้ ==agree with==
+- am agree | agree เป็นกริยา ไม่ต้องมี am
+- agreed to | agreed to you ผิด และไม่ตรงกับปัจจุบัน
+- same | same with you ไม่ใช่ประโยคเต็ม
+Q Sorry to ____, but can I ask a question?
+= interrupt | ขอโทษที่แทรก ใช้ ==sorry to interrupt==
+- interrupting | หลัง to ใช้กริยารูปเดิม
+- cut | sorry to cut ไม่ครบความหมาย
+- break | sorry to break ไม่ใช่สำนวนนี้
+Q That's a good ____. Let's try it.
+= idea | ไอเดียดี ใช้ ==That's a good idea==
+- think | think เป็นกริยา ใช้หลัง a good ไม่ได้
+- opinions | หลัง a good ต้องเป็นเอกพจน์ และความหมายไม่ตรง
+- mind | a good mind ไม่ใช่ความหมายนี้
+
+@ tip b1 remember-to-ing | เทคนิค 30 วินาที · remember
+note: ==remember to + กริยา== = อย่าลืมทำ (ยังไม่ได้ทำ) · ++remember + -ing++ = จำได้ว่าเคยทำแล้ว
+L Remember to lock the door. | อย่าลืมล็อกประตูนะ
+L I remember meeting her in 2020. | ฉันจำได้ว่าเคยเจอเธอปี 2020
+cap: remember ตามด้วย to หรือ -ing ความหมายเปลี่ยนไปเลย\nลองใช้เทคนิคนี้ 4 ข้อ {link}
+Q Please remember ____ the lights before you leave.
+= to turn off | อย่าลืมทำ ใช้ ==remember to==
+- turning off | turning off แปลว่าจำได้ว่าเคยปิดแล้ว
+- turn off | ขาด to หลัง remember
+- turned off | ไม่ใช้รูปอดีตหลัง remember แบบนี้
+Q I remember ____ this film as a child.
+= watching | จำได้ว่าเคยดู ใช้ ==remember + -ing==
+- to watch | to watch แปลว่าอย่าลืมดู ไม่ตรงกับ as a child
+- watch | ต้องเป็น -ing หรือ to + กริยา
+- watched | ไม่ใช้รูปอดีตหลัง remember แบบนี้
+Q Don't forget ____ me when you get there.
+= to text | อย่าลืมทำ ใช้ ==forget to==
+- texting | forget texting แปลว่าลืมว่าเคยส่งแล้ว
+- text | ขาด to หลัง forget
+- texted | ไม่ใช้รูปอดีตหลัง forget แบบนี้
+Q He stopped ____ because he was tired.
+= working | หยุดทำสิ่งที่ทำอยู่ ใช้ ==stop + -ing==
+- to work | stop to work แปลว่าหยุดเพื่อไปทำงาน
+- work | ต้องเป็น -ing หรือ to + กริยา
+- worked | ไม่ใช้รูปอดีตหลัง stopped
+
+@ recap b1 weekly-recap | สรุปสัปดาห์นี้ · เฉลยโจทย์
+note: เฉลยวันจันทร์ ==was== · วันพฤหัส ==were== · ลองวัดระดับฟรี 20 นาที
+cap: สัปดาห์นี้เราฝึกเล่าคำพูดคนอื่น คำว่า reliable explain to ถ้าฉันเป็นคุณ แสดงความเห็นในที่ประชุม และ remember to/-ing\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}

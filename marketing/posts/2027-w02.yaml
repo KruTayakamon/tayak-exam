@@ -1,0 +1,236 @@
+# โพสต์สัปดาห์ 11–17 ม.ค. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+- id: mk-quiz-0016
+  type: quiz
+  course: b1
+  topic: passive-past
+  status: approved
+  head: "โจทย์วันจันทร์ · ใครสร้าง ไม่สำคัญ"
+  stem: "This temple ____ more than 200 years ago."
+  choices:
+    - {t: "was built", why: "สิ่งของถูกกระทำในอดีต ใช้ ==was/were + กริยาช่อง 3=="}
+    - {t: "built", why: "built ทำให้ฟังเหมือนวัดสร้างตัวเอง"}
+    - {t: "was build", why: "หลัง was ต้องใช้กริยาช่อง 3 คือ built"}
+    - {t: "is built", why: "is เป็นปัจจุบัน ไม่ตรงกับ 200 years ago"}
+  caption: "พาเพื่อนต่างชาติเที่ยววัด อยากเล่าประวัติให้ฟัง ประโยคแบบนี้ใช้บ่อยมาก\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "English ____ in many countries."
+      choices:
+        - {t: "is spoken", why: "เรื่องทั่วไปในปัจจุบัน ใช้ ==is + กริยาช่อง 3=="}
+        - {t: "speaks", why: "ภาษาพูดเองไม่ได้ ต้องเป็นประโยคถูกกระทำ"}
+        - {t: "is speaking", why: "ภาษาไม่ได้กำลังพูดอะไร"}
+        - {t: "spoken", why: "ขาดกริยา is หน้ากริยาช่อง 3"}
+    - stem: "The letters ____ yesterday morning."
+      choices:
+        - {t: "were sent", why: "หลายฉบับในอดีต ใช้ ==were + sent=="}
+        - {t: "was sent", why: "the letters เป็นพหูพจน์ ใช้ were"}
+        - {t: "were send", why: "หลัง were ใช้กริยาช่อง 3 คือ sent"}
+        - {t: "sent", why: "ไม่ได้บอกว่าใครส่ง ต้องเป็นประโยคถูกกระทำ"}
+    - stem: "My phone ____ while I was on the train."
+      choices:
+        - {t: "was stolen", why: "โทรศัพท์ถูกขโมย ใช้ ==was stolen=="}
+        - {t: "stole", why: "stole ทำให้ฟังเหมือนโทรศัพท์เป็นขโมย"}
+        - {t: "was stealing", why: "ฟังเหมือนโทรศัพท์กำลังขโมยของ"}
+        - {t: "is stolen", why: "ต้องเป็นอดีตให้ตรงกับ was on the train"}
+    - stem: "The meeting room ____ every evening."
+      choices:
+        - {t: "is cleaned", why: "ทำเป็นประจำ ใช้ ==is + กริยาช่อง 3=="}
+        - {t: "cleans", why: "ห้องทำความสะอาดตัวเองไม่ได้"}
+        - {t: "is cleaning", why: "ห้องไม่ได้กำลังทำความสะอาดอะไร"}
+        - {t: "was cleaned", why: "every evening บอกว่าทำเป็นประจำ ใช้ปัจจุบัน"}
+
+- id: mk-word-0008
+  type: word
+  course: b1
+  topic: convenient
+  status: approved
+  head: "คำศัพท์นัดหมาย · สะดวก"
+  word: "convenient"
+  pos: "(adjective)"
+  th: "สะดวก เหมาะ"
+  example: "Is Tuesday afternoon convenient for you?"
+  example_th: "วันอังคารตอนบ่ายสะดวกไหมคะ/ครับ"
+  caption: "ถามว่า \"สะดวกไหม\" คนไทยมักพูดผิดเป็น Are you convenient? มาดูวิธีที่ถูก\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}"
+  more:
+    - stem: "What time is ____ for you?"
+      choices:
+        - {t: "convenient", why: "เวลาเป็นสิ่งที่สะดวก ใช้ ==สิ่งของ + is convenient for you=="}
+        - {t: "comfortable", why: "comfortable ใช้กับความสบายของร่างกาย"}
+        - {t: "convenience", why: "convenience เป็นคำนาม ใช้หลัง is แบบนี้ไม่ได้"}
+        - {t: "conveniently", why: "เป็นคำวิเศษณ์ ใช้หลัง is ไม่ได้"}
+    - stem: "There's a ____ store near my house."
+      choices:
+        - {t: "convenience", why: "ร้านสะดวกซื้อ ใช้ ==convenience store=="}
+        - {t: "convenient", why: "ชื่อร้านแบบนี้ใช้คำนาม ไม่ใช่คุณศัพท์"}
+        - {t: "conveniently", why: "เป็นคำวิเศษณ์ ใช้หน้าคำนามไม่ได้"}
+        - {t: "comfort", why: "comfort store ไม่ใช่ร้านสะดวกซื้อ"}
+    - stem: "The hotel is ____ located near the station."
+      choices:
+        - {t: "conveniently", why: "ขยายกริยา located ใช้ ==conveniently=="}
+        - {t: "convenient", why: "หน้ากริยาช่อง 3 ต้องใช้คำวิเศษณ์"}
+        - {t: "convenience", why: "เป็นคำนาม ใช้ขยายกริยาไม่ได้"}
+        - {t: "comfortably", why: "comfortably located ไม่ใช่สำนวนที่ใช้"}
+    - stem: "If it's ____ for you, we can meet online."
+      choices:
+        - {t: "more convenient", why: "สะดวกกว่า ใช้ ==more convenient=="}
+        - {t: "convenienter", why: "คำยาวไม่เติม -er"}
+        - {t: "most convenient", why: "ไม่มีอะไรเทียบหลายอย่าง และขาด the"}
+        - {t: "more convenience", why: "ต้องเป็นคุณศัพท์หลัง is"}
+
+- id: mk-trap-0009
+  type: trap
+  course: a2
+  topic: he-doesnt
+  status: approved
+  head: "จุดที่คนไทยพลาดบ่อย"
+  wrong: "He don't like spicy food."
+  right: "He doesn't like spicy food."
+  note: "ประธานเอกพจน์ he she it ใช้ ==doesn't== · กริยาหลังจากนั้นเป็น ++รูปเดิม++"
+  caption: "ฟังเพลงฝรั่งได้ยิน He don't บ่อย แต่ในงานเขียนและการสอบต้องเป็น doesn't\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}"
+  more:
+    - stem: "My boss ____ drink coffee."
+      choices:
+        - {t: "doesn't", why: "ประธานเอกพจน์ ใช้ ==doesn't=="}
+        - {t: "don't", why: "don't ใช้กับ I you we they"}
+        - {t: "isn't", why: "isn't drink ผิด ไม่ใช้ is กับกริยารูปเดิม"}
+        - {t: "not", why: "ขาดกริยาช่วย ต้องเป็น doesn't"}
+    - stem: "____ your sister live in Bangkok?"
+      choices:
+        - {t: "Does", why: "ถามประธานเอกพจน์ ใช้ ==Does=="}
+        - {t: "Do", why: "do ใช้กับ I you we they"}
+        - {t: "Is", why: "is live ผิด ไม่ใช้ is กับกริยารูปเดิม"}
+        - {t: "Has", why: "has live ผิดโครงสร้าง"}
+    - stem: "She doesn't ____ meat."
+      choices:
+        - {t: "eat", why: "หลัง doesn't ใช้ ==กริยารูปเดิม=="}
+        - {t: "eats", why: "หลัง doesn't ไม่เติม s ซ้ำ"}
+        - {t: "eating", why: "หลัง doesn't ไม่ใช้ -ing"}
+        - {t: "ate", why: "หลัง doesn't ไม่ใช้รูปอดีต"}
+    - stem: "The shop ____ open on Sundays."
+      choices:
+        - {t: "doesn't", why: "ร้านเป็นเอกพจน์ ใช้ ==doesn't=="}
+        - {t: "don't", why: "the shop เป็นเอกพจน์ ใช้ don't ไม่ได้"}
+        - {t: "aren't", why: "the shop เป็นเอกพจน์ และ aren't ใช้กับพหูพจน์"}
+        - {t: "not", why: "ขาดกริยาช่วย ต้องเป็น doesn't"}
+
+- id: mk-quiz-0017
+  type: quiz
+  course: b1
+  topic: should-must
+  status: approved
+  head: "โจทย์วันพฤหัส · คำแนะนำหรือกฎ"
+  stem: "You look tired. You ____ go to bed early tonight."
+  choices:
+    - {t: "should", why: "ให้คำแนะนำ ใช้ ==should + กริยารูปเดิม=="}
+    - {t: "must to", why: "หลัง must ไม่มี to"}
+    - {t: "should to", why: "หลัง should ไม่มี to"}
+    - {t: "have", why: "have go ผิด ต้องเป็น have to go"}
+  caption: "แนะนำเพื่อนกับบอกกฎ ใช้คำต่างกัน เลือกผิดฟังแข็งเกินไป\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "Passengers ____ wear a seatbelt. It's the law."
+      choices:
+        - {t: "must", why: "กฎที่ต้องทำ ใช้ ==must=="}
+        - {t: "should", why: "should เป็นแค่คำแนะนำ เบาเกินไปสำหรับกฎหมาย"}
+        - {t: "can", why: "can แปลว่าทำได้ ไม่ใช่ต้องทำ"}
+        - {t: "might", why: "might แปลว่าอาจจะ"}
+    - stem: "You ____ pay. It's free."
+      choices:
+        - {t: "don't have to", why: "ไม่จำเป็นต้องทำ ใช้ ==don't have to=="}
+        - {t: "mustn't", why: "mustn't แปลว่าห้ามทำ ความหมายต่างกันมาก"}
+        - {t: "shouldn't to", why: "หลัง shouldn't ไม่มี to"}
+        - {t: "haven't", why: "haven't pay ผิดโครงสร้าง"}
+    - stem: "You ____ smoke here. It's not allowed."
+      choices:
+        - {t: "mustn't", why: "ห้ามทำ ใช้ ==mustn't=="}
+        - {t: "don't have to", why: "don't have to แปลว่าไม่จำเป็น ไม่ใช่ห้าม"}
+        - {t: "needn't to", why: "หลัง needn't ไม่มี to"}
+        - {t: "shouldn't to", why: "หลัง shouldn't ไม่มี to"}
+    - stem: "Do you think I ____ call her?"
+      choices:
+        - {t: "should", why: "ขอคำแนะนำ ใช้ ==should=="}
+        - {t: "must to", why: "หลัง must ไม่มี to"}
+        - {t: "ought", why: "ought ต้องมี to ตามหลัง"}
+        - {t: "have", why: "have call ผิด ต้องเป็น have to call"}
+
+- id: mk-class-0009
+  type: class
+  course: b1
+  topic: asking-for-help
+  status: approved
+  head: "3 ประโยคขอความช่วยเหลือที่ทำงาน"
+  lines:
+    - {en: "Could you give me a hand with this?", th: "ช่วยหน่อยได้ไหมคะ/ครับ"}
+    - {en: "Do you have a minute?", th: "ว่างสักครู่ไหมคะ/ครับ"}
+    - {en: "Sorry to bother you, but I have a question.", th: "ขอโทษที่รบกวน มีเรื่องจะถามค่ะ/ครับ"}
+  caption: "ขอให้เพื่อนร่วมงานช่วยแบบสุภาพ ไม่สั่ง ไม่เกรงใจจนพูดไม่ออก\nฟังเสียงอ่านแล้วฝึกต่อ {link}"
+  more:
+    - stem: "Could you ____ me with this box?"
+      choices:
+        - {t: "help", why: "ขอให้ช่วย ใช้ ==help someone with something=="}
+        - {t: "support", why: "support ใช้กับการสนับสนุน ไม่ใช่ช่วยยกของ"}
+        - {t: "assist to", why: "หลัง assist ไม่ใช้ to แบบนี้"}
+        - {t: "helping", why: "หลัง could you ใช้กริยารูปเดิม"}
+    - stem: "Sorry to ____ you, but where is the printer?"
+      choices:
+        - {t: "bother", why: "ขอโทษที่รบกวน ใช้ ==sorry to bother you=="}
+        - {t: "disturbing", why: "หลัง to ใช้กริยารูปเดิม"}
+        - {t: "annoyed", why: "annoyed ไม่ใช่สำนวนขอโทษที่รบกวน"}
+        - {t: "trouble with", why: "trouble with you ไม่ใช่โครงสร้างที่ใช้"}
+    - stem: "Would you mind ____ this for me?"
+      choices:
+        - {t: "checking", why: "หลัง would you mind ใช้ ==-ing=="}
+        - {t: "to check", why: "mind ไม่ตามด้วย to + กริยา"}
+        - {t: "check", why: "หลัง mind ต้องเติม -ing"}
+        - {t: "checked", why: "หลัง mind ไม่ใช้รูปอดีต"}
+    - stem: "Thanks, I really ____ it."
+      choices:
+        - {t: "appreciate", why: "ขอบคุณจริง ๆ ใช้ ==I really appreciate it=="}
+        - {t: "thank", why: "thank it ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "grateful", why: "grateful เป็นคุณศัพท์ ต้องเป็น I'm grateful"}
+        - {t: "welcome", why: "welcome ใช้ตอบคำขอบคุณ"}
+
+- id: mk-tip-0008
+  type: tip
+  course: a2
+  topic: a-an-sound
+  status: approved
+  head: "เทคนิค 30 วินาที · a หรือ an"
+  note: "เลือกจาก ==เสียง== ไม่ใช่ตัวอักษร · an hour (h ไม่ออกเสียง) · ++a university++ (ขึ้นต้นเสียง ยู)"
+  lines:
+    - {en: "I waited for an hour.", th: "ฉันรอหนึ่งชั่วโมง"}
+    - {en: "She is a university student.", th: "เธอเป็นนักศึกษามหาวิทยาลัย"}
+  caption: "ครูสอนว่าหน้าสระใช้ an แต่บางคำดูแค่ตัวอักษรแล้วพลาด\nลองใช้เทคนิคนี้ 4 ข้อ {link}"
+  more:
+    - stem: "It was ____ honour to meet you."
+      choices:
+        - {t: "an", why: "honour ไม่ออกเสียง h ขึ้นต้นด้วยเสียงสระ ใช้ ==an=="}
+        - {t: "a", why: "ฟังที่เสียง ไม่ใช่ตัวอักษร h"}
+        - {t: "any", why: "any ไม่ใช้กับคำนามเอกพจน์ในประโยคบอกเล่า"}
+        - {t: "one", why: "one honour ไม่ใช้ในสำนวนนี้"}
+    - stem: "He has ____ useful app for learning words."
+      choices:
+        - {t: "a", why: "useful ขึ้นต้นด้วยเสียง ยู ใช้ ==a=="}
+        - {t: "an", why: "แม้ขึ้นต้นด้วย u แต่เสียงเป็น ยู ใช้ a"}
+        - {t: "some", why: "some useful app ผิด app เป็นเอกพจน์"}
+        - {t: "any", why: "any ไม่ใช้ในประโยคบอกเล่าแบบนี้"}
+    - stem: "Can I have ____ orange juice, please?"
+      choices:
+        - {t: "an", why: "orange ขึ้นต้นด้วยเสียงสระ ใช้ ==an=="}
+        - {t: "a", why: "หน้าเสียงสระใช้ an"}
+        - {t: "many", why: "orange juice นับเป็นแก้วเดียว ไม่ใช้ many"}
+        - {t: "one an", why: "ซ้อนคำผิดไวยากรณ์"}
+    - stem: "She works for ____ European company."
+      choices:
+        - {t: "a", why: "European ขึ้นต้นด้วยเสียง ยู ใช้ ==a=="}
+        - {t: "an", why: "ตัวแรกเป็น E แต่เสียงเป็น ยู ใช้ a"}
+        - {t: "the", why: "ยังไม่รู้ว่าบริษัทไหน ใช้ a"}
+        - {t: "some", why: "company เป็นเอกพจน์ ใช้ some ไม่ได้"}
+
+- id: mk-recap-0008
+  type: recap
+  course: a2
+  topic: weekly-recap
+  status: approved
+  head: "สรุปสัปดาห์นี้ · เฉลยโจทย์"
+  note: "เฉลยวันจันทร์ ==was built== · วันพฤหัส ==should== · ลองวัดระดับฟรี 20 นาที"
+  caption: "สัปดาห์นี้เราฝึกประโยคถูกกระทำ คำว่า convenient doesn't should/must ขอความช่วยเหลือ และ a/an\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}"

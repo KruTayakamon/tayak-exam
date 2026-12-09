@@ -1,0 +1,167 @@
+# โพสต์สัปดาห์ 28 ธ.ค. 2569 – 3 ม.ค. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+@ quiz a2 used-to | โจทย์วันจันทร์ · เมื่อก่อนเคยทำ
+stem: I ____ play football every weekend, but now I don't.
+= used to | นิสัยในอดีตที่ตอนนี้เลิกแล้ว ใช้ ==used to + กริยารูปเดิม==
+- use to | ประโยคบอกเล่าต้องเป็น used to มี d
+- was used to | be used to แปลว่าคุ้นเคยกับ ความหมายต่างกัน
+- am used to | am used to แปลว่าตอนนี้คุ้นเคย ไม่ใช่เคยทำ
+cap: ปลายปีแบบนี้ชอบนึกถึงเรื่องเก่า ๆ ประโยค "เมื่อก่อนเคย..." พูดอย่างไรดี\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q Did you ____ live in Chiang Mai?
+= use to | หลัง did ใช้ ==use to== ไม่มี d
+- used to | หลัง did ไม่ใส่ d ซ้ำ
+- using to | using to ไม่ใช้ในภาษาอังกฤษ
+- uses to | หลัง did ใช้กริยารูปเดิมเสมอ
+Q She didn't use to ____ coffee.
+= drink | หลัง used to ใช้ ==กริยารูปเดิม==
+- drinking | หลัง use to ไม่ใช้ -ing
+- drank | หลัง to ไม่ใช้รูปอดีต
+- drinks | หลัง to ไม่เติม s
+Q There ____ a cinema here, but it closed.
+= used to be | สิ่งที่เคยมีแต่ตอนนี้ไม่มีแล้ว ==used to be==
+- use to be | ประโยคบอกเล่าต้องมี d
+- was used to be | was กับ used to ซ้อนกันไม่ได้
+- used to being | หลัง used to ใช้กริยารูปเดิม
+Q My grandmother used to ____ me stories every night.
+= tell | used to + ==tell== เล่าให้ฟังเป็นประจำ
+- telling | หลัง used to ใช้กริยารูปเดิม
+- told | หลัง to ไม่ใช้รูปอดีต
+- say | say ไม่ตามด้วยคนแล้วตามด้วยเรื่อง
+
+@ word a2 new-year | คำศัพท์ปีใหม่ · ตั้งเป้าหมาย
+word: resolution
+pos: (noun)
+th: สิ่งที่ตั้งใจจะทำ (โดยเฉพาะตอนปีใหม่)
+ex: My New Year's resolution is to read one book a month.
+exth: ปีใหม่นี้ฉันตั้งใจว่าจะอ่านหนังสือเดือนละเล่ม
+cap: ปีใหม่ตั้งใจจะทำอะไรบ้าง คำนี้ใช้คุยกันทุกต้นปี\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}
+Q What's your New Year's ____ this year?
+= resolution | สิ่งที่ตั้งใจทำช่วงปีใหม่ ใช้ ==resolution==
+- solution | solution แปลว่าทางแก้ปัญหา
+- revolution | revolution แปลว่าการปฏิวัติ
+- decision | decision แปลว่าการตัดสินใจ ไม่ใช่สำนวนปีใหม่
+Q I ____ a resolution to exercise more.
+= made | ตั้งความตั้งใจ ใช้ ==make a resolution==
+- did | do a resolution ไม่ใช้ในภาษาอังกฤษ
+- took | take a resolution ไม่ใช้กันในภาษาอังกฤษทั่วไป
+- got | get a resolution ไม่ใช่สำนวนนี้
+Q Most people ____ their resolutions by February.
+= break | ทำไม่ได้ตามที่ตั้งใจ ใช้ ==break a resolution==
+- lose | lose a resolution ไม่ใช่สำนวนที่ใช้
+- miss | miss ใช้กับรถหรือโอกาส ไม่ใช่ความตั้งใจ
+- fail | fail ตามด้วยการสอบหรือ to + กริยา ไม่ใช่ resolution
+Q This year I want ____ more vegetables.
+= to eat | หลัง want ใช้ ==to + กริยา==
+- eating | หลัง want ไม่ใช้ -ing
+- eat | ขาด to หลัง want
+- eaten | หลัง want ไม่ใช้รูปที่สาม
+
+@ trap a2 did-past | จุดที่คนไทยพลาดบ่อย
+wrong: Did you went to the party?
+right: Did you go to the party?
+note: มี ==did== แล้ว กริยาหลักกลับเป็น ++รูปเดิม++ เพราะ did บอกอดีตไปแล้ว
+cap: did บอกอดีตแล้ว ไม่ต้องเปลี่ยนกริยาซ้ำอีกรอบ\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}
+Q Did she ____ the email?
+= send | หลัง did ใช้ ==กริยารูปเดิม==
+- sent | หลัง did ไม่ใช้รูปอดีตซ้ำ
+- sends | หลัง did ไม่เติม s
+- sending | หลัง did ไม่ใช้ -ing
+Q I didn't ____ him at the meeting.
+= see | หลัง didn't ใช้ ==กริยารูปเดิม==
+- saw | หลัง didn't ไม่ใช้รูปอดีต
+- seen | seen ใช้กับ have/has
+- seeing | หลัง didn't ไม่ใช้ -ing
+Q Where ____ you buy that bag?
+= did | ถามเรื่องที่ซื้อไปแล้ว ใช้ ==did==
+- do | do ใช้ถามเรื่องปัจจุบันหรือเป็นประจำ
+- were | were ใช้กับคุณศัพท์หรือ -ing ไม่ใช้กับ buy
+- have | have you buy ผิด ต้องเป็น have you bought
+Q He ____ come to work yesterday because he was sick.
+= didn't | ปฏิเสธในอดีต ใช้ ==didn't + กริยารูปเดิม==
+- doesn't | doesn't เป็นปัจจุบัน ไม่ตรงกับ yesterday
+- wasn't | wasn't come ผิด ไม่ใช้ was กับกริยารูปเดิม
+- not | ขาดกริยาช่วย ต้องเป็น didn't
+
+@ quiz b1 relative-who-which | โจทย์วันพฤหัส · who หรือ which
+stem: The woman ____ lives next door is a nurse.
+= who | ขยายคน ใช้ ==who==
+- which | which ใช้ขยายสิ่งของหรือสัตว์
+- what | what ใช้ขยายคำนามข้างหน้าแบบนี้ไม่ได้
+- whose | whose ใช้บอกความเป็นเจ้าของ ต้องมีคำนามตามหลัง
+cap: เล่าถึงคนหรือของในประโยคเดียว ต้องเลือกคำเชื่อมให้ถูก\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q This is the phone ____ I bought last week.
+= which | ขยายสิ่งของ ใช้ ==which== (หรือ that)
+- who | who ใช้ขยายคนเท่านั้น
+- what | what ใช้แบบนี้หลังคำนามไม่ได้
+- where | where ใช้ขยายสถานที่
+Q That's the man ____ car was stolen.
+= whose | รถของผู้ชายคนนั้น ใช้ ==whose + คำนาม==
+- who | who's car ไม่ได้ ต้องใช้ whose บอกความเป็นเจ้าของ
+- which | which ไม่ใช้บอกเจ้าของที่เป็นคน
+- his | his ทำให้ประโยคต่อกันไม่ได้
+Q The hotel ____ we stayed was near the beach.
+= where | ขยายสถานที่ที่เราพัก ใช้ ==where==
+- which | which ต้องมี at ท้าย เช่น which we stayed at
+- who | who ใช้ขยายคน ไม่ใช้กับสถานที่
+- what | what ใช้หลังคำนามแบบนี้ไม่ได้
+Q Do you know anyone ____ speaks Korean?
+= who | ขยายคน anyone ใช้ ==who==
+- which | which ใช้กับสิ่งของ
+- whom | whom ใช้เป็นกรรม แต่ตรงนี้เป็นประธานของ speaks
+- whose | whose ต้องมีคำนามตามหลังเสมอ เช่น whose car
+
+@ class a2 ordering-food | 3 ประโยคสั่งอาหาร ใช้ได้ทุกร้าน
+L Could I see the menu, please? | ขอดูเมนูหน่อยค่ะ/ครับ
+L I'd like the chicken salad, please. | ขอสลัดไก่ค่ะ/ครับ
+L Could we have the bill, please? | ขอเช็กบิลด้วยค่ะ/ครับ
+cap: ไปเที่ยวต่างประเทศช่วงปีใหม่ หรือพาเพื่อนต่างชาติไปกิน 3 ประโยคนี้ใช้ได้ตั้งแต่นั่งจนจ่ายเงิน\nฟังเสียงอ่านแล้วฝึกต่อ {link}
+Q ____ like a glass of water, please.
+= I'd | ขออย่างสุภาพ ใช้ ==I'd like==
+- I | I like แปลว่าชอบ ไม่ใช่การขอ
+- I'm | I'm like ไม่ใช้สั่งอาหาร
+- I will | I will like ไม่ใช้สั่งอาหาร
+Q "Are you ready to order?" "Yes, I'll ____ the fish."
+= have | สั่งอาหาร ใช้ ==I'll have==
+- eat | I'll eat ฟังเหมือนบอกแผน ไม่ใช่การสั่ง
+- take it | take it the fish ผิดโครงสร้าง
+- want to | want to the fish ขาดกริยา
+Q Can I ____ by card?
+= pay | จ่ายเงินด้วยบัตร ใช้ ==pay by card==
+- buy | buy by card ไม่ใช้กัน
+- spend | spend by card ไม่ใช้กัน
+- cost | cost เป็นราคาของ ไม่ใช่การจ่าย
+Q Could you ____ me some more rice, please?
+= bring | ขอให้นำมาให้ ใช้ ==bring==
+- take | take แปลว่าเอาไป ทิศทางตรงข้าม
+- carry | carry แปลว่าถือ ไม่ใช่ขอให้นำมา
+- borrow | borrow แปลว่ายืม ไม่ใช่การขอของกิน
+
+@ tip a2 fun-funny | เทคนิค 30 วินาที · fun หรือ funny
+note: สนุก ใช้ ==fun== · ตลกทำให้หัวเราะ ใช้ ++funny++
+L The party was really fun. | งานเลี้ยงสนุกมาก
+L He told a funny joke. | เขาเล่ามุกตลก
+cap: เที่ยวมาสนุกแต่บอกว่า It was funny ฝรั่งจะงงว่าตลกตรงไหน\nลองใช้เทคนิคนี้ 4 ข้อ {link}
+Q We had a lot of ____ at the beach.
+= fun | สนุกมาก ใช้ ==have fun==
+- funny | funny เป็นคุณศัพท์ ใช้หลัง a lot of ไม่ได้
+- funs | fun เป็นคำนามนับไม่ได้ ไม่เติม s
+- funnies | ไม่ใช้รูปนี้ในความหมายนี้
+Q That video is so ____. I couldn't stop laughing.
+= funny | ทำให้หัวเราะ ใช้ ==funny==
+- fun | fun แปลว่าสนุก ไม่ได้แปลว่าตลก
+- funnily | เป็นคำวิเศษณ์ ใช้หลัง is so ไม่ได้
+- fan | fan แปลว่าแฟนคลับหรือพัดลม
+Q Learning English can be ____!
+= fun | เรียนแล้วสนุก ใช้ ==fun==
+- funny | funny ฟังเหมือนการเรียนเป็นเรื่องตลก
+- funnier | เป็นขั้นกว่า ไม่มีอะไรเทียบ
+- fans | fans ไม่ใช่คุณศัพท์
+Q She has a ____ way of telling stories.
+= funny | เล่าเรื่องแล้วคนหัวเราะ ใช้ ==funny==
+- fun | ใช้ได้บ้างแต่ความหมายคือสนุก ไม่ใช่ตลก
+- funniest | ขั้นสุดใช้กับ the ไม่ใช้กับ a
+- funly | ไม่มีคำนี้ในภาษาอังกฤษ
+
+@ recap a2 weekly-recap | สรุปสัปดาห์นี้ · เฉลยโจทย์
+note: เฉลยวันจันทร์ ==used to== · วันพฤหัส ==who== · ลองวัดระดับฟรี 20 นาที
+cap: สัปดาห์นี้เราฝึก used to คำว่า resolution did + กริยารูปเดิม who/which สั่งอาหาร และ fun/funny\nเริ่มปีใหม่ด้วยการเรียนวันละ 20 นาที เริ่มได้ที่ {link}

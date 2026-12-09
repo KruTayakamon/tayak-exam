@@ -1,0 +1,168 @@
+# โพสต์สัปดาห์ 14–20 ธ.ค. 2569 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+# คอมเมนต์แรกมีเฉลยอัตโนมัติ · ลำดับ: จ. quiz · อ. word · พ. trap · พฤ. quiz · ศ. class · ส. tip · อา. recap
+
+@ quiz b1 present-perfect-for-since | โจทย์วันจันทร์ · for หรือ since
+stem: I have worked here ____ 2019.
+= since | ตามด้วย ==จุดเริ่มต้น== เช่น ปี วัน เดือน ใช้ since
+- for | for ตามด้วยระยะเวลา เช่น for five years ไม่ใช่ปีที่เริ่ม
+- from | from ต้องมีคู่ เช่น from 2019 to 2023 ใช้กับ have worked ลอย ๆ ไม่ได้
+- in | in 2019 บอกจุดในอดีต ใช้กับ past simple ไม่ใช้กับ have worked
+cap: ทำงานที่นี่มาตั้งแต่ปี 2019 พูดเป็นภาษาอังกฤษว่าอย่างไร\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q We have lived in Chiang Mai ____ ten years.
+= for | ten years เป็น ==ระยะเวลา== ใช้ for
+- since | since ต้องตามด้วยจุดเริ่ม เช่น since 2016
+- during | during ใช้กับช่วงเหตุการณ์ เช่น during the trip
+- ago | ago ใช้กับ past simple เช่น ten years ago
+Q She hasn't called me ____ last Friday.
+= since | last Friday เป็น ==จุดเริ่มต้น== ใช้ since
+- for | for ใช้กับระยะเวลา ไม่ใช้กับวันที่เจาะจง
+- ago | ago ต้องอยู่หลังระยะเวลา และใช้กับอดีตธรรมดา
+- before | before last Friday แปลว่าก่อนวันศุกร์ ความหมายไม่ตรง
+Q I ____ him for a long time. We were at school together.
+= have known | รู้จักมาจนถึงตอนนี้ ใช้ ==have + ช่อง 3==
+- know | know ล้วนไม่บอกว่ารู้จักมานานแค่ไหน ใช้กับ for ไม่ได้
+- am knowing | know ไม่ใช้รูป -ing
+- knew | knew บอกว่าเคยรู้จักแต่จบไปแล้ว ไม่ตรงกับยังรู้จักอยู่
+Q How long ____ you been a nurse?
+= have | ถามระยะเวลาจนถึงตอนนี้ ใช้ ==How long have you been==
+- did | did ใช้กับเรื่องที่จบแล้ว และต้องตามด้วย be ไม่ใช่ been
+- are | are ใช้กับ been ไม่ได้
+- were | were ใช้กับ been ไม่ได้
+
+@ word b1 work-vocabulary | คำศัพท์ที่ทำงาน · งานที่มีกำหนดส่ง
+word: deadline
+pos: (noun)
+th: กำหนดส่ง เส้นตาย
+ex: The deadline for the report is Friday at 5 p.m.
+exth: กำหนดส่งรายงานคือวันศุกร์ 5 โมงเย็น
+cap: งานล้นมือ ต้องคุยเรื่องกำหนดส่งกับหัวหน้า คำนี้ใช้บ่อยที่สุด\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}
+Q We need to finish this by Monday. That's the ____.
+= deadline | วันที่ต้องส่งงาน เรียกว่า ==deadline==
+- headline | headline คือหัวข่าว ไม่ใช่กำหนดส่ง
+- timeline | timeline คือลำดับเวลาของเหตุการณ์ทั้งหมด
+- lifeline | lifeline คือสิ่งที่ช่วยชีวิตหรือที่พึ่ง
+Q I'm afraid we can't ____ the deadline. Can we have two more days?
+= meet | ส่งทันกำหนด ใช้คู่คำ ==meet the deadline==
+- catch | catch the deadline ไม่ใช่คู่คำที่ใช้กัน
+- reach | reach ใช้กับเป้าหมายหรือสถานที่ ไม่ใช้กับ deadline
+- arrive | arrive ต้องมี at และใช้กับสถานที่
+Q She worked late because she didn't want to ____ the deadline.
+= miss | ส่งไม่ทัน ใช้ ==miss the deadline==
+- lose | lose the deadline ไม่ใช้ในภาษาอังกฤษ
+- forget | forget ใช้ได้ แต่ทำงานดึกเพราะกลัวส่งไม่ทัน ต้องเป็น miss
+- pass | pass the deadline ไม่ใช่วิธีพูดว่าส่งไม่ทัน
+Q Could we ____ the deadline to next Wednesday?
+= extend | ขยายเวลาส่งออกไป ใช้ ==extend the deadline==
+- expand | expand ใช้กับขนาดหรือธุรกิจ ไม่ใช้กับเวลาส่งงาน
+- grow | grow ใช้กับสิ่งที่โตขึ้นเอง
+- long | long เป็นคุณศัพท์ ใช้เป็นกริยาไม่ได้
+
+@ trap a2 very-much | จุดที่คนไทยพลาดบ่อย
+wrong: I very like this song.
+right: I really like this song.
+note: very ใช้ขยาย ==คุณศัพท์== (very good) · กับกริยา like ใช้ ++really like++ หรือ like ... very much
+cap: ชอบมาก ๆ แปลตรงตัวแล้วผิดทันที คนไทยพูดประโยคนี้กันบ่อยมาก\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}
+Q I ____ enjoyed the dinner last night.
+= really | ขยายกริยา enjoyed ใช้ ==really== วางหน้ากริยา
+- very | very ขยายกริยาโดยตรงไม่ได้
+- very much | very much ต้องอยู่ท้ายประโยค ไม่วางหน้ากริยา
+- so much | so much ไม่วางหน้ากริยาแบบนี้
+Q Thank you ____ for your help.
+= very much | ขอบคุณมาก ใช้ ==thank you very much==
+- very | thank you very ขาดคำว่า much
+- really | thank you really ไม่ใช่วิธีพูดขอบคุณ
+- too much | too much แปลว่ามากเกินไป ความหมายผิด
+Q This coffee is ____ hot. Be careful.
+= very | hot เป็นคุณศัพท์ ขยายด้วย ==very== ได้
+- very much | very much ไม่ขยายคุณศัพท์แบบนี้
+- much | much ไม่ขยายคุณศัพท์รูปปกติ
+- really much | really much ไม่ใช้ในภาษาอังกฤษ
+Q I like Thai food ____.
+= a lot | ท้ายประโยคใช้ ==a lot== หรือ very much ได้
+- very | very วางท้ายประโยคเดี่ยว ๆ ไม่ได้
+- really | really ไม่วางท้ายประโยคแบบนี้
+- so | so ท้ายประโยคต้องมีคำขยายต่อ ใช้เดี่ยว ๆ ไม่ได้
+
+@ quiz a2 comparatives | โจทย์วันพฤหัส · ข้อไหนถูก
+stem: This phone is ____ than my old one.
+= cheaper | cheap เป็นคำสั้น เติม ==-er== ได้เลย ไม่ต้องมี more
+- more cheaper | ใช้ more ซ้อนกับ -er ไม่ได้ เลือกอย่างใดอย่างหนึ่ง
+- more cheap | คำสั้นพยางค์เดียวไม่ใช้ more
+- cheapest | -est ใช้เปรียบเทียบตั้งแต่ 3 สิ่ง และต้องมี the
+cap: ราคาถูกกว่า ภาษาอังกฤษใช้คำไหน คนส่วนใหญ่ตอบข้อนี้ผิด\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q The second hotel was ____ than the first one.
+= more comfortable | คำยาวหลายพยางค์ใช้ ==more + คุณศัพท์==
+- comfortabler | คำยาวเติม -er ไม่ได้
+- more comfortabler | ใช้ more กับ -er พร้อมกันไม่ได้
+- most comfortable | most ใช้กับขั้นสูงสุด ไม่ใช้กับ than
+Q My brother is ____ than me.
+= taller | tall คำสั้น เติม ==-er==
+- more tall | คำสั้นพยางค์เดียวไม่ใช้ more
+- tallest | ขั้นสูงสุดใช้กับ than ไม่ได้
+- more taller | more ซ้อนกับ -er ไม่ได้
+Q Today is ____ than yesterday.
+= better | good เปลี่ยนรูปเป็น ==better== ไม่เติม -er
+- gooder | good ไม่เติม -er
+- more good | good ไม่ใช้ more
+- best | best เป็นขั้นสูงสุด ใช้กับ than ไม่ได้
+Q The bus is slow, but walking is even ____.
+= slower | เติม -er แล้วใช้ ==even== เน้นว่ายิ่งกว่า
+- more slow | slow เป็นคำสั้น ใช้ -er
+- slowest | ประโยคเทียบสองอย่าง ไม่ใช่ขั้นสูงสุด
+- slowly | slowly เป็นคำวิเศษณ์ ใช้หลัง is แบบนี้ไม่ได้
+
+@ class b1 phone-calls | 3 ประโยคคุยโทรศัพท์ ใช้ได้ทันที
+L Hello, this is Nok speaking. | สวัสดีค่ะ นกพูดค่ะ
+L Could I speak to Mr. Lee, please? | ขอสายคุณลีหน่อยได้ไหมคะ
+L Can I leave a message? | ฝากข้อความไว้ได้ไหม
+cap: รับสายภาษาอังกฤษแล้วใจเต้น 3 ประโยคนี้ช่วยให้คุยได้ไม่สะดุด\nฟังเสียงอ่านแล้วฝึกต่อ {link}
+Q "Hello, ____ Somchai speaking."
+= this is | แนะนำตัวทางโทรศัพท์ใช้ ==this is==
+- I am | I am ใช้แนะนำตัวต่อหน้า ทางโทรศัพท์ไม่นิยม
+- here is | here is ใช้ตอนยื่นของให้ ไม่ใช้รับสาย
+- it's me | it's me ใช้กับคนที่รู้จักกันแล้วเท่านั้น
+Q "Could you ____ on, please? I'll get her."
+= hold | ถือสายรอสักครู่ ใช้ ==hold on==
+- wait up | wait up แปลว่ารอคนที่เดินตามหลัง
+- keep up | keep up แปลว่าตามให้ทัน
+- stay in | stay in แปลว่าอยู่บ้าน
+Q "I'm sorry, he's not here. Would you like to ____ a message?"
+= leave | ฝากข้อความ ใช้ ==leave a message==
+- put | put a message ไม่ใช่วิธีพูดว่าฝากข้อความ
+- give | give a message ใช้ตอนส่งต่อข้อความ ไม่ใช่ฝาก
+- send | send a message แปลว่าส่งข้อความ เช่น ทางแชต
+Q "Sorry, the line is bad. Can I ____ you back later?"
+= call | โทรกลับ ใช้ ==call you back==
+- phone to | phone ไม่ต้องมี to
+- return | return you back ซ้ำความหมาย และไม่ใช่สำนวนนี้
+- ring to | ring ไม่ต้องมี to
+
+@ tip a2 prepositions-time | เทคนิค 30 วินาที · in on at
+note: เวลาเป็นจุด ==at 7 p.m.== · วันหรือวันที่ ++on Monday++ · เดือน ปี ช่วงยาว in May · in 2027
+L The class starts at 9 a.m. | at กับเวลาที่เป็นจุด
+L My birthday is on 5 June. | on กับวันที่
+cap: in on at แค่ 3 คำแต่ทำคนงงมาทั้งชีวิต จำแบบเล็ก กลาง ใหญ่\nลองใช้เทคนิคนี้ 4 ข้อ {link}
+Q The shop closes ____ 9 p.m.
+= at | เวลาเป็นจุดบนนาฬิกา ใช้ ==at==
+- on | on ใช้กับวัน ไม่ใช้กับเวลา
+- in | in ใช้กับเดือน ปี หรือช่วงยาว
+- by at | by at ไม่ใช้ในภาษาอังกฤษ
+Q I'll see you ____ Saturday.
+= on | วันในสัปดาห์ใช้ ==on==
+- at | at ใช้กับเวลาเป็นจุด
+- in | in ใช้กับช่วงยาวกว่าวัน
+- to | to ไม่ใช้บอกเวลานัด
+Q We moved to Bangkok ____ 2020.
+= in | ปีที่เกิดเหตุการณ์ใช้ ==in==
+- on | on ใช้กับวันหรือวันที่
+- at | at ใช้กับเวลาเป็นจุด
+- since | since ใช้กับ have + ช่อง 3 ไม่ใช่ moved
+Q I usually read ____ night.
+= at | สำนวนตายตัว ==at night==
+- in | in the night ใช้กับคืนใดคืนหนึ่ง ไม่ใช่ประจำ
+- on | on night ไม่ใช้ในภาษาอังกฤษ
+- by | by night ไม่ใช้กับการทำเป็นประจำแบบนี้
+
+@ recap b1 weekly-recap | สรุปสัปดาห์นี้ · เฉลยโจทย์
+note: เฉลยวันจันทร์ ==since== · วันพฤหัส ==cheaper== · ลองวัดระดับฟรี 20 นาที
+cap: สัปดาห์นี้เราฝึก for/since กำหนดส่งงาน really like การเปรียบเทียบ คุยโทรศัพท์ และ in on at\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}

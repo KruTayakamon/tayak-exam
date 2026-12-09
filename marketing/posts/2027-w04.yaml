@@ -1,0 +1,236 @@
+# โพสต์สัปดาห์ 25–31 ม.ค. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+- id: mk-quiz-0020
+  type: quiz
+  course: b1
+  topic: reported-speech
+  status: approved
+  head: "โจทย์วันจันทร์ · เล่าว่าเขาพูดอะไร"
+  stem: "She said that she ____ tired."
+  choices:
+    - {t: "was", why: "เล่าคำพูดในอดีต ถอยกาลหนึ่งขั้น ==is → was=="}
+    - {t: "is", why: "หลัง said มักถอยกาลเป็นอดีต"}
+    - {t: "were", why: "ประธาน she ใช้ was"}
+    - {t: "has", why: "has tired ผิดโครงสร้าง"}
+  caption: "เพื่อนพูดอะไรมา แล้วเราเล่าต่อให้คนอื่นฟัง ต้องเปลี่ยนรูปกริยาด้วย\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "He told me he ____ call me later."
+      choices:
+        - {t: "would", why: "will เปลี่ยนเป็น ==would== เมื่อเล่าต่อ"}
+        - {t: "will", why: "หลัง told มักถอย will เป็น would"}
+        - {t: "can", why: "can เปลี่ยนความหมายเป็นทำได้"}
+        - {t: "is", why: "is call ผิดโครงสร้าง"}
+    - stem: "\"I can swim.\" → She said she ____ swim."
+      choices:
+        - {t: "could", why: "can เปลี่ยนเป็น ==could=="}
+        - {t: "can", why: "หลัง said มักถอย can เป็น could"}
+        - {t: "could to", why: "หลัง could ไม่มี to"}
+        - {t: "able", why: "ขาดทั้ง was และ to จึงไม่ครบประโยค"}
+    - stem: "They asked me where I ____."
+      choices:
+        - {t: "lived", why: "คำถามที่เล่าต่อ เรียงแบบประโยคบอกเล่า ==where I lived=="}
+        - {t: "did I live", why: "ไม่สลับเป็นรูปคำถามเมื่อเล่าต่อ"}
+        - {t: "do I live", why: "ไม่สลับเป็นรูปคำถาม และต้องถอยกาล"}
+        - {t: "I live", why: "มีประธาน I ซ้ำสองครั้ง และต้องถอยกาล"}
+    - stem: "She ____ me that the shop was closed."
+      choices:
+        - {t: "told", why: "มีคนฟังตามหลัง ใช้ ==told me=="}
+        - {t: "said", why: "said me ผิด ต้องเป็น said to me"}
+        - {t: "spoke", why: "spoke me ผิดโครงสร้าง"}
+        - {t: "talked", why: "talked me ผิดโครงสร้าง"}
+
+- id: mk-word-0010
+  type: word
+  course: b1
+  topic: reliable
+  status: approved
+  head: "คำศัพท์งาน · ไว้ใจได้"
+  word: "reliable"
+  pos: "(adjective)"
+  th: "เชื่อถือได้ ไว้ใจได้"
+  example: "She is a reliable colleague. She always finishes on time."
+  example_th: "เธอเป็นเพื่อนร่วมงานที่ไว้ใจได้ ส่งงานตรงเวลาเสมอ"
+  caption: "ชมเพื่อนร่วมงาน เขียนจดหมายแนะนำ หรือรีวิวสินค้า คำนี้ใช้ได้หมด\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}"
+  more:
+    - stem: "This car is old but very ____."
+      choices:
+        - {t: "reliable", why: "ใช้งานได้ไม่เสีย ไว้ใจได้ ใช้ ==reliable=="}
+        - {t: "reliability", why: "reliability เป็นคำนาม ใช้หลัง very ไม่ได้"}
+        - {t: "rely", why: "rely เป็นกริยา ใช้หลัง very ไม่ได้"}
+        - {t: "relied", why: "relied เป็นรูปอดีต ไม่ใช่คุณศัพท์"}
+    - stem: "You can ____ on him. He never lets people down."
+      choices:
+        - {t: "rely", why: "พึ่งพาได้ ใช้ ==rely on=="}
+        - {t: "reliable", why: "reliable เป็นคุณศัพท์ ใช้หลัง can ไม่ได้"}
+        - {t: "trust", why: "trust on ผิด trust ไม่ใช้ on"}
+        - {t: "believe", why: "believe on ผิด ต้องเป็น believe in และความหมายต่างกัน"}
+    - stem: "We need a ____ internet connection for the meeting."
+      choices:
+        - {t: "stable", why: "สัญญาณไม่หลุด ใช้ ==stable connection=="}
+        - {t: "strict", why: "strict แปลว่าเข้มงวด ใช้กับคนหรือกฎ"}
+        - {t: "strong-minded", why: "ใช้กับนิสัยคน ไม่ใช่สัญญาณ"}
+        - {t: "reliably", why: "เป็นคำวิเศษณ์ ใช้หน้าคำนามไม่ได้"}
+    - stem: "The news came from a ____ source."
+      choices:
+        - {t: "reliable", why: "แหล่งข่าวน่าเชื่อถือ ใช้ ==reliable source=="}
+        - {t: "relying", why: "relying source ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "reliance", why: "reliance เป็นคำนาม ใช้หน้าคำนามแบบนี้ไม่ได้"}
+        - {t: "relied", why: "relied source ไม่ใช้ในภาษาอังกฤษ"}
+
+- id: mk-trap-0011
+  type: trap
+  course: b1
+  topic: explain-to
+  status: approved
+  head: "จุดที่คนไทยพลาดบ่อย"
+  wrong: "Can you explain me this word?"
+  right: "Can you explain this word to me?"
+  note: "explain ไม่ตามด้วยคนทันที · ใช้ ==explain something to someone=="
+  caption: "อธิบายให้ฉันฟังหน่อย ภาษาไทยวางคนไว้ใกล้กริยา ภาษาอังกฤษไม่ได้\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}"
+  more:
+    - stem: "Could you explain the rules ____?"
+      choices:
+        - {t: "to us", why: "อธิบายให้ใครฟัง ใช้ ==to + คน=="}
+        - {t: "us", why: "explain ไม่ตามด้วยคนโดยไม่มี to"}
+        - {t: "for us", why: "explain for us ไม่ใช่โครงสร้างที่ใช้"}
+        - {t: "at us", why: "explain at ไม่ใช้ในภาษาอังกฤษ"}
+    - stem: "Let me ____ how it works."
+      choices:
+        - {t: "explain", why: "อธิบายว่าทำงานอย่างไร ใช้ ==explain how=="}
+        - {t: "explain you", why: "explain ไม่ตามด้วยคนทันที"}
+        - {t: "explain to", why: "explain to how ผิดโครงสร้าง"}
+        - {t: "explaining", why: "หลัง let me ใช้กริยารูปเดิม"}
+    - stem: "She ____ the problem to her manager."
+      choices:
+        - {t: "described", why: "describe ใช้แบบเดียวกัน ==describe something to someone=="}
+        - {t: "described her manager", why: "วางคนหลังกริยาทันทีไม่ได้"}
+        - {t: "said", why: "said the problem to ไม่ใช่วิธีบอกปัญหา"}
+        - {t: "told", why: "told the problem to ไม่ใช้ ต้องเป็น told her manager about"}
+    - stem: "Can you ____ me the way to the station?"
+      choices:
+        - {t: "tell", why: "tell ตามด้วยคนทันทีได้ ==tell me the way=="}
+        - {t: "explain", why: "explain me ผิด ต้องมี to"}
+        - {t: "say", why: "say ไม่ตามด้วยคนทันที ต้องเป็น say to me"}
+        - {t: "describe", why: "describe me ผิด ต้องมี to"}
+
+- id: mk-quiz-0021
+  type: quiz
+  course: b1
+  topic: second-conditional
+  status: approved
+  head: "โจทย์วันพฤหัส · ถ้าฉันเป็นคุณ"
+  stem: "If I ____ you, I would take the job."
+  choices:
+    - {t: "were", why: "ถ้าสมมติเรื่องที่ไม่จริง ใช้ ==If I were=="}
+    - {t: "am", why: "am ใช้กับเรื่องจริงในปัจจุบัน"}
+    - {t: "will be", why: "หลัง if ไม่ใช้ will"}
+    - {t: "be", why: "be เปล่า ๆ ใช้หลัง if I ไม่ได้"}
+  caption: "ให้คำแนะนำแบบนุ่ม ๆ ด้วยประโยค \"ถ้าฉันเป็นคุณ\" ใช้กันบ่อยมากในที่ทำงาน\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "If I had more time, I ____ learn Spanish."
+      choices:
+        - {t: "would", why: "ผลของเรื่องสมมติ ใช้ ==would + กริยารูปเดิม=="}
+        - {t: "will", why: "will ใช้กับเรื่องที่เป็นไปได้จริง"}
+        - {t: "would to", why: "หลัง would ไม่มี to"}
+        - {t: "am", why: "am learn ผิดโครงสร้าง"}
+    - stem: "What would you do if you ____ the lottery?"
+      choices:
+        - {t: "won", why: "สมมติ ใช้ ==อดีต== หลัง if"}
+        - {t: "win", why: "win ใช้กับเงื่อนไขที่เป็นไปได้จริง"}
+        - {t: "would win", why: "หลัง if ไม่ใช้ would"}
+        - {t: "will win", why: "หลัง if ไม่ใช้ will"}
+    - stem: "She would travel more if she ____ so busy."
+      choices:
+        - {t: "weren't", why: "สมมติตรงข้ามความจริง ใช้ ==weren't=="}
+        - {t: "isn't", why: "isn't ใช้กับเรื่องจริง"}
+        - {t: "won't be", why: "หลัง if ไม่ใช้ will"}
+        - {t: "doesn't", why: "doesn't so busy ผิดโครงสร้าง"}
+    - stem: "If we lived near the sea, we ____ swim every day."
+      choices:
+        - {t: "could", why: "ทำได้ถ้าเป็นแบบนั้น ใช้ ==could + กริยารูปเดิม=="}
+        - {t: "can", why: "can ใช้กับเรื่องจริง ไม่ตรงกับ lived"}
+        - {t: "could to", why: "หลัง could ไม่มี to"}
+        - {t: "will can", why: "ไม่ใช้กริยาช่วยสองตัวติดกัน"}
+
+- id: mk-class-0011
+  type: class
+  course: b1
+  topic: opinions-meetings
+  status: approved
+  head: "3 ประโยคแสดงความเห็นในที่ประชุม"
+  lines:
+    - {en: "In my opinion, we should wait.", th: "ในความเห็นของฉัน เราควรรอก่อน"}
+    - {en: "I see your point, but I'm not sure.", th: "เข้าใจที่คุณพูด แต่ฉันยังไม่แน่ใจ"}
+    - {en: "Could I add something here?", th: "ขอเสริมตรงนี้หน่อยได้ไหม"}
+  caption: "อยากพูดในที่ประชุมแต่ไม่กล้าแทรก ใช้ 3 ประโยคนี้ฟังสุภาพและมั่นใจ\nฟังเสียงอ่านแล้วฝึกต่อ {link}"
+  more:
+    - stem: "____ my opinion, the plan is too expensive."
+      choices:
+        - {t: "In", why: "ในความเห็นของฉัน ใช้ ==In my opinion=="}
+        - {t: "On", why: "on my opinion ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "For", why: "for my opinion ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "By", why: "by my opinion ไม่ใช้ในภาษาอังกฤษ"}
+    - stem: "I ____ with you on this point."
+      choices:
+        - {t: "agree", why: "เห็นด้วย ใช้ ==agree with=="}
+        - {t: "am agree", why: "agree เป็นกริยา ไม่ต้องมี am"}
+        - {t: "agreed to", why: "agreed to you ผิด และไม่ตรงกับปัจจุบัน"}
+        - {t: "same", why: "same with you ไม่ใช่ประโยคเต็ม"}
+    - stem: "Sorry to ____, but can I ask a question?"
+      choices:
+        - {t: "interrupt", why: "ขอโทษที่แทรก ใช้ ==sorry to interrupt=="}
+        - {t: "interrupting", why: "หลัง to ใช้กริยารูปเดิม"}
+        - {t: "cut", why: "sorry to cut ไม่ครบความหมาย"}
+        - {t: "break", why: "sorry to break ไม่ใช่สำนวนนี้"}
+    - stem: "That's a good ____. Let's try it."
+      choices:
+        - {t: "idea", why: "ไอเดียดี ใช้ ==That's a good idea=="}
+        - {t: "think", why: "think เป็นกริยา ใช้หลัง a good ไม่ได้"}
+        - {t: "opinions", why: "หลัง a good ต้องเป็นเอกพจน์ และความหมายไม่ตรง"}
+        - {t: "mind", why: "a good mind ไม่ใช่ความหมายนี้"}
+
+- id: mk-tip-0010
+  type: tip
+  course: b1
+  topic: remember-to-ing
+  status: approved
+  head: "เทคนิค 30 วินาที · remember"
+  note: "==remember to + กริยา== = อย่าลืมทำ (ยังไม่ได้ทำ) · ++remember + -ing++ = จำได้ว่าเคยทำแล้ว"
+  lines:
+    - {en: "Remember to lock the door.", th: "อย่าลืมล็อกประตูนะ"}
+    - {en: "I remember meeting her in 2020.", th: "ฉันจำได้ว่าเคยเจอเธอปี 2020"}
+  caption: "remember ตามด้วย to หรือ -ing ความหมายเปลี่ยนไปเลย\nลองใช้เทคนิคนี้ 4 ข้อ {link}"
+  more:
+    - stem: "Please remember ____ the lights before you leave."
+      choices:
+        - {t: "to turn off", why: "อย่าลืมทำ ใช้ ==remember to=="}
+        - {t: "turning off", why: "turning off แปลว่าจำได้ว่าเคยปิดแล้ว"}
+        - {t: "turn off", why: "ขาด to หลัง remember"}
+        - {t: "turned off", why: "ไม่ใช้รูปอดีตหลัง remember แบบนี้"}
+    - stem: "I remember ____ this film as a child."
+      choices:
+        - {t: "watching", why: "จำได้ว่าเคยดู ใช้ ==remember + -ing=="}
+        - {t: "to watch", why: "to watch แปลว่าอย่าลืมดู ไม่ตรงกับ as a child"}
+        - {t: "watch", why: "ต้องเป็น -ing หรือ to + กริยา"}
+        - {t: "watched", why: "ไม่ใช้รูปอดีตหลัง remember แบบนี้"}
+    - stem: "Don't forget ____ me when you get there."
+      choices:
+        - {t: "to text", why: "อย่าลืมทำ ใช้ ==forget to=="}
+        - {t: "texting", why: "forget texting แปลว่าลืมว่าเคยส่งแล้ว"}
+        - {t: "text", why: "ขาด to หลัง forget"}
+        - {t: "texted", why: "ไม่ใช้รูปอดีตหลัง forget แบบนี้"}
+    - stem: "He stopped ____ because he was tired."
+      choices:
+        - {t: "working", why: "หยุดทำสิ่งที่ทำอยู่ ใช้ ==stop + -ing=="}
+        - {t: "to work", why: "stop to work แปลว่าหยุดเพื่อไปทำงาน"}
+        - {t: "work", why: "ต้องเป็น -ing หรือ to + กริยา"}
+        - {t: "worked", why: "ไม่ใช้รูปอดีตหลัง stopped"}
+
+- id: mk-recap-0010
+  type: recap
+  course: b1
+  topic: weekly-recap
+  status: approved
+  head: "สรุปสัปดาห์นี้ · เฉลยโจทย์"
+  note: "เฉลยวันจันทร์ ==was== · วันพฤหัส ==were== · ลองวัดระดับฟรี 20 นาที"
+  caption: "สัปดาห์นี้เราฝึกเล่าคำพูดคนอื่น คำว่า reliable explain to ถ้าฉันเป็นคุณ แสดงความเห็นในที่ประชุม และ remember to/-ing\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}"

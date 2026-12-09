@@ -1,0 +1,167 @@
+# โพสต์สัปดาห์ 4–10 ม.ค. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+@ quiz a2 enjoy-ing | โจทย์วันจันทร์ · ชอบทำอะไร
+stem: I really enjoy ____ in the morning.
+= walking | หลัง enjoy ใช้ ==กริยา + -ing==
+- to walk | enjoy ไม่ตามด้วย to + กริยา
+- walk | หลัง enjoy ต้องเติม -ing
+- walked | หลัง enjoy ไม่ใช้รูปอดีต
+cap: บอกงานอดิเรกเป็นภาษาอังกฤษ ประโยคง่ายแต่คนพลาดกันเยอะ\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q Would you mind ____ the window?
+= opening | หลัง mind ใช้ ==กริยา + -ing==
+- to open | mind ไม่ตามด้วย to + กริยา
+- open | หลัง mind ต้องเติม -ing
+- opened | หลัง mind ไม่ใช้รูปอดีต
+Q She decided ____ a new job.
+= to find | หลัง decide ใช้ ==to + กริยา==
+- finding | decide ไม่ตามด้วย -ing
+- find | ขาด to หลัง decide
+- found | หลัง decided ไม่ใช้รูปอดีตซ้ำ
+Q I finished ____ the report at six.
+= writing | หลัง finish ใช้ ==กริยา + -ing==
+- to write | finish ไม่ตามด้วย to + กริยา
+- write | หลัง finish ต้องเติม -ing
+- wrote | หลัง finished ไม่ใช้รูปอดีตซ้ำ
+Q They hope ____ Japan next year.
+= to visit | หลัง hope ใช้ ==to + กริยา==
+- visiting | hope ไม่ตามด้วย -ing
+- visit | ขาด to หลัง hope
+- visited | ไม่ตรงกับ next year และขาด to
+
+@ word b1 attend | คำศัพท์ที่ทำงาน · เข้าร่วม
+word: attend
+pos: (verb)
+th: เข้าร่วม (การประชุม งาน ชั้นเรียน)
+ex: All staff must attend the meeting on Friday.
+exth: พนักงานทุกคนต้องเข้าประชุมวันศุกร์
+cap: คำนี้เจอบ่อยในอีเมลงานและหนังสือเชิญ จุดสำคัญคือไม่ต้องมีบุพบทตามหลัง\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}
+Q I can't ____ the training tomorrow.
+= attend | เข้าร่วมการอบรม ใช้ ==attend + สิ่งที่ไปร่วม==
+- attend to | attend to แปลว่าดูแลจัดการ ความหมายต่างกัน
+- attend at | attend ไม่ใช้ at ตามหลัง
+- join to | join ไม่ใช้ to ตามหลัง
+Q Thank you for your ____ at the workshop.
+= attendance | การเข้าร่วม เป็นคำนาม ==attendance==
+- attend | attend เป็นกริยา ใช้หลัง your ไม่ได้
+- attention | attention แปลว่าความสนใจ
+- attendant | attendant แปลว่าพนักงานบริการ
+Q How many people ____ the conference last year?
+= attended | อดีต last year ใช้ ==attended==
+- attend | ต้องเป็นอดีตเพราะมี last year
+- attended to | attended to แปลว่าดูแลจัดการ
+- were attending in | ไม่มีบุพบท in หลัง attend
+Q Please ____ us know if you can come.
+= let | บอกให้เรารู้ ใช้ ==let us know==
+- make | make us know ไม่ใช้ในภาษาอังกฤษ
+- tell | tell us know ผิดโครงสร้าง
+- allow | allow us know ขาด to
+
+@ trap a2 age | จุดที่คนไทยพลาดบ่อย
+wrong: I have 30 years old.
+right: I am 30 years old.
+note: บอกอายุใช้ ==be== (am/is/are) · ห้ามใช้ ~~have~~ แบบภาษาไทยที่ว่า "มีอายุ"
+cap: ภาษาไทยพูดว่า "มีอายุ 30" แต่ภาษาอังกฤษบอกอายุด้วยกริยา be\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}
+Q How old ____ your daughter?
+= is | ถามอายุใช้ ==be== ลูกสาวคนเดียวใช้ is
+- has | ไม่ใช้ have/has บอกหรือถามอายุ
+- does | does ต้องมีกริยาหลักตามหลัง
+- are | your daughter เป็นเอกพจน์ ใช้ are ไม่ได้
+Q My son ____ seven.
+= is | บอกอายุ ==is + ตัวเลข== ไม่ต้องมี years old ก็ได้
+- has | has seven แปลว่ามีเจ็ดอย่าง ไม่ใช่อายุ
+- have | ไม่ใช้ have บอกอายุ และประธานเป็นเอกพจน์
+- are | my son เป็นเอกพจน์ ใช้ is
+Q I ____ a cold, so I'm staying home.
+= have | เป็นหวัด ใช้ ==have a cold==
+- am | I am a cold ผิดความหมาย ต้องใช้ have
+- feel | feel a cold ไม่ใช่วิธีพูดว่าเป็นหวัด
+- get | get a cold ใช้บอกว่ากำลังจะเป็น ไม่ใช่ตอนนี้
+Q She ____ hungry, so let's eat.
+= is | รู้สึกหิว ใช้ ==be hungry==
+- has | has hungry ผิด ต้องใช้ be
+- hungers | ไม่ใช้ hunger เป็นกริยาบอกว่าหิว
+- have | ไม่ใช้ have กับ hungry และประธานเอกพจน์
+
+@ quiz b1 past-continuous | โจทย์วันพฤหัส · กำลังทำอยู่แล้วโดนขัด
+stem: I ____ dinner when the phone rang.
+= was cooking | เหตุการณ์ยาวที่ถูกขัด ใช้ ==was/were + -ing==
+- cooked | cooked ทำให้ฟังเหมือนทำเสร็จก่อนโทรศัพท์ดัง
+- am cooking | am cooking เป็นปัจจุบัน ไม่ตรงกับ rang
+- was cook | หลัง was ต้องเติม -ing
+cap: เล่าเหตุการณ์ "กำลังทำอยู่ แล้วก็มีอะไรเกิดขึ้น" ต้องใช้ 2 รูปแบบคู่กัน\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}
+Q While we were driving, it ____ to rain.
+= started | เหตุการณ์สั้นที่แทรกเข้ามา ใช้ ==อดีตธรรมดา==
+- was starting | การเริ่มเป็นเหตุการณ์สั้น ไม่ใช้รูป -ing
+- starts | ต้องเป็นอดีตให้ตรงกับ were driving
+- has started | has started ไม่ใช้เล่าเรื่องในอดีตแบบนี้
+Q What ____ you doing at 8 p.m. last night?
+= were | ถามว่ากำลังทำอะไรตอนนั้น ใช้ ==were + -ing==
+- did | did you doing ผิด หลัง did ใช้กริยารูปเดิม
+- are | are เป็นปัจจุบัน ไม่ตรงกับ last night
+- was | ประธาน you ใช้ were
+Q She ____ when I arrived, so I waited.
+= was sleeping | กำลังหลับอยู่ตอนที่ไปถึง ==was sleeping==
+- slept | slept ฟังเหมือนหลับหลังจากเราไปถึง
+- sleeps | ต้องเป็นอดีตให้ตรงกับ arrived
+- was sleep | หลัง was ต้องเติม -ing
+Q They were talking ____ the teacher came in.
+= when | เหตุการณ์สั้นแทรก ใช้ ==when + อดีตธรรมดา==
+- while | while มักตามด้วยเหตุการณ์ยาวที่เป็นรูป -ing
+- during | during ตามด้วยคำนาม ไม่ใช่ประโยค
+- since | since ใช้บอกจุดเริ่มต้นของช่วงเวลา
+
+@ class b1 email-openings | 3 ประโยคเปิดอีเมลงาน ไม่แข็งไม่เกร็ง
+L I hope you're doing well. | หวังว่าคุณสบายดีนะคะ/ครับ
+L I'm writing to ask about the schedule. | เขียนมาเพื่อสอบถามเรื่องตารางเวลา
+L Thank you for your quick reply. | ขอบคุณที่ตอบกลับเร็ว
+cap: เปิดอีเมลไม่ถูกเลยคิดนาน ใช้ 3 ประโยคนี้แล้วค่อยเข้าเรื่อง\nฟังเสียงอ่านแล้วฝึกต่อ {link}
+Q I'm writing ____ you about the meeting.
+= to remind | บอกจุดประสงค์ ใช้ ==I'm writing to + กริยา==
+- for remind | for ไม่ตามด้วยกริยารูปเดิม
+- reminding | I'm writing reminding ไม่ใช้กัน
+- to reminding | หลัง to ใช้กริยารูปเดิม
+Q Thank you ____ getting back to me.
+= for | ขอบคุณสำหรับอะไร ใช้ ==thank you for + -ing==
+- to | thank you to getting ไม่ใช้ในภาษาอังกฤษ
+- about | thank you about ไม่ใช้ในภาษาอังกฤษ
+- of | thank you of ไม่ใช้ในภาษาอังกฤษ
+Q Please find the file ____.
+= attached | ไฟล์แนบมาด้วย ใช้ ==please find attached== หรือ the file attached
+- attach | attach เป็นกริยารูปเดิม ไม่ใช่คุณศัพท์
+- attaching | attaching ไม่ใช้ในสำนวนนี้
+- in attach | in attach ไม่มีในภาษาอังกฤษ
+Q I look forward to ____ from you.
+= hearing | หลัง look forward to ใช้ ==กริยา + -ing==
+- hear | to ตรงนี้เป็นบุพบท ต้องใช้ -ing
+- heard | หลัง to ไม่ใช้รูปอดีต
+- be heard | ความหมายผิด ไม่ได้รอให้คนอื่นได้ยินเรา
+
+@ tip a2 listen-hear | เทคนิค 30 วินาที · listen หรือ hear
+note: ตั้งใจฟัง ใช้ ==listen to== · ได้ยินเอง ไม่ได้ตั้งใจ ใช้ ++hear++
+L I listen to music on the bus. | ฉันฟังเพลงบนรถเมล์ (ตั้งใจฟัง)
+L Did you hear that noise? | ได้ยินเสียงนั้นไหม (ได้ยินเอง)
+cap: listen กับ hear แปลว่าฟังเหมือนกัน แต่ต่างกันที่ตั้งใจหรือไม่ตั้งใจ\nลองใช้เทคนิคนี้ 4 ข้อ {link}
+Q Please ____ carefully to the instructions.
+= listen | ตั้งใจฟัง และมี to ตามหลัง ใช้ ==listen==
+- hear | hear ไม่ใช้กับ to และไม่ได้เน้นการตั้งใจ
+- sound | sound เป็นเสียง ไม่ใช่การฟัง
+- hearing | หลัง please ใช้กริยารูปเดิม
+Q I can't ____ you. Can you speak louder?
+= hear | ไม่ได้ยินเสียง ใช้ ==hear==
+- listen | listen you ผิด และไม่ได้หมายถึงได้ยินหรือไม่
+- listen to | ไม่ได้หมายถึงเสียงเบาจนไม่ได้ยิน
+- sound | sound ไม่ใช้แบบนี้
+Q What kind of music do you ____ to?
+= listen | ชอบฟังเพลงแนวไหน ใช้ ==listen to==
+- hear | hear ไม่ใช้กับ to
+- hearing | หลัง do you ใช้กริยารูปเดิม
+- sound | sound to ไม่ใช้ในภาษาอังกฤษ
+Q I ____ some good news yesterday.
+= heard | ได้ยินข่าวมา ใช้ ==heard==
+- listened | listened ต้องมี to และฟังแปลกกับข่าวที่ได้ยินมา
+- listened to | ฟังแปลก ข่าวดีมักใช้ hear
+- hear | ต้องเป็นอดีตเพราะมี yesterday
+
+@ recap a2 weekly-recap | สรุปสัปดาห์นี้ · เฉลยโจทย์
+note: เฉลยวันจันทร์ ==walking== · วันพฤหัส ==was cooking== · ลองวัดระดับฟรี 20 นาที
+cap: สัปดาห์นี้เราฝึก enjoy + -ing คำว่า attend บอกอายุด้วย be อดีตต่อเนื่อง เปิดอีเมลงาน และ listen/hear\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}

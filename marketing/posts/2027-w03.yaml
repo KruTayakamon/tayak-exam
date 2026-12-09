@@ -1,0 +1,236 @@
+# โพสต์สัปดาห์ 18–24 ม.ค. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+- id: mk-quiz-0018
+  type: quiz
+  course: b1
+  topic: too-enough
+  status: approved
+  head: "โจทย์วันจันทร์ · มากไปหรือพอดี"
+  stem: "This bag is ____ heavy for me to carry."
+  choices:
+    - {t: "too", why: "มากเกินไปจนทำไม่ได้ ใช้ ==too + คุณศัพท์=="}
+    - {t: "enough", why: "enough วางหลังคุณศัพท์ และแปลว่าพอ"}
+    - {t: "very", why: "very ไม่ได้บอกว่าเกินจนทำไม่ได้ ใช้กับ for me to ไม่ได้"}
+    - {t: "so", why: "so heavy ต้องตามด้วย that ไม่ใช่ for me to"}
+  caption: "บอกว่า \"หนักเกินไป\" หรือ \"ใหญ่พอ\" ตำแหน่งคำสำคัญมาก\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "He isn't ____ to drive a car."
+      choices:
+        - {t: "old enough", why: "enough วาง ==หลังคุณศัพท์=="}
+        - {t: "enough old", why: "enough ต้องวางหลังคุณศัพท์"}
+        - {t: "too old", why: "ความหมายกลับกัน ไม่เข้ากับ isn't"}
+        - {t: "very old", why: "very old to drive ไม่ใช้โครงสร้างนี้"}
+    - stem: "We don't have ____ chairs for everyone."
+      choices:
+        - {t: "enough", why: "enough วาง ==หน้าคำนาม=="}
+        - {t: "too", why: "too ไม่วางหน้าคำนามแบบนี้"}
+        - {t: "too many", why: "too many ไม่เข้ากับ don't have"}
+        - {t: "very", why: "very ไม่ใช้หน้าคำนาม"}
+    - stem: "The coffee is too hot ____."
+      choices:
+        - {t: "to drink", why: "หลัง too + คุณศัพท์ ใช้ ==to + กริยา=="}
+        - {t: "for drink", why: "for ไม่ตามด้วยกริยารูปเดิม"}
+        - {t: "drinking", why: "ต้องเป็น to + กริยา"}
+        - {t: "that drink", why: "that ต้องตามด้วยประโยคเต็ม"}
+    - stem: "She speaks ____ for everyone to hear."
+      choices:
+        - {t: "clearly enough", why: "enough วาง ==หลังคำวิเศษณ์=="}
+        - {t: "enough clearly", why: "enough ต้องวางหลังคำวิเศษณ์"}
+        - {t: "too clearly", why: "ไม่ได้มีปัญหาว่าชัดเกินไป"}
+        - {t: "clear enough", why: "ขยายกริยา speaks ต้องใช้คำวิเศษณ์ clearly"}
+
+- id: mk-word-0009
+  type: word
+  course: b1
+  topic: suggest
+  status: approved
+  head: "คำศัพท์ประชุม · เสนอแนะ"
+  word: "suggest"
+  pos: "(verb)"
+  th: "เสนอ แนะนำ"
+  example: "I suggest starting the meeting at nine."
+  example_th: "ผมขอเสนอให้เริ่มประชุมเก้าโมง"
+  caption: "suggest ใช้บ่อยในที่ประชุม แต่ตามด้วย to + กริยาไม่ได้ ดูโครงสร้างที่ถูก\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}"
+  more:
+    - stem: "She suggested ____ a taxi."
+      choices:
+        - {t: "taking", why: "หลัง suggest ใช้ ==กริยา + -ing=="}
+        - {t: "to take", why: "suggest ไม่ตามด้วย to + กริยา"}
+        - {t: "take", why: "หลัง suggested ต้องเป็น -ing หรือ that + ประโยค"}
+        - {t: "took", why: "หลัง suggested ไม่ใช้รูปอดีตซ้ำ"}
+    - stem: "I suggest ____ you call the hotel first."
+      choices:
+        - {t: "that", why: "suggest + ==that + ประโยค== ก็ใช้ได้"}
+        - {t: "to", why: "suggest to you call ผิดโครงสร้าง"}
+        - {t: "for", why: "suggest for ไม่ใช้กัน"}
+        - {t: "what", why: "what ทำให้เป็นคำถาม ไม่ใช่ข้อเสนอ"}
+    - stem: "Do you have any ____ for the new project?"
+      choices:
+        - {t: "suggestions", why: "คำนาม ข้อเสนอแนะ ==suggestions=="}
+        - {t: "suggests", why: "suggests เป็นกริยา ใช้หลัง any ไม่ได้"}
+        - {t: "suggest", why: "suggest เป็นกริยา ใช้หลัง any ไม่ได้"}
+        - {t: "suggesting", why: "ใช้เป็นคำนามนับได้หลัง any ไม่ได้"}
+    - stem: "Can you ____ a good restaurant near here?"
+      choices:
+        - {t: "recommend", why: "แนะนำร้าน ใช้ ==recommend + สิ่งของ=="}
+        - {t: "suggest me", why: "suggest me ผิด ต้องเป็น suggest to me"}
+        - {t: "advise", why: "advise ใช้แนะนำคนให้ทำ ไม่ใช่แนะนำร้าน"}
+        - {t: "introduce", why: "introduce แปลว่าแนะนำให้รู้จัก"}
+
+- id: mk-trap-0010
+  type: trap
+  course: b1
+  topic: discuss
+  status: approved
+  head: "จุดที่คนไทยพลาดบ่อย"
+  wrong: "Let's discuss about the plan."
+  right: "Let's discuss the plan."
+  note: "discuss ตามด้วยเรื่องได้เลย ==ไม่มี about== · ถ้าใช้ about ให้ใช้ ++talk about++"
+  caption: "ภาษาไทย \"พูดคุยเกี่ยวกับ\" ทำให้เผลอใส่ about ซ้ำ\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}"
+  more:
+    - stem: "We need to ____ the budget."
+      choices:
+        - {t: "discuss", why: "discuss ตามด้วย ==เรื่องที่คุย== ทันที"}
+        - {t: "discuss about", why: "discuss ไม่ใช้ about ตามหลัง"}
+        - {t: "talk", why: "talk the budget ผิด ต้องเป็น talk about"}
+        - {t: "speak", why: "speak the budget ผิด"}
+    - stem: "Can we talk ____ it tomorrow?"
+      choices:
+        - {t: "about", why: "talk ใช้ ==talk about=="}
+        - {t: "on", why: "talk on ใช้กับการบรรยายหัวข้อ ไม่ใช่คุยกัน"}
+        - {t: "to", why: "talk to ตามด้วยคน ไม่ใช่เรื่อง"}
+        - {t: "at", why: "talk at ไม่ใช้ความหมายนี้"}
+    - stem: "Please ____ me when you arrive."
+      choices:
+        - {t: "call", why: "call ตามด้วยคนทันที ==call me=="}
+        - {t: "call to", why: "call to me ไม่ใช่วิธีบอกให้โทรหา"}
+        - {t: "phone to", why: "phone to me ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "contact with", why: "contact ไม่ใช้ with ตามหลัง"}
+    - stem: "He ____ the room quietly."
+      choices:
+        - {t: "entered", why: "enter ตามด้วยสถานที่ทันที ==entered the room=="}
+        - {t: "entered into", why: "enter into ใช้กับข้อตกลง ไม่ใช่ห้อง"}
+        - {t: "entered to", why: "enter ไม่ใช้ to ตามหลัง"}
+        - {t: "went the room", why: "ขาด into หลัง went"}
+
+- id: mk-quiz-0019
+  type: quiz
+  course: b1
+  topic: deduction-must
+  status: approved
+  head: "โจทย์วันพฤหัส · เดาจากหลักฐาน"
+  stem: "The lights are off. They ____ be at home."
+  choices:
+    - {t: "can't", why: "มั่นใจว่าไม่ใช่ ใช้ ==can't be=="}
+    - {t: "mustn't", why: "mustn't แปลว่าห้าม ไม่ใช้กับการเดา"}
+    - {t: "don't", why: "don't be เป็นคำสั่ง ไม่ใช่การเดา"}
+    - {t: "shouldn't", why: "shouldn't เป็นคำแนะนำ ไม่ใช่การเดา"}
+  caption: "เห็นหลักฐานแล้วเดา \"ต้องใช่แน่ ๆ\" หรือ \"ไม่ใช่แน่ ๆ\" ภาษาอังกฤษพูดอย่างไร\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "She's been working all day. She ____ be tired."
+      choices:
+        - {t: "must", why: "มั่นใจว่าใช่ ใช้ ==must be=="}
+        - {t: "can", why: "can be tired แปลว่าบางครั้งเหนื่อยได้ ไม่ใช่การเดา"}
+        - {t: "should", why: "should be tired ฟังเหมือนบอกว่าควรเหนื่อย"}
+        - {t: "has", why: "has be ผิดโครงสร้าง"}
+    - stem: "That ____ be Tom. He's in Japan this week."
+      choices:
+        - {t: "can't", why: "มีหลักฐานว่าไม่ใช่ ใช้ ==can't be=="}
+        - {t: "must", why: "หลักฐานบอกว่าไม่ใช่ จึงใช้ must ไม่ได้"}
+        - {t: "mustn't", why: "mustn't แปลว่าห้าม"}
+        - {t: "isn't must", why: "ผิดโครงสร้าง ไม่ใช้ is คู่กับ must"}
+    - stem: "I'm not sure. It ____ be in the car."
+      choices:
+        - {t: "might", why: "ไม่แน่ใจ ใช้ ==might be=="}
+        - {t: "must", why: "must บอกว่ามั่นใจมาก ไม่ตรงกับ not sure"}
+        - {t: "can't", why: "can't บอกว่ามั่นใจว่าไม่ใช่"}
+        - {t: "is", why: "is บอกว่าแน่นอน ไม่ตรงกับ not sure"}
+    - stem: "You ____ be hungry after that long walk."
+      choices:
+        - {t: "must", why: "มีเหตุผลชัดว่าน่าจะหิว ใช้ ==must be=="}
+        - {t: "can't", why: "ความหมายกลับกัน เดินไกลแล้วน่าจะหิว"}
+        - {t: "mustn't", why: "mustn't แปลว่าห้าม"}
+        - {t: "don't", why: "don't be hungry เป็นคำสั่ง"}
+
+- id: mk-class-0010
+  type: class
+  course: a2
+  topic: shopping-returns
+  status: approved
+  head: "3 ประโยคเปลี่ยนหรือคืนของ"
+  lines:
+    - {en: "Can I try this on?", th: "ขอลองได้ไหมคะ/ครับ"}
+    - {en: "Do you have this in a smaller size?", th: "มีไซซ์เล็กกว่านี้ไหมคะ/ครับ"}
+    - {en: "I'd like to return this, please.", th: "ขอคืนสินค้านี้ค่ะ/ครับ"}
+  caption: "ช่วงลดราคาต้นปี ซื้อของแล้วไม่พอดี ใช้ 3 ประโยคนี้ที่ร้านได้เลย\nฟังเสียงอ่านแล้วฝึกต่อ {link}"
+  more:
+    - stem: "Can I ____ these shoes on?"
+      choices:
+        - {t: "try", why: "ลองสวม ใช้ ==try on=="}
+        - {t: "test", why: "test ใช้กับเครื่องหรือการทดสอบ"}
+        - {t: "wear", why: "wear on ไม่ใช้ในความหมายลอง"}
+        - {t: "fit", why: "fit on ไม่ใช้ในความหมายขอลองสวม"}
+    - stem: "Do you have this ____ blue?"
+      choices:
+        - {t: "in", why: "มีสีนี้ไหม ใช้ ==in + สี=="}
+        - {t: "with", why: "with blue ไม่ใช้บอกสีของสินค้า"}
+        - {t: "on", why: "on blue ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "by", why: "by blue ไม่ใช้ในภาษาอังกฤษ"}
+    - stem: "It's too big. Can I ____ it for a smaller one?"
+      choices:
+        - {t: "exchange", why: "เปลี่ยนเป็นชิ้นอื่น ใช้ ==exchange it for=="}
+        - {t: "give back", why: "give back แปลว่าคืนเฉย ๆ ไม่ได้เปลี่ยนเป็นชิ้นอื่น"}
+        - {t: "change to", why: "change to it ผิดโครงสร้าง"}
+        - {t: "replace for", why: "replace for ไม่ใช้ในภาษาอังกฤษ"}
+    - stem: "Here's my ____. I paid yesterday."
+      choices:
+        - {t: "receipt", why: "ใบเสร็จ ใช้ ==receipt=="}
+        - {t: "recipe", why: "recipe แปลว่าสูตรอาหาร"}
+        - {t: "receive", why: "receive เป็นกริยา แปลว่าได้รับ"}
+        - {t: "ticket", why: "ticket แปลว่าตั๋ว ไม่ใช่ใบเสร็จ"}
+
+- id: mk-tip-0009
+  type: tip
+  course: b1
+  topic: already-yet
+  status: approved
+  head: "เทคนิค 30 วินาที · already หรือ yet"
+  note: "ทำแล้ว ใช้ ==already== (ประโยคบอกเล่า) · ยังไม่ / แล้วหรือยัง ใช้ ++yet++ (ปฏิเสธและคำถาม)"
+  lines:
+    - {en: "I've already sent the email.", th: "ฉันส่งอีเมลไปแล้ว"}
+    - {en: "Have you finished yet?", th: "ทำเสร็จหรือยัง"}
+  caption: "already กับ yet แปลว่า \"แล้ว\" ทั้งคู่ แต่อยู่คนละประโยค\nลองใช้เทคนิคนี้ 4 ข้อ {link}"
+  more:
+    - stem: "I haven't eaten lunch ____."
+      choices:
+        - {t: "yet", why: "ประโยคปฏิเสธ ใช้ ==yet== ท้ายประโยค"}
+        - {t: "already", why: "already ใช้ในประโยคบอกเล่า"}
+        - {t: "still", why: "still วางหน้า haven't ไม่ใช่ท้ายประโยค"}
+        - {t: "ever", why: "ever ใช้ในคำถาม ไม่ใช้แบบนี้"}
+    - stem: "She has ____ left the office."
+      choices:
+        - {t: "already", why: "ทำไปแล้ว ประโยคบอกเล่า ใช้ ==already=="}
+        - {t: "yet", why: "yet ไม่วางตรงนี้ในประโยคบอกเล่า"}
+        - {t: "ever", why: "has ever left ไม่ใช้บอกว่าออกไปแล้ว"}
+        - {t: "still", why: "still left ไม่เข้ากับ has"}
+    - stem: "Has the parcel arrived ____?"
+      choices:
+        - {t: "yet", why: "ถามว่าแล้วหรือยัง ใช้ ==yet=="}
+        - {t: "already", why: "already ในคำถามแสดงความแปลกใจ ไม่ใช่คำถามทั่วไป"}
+        - {t: "still", why: "still ใช้ถามว่ายังอยู่ไหม"}
+        - {t: "just", why: "just ไม่วางท้ายคำถามแบบนี้"}
+    - stem: "\"Do you want to see the film?\" \"No, I've ____ seen it.\""
+      choices:
+        - {t: "already", why: "ดูไปแล้ว ใช้ ==already=="}
+        - {t: "yet", why: "yet ไม่ใช้ในประโยคบอกเล่าแบบนี้"}
+        - {t: "still", why: "still seen ไม่เข้ากับ have"}
+        - {t: "ever", why: "I've ever seen ไม่ใช้บอกว่าดูแล้ว"}
+
+- id: mk-recap-0009
+  type: recap
+  course: b1
+  topic: weekly-recap
+  status: approved
+  head: "สรุปสัปดาห์นี้ · เฉลยโจทย์"
+  note: "เฉลยวันจันทร์ ==too== · วันพฤหัส ==can't== · ลองวัดระดับฟรี 20 นาที"
+  caption: "สัปดาห์นี้เราฝึก too/enough คำว่า suggest discuss ไม่มี about การเดาด้วย must/can't เปลี่ยนคืนของ และ already/yet\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}"

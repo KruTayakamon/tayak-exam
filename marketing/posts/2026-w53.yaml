@@ -1,0 +1,236 @@
+# โพสต์สัปดาห์ 28 ธ.ค. 2569 – 3 ม.ค. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+- id: mk-quiz-0012
+  type: quiz
+  course: a2
+  topic: used-to
+  status: approved
+  head: "โจทย์วันจันทร์ · เมื่อก่อนเคยทำ"
+  stem: "I ____ play football every weekend, but now I don't."
+  choices:
+    - {t: "used to", why: "นิสัยในอดีตที่ตอนนี้เลิกแล้ว ใช้ ==used to + กริยารูปเดิม=="}
+    - {t: "use to", why: "ประโยคบอกเล่าต้องเป็น used to มี d"}
+    - {t: "was used to", why: "be used to แปลว่าคุ้นเคยกับ ความหมายต่างกัน"}
+    - {t: "am used to", why: "am used to แปลว่าตอนนี้คุ้นเคย ไม่ใช่เคยทำ"}
+  caption: "ปลายปีแบบนี้ชอบนึกถึงเรื่องเก่า ๆ ประโยค \"เมื่อก่อนเคย...\" พูดอย่างไรดี\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "Did you ____ live in Chiang Mai?"
+      choices:
+        - {t: "use to", why: "หลัง did ใช้ ==use to== ไม่มี d"}
+        - {t: "used to", why: "หลัง did ไม่ใส่ d ซ้ำ"}
+        - {t: "using to", why: "using to ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "uses to", why: "หลัง did ใช้กริยารูปเดิมเสมอ"}
+    - stem: "She didn't use to ____ coffee."
+      choices:
+        - {t: "drink", why: "หลัง used to ใช้ ==กริยารูปเดิม=="}
+        - {t: "drinking", why: "หลัง use to ไม่ใช้ -ing"}
+        - {t: "drank", why: "หลัง to ไม่ใช้รูปอดีต"}
+        - {t: "drinks", why: "หลัง to ไม่เติม s"}
+    - stem: "There ____ a cinema here, but it closed."
+      choices:
+        - {t: "used to be", why: "สิ่งที่เคยมีแต่ตอนนี้ไม่มีแล้ว ==used to be=="}
+        - {t: "use to be", why: "ประโยคบอกเล่าต้องมี d"}
+        - {t: "was used to be", why: "was กับ used to ซ้อนกันไม่ได้"}
+        - {t: "used to being", why: "หลัง used to ใช้กริยารูปเดิม"}
+    - stem: "My grandmother used to ____ me stories every night."
+      choices:
+        - {t: "tell", why: "used to + ==tell== เล่าให้ฟังเป็นประจำ"}
+        - {t: "telling", why: "หลัง used to ใช้กริยารูปเดิม"}
+        - {t: "told", why: "หลัง to ไม่ใช้รูปอดีต"}
+        - {t: "say", why: "say ไม่ตามด้วยคนแล้วตามด้วยเรื่อง"}
+
+- id: mk-word-0006
+  type: word
+  course: a2
+  topic: new-year
+  status: approved
+  head: "คำศัพท์ปีใหม่ · ตั้งเป้าหมาย"
+  word: "resolution"
+  pos: "(noun)"
+  th: "สิ่งที่ตั้งใจจะทำ (โดยเฉพาะตอนปีใหม่)"
+  example: "My New Year's resolution is to read one book a month."
+  example_th: "ปีใหม่นี้ฉันตั้งใจว่าจะอ่านหนังสือเดือนละเล่ม"
+  caption: "ปีใหม่ตั้งใจจะทำอะไรบ้าง คำนี้ใช้คุยกันทุกต้นปี\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}"
+  more:
+    - stem: "What's your New Year's ____ this year?"
+      choices:
+        - {t: "resolution", why: "สิ่งที่ตั้งใจทำช่วงปีใหม่ ใช้ ==resolution=="}
+        - {t: "solution", why: "solution แปลว่าทางแก้ปัญหา"}
+        - {t: "revolution", why: "revolution แปลว่าการปฏิวัติ"}
+        - {t: "decision", why: "decision แปลว่าการตัดสินใจ ไม่ใช่สำนวนปีใหม่"}
+    - stem: "I ____ a resolution to exercise more."
+      choices:
+        - {t: "made", why: "ตั้งความตั้งใจ ใช้ ==make a resolution=="}
+        - {t: "did", why: "do a resolution ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "took", why: "take a resolution ไม่ใช้กันในภาษาอังกฤษทั่วไป"}
+        - {t: "got", why: "get a resolution ไม่ใช่สำนวนนี้"}
+    - stem: "Most people ____ their resolutions by February."
+      choices:
+        - {t: "break", why: "ทำไม่ได้ตามที่ตั้งใจ ใช้ ==break a resolution=="}
+        - {t: "lose", why: "lose a resolution ไม่ใช่สำนวนที่ใช้"}
+        - {t: "miss", why: "miss ใช้กับรถหรือโอกาส ไม่ใช่ความตั้งใจ"}
+        - {t: "fail", why: "fail ตามด้วยการสอบหรือ to + กริยา ไม่ใช่ resolution"}
+    - stem: "This year I want ____ more vegetables."
+      choices:
+        - {t: "to eat", why: "หลัง want ใช้ ==to + กริยา=="}
+        - {t: "eating", why: "หลัง want ไม่ใช้ -ing"}
+        - {t: "eat", why: "ขาด to หลัง want"}
+        - {t: "eaten", why: "หลัง want ไม่ใช้รูปที่สาม"}
+
+- id: mk-trap-0007
+  type: trap
+  course: a2
+  topic: did-past
+  status: approved
+  head: "จุดที่คนไทยพลาดบ่อย"
+  wrong: "Did you went to the party?"
+  right: "Did you go to the party?"
+  note: "มี ==did== แล้ว กริยาหลักกลับเป็น ++รูปเดิม++ เพราะ did บอกอดีตไปแล้ว"
+  caption: "did บอกอดีตแล้ว ไม่ต้องเปลี่ยนกริยาซ้ำอีกรอบ\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}"
+  more:
+    - stem: "Did she ____ the email?"
+      choices:
+        - {t: "send", why: "หลัง did ใช้ ==กริยารูปเดิม=="}
+        - {t: "sent", why: "หลัง did ไม่ใช้รูปอดีตซ้ำ"}
+        - {t: "sends", why: "หลัง did ไม่เติม s"}
+        - {t: "sending", why: "หลัง did ไม่ใช้ -ing"}
+    - stem: "I didn't ____ him at the meeting."
+      choices:
+        - {t: "see", why: "หลัง didn't ใช้ ==กริยารูปเดิม=="}
+        - {t: "saw", why: "หลัง didn't ไม่ใช้รูปอดีต"}
+        - {t: "seen", why: "seen ใช้กับ have/has"}
+        - {t: "seeing", why: "หลัง didn't ไม่ใช้ -ing"}
+    - stem: "Where ____ you buy that bag?"
+      choices:
+        - {t: "did", why: "ถามเรื่องที่ซื้อไปแล้ว ใช้ ==did=="}
+        - {t: "do", why: "do ใช้ถามเรื่องปัจจุบันหรือเป็นประจำ"}
+        - {t: "were", why: "were ใช้กับคุณศัพท์หรือ -ing ไม่ใช้กับ buy"}
+        - {t: "have", why: "have you buy ผิด ต้องเป็น have you bought"}
+    - stem: "He ____ come to work yesterday because he was sick."
+      choices:
+        - {t: "didn't", why: "ปฏิเสธในอดีต ใช้ ==didn't + กริยารูปเดิม=="}
+        - {t: "doesn't", why: "doesn't เป็นปัจจุบัน ไม่ตรงกับ yesterday"}
+        - {t: "wasn't", why: "wasn't come ผิด ไม่ใช้ was กับกริยารูปเดิม"}
+        - {t: "not", why: "ขาดกริยาช่วย ต้องเป็น didn't"}
+
+- id: mk-quiz-0013
+  type: quiz
+  course: b1
+  topic: relative-who-which
+  status: approved
+  head: "โจทย์วันพฤหัส · who หรือ which"
+  stem: "The woman ____ lives next door is a nurse."
+  choices:
+    - {t: "who", why: "ขยายคน ใช้ ==who=="}
+    - {t: "which", why: "which ใช้ขยายสิ่งของหรือสัตว์"}
+    - {t: "what", why: "what ใช้ขยายคำนามข้างหน้าแบบนี้ไม่ได้"}
+    - {t: "whose", why: "whose ใช้บอกความเป็นเจ้าของ ต้องมีคำนามตามหลัง"}
+  caption: "เล่าถึงคนหรือของในประโยคเดียว ต้องเลือกคำเชื่อมให้ถูก\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "This is the phone ____ I bought last week."
+      choices:
+        - {t: "which", why: "ขยายสิ่งของ ใช้ ==which== (หรือ that)"}
+        - {t: "who", why: "who ใช้ขยายคนเท่านั้น"}
+        - {t: "what", why: "what ใช้แบบนี้หลังคำนามไม่ได้"}
+        - {t: "where", why: "where ใช้ขยายสถานที่"}
+    - stem: "That's the man ____ car was stolen."
+      choices:
+        - {t: "whose", why: "รถของผู้ชายคนนั้น ใช้ ==whose + คำนาม=="}
+        - {t: "who", why: "who's car ไม่ได้ ต้องใช้ whose บอกความเป็นเจ้าของ"}
+        - {t: "which", why: "which ไม่ใช้บอกเจ้าของที่เป็นคน"}
+        - {t: "his", why: "his ทำให้ประโยคต่อกันไม่ได้"}
+    - stem: "The hotel ____ we stayed was near the beach."
+      choices:
+        - {t: "where", why: "ขยายสถานที่ที่เราพัก ใช้ ==where=="}
+        - {t: "which", why: "which ต้องมี at ท้าย เช่น which we stayed at"}
+        - {t: "who", why: "who ใช้ขยายคน ไม่ใช้กับสถานที่"}
+        - {t: "what", why: "what ใช้หลังคำนามแบบนี้ไม่ได้"}
+    - stem: "Do you know anyone ____ speaks Korean?"
+      choices:
+        - {t: "who", why: "ขยายคน anyone ใช้ ==who=="}
+        - {t: "which", why: "which ใช้กับสิ่งของ"}
+        - {t: "whom", why: "whom ใช้เป็นกรรม แต่ตรงนี้เป็นประธานของ speaks"}
+        - {t: "whose", why: "whose ต้องมีคำนามตามหลังเสมอ เช่น whose car"}
+
+- id: mk-class-0007
+  type: class
+  course: a2
+  topic: ordering-food
+  status: approved
+  head: "3 ประโยคสั่งอาหาร ใช้ได้ทุกร้าน"
+  lines:
+    - {en: "Could I see the menu, please?", th: "ขอดูเมนูหน่อยค่ะ/ครับ"}
+    - {en: "I'd like the chicken salad, please.", th: "ขอสลัดไก่ค่ะ/ครับ"}
+    - {en: "Could we have the bill, please?", th: "ขอเช็กบิลด้วยค่ะ/ครับ"}
+  caption: "ไปเที่ยวต่างประเทศช่วงปีใหม่ หรือพาเพื่อนต่างชาติไปกิน 3 ประโยคนี้ใช้ได้ตั้งแต่นั่งจนจ่ายเงิน\nฟังเสียงอ่านแล้วฝึกต่อ {link}"
+  more:
+    - stem: "____ like a glass of water, please."
+      choices:
+        - {t: "I'd", why: "ขออย่างสุภาพ ใช้ ==I'd like=="}
+        - {t: "I", why: "I like แปลว่าชอบ ไม่ใช่การขอ"}
+        - {t: "I'm", why: "I'm like ไม่ใช้สั่งอาหาร"}
+        - {t: "I will", why: "I will like ไม่ใช้สั่งอาหาร"}
+    - stem: "\"Are you ready to order?\" \"Yes, I'll ____ the fish.\""
+      choices:
+        - {t: "have", why: "สั่งอาหาร ใช้ ==I'll have=="}
+        - {t: "eat", why: "I'll eat ฟังเหมือนบอกแผน ไม่ใช่การสั่ง"}
+        - {t: "take it", why: "take it the fish ผิดโครงสร้าง"}
+        - {t: "want to", why: "want to the fish ขาดกริยา"}
+    - stem: "Can I ____ by card?"
+      choices:
+        - {t: "pay", why: "จ่ายเงินด้วยบัตร ใช้ ==pay by card=="}
+        - {t: "buy", why: "buy by card ไม่ใช้กัน"}
+        - {t: "spend", why: "spend by card ไม่ใช้กัน"}
+        - {t: "cost", why: "cost เป็นราคาของ ไม่ใช่การจ่าย"}
+    - stem: "Could you ____ me some more rice, please?"
+      choices:
+        - {t: "bring", why: "ขอให้นำมาให้ ใช้ ==bring=="}
+        - {t: "take", why: "take แปลว่าเอาไป ทิศทางตรงข้าม"}
+        - {t: "carry", why: "carry แปลว่าถือ ไม่ใช่ขอให้นำมา"}
+        - {t: "borrow", why: "borrow แปลว่ายืม ไม่ใช่การขอของกิน"}
+
+- id: mk-tip-0006
+  type: tip
+  course: a2
+  topic: fun-funny
+  status: approved
+  head: "เทคนิค 30 วินาที · fun หรือ funny"
+  note: "สนุก ใช้ ==fun== · ตลกทำให้หัวเราะ ใช้ ++funny++"
+  lines:
+    - {en: "The party was really fun.", th: "งานเลี้ยงสนุกมาก"}
+    - {en: "He told a funny joke.", th: "เขาเล่ามุกตลก"}
+  caption: "เที่ยวมาสนุกแต่บอกว่า It was funny ฝรั่งจะงงว่าตลกตรงไหน\nลองใช้เทคนิคนี้ 4 ข้อ {link}"
+  more:
+    - stem: "We had a lot of ____ at the beach."
+      choices:
+        - {t: "fun", why: "สนุกมาก ใช้ ==have fun=="}
+        - {t: "funny", why: "funny เป็นคุณศัพท์ ใช้หลัง a lot of ไม่ได้"}
+        - {t: "funs", why: "fun เป็นคำนามนับไม่ได้ ไม่เติม s"}
+        - {t: "funnies", why: "ไม่ใช้รูปนี้ในความหมายนี้"}
+    - stem: "That video is so ____. I couldn't stop laughing."
+      choices:
+        - {t: "funny", why: "ทำให้หัวเราะ ใช้ ==funny=="}
+        - {t: "fun", why: "fun แปลว่าสนุก ไม่ได้แปลว่าตลก"}
+        - {t: "funnily", why: "เป็นคำวิเศษณ์ ใช้หลัง is so ไม่ได้"}
+        - {t: "fan", why: "fan แปลว่าแฟนคลับหรือพัดลม"}
+    - stem: "Learning English can be ____!"
+      choices:
+        - {t: "fun", why: "เรียนแล้วสนุก ใช้ ==fun=="}
+        - {t: "funny", why: "funny ฟังเหมือนการเรียนเป็นเรื่องตลก"}
+        - {t: "funnier", why: "เป็นขั้นกว่า ไม่มีอะไรเทียบ"}
+        - {t: "fans", why: "fans ไม่ใช่คุณศัพท์"}
+    - stem: "She has a ____ way of telling stories."
+      choices:
+        - {t: "funny", why: "เล่าเรื่องแล้วคนหัวเราะ ใช้ ==funny=="}
+        - {t: "fun", why: "ใช้ได้บ้างแต่ความหมายคือสนุก ไม่ใช่ตลก"}
+        - {t: "funniest", why: "ขั้นสุดใช้กับ the ไม่ใช้กับ a"}
+        - {t: "funly", why: "ไม่มีคำนี้ในภาษาอังกฤษ"}
+
+- id: mk-recap-0006
+  type: recap
+  course: a2
+  topic: weekly-recap
+  status: approved
+  head: "สรุปสัปดาห์นี้ · เฉลยโจทย์"
+  note: "เฉลยวันจันทร์ ==used to== · วันพฤหัส ==who== · ลองวัดระดับฟรี 20 นาที"
+  caption: "สัปดาห์นี้เราฝึก used to คำว่า resolution did + กริยารูปเดิม who/which สั่งอาหาร และ fun/funny\nเริ่มปีใหม่ด้วยการเรียนวันละ 20 นาที เริ่มได้ที่ {link}"

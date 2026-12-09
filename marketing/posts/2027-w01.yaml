@@ -1,0 +1,236 @@
+# โพสต์สัปดาห์ 4–10 ม.ค. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+- id: mk-quiz-0014
+  type: quiz
+  course: a2
+  topic: enjoy-ing
+  status: approved
+  head: "โจทย์วันจันทร์ · ชอบทำอะไร"
+  stem: "I really enjoy ____ in the morning."
+  choices:
+    - {t: "walking", why: "หลัง enjoy ใช้ ==กริยา + -ing=="}
+    - {t: "to walk", why: "enjoy ไม่ตามด้วย to + กริยา"}
+    - {t: "walk", why: "หลัง enjoy ต้องเติม -ing"}
+    - {t: "walked", why: "หลัง enjoy ไม่ใช้รูปอดีต"}
+  caption: "บอกงานอดิเรกเป็นภาษาอังกฤษ ประโยคง่ายแต่คนพลาดกันเยอะ\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "Would you mind ____ the window?"
+      choices:
+        - {t: "opening", why: "หลัง mind ใช้ ==กริยา + -ing=="}
+        - {t: "to open", why: "mind ไม่ตามด้วย to + กริยา"}
+        - {t: "open", why: "หลัง mind ต้องเติม -ing"}
+        - {t: "opened", why: "หลัง mind ไม่ใช้รูปอดีต"}
+    - stem: "She decided ____ a new job."
+      choices:
+        - {t: "to find", why: "หลัง decide ใช้ ==to + กริยา=="}
+        - {t: "finding", why: "decide ไม่ตามด้วย -ing"}
+        - {t: "find", why: "ขาด to หลัง decide"}
+        - {t: "found", why: "หลัง decided ไม่ใช้รูปอดีตซ้ำ"}
+    - stem: "I finished ____ the report at six."
+      choices:
+        - {t: "writing", why: "หลัง finish ใช้ ==กริยา + -ing=="}
+        - {t: "to write", why: "finish ไม่ตามด้วย to + กริยา"}
+        - {t: "write", why: "หลัง finish ต้องเติม -ing"}
+        - {t: "wrote", why: "หลัง finished ไม่ใช้รูปอดีตซ้ำ"}
+    - stem: "They hope ____ Japan next year."
+      choices:
+        - {t: "to visit", why: "หลัง hope ใช้ ==to + กริยา=="}
+        - {t: "visiting", why: "hope ไม่ตามด้วย -ing"}
+        - {t: "visit", why: "ขาด to หลัง hope"}
+        - {t: "visited", why: "ไม่ตรงกับ next year และขาด to"}
+
+- id: mk-word-0007
+  type: word
+  course: b1
+  topic: attend
+  status: approved
+  head: "คำศัพท์ที่ทำงาน · เข้าร่วม"
+  word: "attend"
+  pos: "(verb)"
+  th: "เข้าร่วม (การประชุม งาน ชั้นเรียน)"
+  example: "All staff must attend the meeting on Friday."
+  example_th: "พนักงานทุกคนต้องเข้าประชุมวันศุกร์"
+  caption: "คำนี้เจอบ่อยในอีเมลงานและหนังสือเชิญ จุดสำคัญคือไม่ต้องมีบุพบทตามหลัง\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}"
+  more:
+    - stem: "I can't ____ the training tomorrow."
+      choices:
+        - {t: "attend", why: "เข้าร่วมการอบรม ใช้ ==attend + สิ่งที่ไปร่วม=="}
+        - {t: "attend to", why: "attend to แปลว่าดูแลจัดการ ความหมายต่างกัน"}
+        - {t: "attend at", why: "attend ไม่ใช้ at ตามหลัง"}
+        - {t: "join to", why: "join ไม่ใช้ to ตามหลัง"}
+    - stem: "Thank you for your ____ at the workshop."
+      choices:
+        - {t: "attendance", why: "การเข้าร่วม เป็นคำนาม ==attendance=="}
+        - {t: "attend", why: "attend เป็นกริยา ใช้หลัง your ไม่ได้"}
+        - {t: "attention", why: "attention แปลว่าความสนใจ"}
+        - {t: "attendant", why: "attendant แปลว่าพนักงานบริการ"}
+    - stem: "How many people ____ the conference last year?"
+      choices:
+        - {t: "attended", why: "อดีต last year ใช้ ==attended=="}
+        - {t: "attend", why: "ต้องเป็นอดีตเพราะมี last year"}
+        - {t: "attended to", why: "attended to แปลว่าดูแลจัดการ"}
+        - {t: "were attending in", why: "ไม่มีบุพบท in หลัง attend"}
+    - stem: "Please ____ us know if you can come."
+      choices:
+        - {t: "let", why: "บอกให้เรารู้ ใช้ ==let us know=="}
+        - {t: "make", why: "make us know ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "tell", why: "tell us know ผิดโครงสร้าง"}
+        - {t: "allow", why: "allow us know ขาด to"}
+
+- id: mk-trap-0008
+  type: trap
+  course: a2
+  topic: age
+  status: approved
+  head: "จุดที่คนไทยพลาดบ่อย"
+  wrong: "I have 30 years old."
+  right: "I am 30 years old."
+  note: "บอกอายุใช้ ==be== (am/is/are) · ห้ามใช้ ~~have~~ แบบภาษาไทยที่ว่า \"มีอายุ\""
+  caption: "ภาษาไทยพูดว่า \"มีอายุ 30\" แต่ภาษาอังกฤษบอกอายุด้วยกริยา be\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}"
+  more:
+    - stem: "How old ____ your daughter?"
+      choices:
+        - {t: "is", why: "ถามอายุใช้ ==be== ลูกสาวคนเดียวใช้ is"}
+        - {t: "has", why: "ไม่ใช้ have/has บอกหรือถามอายุ"}
+        - {t: "does", why: "does ต้องมีกริยาหลักตามหลัง"}
+        - {t: "are", why: "your daughter เป็นเอกพจน์ ใช้ are ไม่ได้"}
+    - stem: "My son ____ seven."
+      choices:
+        - {t: "is", why: "บอกอายุ ==is + ตัวเลข== ไม่ต้องมี years old ก็ได้"}
+        - {t: "has", why: "has seven แปลว่ามีเจ็ดอย่าง ไม่ใช่อายุ"}
+        - {t: "have", why: "ไม่ใช้ have บอกอายุ และประธานเป็นเอกพจน์"}
+        - {t: "are", why: "my son เป็นเอกพจน์ ใช้ is"}
+    - stem: "I ____ a cold, so I'm staying home."
+      choices:
+        - {t: "have", why: "เป็นหวัด ใช้ ==have a cold=="}
+        - {t: "am", why: "I am a cold ผิดความหมาย ต้องใช้ have"}
+        - {t: "feel", why: "feel a cold ไม่ใช่วิธีพูดว่าเป็นหวัด"}
+        - {t: "get", why: "get a cold ใช้บอกว่ากำลังจะเป็น ไม่ใช่ตอนนี้"}
+    - stem: "She ____ hungry, so let's eat."
+      choices:
+        - {t: "is", why: "รู้สึกหิว ใช้ ==be hungry=="}
+        - {t: "has", why: "has hungry ผิด ต้องใช้ be"}
+        - {t: "hungers", why: "ไม่ใช้ hunger เป็นกริยาบอกว่าหิว"}
+        - {t: "have", why: "ไม่ใช้ have กับ hungry และประธานเอกพจน์"}
+
+- id: mk-quiz-0015
+  type: quiz
+  course: b1
+  topic: past-continuous
+  status: approved
+  head: "โจทย์วันพฤหัส · กำลังทำอยู่แล้วโดนขัด"
+  stem: "I ____ dinner when the phone rang."
+  choices:
+    - {t: "was cooking", why: "เหตุการณ์ยาวที่ถูกขัด ใช้ ==was/were + -ing=="}
+    - {t: "cooked", why: "cooked ทำให้ฟังเหมือนทำเสร็จก่อนโทรศัพท์ดัง"}
+    - {t: "am cooking", why: "am cooking เป็นปัจจุบัน ไม่ตรงกับ rang"}
+    - {t: "was cook", why: "หลัง was ต้องเติม -ing"}
+  caption: "เล่าเหตุการณ์ \"กำลังทำอยู่ แล้วก็มีอะไรเกิดขึ้น\" ต้องใช้ 2 รูปแบบคู่กัน\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "While we were driving, it ____ to rain."
+      choices:
+        - {t: "started", why: "เหตุการณ์สั้นที่แทรกเข้ามา ใช้ ==อดีตธรรมดา=="}
+        - {t: "was starting", why: "การเริ่มเป็นเหตุการณ์สั้น ไม่ใช้รูป -ing"}
+        - {t: "starts", why: "ต้องเป็นอดีตให้ตรงกับ were driving"}
+        - {t: "has started", why: "has started ไม่ใช้เล่าเรื่องในอดีตแบบนี้"}
+    - stem: "What ____ you doing at 8 p.m. last night?"
+      choices:
+        - {t: "were", why: "ถามว่ากำลังทำอะไรตอนนั้น ใช้ ==were + -ing=="}
+        - {t: "did", why: "did you doing ผิด หลัง did ใช้กริยารูปเดิม"}
+        - {t: "are", why: "are เป็นปัจจุบัน ไม่ตรงกับ last night"}
+        - {t: "was", why: "ประธาน you ใช้ were"}
+    - stem: "She ____ when I arrived, so I waited."
+      choices:
+        - {t: "was sleeping", why: "กำลังหลับอยู่ตอนที่ไปถึง ==was sleeping=="}
+        - {t: "slept", why: "slept ฟังเหมือนหลับหลังจากเราไปถึง"}
+        - {t: "sleeps", why: "ต้องเป็นอดีตให้ตรงกับ arrived"}
+        - {t: "was sleep", why: "หลัง was ต้องเติม -ing"}
+    - stem: "They were talking ____ the teacher came in."
+      choices:
+        - {t: "when", why: "เหตุการณ์สั้นแทรก ใช้ ==when + อดีตธรรมดา=="}
+        - {t: "while", why: "while มักตามด้วยเหตุการณ์ยาวที่เป็นรูป -ing"}
+        - {t: "during", why: "during ตามด้วยคำนาม ไม่ใช่ประโยค"}
+        - {t: "since", why: "since ใช้บอกจุดเริ่มต้นของช่วงเวลา"}
+
+- id: mk-class-0008
+  type: class
+  course: b1
+  topic: email-openings
+  status: approved
+  head: "3 ประโยคเปิดอีเมลงาน ไม่แข็งไม่เกร็ง"
+  lines:
+    - {en: "I hope you're doing well.", th: "หวังว่าคุณสบายดีนะคะ/ครับ"}
+    - {en: "I'm writing to ask about the schedule.", th: "เขียนมาเพื่อสอบถามเรื่องตารางเวลา"}
+    - {en: "Thank you for your quick reply.", th: "ขอบคุณที่ตอบกลับเร็ว"}
+  caption: "เปิดอีเมลไม่ถูกเลยคิดนาน ใช้ 3 ประโยคนี้แล้วค่อยเข้าเรื่อง\nฟังเสียงอ่านแล้วฝึกต่อ {link}"
+  more:
+    - stem: "I'm writing ____ you about the meeting."
+      choices:
+        - {t: "to remind", why: "บอกจุดประสงค์ ใช้ ==I'm writing to + กริยา=="}
+        - {t: "for remind", why: "for ไม่ตามด้วยกริยารูปเดิม"}
+        - {t: "reminding", why: "I'm writing reminding ไม่ใช้กัน"}
+        - {t: "to reminding", why: "หลัง to ใช้กริยารูปเดิม"}
+    - stem: "Thank you ____ getting back to me."
+      choices:
+        - {t: "for", why: "ขอบคุณสำหรับอะไร ใช้ ==thank you for + -ing=="}
+        - {t: "to", why: "thank you to getting ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "about", why: "thank you about ไม่ใช้ในภาษาอังกฤษ"}
+        - {t: "of", why: "thank you of ไม่ใช้ในภาษาอังกฤษ"}
+    - stem: "Please find the file ____."
+      choices:
+        - {t: "attached", why: "ไฟล์แนบมาด้วย ใช้ ==please find attached== หรือ the file attached"}
+        - {t: "attach", why: "attach เป็นกริยารูปเดิม ไม่ใช่คุณศัพท์"}
+        - {t: "attaching", why: "attaching ไม่ใช้ในสำนวนนี้"}
+        - {t: "in attach", why: "in attach ไม่มีในภาษาอังกฤษ"}
+    - stem: "I look forward to ____ from you."
+      choices:
+        - {t: "hearing", why: "หลัง look forward to ใช้ ==กริยา + -ing=="}
+        - {t: "hear", why: "to ตรงนี้เป็นบุพบท ต้องใช้ -ing"}
+        - {t: "heard", why: "หลัง to ไม่ใช้รูปอดีต"}
+        - {t: "be heard", why: "ความหมายผิด ไม่ได้รอให้คนอื่นได้ยินเรา"}
+
+- id: mk-tip-0007
+  type: tip
+  course: a2
+  topic: listen-hear
+  status: approved
+  head: "เทคนิค 30 วินาที · listen หรือ hear"
+  note: "ตั้งใจฟัง ใช้ ==listen to== · ได้ยินเอง ไม่ได้ตั้งใจ ใช้ ++hear++"
+  lines:
+    - {en: "I listen to music on the bus.", th: "ฉันฟังเพลงบนรถเมล์ (ตั้งใจฟัง)"}
+    - {en: "Did you hear that noise?", th: "ได้ยินเสียงนั้นไหม (ได้ยินเอง)"}
+  caption: "listen กับ hear แปลว่าฟังเหมือนกัน แต่ต่างกันที่ตั้งใจหรือไม่ตั้งใจ\nลองใช้เทคนิคนี้ 4 ข้อ {link}"
+  more:
+    - stem: "Please ____ carefully to the instructions."
+      choices:
+        - {t: "listen", why: "ตั้งใจฟัง และมี to ตามหลัง ใช้ ==listen=="}
+        - {t: "hear", why: "hear ไม่ใช้กับ to และไม่ได้เน้นการตั้งใจ"}
+        - {t: "sound", why: "sound เป็นเสียง ไม่ใช่การฟัง"}
+        - {t: "hearing", why: "หลัง please ใช้กริยารูปเดิม"}
+    - stem: "I can't ____ you. Can you speak louder?"
+      choices:
+        - {t: "hear", why: "ไม่ได้ยินเสียง ใช้ ==hear=="}
+        - {t: "listen", why: "listen you ผิด และไม่ได้หมายถึงได้ยินหรือไม่"}
+        - {t: "listen to", why: "ไม่ได้หมายถึงเสียงเบาจนไม่ได้ยิน"}
+        - {t: "sound", why: "sound ไม่ใช้แบบนี้"}
+    - stem: "What kind of music do you ____ to?"
+      choices:
+        - {t: "listen", why: "ชอบฟังเพลงแนวไหน ใช้ ==listen to=="}
+        - {t: "hear", why: "hear ไม่ใช้กับ to"}
+        - {t: "hearing", why: "หลัง do you ใช้กริยารูปเดิม"}
+        - {t: "sound", why: "sound to ไม่ใช้ในภาษาอังกฤษ"}
+    - stem: "I ____ some good news yesterday."
+      choices:
+        - {t: "heard", why: "ได้ยินข่าวมา ใช้ ==heard=="}
+        - {t: "listened", why: "listened ต้องมี to และฟังแปลกกับข่าวที่ได้ยินมา"}
+        - {t: "listened to", why: "ฟังแปลก ข่าวดีมักใช้ hear"}
+        - {t: "hear", why: "ต้องเป็นอดีตเพราะมี yesterday"}
+
+- id: mk-recap-0007
+  type: recap
+  course: a2
+  topic: weekly-recap
+  status: approved
+  head: "สรุปสัปดาห์นี้ · เฉลยโจทย์"
+  note: "เฉลยวันจันทร์ ==walking== · วันพฤหัส ==was cooking== · ลองวัดระดับฟรี 20 นาที"
+  caption: "สัปดาห์นี้เราฝึก enjoy + -ing คำว่า attend บอกอายุด้วย be อดีตต่อเนื่อง เปิดอีเมลงาน และ listen/hear\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}"

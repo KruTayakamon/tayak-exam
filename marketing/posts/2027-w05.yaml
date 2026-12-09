@@ -1,0 +1,236 @@
+# โพสต์สัปดาห์ 1–7 ก.พ. 2570 · คลังโพสต์ล่วงหน้า 8 สัปดาห์ (บอส 9 ธ.ค.: "โพสต์อนุมัติลงได้เลย")
+
+- id: mk-quiz-0022
+  type: quiz
+  course: b1
+  topic: although-despite
+  status: approved
+  head: "โจทย์วันจันทร์ · ถึงแม้ว่า"
+  stem: "____ it was raining, we went for a walk."
+  choices:
+    - {t: "Although", why: "ตามด้วยประโยคเต็ม ใช้ ==Although + ประธาน + กริยา=="}
+    - {t: "Despite", why: "despite ตามด้วยคำนามหรือ -ing ไม่ใช่ประโยคเต็ม"}
+    - {t: "Because", why: "because บอกเหตุผล ความหมายไม่เข้ากัน"}
+    - {t: "However", why: "however ไม่ใช้เชื่อมสองส่วนในประโยคเดียวแบบนี้"}
+  caption: "\"ถึงแม้ว่า\" มีหลายคำ แต่ตามด้วยของต่างกัน เลือกผิดประโยคพังทั้งประโยค\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "____ the traffic, we arrived on time."
+      choices:
+        - {t: "Despite", why: "ตามด้วยคำนาม ใช้ ==Despite + คำนาม=="}
+        - {t: "Although", why: "although ต้องตามด้วยประโยคเต็ม"}
+        - {t: "Even", why: "even เดี่ยว ๆ ไม่ใช่คำเชื่อม ต้องเป็น even though"}
+        - {t: "But", why: "but ไม่วางต้นประโยคแบบนี้"}
+    - stem: "She passed the test ____ she didn't study much."
+      choices:
+        - {t: "even though", why: "ตามด้วยประโยคเต็ม ใช้ ==even though=="}
+        - {t: "in spite of", why: "in spite of ตามด้วยคำนามหรือ -ing"}
+        - {t: "despite", why: "despite ตามด้วยคำนามหรือ -ing"}
+        - {t: "so", why: "so บอกผล ความหมายไม่เข้ากัน"}
+    - stem: "In spite of ____ tired, he kept working."
+      choices:
+        - {t: "being", why: "หลัง in spite of ใช้ ==-ing=="}
+        - {t: "he was", why: "หลัง in spite of ไม่ใช้ประโยคเต็ม"}
+        - {t: "be", why: "หลังบุพบทต้องเติม -ing"}
+        - {t: "to be", why: "หลังบุพบทไม่ใช้ to + กริยา"}
+    - stem: "The hotel was cheap. ____, it was very clean."
+      choices:
+        - {t: "However", why: "ขึ้นประโยคใหม่ ใช้ ==However,=="}
+        - {t: "Although", why: "although ใช้ขึ้นต้นประโยคใหม่ที่มีลูกน้ำแบบนี้ไม่ได้"}
+        - {t: "Despite", why: "despite ต้องตามด้วยคำนาม"}
+        - {t: "Even though", why: "even though ต้องตามด้วยประโยค ไม่ใช่ลูกน้ำ"}
+
+- id: mk-word-0011
+  type: word
+  course: b1
+  topic: afford
+  status: approved
+  head: "คำศัพท์เรื่องเงิน · มีเงินพอ"
+  word: "afford"
+  pos: "(verb)"
+  th: "มีเงินพอจะซื้อหรือจ่ายได้"
+  example: "I can't afford a new car this year."
+  example_th: "ปีนี้ฉันยังไม่มีเงินพอซื้อรถใหม่"
+  caption: "ต้นเดือนเงินเดือนออก ปลายเดือนพูดคำนี้บ่อย มักใช้คู่กับ can หรือ can't\nฟังเสียงอ่านแล้วฝึกคำนี้ 4 ข้อ {link}"
+  more:
+    - stem: "We can't afford ____ on holiday this year."
+      choices:
+        - {t: "to go", why: "หลัง afford ใช้ ==to + กริยา=="}
+        - {t: "going", why: "afford ไม่ตามด้วย -ing"}
+        - {t: "go", why: "ขาด to หลัง afford"}
+        - {t: "for going", why: "afford ไม่ใช้ for ตามหลัง"}
+    - stem: "The tickets are too expensive. I can't ____ them."
+      choices:
+        - {t: "afford", why: "มีเงินไม่พอซื้อ ใช้ ==can't afford=="}
+        - {t: "pay", why: "pay them แปลว่าจ่ายเงินให้คน ไม่ใช่ซื้อตั๋ว"}
+        - {t: "spend", why: "spend them ผิดความหมาย"}
+        - {t: "cost", why: "cost ใช้กับราคาของ ไม่ใช่คนซื้อ"}
+    - stem: "This phone is ____ for most students."
+      choices:
+        - {t: "affordable", why: "ราคาจ่ายไหว ใช้ ==affordable=="}
+        - {t: "afford", why: "afford เป็นกริยา ใช้หลัง is ไม่ได้"}
+        - {t: "affording", why: "affording ไม่ใช้เป็นคุณศัพท์"}
+        - {t: "afforded", why: "afforded ไม่ใช้ความหมายราคาไม่แพง"}
+    - stem: "How much did the bag ____?"
+      choices:
+        - {t: "cost", why: "ถามราคา ใช้ ==How much did it cost=="}
+        - {t: "afford", why: "afford ใช้กับคนที่มีเงิน ไม่ใช่ราคาของ"}
+        - {t: "pay", why: "the bag ไม่ได้เป็นคนจ่าย"}
+        - {t: "price", why: "price เป็นคำนาม ใช้หลัง did ไม่ได้"}
+
+- id: mk-trap-0012
+  type: trap
+  course: b1
+  topic: return-back
+  status: approved
+  head: "จุดที่คนไทยพลาดบ่อย"
+  wrong: "I'll return back the book tomorrow."
+  right: "I'll return the book tomorrow."
+  note: "return แปลว่า ==คืน / กลับ== อยู่แล้ว ไม่ต้องมี ~~back~~ ซ้ำ"
+  caption: "ภาษาไทยพูดว่า \"เอาคืนกลับ\" ได้ แต่ return มีความหมายกลับอยู่ในตัวแล้ว\nฝึกจุดนี้ 4 ข้อ ใช้ 2 นาที {link}"
+  more:
+    - stem: "When will you ____ from Japan?"
+      choices:
+        - {t: "return", why: "กลับมา ใช้ ==return from== ไม่ต้องมี back"}
+        - {t: "return back", why: "return มีความหมายกลับอยู่แล้ว back ซ้ำ"}
+        - {t: "back return", why: "เรียงคำผิดและซ้ำความหมาย"}
+        - {t: "returning back", why: "ซ้ำความหมาย และหลัง will ใช้กริยารูปเดิม"}
+    - stem: "Please ____ the form by Friday."
+      choices:
+        - {t: "return", why: "ส่งคืนแบบฟอร์ม ใช้ ==return the form=="}
+        - {t: "return back", why: "ไม่ต้องมี back ซ้ำ"}
+        - {t: "turn back", why: "turn back แปลว่าหันกลับหรือย้อนทาง"}
+        - {t: "go back", why: "go back the form ผิดโครงสร้าง"}
+    - stem: "Let's ____ to the main topic."
+      choices:
+        - {t: "go back", why: "กลับไปที่หัวข้อ ใช้ ==go back to=="}
+        - {t: "return back", why: "ไม่ต้องมี back หลัง return"}
+        - {t: "come back again", why: "again ซ้ำความหมายกับ come back"}
+        - {t: "repeat back", why: "repeat back ไม่ใช่ความหมายกลับไปที่หัวข้อ"}
+    - stem: "Could you ____ that, please? I didn't hear."
+      choices:
+        - {t: "repeat", why: "พูดอีกครั้ง ใช้ ==repeat=="}
+        - {t: "repeat again", why: "repeat แปลว่าพูดซ้ำอยู่แล้ว again ซ้ำ"}
+        - {t: "say back", why: "say back ไม่ใช้ในความหมายนี้"}
+        - {t: "return", why: "return ไม่ได้แปลว่าพูดซ้ำ"}
+
+- id: mk-quiz-0023
+  type: quiz
+  course: b1
+  topic: question-tags
+  status: approved
+  head: "โจทย์วันพฤหัส · ใช่ไหม"
+  stem: "You're coming to the party, ____?"
+  choices:
+    - {t: "aren't you", why: "ประโยคบอกเล่า หางคำถามเป็น ==ปฏิเสธ== และใช้กริยาช่วยเดิม"}
+    - {t: "don't you", why: "ประโยคใช้ are ไม่ใช่ do"}
+    - {t: "isn't it", why: "ประธานคือ you ไม่ใช่ it"}
+    - {t: "are you", why: "ประโยคบอกเล่า หางคำถามต้องเป็นปฏิเสธ"}
+  caption: "ท้ายประโยคแบบ \"ใช่ไหม\" ภาษาอังกฤษไม่ได้ใช้คำเดียวทุกประโยค\nตอบในคอมเมนต์ก่อน แล้วค่อยเลื่อนดูเฉลย หรือดูเหตุผลครบทุกตัวเลือกที่ {link}"
+  more:
+    - stem: "She works in a bank, ____?"
+      choices:
+        - {t: "doesn't she", why: "ประโยคใช้ works ไม่มีกริยาช่วย หางคำถามใช้ ==doesn't she=="}
+        - {t: "isn't she", why: "ไม่มี is ในประโยคหลัก"}
+        - {t: "don't she", why: "she ต้องใช้ doesn't"}
+        - {t: "does she", why: "ประโยคบอกเล่า หางคำถามต้องเป็นปฏิเสธ"}
+    - stem: "They didn't call, ____?"
+      choices:
+        - {t: "did they", why: "ประโยคปฏิเสธ หางคำถามเป็น ==บอกเล่า=="}
+        - {t: "didn't they", why: "ประโยคปฏิเสธแล้ว หางคำถามต้องเป็นบอกเล่า"}
+        - {t: "do they", why: "ต้องเป็นอดีตให้ตรงกับ didn't"}
+        - {t: "were they", why: "ประโยคใช้ did ไม่ใช่ were"}
+    - stem: "You can drive, ____?"
+      choices:
+        - {t: "can't you", why: "ประโยคใช้ can หางคำถามใช้ ==can't you=="}
+        - {t: "don't you", why: "ประโยคใช้ can ไม่ใช่ do"}
+        - {t: "can you", why: "ประโยคบอกเล่า หางคำถามต้องเป็นปฏิเสธ"}
+        - {t: "aren't you", why: "ประโยคไม่มี are"}
+    - stem: "It's a beautiful day, ____?"
+      choices:
+        - {t: "isn't it", why: "ประโยคใช้ is ประธาน it หางคำถาม ==isn't it=="}
+        - {t: "doesn't it", why: "ประโยคใช้ is ไม่ใช่ does"}
+        - {t: "isn't this", why: "หางคำถามใช้สรรพนาม it ไม่ใช่ this"}
+        - {t: "is it", why: "ประโยคบอกเล่า หางคำถามต้องเป็นปฏิเสธ"}
+
+- id: mk-class-0012
+  type: class
+  course: a2
+  topic: small-talk
+  status: approved
+  head: "3 ประโยคชวนคุยเล็ก ๆ ก่อนเข้าเรื่อง"
+  lines:
+    - {en: "How was your weekend?", th: "สุดสัปดาห์เป็นอย่างไรบ้าง"}
+    - {en: "It's really hot today, isn't it?", th: "วันนี้ร้อนมากเลยเนอะ"}
+    - {en: "Have you been busy lately?", th: "ช่วงนี้ยุ่งไหม"}
+  caption: "ก่อนประชุมหรือเจอลูกค้า คุยเล็ก ๆ สักประโยคทำให้บรรยากาศสบายขึ้น\nฟังเสียงอ่านแล้วฝึกต่อ {link}"
+  more:
+    - stem: "\"How was your weekend?\" \"It was great, ____.\""
+      choices:
+        - {t: "thanks", why: "ตอบแล้วขอบคุณสั้น ๆ ใช้ ==thanks=="}
+        - {t: "welcome", why: "welcome ใช้ตอบคำขอบคุณ ไม่ใช่ตอบคำถาม"}
+        - {t: "please", why: "please ใช้ตอนขอ ไม่ใช่ตอนตอบ"}
+        - {t: "sorry", why: "sorry ใช้ขอโทษ ไม่เข้ากับข่าวดี"}
+    - stem: "What did you do ____ the weekend?"
+      choices:
+        - {t: "at", why: "ช่วงสุดสัปดาห์ (แบบอังกฤษ) ใช้ ==at the weekend== หรือ on the weekend"}
+        - {t: "in", why: "in the weekend ไม่ใช้ในภาษาอังกฤษทั่วไป"}
+        - {t: "during of", why: "during ไม่มี of ตามหลัง"}
+        - {t: "since", why: "since ใช้บอกจุดเริ่มต้นของช่วงเวลา"}
+    - stem: "Nice to see you ____!"
+      choices:
+        - {t: "again", why: "ดีใจที่ได้เจออีกครั้ง ใช้ ==again=="}
+        - {t: "ago", why: "ago ต้องมีช่วงเวลานำหน้า เช่น two days ago"}
+        - {t: "more", why: "see you more ไม่ใช้ในความหมายนี้"}
+        - {t: "twice", why: "twice แปลว่าสองครั้ง ฟังแปลก"}
+    - stem: "How long have you ____ here?"
+      choices:
+        - {t: "worked", why: "เริ่มในอดีตถึงตอนนี้ ใช้ ==have + worked=="}
+        - {t: "work", why: "หลัง have ต้องใช้กริยาช่อง 3"}
+        - {t: "working", why: "ขาด been ระหว่าง have กับ working"}
+        - {t: "works", why: "หลัง have ไม่ใช้รูปเติม s"}
+
+- id: mk-tip-0011
+  type: tip
+  course: b1
+  topic: another-other
+  status: approved
+  head: "เทคนิค 30 วินาที · another หรือ other"
+  note: "==another + เอกพจน์== (อีกหนึ่ง) · ++other + พหูพจน์++ (อื่น ๆ)"
+  lines:
+    - {en: "Can I have another cup of tea?", th: "ขอชาอีกถ้วยได้ไหม"}
+    - {en: "Other people think it's too expensive.", th: "คนอื่น ๆ คิดว่าแพงเกินไป"}
+  caption: "another กับ other ดูเหมือนกัน แต่ตามด้วยคำนามต่างกัน\nลองใช้เทคนิคนี้ 4 ข้อ {link}"
+  more:
+    - stem: "Would you like ____ piece of cake?"
+      choices:
+        - {t: "another", why: "อีกหนึ่งชิ้น เอกพจน์ ใช้ ==another=="}
+        - {t: "other", why: "other ไม่ใช้กับเอกพจน์ที่ไม่มี the"}
+        - {t: "others", why: "others ใช้แทนคำนาม ไม่มีคำนามตามหลัง"}
+        - {t: "more", why: "more piece ผิด ต้องเป็น more cake หรือ another piece"}
+    - stem: "Do you have any ____ colours?"
+      choices:
+        - {t: "other", why: "หลัง any + พหูพจน์ ใช้ ==other=="}
+        - {t: "another", why: "another ไม่ใช้กับพหูพจน์"}
+        - {t: "others", why: "others ไม่มีคำนามตามหลัง"}
+        - {t: "else", why: "else ไม่วางหน้าคำนามแบบนี้"}
+    - stem: "Some people like coffee, and ____ prefer tea."
+      choices:
+        - {t: "others", why: "ใช้แทนคนอื่น ๆ ไม่มีคำนามตาม ใช้ ==others=="}
+        - {t: "other", why: "other ต้องมีคำนามตามหลัง"}
+        - {t: "another", why: "another ใช้กับเอกพจน์"}
+        - {t: "the another", why: "ไม่ใช้ the หน้า another"}
+    - stem: "I have two sisters. One is a nurse, and ____ is a teacher."
+      choices:
+        - {t: "the other", why: "อีกคนที่เหลือจากสองคน ใช้ ==the other=="}
+        - {t: "another", why: "another ใช้เมื่อยังมีอีกหลายตัวเลือก"}
+        - {t: "other", why: "ต้องมี the เพราะเหลือแค่คนเดียว"}
+        - {t: "others", why: "others เป็นพหูพจน์ ไม่ตรงกับ is"}
+
+- id: mk-recap-0011
+  type: recap
+  course: b1
+  topic: weekly-recap
+  status: approved
+  head: "สรุปสัปดาห์นี้ · เฉลยโจทย์"
+  note: "เฉลยวันจันทร์ ==Although== · วันพฤหัส ==aren't you== · ลองวัดระดับฟรี 20 นาที"
+  caption: "สัปดาห์นี้เราฝึก although/despite คำว่า afford return ไม่ต้องมี back หางคำถาม ชวนคุยเล็ก ๆ และ another/other\nอยากเรียนต่อเป็นระบบ วันละ 20 นาที เริ่มได้ที่ {link}"
