@@ -273,3 +273,10 @@ a.tag{text-decoration:none}
 .wpop .wp-row{display:flex;gap:8px;margin-top:4px}
 .wpop .wp-row .btn{min-height:40px;font-size:.9rem;padding:6px 12px}
 .lp-tip{margin:0;padding:8px 12px;border-radius:10px;background:var(--accent-soft);color:var(--ink);font-size:.88rem;line-height:1.5}
+/* การ์ดชวนเพื่อน (หน้าสรุปเซสชัน · 9 ธ.ค.) */
+.share .sharebtns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+.share .sharebtns #shareNative{grid-column:1/-1}
+.share .sharebtns a.btn{text-decoration:none;min-height:46px;font-size:.95rem}
+.share .sharebtns button.quiet{min-height:46px;font-size:.95rem}
+.share #shareLine{border-color:#06c755;color:#06a047}
+.share #shareFb{border-color:#1877f2;color:#1877f2}

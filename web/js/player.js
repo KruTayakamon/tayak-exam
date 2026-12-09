@@ -6,6 +6,7 @@ import { renderItem, el, esc, mark, rich, notesHtml, say, canSay, spk, spkThai, 
 import { lookupTip } from './lookup.js';
 import { timedSet } from './checkpoint.js';
 import { grade } from './engine/grade.mjs';
+import { SITE } from './config.js';
 
 // ---------- คำชม ดาว และตราพิเศษ (มติบอส 17 พ.ย. รอบ 17) ----------
 const PRAISE = ['เก่งมาก!', 'ถูกเป๊ะ!', 'เยี่ยมเลย!', 'แม่นมาก!', 'สุดยอด!', 'ใช่เลย!', 'ปังมาก!', 'คล่องขึ้นเรื่อย ๆ!'];
@@ -255,6 +256,7 @@ export async function openSession(root, kind, onExit) {
         if (canSay()) c.querySelector('#sayClass').addEventListener('click', () => say(card.classroom.en, 0.9));
         body.appendChild(c);
       }
+      body.appendChild(shareCard(s));
       const fin = el('<button class="btn" id="finishBtn">จบเซสชัน</button>');
       const nxt = s.kind === 'short' ? null : el('<button class="btn quiet" id="nextSess">ไปเซสชันถัดไปเลย</button>');
       const save = async (b, label, then) => {
@@ -277,4 +279,26 @@ export async function openSession(root, kind, onExit) {
     window.scrollTo(0, 0);
   }
   draw();
+}
+
+/** การ์ดชวนเพื่อนมาเรียนฟรี (มติบอส 9 ธ.ค.) · ลิงก์ไปหน้าวัดระดับพร้อมที่มา ?src=share-<คอร์ส> · ไม่ส่งข้อมูลผู้เรียนออกไป */
+export function shareCard(s) {
+  const url = `${SITE.site}/placement?src=share-${SITE.course}`;
+  const text = s && s.right ? `วันนี้ฝึกภาษาอังกฤษได้ ${s.right} ดาว ⭐ มาลองวัดระดับฟรีด้วยกันไหม 20 นาที ไม่ต้องใส่บัตร` : 'มาฝึกภาษาอังกฤษด้วยกันไหม ลองวัดระดับฟรี 20 นาที ไม่ต้องใส่บัตร';
+  const enc = encodeURIComponent;
+  const c = el(`<div class="card share" id="shareCard"><h2>ชวนเพื่อนมาเรียนฟรี</h2><p class="small">วัดระดับฟรี สัปดาห์แรกเรียนฟรี ไม่ต้องใส่บัตร มีเพื่อนเรียนด้วยกันจะไม่ทิ้งกลางทาง</p>
+    <div class="sharebtns">
+      ${navigator.share ? '<button class="btn" id="shareNative">แชร์ให้เพื่อน</button>' : ''}
+      <a class="btn quiet" id="shareLine" target="_blank" rel="noopener" href="https://social-plugins.line.me/lineit/share?url=${enc(url)}&text=${enc(text)}">LINE</a>
+      <a class="btn quiet" id="shareFb" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${enc(url)}">Facebook</a>
+      <button class="btn quiet" id="shareCopy">คัดลอก</button>
+    </div></div>`);
+  const sn = c.querySelector('#shareNative');
+  if (sn) sn.addEventListener('click', () => { navigator.share({ title: SITE.brand, text, url }).catch(() => { /* ผู้ใช้ยกเลิก */ }); });
+  const cp = c.querySelector('#shareCopy');
+  cp.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(`${text} ${url}`); cp.textContent = 'คัดลอกแล้ว ✓'; }
+    catch { window.prompt('คัดลอกลิงก์นี้', url); }
+  });
+  return c;
 }

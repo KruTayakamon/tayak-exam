@@ -63,8 +63,10 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   p.on('console', (m) => { if (m.type() === 'error' && !/ERR_FAILED/.test(m.text())) errs.push(m.text()); });   // ERR_FAILED = ฟอนต์ภายนอกที่เทสต์ปิดเอง
   await p.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.abort());       // เทสต์ไม่พึ่งเครือข่ายภายนอก
 
-  await p.goto(base + '/dist-demo/app.html'); await p.waitForSelector('#usePlan');
-  ok(true, 'เปิดครั้งแรกเจอหน้าตั้งแผน'); await p.click('#usePlan'); await p.waitForSelector('#todayTitle');
+  await p.goto(base + '/dist-demo/app.html?src=share-b1'); await p.waitForSelector('#usePlan');
+  ok(await p.$('#quickStart') !== null, 'เปิดครั้งแรกเจอหน้าตั้งแผน พร้อมปุ่มเริ่มบทแรกเลย');
+  ok(await p.evaluate(() => localStorage.getItem('cfk_src_post')) === 'share-b1', 'ลิงก์ชวนเพื่อน ?src= จำที่มาไว้ส่งตอนสมัคร');
+  ok(await noOverflow(p), 'หน้าตั้งแผนไม่ล้นจอ 390'); await p.screenshot({ path: path.join(SHOTS, 'app_plan.png'), fullPage: true }); await p.click('#usePlan'); await p.waitForSelector('#todayTitle');
   ok((await p.textContent('#todayTitle')).includes('วันที่ 1'), 'หน้าวันนี้แสดงวันที่ 1');
   ok(await p.$eval('#shortBtn', (x) => x.disabled), 'ยังไม่มีข้อทบทวน ปุ่มเซสชันสั้นกดไม่ได้');
   ok(await noOverflow(p), 'หน้าวันนี้ไม่ล้นจอ 390'); await p.screenshot({ path: path.join(SHOTS, 'app_today.png'), fullPage: true });
@@ -157,6 +159,10 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
     const k = await runSession(p); Object.assign(kinds, k);
     if (d === 5) await p.screenshot({ path: path.join(SHOTS, 'app_lab_close.png'), fullPage: true });
     if (d === 3) {                                                    // เรียนล่วงหน้า: จากหน้าสรุปไปเซสชันถัดไปได้ทันที
+      const sh = await p.evaluate(() => { const c = document.querySelector('#shareCard'); if (!c) return null; const q = (s) => c.querySelector(s);
+        return { line: q('#shareLine') && q('#shareLine').href, fb: q('#shareFb') && q('#shareFb').href, copy: !!q('#shareCopy') }; });
+      ok(sh && /social-plugins\.line\.me/.test(sh.line) && sh.line.includes(encodeURIComponent('cefrforyou.pages.dev/placement?src=share-')) && /facebook\.com\/sharer/.test(sh.fb) && sh.copy, 'หน้าสรุปมีการ์ดชวนเพื่อน LINE/Facebook/คัดลอกลิงก์ ไปหน้าวัดระดับพร้อมที่มา');
+      ok(await noOverflow(p), 'หน้าสรุปพร้อมการ์ดชวนเพื่อนไม่ล้นจอ 390');
       ok(await p.$('#nextSess') !== null && (await p.textContent('#nextNote')).includes('ระยะเวลาใช้งานยังเท่าเดิม'), 'หน้าสรุปมีปุ่มไปเซสชันถัดไปเลย พร้อมบอกว่าสิทธิ์ใช้งานเท่าเดิม');
       await p.click('#nextSess'); await p.waitForSelector('#stepLabel'); jumped = true;
       ok((await state(p)).enrol.day === 4, 'กดไปเซสชันถัดไป บันทึกแล้วเปิดวันที่ 4 ทันที'); continue;
@@ -255,8 +261,8 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   const p4 = await ctx.newPage(); p4.on('pageerror', (e) => errs.push('nostore: ' + e));
   await p4.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.abort());
   await p4.addInitScript(() => { Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } }); });
-  await p4.goto(base + '/dist-demo/app.html'); await p4.waitForSelector('#usePlan'); await p4.click('#usePlan'); await p4.waitForSelector('#startBtn');
-  await p4.click('#startBtn'); await p4.waitForSelector('#stepLabel'); await step(p4); await step(p4);
+  await p4.goto(base + '/dist-demo/app.html'); await p4.waitForSelector('#quickStart'); await p4.click('#quickStart');   // ทางลัดผู้เรียนใหม่: แตะเดียวเข้าบทแรก
+  await p4.waitForSelector('#stepLabel'); ok(true, 'ปุ่มเริ่มบทแรกเลย สมัครแผน 20 นาทีแล้วเข้าเซสชันแรกทันที'); await step(p4); await step(p4);
   ok(await p4.$('[data-item]') !== null, 'ไม่มีที่เก็บในเครื่องก็ยังเริ่มเรียนได้');
   ok(await p4.$$eval('.sticky', (x) => x.length) === 0 && true, 'หน้าข้อไม่มีโน้ตแปะ (โน้ตแปะอยู่เฉพาะบทเรียน)');
   // เว็บจริง (ไม่มีข้อมูล): ต้องไม่มีเนื้อหา และเปิดได้โดยไม่พัง

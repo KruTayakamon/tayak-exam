@@ -2,12 +2,13 @@
 // บันไดขั้น 3 ใน docs/cefr/08_marketing.md · ผลเป็นการประเมินคร่าว ๆ เพื่อเลือกคอร์ส ไม่ใช่การรับรองระดับ
 import { api } from './api.js';
 import { el, esc } from './items.js';
-import { SITE, OPEN_COURSES } from './config.js';
+import { SITE, OPEN_COURSES, rememberSrc } from './config.js';
 
 const app = document.getElementById('app');
 const BAND = { a2: 'A2', b1: 'B1', b2: 'B2', c1: 'C1', c2: 'C2' };
 const SKILL = { gm: 'ไวยากรณ์', vo: 'คำศัพท์', rd: 'การอ่าน', dlg: 'บทสนทนา', li: 'การฟัง' };
 const head = () => `<div class="topbar"><span class="brand">${esc(SITE.brand)}</span><span class="small">by TAYAK</span></div>`;
+rememberSrc();
 let src = null;
 try { src = localStorage.getItem('cfk_src_post'); } catch (e) { /* ไม่จำที่มา */ }
 
@@ -24,8 +25,8 @@ function intro(items, minutes) {
     </ul></div>
     <p class="small">ผลเป็นการประเมินคร่าว ๆ เพื่อเลือกคอร์ส ไม่ใช่การรับรองระดับภาษา</p>
     <button class="btn" id="start">เริ่มทำ</button>
-    <div class="card skipbox"><h2>ไม่อยากทำแบบทดสอบ?</h2><p class="small">เข้าไปลองเรียนได้เลย เริ่มที่คอร์ส B1 สัปดาห์แรกฟรีทั้งสัปดาห์ จะกลับมาวัดระดับทีหลังก็ได้</p>
-      <a class="btn quiet" id="skipTest" href="app.html">ลองเรียนเลย ไม่ทำแบบทดสอบ</a></div></div>`);
+    <div class="card skipbox"><h2>ไม่อยากทำแบบทดสอบ?</h2><p class="small">เข้าไปลองบทแรกได้เลย เริ่มที่คอร์ส B1 วันละประมาณ 20 นาที สัปดาห์แรกเรียนฟรี จะกลับมาวัดระดับทีหลังก็ได้</p>
+      <a class="btn quiet" id="skipTest" href="app.html">ลองบทแรกเลย ไม่ทำแบบทดสอบ</a></div></div>`);
   v.querySelector('#start').onclick = () => run(items);
   app.appendChild(v);
 }

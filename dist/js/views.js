@@ -36,8 +36,12 @@ function readyRows(r) {
 }
 
 export async function viewPlan(root, go) {
-  root.innerHTML = header() + demoNote() + '<h1>ตั้งแผนเรียน</h1><h2>เลือกคอร์ส</h2>';
+  root.innerHTML = header() + demoNote();
   let course = SITE.course;
+  // ทางลัดผู้เรียนใหม่ (มติบอส 9 ธ.ค.): แตะครั้งเดียวสมัครด้วยแผนแนะนำ (วันละ 20 นาที) แล้วเข้าบทแรกทันที
+  const quick = el(`<div class="card quickstart" id="quickCard"><h2>เริ่มบทแรกได้เลย</h2><p class="small">คอร์ส ${esc(CL(course))} วันละประมาณ 20 นาที เปลี่ยนคอร์สหรือเวลาได้ทีหลังในหน้าบัญชี</p><button class="btn" id="quickStart">เริ่มบทแรกเลย · 20 นาที</button></div>`);
+  quick.querySelector('#quickStart').addEventListener('click', async (e) => { e.target.disabled = true; e.target.textContent = 'กำลังเตรียมบทเรียน'; await api.enrol({ pace: 20 }); go('session-full'); });
+  root.append(quick, el('<h1>หรือตั้งแผนเอง</h1>'), el('<h2>เลือกคอร์ส</h2>'));
   const cc = el('<div class="coursepick" id="coursePick">' + OPEN_COURSES.map((c) => `<button class="cpick${c === course ? ' on' : ''}" data-course="${c}"><b>${esc(CL(c))}</b><span>${esc(COURSE_TH[c])}</span><small>${esc(COURSE_FOR[c] || '')}</small></button>`).join('') + '</div>');
   cc.addEventListener('click', (e) => { const b = e.target.closest('.cpick'); if (!b) return; course = b.dataset.course; cc.querySelectorAll('.cpick').forEach((x) => x.classList.toggle('on', x === b)); });
   root.append(cc, el('<p class="small">ยังไม่แน่ใจ <a href="placement.html">วัดระดับฟรี 20 นาที</a> · สัปดาห์แรกของทุกคอร์สเรียนฟรี</p>'), el('<h2>วันละกี่นาที</h2>'));
