@@ -8,7 +8,7 @@ let fails = 0;
 const ok = (c, name) => { console.log((c ? 'PASS ' : 'FAIL ') + name); if (!c) fails++; };
 
 /** ตอบการ์ดปัจจุบันแล้วไปต่อ · wrong = จงใจตอบผิด (เฉพาะข้อเลือกตอบ) · คืนชนิดของการ์ด */
-const NB = new Set(), USE = {}, CHEER = { ok: 0, try: 0 }, VO_LOCK = [];   // โทนสีหน้าสมุดโน้ตที่เจอ (d1–d6 ตามวัน) · ผลตรวจข้อเขียน · คำชม/คำปลอบที่เจอ
+const NB = new Set(), USE = {}, CHEER = { ok: 0, try: 0 }, VO_LOCK = [], RT = { n: 0, ok: 0, recall: 0, hint: 0 };   // RT = แก้มือท้ายเซสชัน + ทบทวนแบบพิมพ์เอง   // โทนสีหน้าสมุดโน้ตที่เจอ (d1–d6 ตามวัน) · ผลตรวจข้อเขียน · คำชม/คำปลอบที่เจอ
 async function step(p, wrong = false) {
   const nb = await p.$('#nbPage'); if (nb) NB.add(await nb.getAttribute('class'));
   if (await p.$('#useIn') && !USE.done) {                     // ข้อเขียน: ตรวจแล้วต้องมีคำติชม จุดตรวจ และตัวอย่าง
@@ -24,16 +24,26 @@ async function step(p, wrong = false) {
     if (document.querySelector('#finishBtn')) return 'close';
     if (!host || !document.body.contains(host)) return 'other';
     const it = window.DEMO_DATA.items[host.dataset.item];
-    if (it.kind === 'mcq') { host.querySelector(`.opt[data-choice="${wrong ? (it.answer + 1) % 4 : it.answer}"]`).click(); return 'mcq'; }
-    if (it.kind === 'type') { host.querySelector('#typeIn').value = it.answer; host.querySelector('form').requestSubmit(); return 'type'; }
+    const retry = !!document.querySelector('#retryHost');
+    if (it.kind === 'mcq' && host.querySelector('#recallIn')) {      // ทบทวนแบบพิมพ์เอง
+      host.querySelector('#recallIn').value = wrong ? 'zzz' : it.choices[it.answer].t; host.querySelector('#recallForm').requestSubmit(); return retry ? 'retry' : 'recall';
+    }
+    if (it.kind === 'mcq') {                                         // เลือกตามข้อความ (หน้าแก้มือสลับตำแหน่งตัวเลือก)
+      const key = it.choices[it.answer].t, opts = [...host.querySelectorAll('.opt')];
+      (wrong ? opts.find((o) => o.querySelector('.ct').textContent !== key) : opts.find((o) => o.querySelector('.ct').textContent === key)).click(); return retry ? 'retry' : 'mcq';
+    }
+    if (it.kind === 'type') { host.querySelector('#typeIn').value = it.answer; host.querySelector('form').requestSubmit(); return retry ? 'retry' : 'type'; }
     if (it.kind === 'order') {
       for (const c of it.chunks) [...host.querySelectorAll('#orderSrc .chunk')].find((b) => !b.disabled && b.textContent === c).click();
-      [...host.querySelectorAll('.btn')].find((b) => b.textContent === 'ตรวจคำตอบ').click(); return 'order';
+      [...host.querySelectorAll('.btn')].find((b) => b.textContent === 'ตรวจคำตอบ').click(); return retry ? 'retry' : 'order';
     }
     it.questions.forEach((q) => { const blocks = [...host.querySelectorAll('.screen')].filter((b) => b.querySelector(':scope > .opt') && !b.dataset.done); blocks[0].querySelector(`.opt[data-choice="${q.answer}"]`).click(); });
     return it.kind;
   }, wrong);
   if (kind === 'close') return kind;
+  if ((kind === 'retry' || kind === 'recall') && !RT['shot_' + kind]) { RT['shot_' + kind] = 1; await p.screenshot({ path: path.join(SHOTS, `app_${kind}.png`), fullPage: true }); }
+  if (kind === 'retry') { RT.n++; if ((await p.textContent('#retryCheer')).includes('สำเร็จ')) RT.ok++; await p.click('#retryNext'); return kind; }
+  if (kind === 'recall') { RT.recall++; if (await p.$('#recallFb')) RT.hint++; }
   if (await p.$('#cheer')) CHEER.ok++;
   if (await p.$('#comeBack')) CHEER.try++;
   await p.click('#nextBtn');
@@ -41,7 +51,7 @@ async function step(p, wrong = false) {
 }
 async function runSession(p, wrongAt = -1) {
   const seen = {}; let n = 0;
-  for (let i = 0; i < 80; i++) { const k = await step(p, n === wrongAt); seen[k] = (seen[k] || 0) + 1; if (k === 'close') break; if (k !== 'other') n++; }
+  for (let i = 0; i < 80; i++) { const k = await step(p, n === wrongAt); seen[k] = (seen[k] || 0) + 1; if (k === 'close') break; if (k !== 'other' && k !== 'retry') n++; }
   return seen;
 }
 const finish = async (p) => { await p.click('#finishBtn'); await p.waitForSelector('#shortBtn'); };   // ปุ่มนี้มีเฉพาะหน้าวันนี้
@@ -123,8 +133,18 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   const s1 = await runSession(p);
   ok(s1.close === 1, 'เดินถึงหน้าสรุป');
   ok(await p.$('#trophy .badge.b-done') !== null && (await p.textContent('#trophy')).includes('ดาว'), 'หน้าสรุปมีดาวและตราของวันนี้'); ok((await p.textContent('#sumScore')).includes('จาก 12 ข้อ'), 'สรุปนับ 12 ข้อ (เช็ก 2 + ฝึก 10) ไม่นับซ้ำหลังโหลดหน้าใหม่');
+  ok(s1.retry >= 1 && RT.ok === s1.retry && (await p.textContent('#view')).includes('แก้มือถูก'), `ข้อที่ผิดได้แก้มือท้ายเซสชัน (${s1.retry} ข้อ) และสรุปบอกจำนวนที่แก้มือถูก`);
+  ok(await p.$('#studyPlan #cueChips') !== null, 'หน้าสรุปชวนตั้งนัดเรียนพรุ่งนี้');
+  await p.click('#cueChips [data-cue="night"]'); ok((await p.inputValue('#studyTime')) === '21:00', 'เลือกกิจวัตรแล้วใส่เวลาให้');
+  await p.fill('#studyTime', '21:30'); await p.click('#saveStudy');
+  const cal = await p.evaluate(() => ({ g: document.querySelector('#gcal').href, i: decodeURIComponent(document.querySelector('#icsBtn').href) }));
+  ok(/calendar\.google\.com/.test(cal.g) && cal.g.includes(encodeURIComponent('RRULE:FREQ=DAILY')) && /T213000\//.test(cal.g) && cal.i.startsWith('data:text/calendar') && cal.i.includes('RRULE:FREQ=DAILY') && cal.i.includes('cefrforyou.pages.dev/app') && cal.i.includes('TZID=Asia/Bangkok:') , 'บันทึกนัดแล้วได้ลิงก์ Google Calendar และไฟล์ปฏิทินนัดซ้ำทุกวัน 21:30');
+  ok(await noOverflow(p), 'หน้าสรุปพร้อมแก้มือและนัดเรียนไม่ล้นจอ 390');
   await p.screenshot({ path: path.join(SHOTS, 'app_close.png'), fullPage: true });
   await finish(p);
+  ok((await p.textContent('#planLine')).includes('ก่อนนอน · 21:30'), 'หน้าวันนี้แสดงนัดเรียนที่ตั้งไว้');
+  ok(/จำได้แล้ว \d+ ข้อ/.test(await p.textContent('#knownLine')), 'หน้าวันนี้บอกจำนวนข้อที่จำได้แล้ว');
+  await p.screenshot({ path: path.join(SHOTS, 'app_today_plan.png'), fullPage: true });
   ok((await p.textContent('#todayTitle')).includes('วันที่ 2'), 'จบแล้วตัวชี้ขยับเป็นวันที่ 2');
   ok((await p.textContent('#weekCount')).includes('1 จาก 5'), 'เป้าสัปดาห์นับ 1 วัน');
   let st = await state(p); const wrongIds = Object.entries(st.states).filter(([, v]) => v.wrong > 0).map(([k]) => k);
@@ -136,7 +156,8 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   ok(!(await p.$eval('#shortBtn', (x) => x.disabled)) && (await p.textContent('#shortBtn')).includes(`${wrongIds.length} ข้อถึงกำหนด`), 'วันถัดไป ข้อที่ผิดถึงกำหนดทบทวน');
   await p.click('#shortBtn'); await p.waitForSelector('#stepLabel');
   const sShort = await runSession(p); await finish(p);
-  ok(sShort.mcq === wrongIds.length && (await p.textContent('#todayTitle')).includes('วันที่ 2'), 'เซสชันสั้นมีแต่ข้อทบทวน และไม่ขยับบทเรียน');
+  ok((sShort.mcq || 0) + (sShort.recall || 0) === wrongIds.length && (await p.textContent('#todayTitle')).includes('วันที่ 2'), 'เซสชันสั้นมีแต่ข้อทบทวน และไม่ขยับบทเรียน');
+  ok(sShort.recall >= 1 && RT.hint === RT.recall, `ข้อทบทวนเติมคำแสดงเป็นช่องพิมพ์เอง (${sShort.recall} ข้อ) ตอบแล้วมีผลตรวจ`);
   st = await state(p); ok(wrongIds.every((id) => st.states[id].box === 2), 'ตอบถูกเมื่อถึงกำหนด เลื่อนเป็นขั้น 2');
 
   const kinds = {}; let jumped = false;
@@ -182,6 +203,7 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   st = await state(p); ok(st.enrol.week === 2 && st.enrol.day === 1 && st.sessions.filter((x) => x.kind !== 'short').length === 6, 'ทำครบ 6 เซสชันของสัปดาห์');
   for (const r of ['course', 'extra', 'results', 'buy', 'account']) { await p.goto(base + '/dist-demo/app.html#' + r); await p.waitForSelector('#view h1'); ok(await noOverflow(p), `หน้า ${r} เปิดได้และไม่ล้นจอ`); }
   await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#view h1'); await p.screenshot({ path: path.join(SHOTS, 'app_results.png'), fullPage: true });
+  ok(await p.$$eval('#knownCard .knowngrid > div', (d) => d.length) >= 2 && (await p.textContent('#knownCard')).includes('แน่นแล้ว'), 'หน้าผลแสดงสิ่งที่จำได้แล้วรายทักษะ');
   // ชุดวัดผลครั้งที่ 1: ยังไม่ถึงสัปดาห์ 4 = ล็อก · ถึงแล้วเปิด · ทำครบ (ตอบตัวเลือกแรกทุกข้อ + เรียงประโยค) → ได้คะแนนและเฉลย → หน้าผลแสดงคะแนน
   ok(!(await p.$('#cpGo1')) && (await p.textContent('#cpCard')).includes('เปิดเมื่อถึงสัปดาห์ 4'), 'ชุดวัดผลยังล็อกก่อนถึงสัปดาห์ 4');
   await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('cfk-demo')); s.enrol.week = 4; localStorage.setItem('cfk-demo', JSON.stringify(s)); });

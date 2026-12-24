@@ -1,7 +1,7 @@
 // โหมดสาธิต: "เซิร์ฟเวอร์จำลอง" ในเบราว์เซอร์ ใช้เครื่องยนต์ตัวเดียวกับของจริง เก็บสถานะใน localStorage
 // ใช้ทดสอบและให้บอสลองเล่นโดยไม่ต้องมีฐานข้อมูล · ข้อมูลเนื้อหา (มีเฉลย) มาจาก DEMO_DATA ที่ build ใส่ให้เฉพาะ dist-demo/ ห้าม deploy
 // พฤติกรรมต้องตรงกับ supabase/functions/exam-api (สัญญาเดียวกัน) เพื่อให้หน้าเว็บสลับไปของจริงได้โดยไม่แก้
-import { dayNo, srsUpdate, weekProgress, weekStart, projectFinish, recentRate, readiness, placementEstimate } from './engine/engine.mjs';
+import { knownBySkill, dayNo, srsUpdate, weekProgress, weekStart, projectFinish, recentRate, readiness, placementEstimate } from './engine/engine.mjs';
 import { buildSession, advancePointer, remainingSessions, startPointer, mockPlan } from './engine/assemble.mjs';
 import { grade, strip } from './engine/grade.mjs';
 import { quote, PRODUCTS } from './engine/pricing.mjs';
@@ -70,6 +70,7 @@ export const demoApi = {
       minutes: s.sessions.reduce((a, x) => a + (x.minutes || 0), 0),
       title: sess ? sess.title_th : null, theme: wk ? wk.theme_th : null, session_minutes: sess ? sess.minutes : 20,
       content_missing: !wk, done_today: s.sessions.some((x) => x.day_no === d && x.kind !== 'short'),
+      known: knownBySkill(Object.entries(s.states).map(([item_id, x]) => ({ item_id, ...x })), new Proxy({}, { get: (_, id) => (itemOf(id) || {}).skill })),
     };
   },
   async session({ kind = 'full' } = {}) {

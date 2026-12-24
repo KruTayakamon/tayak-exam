@@ -76,4 +76,5 @@ eq(E.remedialTopic([{ topic: 'y', correct: 3, n: 5 }], cfg), null, 'ถึง 60
 ok(E.guaranteeEligible({ fullSessions: 48, totalSessions: 60, checkpointsDone: 3, finalCheckpointPct: 62 }, cfg), 'ครบเงื่อนไข ได้ต่อเวลา');
 ok(!E.guaranteeEligible({ fullSessions: 47, totalSessions: 60, checkpointsDone: 3, finalCheckpointPct: 62 }, cfg), 'เรียนไม่ถึง 80% ไม่ได้');
 ok(!E.guaranteeEligible({ fullSessions: 60, totalSessions: 60, checkpointsDone: 3, finalCheckpointPct: 74 }, cfg), 'ถึงเป้าแล้ว ไม่ต้องต่อ');
+eq(E.knownBySkill([{ item_id: 'a', probe: true, mastered: false }, { item_id: 'b', probe: false, mastered: true }, { item_id: 'c', probe: false, mastered: false }, { item_id: 'z', probe: true }], { a: 'vo', b: 'vo', c: 'gm' }), { vo: { known: 2, firm: 1, fixing: 0 }, gm: { known: 0, firm: 0, fixing: 1 } }, 'สิ่งที่จำได้แล้วรายทักษะ ข้อที่ไม่รู้ทักษะไม่นับ');
 console.log(fails ? `${fails} FAILED` : 'ALL PASS'); process.exit(fails ? 1 : 0);

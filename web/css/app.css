@@ -280,3 +280,15 @@ a.tag{text-decoration:none}
 .share .sharebtns button.quiet{min-height:46px;font-size:.95rem}
 .share #shareLine{border-color:#06c755;color:#06a047}
 .share #shareFb{border-color:#1877f2;color:#1877f2}
+/* รอบพัฒนาการเรียน 24 ธ.ค.: แก้มือ · นึกเอง · นัดเรียน · สิ่งที่จำได้แล้ว */
+#recallTag{color:var(--accent);font-weight:600}
+#recallHint{margin-top:-2px}
+.planline{margin:0}
+.planline.due b{color:var(--accent)}
+.studyplan .chips{margin:6px 0 10px}
+.studyplan input[type=time]{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.knownline{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:inherit;border-left:4px solid var(--accent)}
+.knowngrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:10px;margin:8px 0}
+.knowngrid div{background:var(--accent-soft);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column}
+.knowngrid b{font-size:1.6rem;line-height:1.1;color:var(--accent)}
+.knowngrid small{color:var(--ink2);font-size:.8rem}

@@ -129,3 +129,15 @@ export function guaranteeEligible({ fullSessions, totalSessions, checkpointsDone
   const G = cfg.guarantee;
   return fullSessions / totalSessions >= G.min_session_ratio && checkpointsDone >= G.checkpoints && finalCheckpointPct < G.target_pct;
 }
+
+/** สรุปสิ่งที่จำได้แล้วรายทักษะ (รอบพัฒนาการเรียน 24 ธ.ค.) · states = [{item_id, probe, mastered}] · skillOf = {id: skill}
+ *  known = ตอบถูกครั้งแรก (probe) หรือผ่านทบทวนจน mastered · firm = mastered · fixing = ที่เหลือ (เคยพลาด กำลังทบทวน) */
+export function knownBySkill(states, skillOf) {
+  const o = {};
+  for (const st of states) {
+    const k = skillOf[st.item_id]; if (!k) continue;
+    const x = (o[k] ||= { known: 0, firm: 0, fixing: 0 });
+    if (st.mastered) { x.known++; x.firm++; } else if (st.probe) x.known++; else x.fixing++;
+  }
+  return o;
+}

@@ -13,7 +13,7 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient, type SupabaseClient } from "jsr:@supabase/supabase-js@2";
 import cfg from "../_shared/config.mjs";
-import { dayNo, placementEstimate, projectFinish, readiness, recentRate, srsUpdate, weekProgress, weekStart, guaranteeEligible } from "../_shared/engine.mjs";
+import { knownBySkill, dayNo, placementEstimate, projectFinish, readiness, recentRate, srsUpdate, weekProgress, weekStart, guaranteeEligible } from "../_shared/engine.mjs";
 import { advancePointer, buildSession, mockPlan, remainingSessions } from "../_shared/assemble.mjs";
 import { applyGuarantee, catalog, COURSES, studyAccess } from "../_shared/pricing.mjs";
 import { grade, strip } from "../_shared/grade.mjs";   // ตัวตรวจคำตอบตัวเดียวกับหน้าเว็บ
@@ -141,12 +141,16 @@ Deno.serve(async (req) => {
       const last = (cps ?? []).at(-1)?.score?.by_skill ?? {};
       const ready: Record<string, unknown> = {};
       for (const k of new Set([...Object.keys(prac), ...Object.keys(last)])) ready[k] = readiness(last[k] ?? null, prac[k] ?? { correct: 0, n: 0 }, cfg);
+      // สิ่งที่จำได้แล้วรายทักษะ (รอบพัฒนาการเรียน 24 ธ.ค.)
+      const { data: kst } = await admin.from("exam_item_state").select("item_id,probe,mastered").eq("user_id", uid).eq("course", course).range(0, 4999);
+      const { data: ksk } = kst?.length ? await admin.from("exam_items").select("id,skill").eq("exam", EXAM).eq("course", course).range(0, 4999) : { data: [] as Any[] };
+      const known = knownBySkill(kst ?? [], Object.fromEntries((ksk ?? []).map((i: Any) => [i.id, i.skill])));
       const wb = await weekBody(pointer.week);
       const ses = wb?.sessions?.find((x: Any) => x.day === pointer.day);
       const w0 = weekStart(today);
       // รูปแบบเดียวกับ web/js/api_demo.js home() (หน้าเว็บใช้ฟิลด์เหล่านี้)
       return json({
-        pointer, access: acc, pace: en.pace, day: today, stars: en.stars ?? null, due: due ?? 0, readiness: ready, checkpoints: cps ?? [],
+        pointer, access: acc, pace: en.pace, day: today, stars: en.stars ?? null, due: due ?? 0, readiness: ready, checkpoints: cps ?? [], known,
         week: { ...weekProgress(days, today, cfg), days: [0, 1, 2, 3, 4, 5, 6].map((i) => days.includes(w0 + i)), todayIndex: today - w0 },
         title: ses?.title_th ?? null, theme: wb?.theme_th ?? null, session_minutes: ses?.minutes ?? 20, content_missing: !wb,
         minutes: (sess ?? []).reduce((a: number, x: Any) => a + (x.minutes || 0), 0),

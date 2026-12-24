@@ -1,5 +1,5 @@
 // ตัวแสดงข้อแต่ละชนิด · ทุกตัวเรียก done({answers:[{q,answer,correct}]}) เมื่อผู้เรียนตอบครบ · ตัวเลือกแสดงเป็น 1 2 3 4 (มติบอส 16 พ.ย.)
-import { grade } from './engine/grade.mjs';
+import { grade, recallable, normT } from './engine/grade.mjs';
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 export const el = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
@@ -136,7 +136,36 @@ export function renderItem(host, it, done, opts = {}) {
   if (it.skill === 'vo') host.dataset.nolookup = '1'; else delete host.dataset.nolookup;
   const answers = [];
   const finish = () => { delete host.dataset.nolookup; done({ id: it.id, answers }); };
-  if (it.kind === 'mcq') {
+  if (it.kind === 'mcq' && opts.recall && recallable(it)) {
+    // ทบทวนแบบนึกเอง (รอบพัฒนาการเรียน 24 ธ.ค.): พิมพ์คำตอบก่อน ขอดูตัวเลือกได้แต่นับเป็นผิด ข้อจะกลับมาทบทวนเร็วขึ้น
+    const key = it.choices[it.answer];
+    const after = (ok, extra = '') => {
+      if (key.why) host.appendChild(el(`<div class="why" id="recallWhy">${rich(key.why)}</div>`));
+      if (it.explain) host.appendChild(el(keepBox(it.explain)));
+      if (extra) host.appendChild(el(extra));
+      addSayRight(host, filled(it.stem, key.t));
+    };
+    host.appendChild(el(`<p class="small" id="recallTag">ลองนึกเองก่อน · พิมพ์คำที่หายไป</p>`));
+    host.appendChild(el(`<p class="en">${esc(it.stem)}</p>`));
+    const f = el('<form class="screen" id="recallForm"><label class="field">พิมพ์คำตอบ<input id="recallIn" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="done"></label><button class="btn" type="submit">ตรวจคำตอบ</button><button class="btn quiet" type="button" id="recallHint">นึกไม่ออก ขอดูตัวเลือก</button></form>');
+    f.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const v = f.querySelector('input').value; if (!v.trim()) return;
+      const ok = grade(it, 0, { typed: v }), exact = normT(v) === normT(key.t);
+      f.querySelector('input').disabled = true; f.querySelectorAll('button').forEach((b) => b.remove());
+      f.appendChild(el(`<div class="fb ${ok ? 'ok' : 'bad'}" id="recallFb"><b>${ok ? (exact ? '✓ ถูกต้อง นึกได้เอง!' : '✓ ถูกต้อง สะกดผิดนิดเดียว') : '✕ ยังไม่ถูก'}</b><span>${ok && exact ? '' : 'คำตอบที่ถูก: '}<span class="en"><b>${ok && exact ? '' : esc(key.t)}</b></span></span></div>`));
+      answers.push({ q: 0, answer: { typed: v }, correct: ok });
+      after(ok); finish();
+    });
+    f.querySelector('#recallHint').addEventListener('click', () => {
+      f.remove();
+      host.appendChild(mcqBlock(it, (a) => {
+        answers.push({ q: 0, answer: { typed: '', pick: a }, correct: false });
+        after(false, '<p class="small" id="hintNote">ใช้ตัวเลือกช่วยแล้ว ข้อนี้จะกลับมาให้ลองนึกเองอีกครั้ง</p>'); finish();
+      }));
+    });
+    host.appendChild(f);
+  } else if (it.kind === 'mcq') {
     host.appendChild(el(`<p class="en">${esc(it.stem)}</p>`));
     host.appendChild(mcqBlock(it, (a, ok) => { answers.push({ q: 0, answer: a, correct: ok }); if (it.explain) host.appendChild(el(keepBox(it.explain))); addSayRight(host, filled(it.stem, it.choices[it.answer].t)); finish(); }));
   } else if (it.kind === 'type') {

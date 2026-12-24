@@ -7,10 +7,21 @@ import { lookupTip } from './lookup.js';
 import { timedSet } from './checkpoint.js';
 import { grade } from './engine/grade.mjs';
 import { SITE } from './config.js';
+import { planCard, planLine, getStudy } from './habit.js';
 
 // ---------- คำชม ดาว และตราพิเศษ (มติบอส 17 พ.ย. รอบ 17) ----------
 const PRAISE = ['เก่งมาก!', 'ถูกเป๊ะ!', 'เยี่ยมเลย!', 'แม่นมาก!', 'สุดยอด!', 'ใช่เลย!', 'ปังมาก!', 'คล่องขึ้นเรื่อย ๆ!'];
 const CHEER_TRY = ['ไม่เป็นไรนะ ข้อนี้จะกลับมาให้ลองใหม่พรุ่งนี้', 'เกือบแล้ว! อ่านหลักที่ควรจำอีกนิด พรุ่งนี้เจอกันใหม่', 'พลาดได้ เดี๋ยวข้อนี้วนกลับมาให้แก้มือ'];
+const CHEER_RETRY = ['ไม่เป็นไรนะ ท้ายบทได้แก้มือข้อนี้อีกครั้ง', 'เกือบแล้ว! อ่านหลักที่ควรจำไว้ เดี๋ยวท้ายบทได้ลองใหม่', 'พลาดได้ ท้ายบทข้อนี้วนกลับมาให้แก้มือ'];
+// แก้มือท้ายเซสชัน (รอบพัฒนาการเรียน 24 ธ.ค. · Nakata 2017: นึกซ้ำในครั้งเดียวกันช่วยจำ) · ไม่ส่งคำตอบไปเซิร์ฟเวอร์ ตารางทบทวนยังนับครั้งแรก
+export const RETRY_MAX = 5;
+export const retryable = (it) => !!it && ['mcq', 'type', 'order'].includes(it.kind);
+/** ข้อเลือกตอบสลับตำแหน่งตัวเลือก (เลื่อนไป 1 ช่อง) ให้ไม่จำแค่ตำแหน่ง */
+export function rotated(it) {
+  if (it.kind !== 'mcq' || it.choices.length < 2) return it;
+  const n = it.choices.length;
+  return { ...it, choices: [...it.choices.slice(1), it.choices[0]], answer: (it.answer - 1 + n) % n };
+}
 const COMBO = { 3: ['🔥', 'ถูก 3 ข้อติด!'], 5: ['⚡', '5 ข้อติด ไฟลุกแล้ว!'], 8: ['🚀', '8 ข้อติด หยุดไม่อยู่!'], 10: ['🏆', '10 ข้อติด ระดับตำนาน!'] };
 /** ตราของเซสชันจากสถิติที่ทำได้ · คืน [{k, icon, th}] */
 export function badgesOf(s) {
@@ -85,6 +96,7 @@ export async function openSession(root, kind, onExit) {
   }
   const cards = flatten(s.plan);
   const go = (n) => { s.idx = n; putSession(s); draw(); };
+  const retryList = () => (s.retryIds ||= [...new Set(s.wrong)].filter((id) => retryable(s.items[id])).slice(0, RETRY_MAX));
 
   function frame(card) {
     root.innerHTML = '';
@@ -123,9 +135,9 @@ export async function openSession(root, kind, onExit) {
           put(el(`<div class="cheer ok" id="cheer"><span class="pop">⭐</span><div><b>${PRAISE[(s.right + s.idx) % PRAISE.length]}</b><small>+${c.ok} ดาว · วันนี้ได้ ${s.right} ดาวแล้ว</small></div></div>`));
           if (combo) put(el(`<div class="combo" id="combo"><span>${combo[0]}</span> ${combo[1]}</div>`));
         } else if (c.ok) put(el(`<div class="cheer mid" id="cheer"><span class="pop">✨</span><div><b>ได้ ${c.ok} จาก ${c.n} ข้อ ดีเลย!</b><small>+${c.ok} ดาว · ข้อที่พลาดจะกลับมาให้ทบทวน</small></div></div>`));
-        else put(el(`<div class="cheer try" id="comeBack"><span class="pop">💪</span><div><b>${CHEER_TRY[s.idx % CHEER_TRY.length]}</b></div></div>`));
+        else put(el(`<div class="cheer try" id="comeBack"><span class="pop">💪</span><div><b>${(retryable(it) ? CHEER_RETRY : CHEER_TRY)[s.idx % CHEER_TRY.length]}</b></div></div>`));
         body.appendChild(nextBtn(s.idx + 1 < cards.length && cards[s.idx + 1].type === 'item' ? 'ข้อต่อไป' : 'ไปต่อ'));
-      }, { onReport: (id) => api.report({ item_id: id, why: 'other' }) });
+      }, { onReport: (id) => api.report({ item_id: id, why: 'other' }), recall: card.step === 'review' });
     } else if (card.type === 'learn') {
       const L = card.lesson;
       // หน้าสมุดโน้ต: โทนสีเปลี่ยนตามวัน (d1–d6) · แถบเทปบอกวันและหัวข้อ · กติกาเขียนบนกระดาษเส้น
@@ -242,6 +254,20 @@ export async function openSession(root, kind, onExit) {
         };
         body.appendChild(go2);
       }
+    } else if (!s.retryDone && retryList().length) {                         // แก้มือก่อนสรุป
+      const ids = retryList(), i = s.retryI || 0, it = s.items[ids[i]];
+      body.appendChild(el(`<p class="small" id="retryHead">แก้มือ ข้อ ${i + 1}/${ids.length} · ข้อที่พลาดในบทนี้ ไม่นับคะแนน</p>`));
+      const host = el('<div class="screen" id="retryHost"></div>'); body.appendChild(host);
+      const nextR = () => { s.retryI = i + 1; if (s.retryI >= ids.length) s.retryDone = 1; putSession(s); draw(); };
+      renderItem(host, rotated(it), (res) => {   // แก้มือใช้การพิมพ์เองเมื่อทำได้ (นึกเองจำได้นานกว่าเลือก)
+        const ok = res.answers.every((a) => a.correct);
+        if (ok && !(s.fixed || []).includes(it.id)) { s.fixed = [...(s.fixed || []), it.id]; putSession(s); }
+        (($) => { const k = host.querySelector(':scope > #recallWhy') || host.querySelector(':scope > .keep') || host.querySelector(':scope > #sayRight'); if (k) k.before($); else host.appendChild($); })(el(ok ? '<div class="cheer ok" id="retryCheer"><span class="pop">🎯</span><div><b>แก้มือสำเร็จ!</b><small>พรุ่งนี้ข้อนี้กลับมาอีกครั้งเพื่อให้จำแน่น</small></div></div>' : '<div class="cheer try" id="retryCheer"><span class="pop">💪</span><div><b>ยังไม่ได้ ไม่เป็นไร</b><small>อ่านเหตุผลอีกนิด พรุ่งนี้ข้อนี้กลับมาให้ลองใหม่</small></div></div>'));
+        const b = el(`<button class="btn" id="retryNext">${i + 1 < ids.length ? 'ข้อต่อไป' : 'ไปดูสรุป'}</button>`); b.addEventListener('click', nextR); body.insertBefore(b, body.querySelector('#retrySkip'));
+      }, { recall: true });
+      const skip = el('<button class="link" id="retrySkip">ข้ามไปสรุป</button>');
+      skip.addEventListener('click', () => { s.retryDone = 1; putSession(s); draw(); });
+      body.appendChild(skip);
     } else {                                                                  // close
       const mins = Math.max(1, Math.round((Date.now() - s.startedAt) / 60000));
       const hasMock = cards.some((c) => c.type === 'mock'), kindDone = s.kind === 'short' ? 'short' : hasMock ? 'mock' : 'full';
@@ -250,12 +276,13 @@ export async function openSession(root, kind, onExit) {
       const bs = badgesOf(s);
       body.appendChild(el(`<div class="card trophy" id="trophy">${s.right ? `<p class="bigstars">${starRow(s.right)}</p><p><b>วันนี้ได้ ${s.right} ดาว</b>${s.best >= 3 ? ` · ถูกติดกันสูงสุด ${s.best} ข้อ` : ''}</p>` : ''}<div class="badges">${bs.map((b) => `<span class="badge b-${b.k}"><i>${b.icon}</i>${esc(b.th)}</span>`).join('')}</div></div>`));
       const wrongN = new Set(s.wrong).size;
-      body.appendChild(el('<div class="card"><h2>วันนี้ได้อะไร</h2><ul class="list">' + [s.total ? `ตอบ ${s.total} ข้อ ถูกตั้งแต่ครั้งแรก ${s.right} ข้อ` : null, wrongN ? `${wrongN} ข้อจะกลับมาให้ทบทวน` : s.total ? 'ไม่มีข้อที่ต้องกลับมาทบทวนจากวันนี้' : null].filter(Boolean).map((t) => `<li><span class="tick" aria-hidden="true">✓</span><span>${t}</span></li>`).join('') + '</ul></div>'));
+      body.appendChild(el('<div class="card"><h2>วันนี้ได้อะไร</h2><ul class="list">' + [s.total ? `ตอบ ${s.total} ข้อ ถูกตั้งแต่ครั้งแรก ${s.right} ข้อ` : null, (s.fixed || []).length ? `แก้มือถูก ${s.fixed.length} จาก ${(s.retryIds || []).length} ข้อ` : null, wrongN ? `${wrongN} ข้อจะกลับมาให้ทบทวน` : s.total ? 'ไม่มีข้อที่ต้องกลับมาทบทวนจากวันนี้' : null].filter(Boolean).map((t) => `<li><span class="tick" aria-hidden="true">✓</span><span>${t}</span></li>`).join('') + '</ul></div>'));
       if (card.classroom) {
         const c = el(`<div class="card"><h2>ประโยคพร้อมใช้</h2><p class="en">${esc(card.classroom.en)}</p><p class="small">${esc(card.classroom.th)}</p>${canSay() ? '<button class="btn quiet" id="sayClass">ฟังเสียงอ่าน</button>' : ''}</div>`);
         if (canSay()) c.querySelector('#sayClass').addEventListener('click', () => say(card.classroom.en, 0.9));
         body.appendChild(c);
       }
+      body.appendChild(getStudy() ? el(planLine(true)) : planCard(s.kind === 'short' ? 5 : 20));   // นัดเรียนพรุ่งนี้ (รอบพัฒนาการเรียน 24 ธ.ค.)
       body.appendChild(shareCard(s));
       const fin = el('<button class="btn" id="finishBtn">จบเซสชัน</button>');
       const nxt = s.kind === 'short' ? null : el('<button class="btn quiet" id="nextSess">ไปเซสชันถัดไปเลย</button>');
