@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>งานวิจัยการเรียนภาษา กับเว็บ CEFR for You</title>
+<meta name="claude:search" content="รายงานภาษาไทยสรุปงานวิจัยการเรียนภาษาที่สองและแอปเรียนภาษาที่มีชื่อเสียง แล้วเทียบกับระบบเรียนของเว็บ CEFR for You พร้อมลำดับงานที่ควรทำ หน้าตาเป็นรายงานตรวจสอบมีแถบเทียบหลักฐานกับสิ่งที่มี และรายการคำแนะนำเรียงตามความสำคัญ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=IBM+Plex+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mut:light-dark(#4a5560,#a9b3bd);--line:light-dark(#e3e7eb,#2a3038);--y:#ffd84a;--yk:#101418;--card:light-dark(#f6f7f9,#171c22);--ok:light-dark(#0b7a55,#5fd3a6);--warn:light-dark(#b4232f,#ff8a94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "IBM Plex Sans Thai","Manrope",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+main{max-width:1000px;margin:0 auto;padding:28px 18px 64px}
+h1{font:800 clamp(30px,5vw,46px)/1.25 "IBM Plex Sans Thai","Manrope",sans-serif;margin:8px 0 14px;letter-spacing:-.01em}
+h2{font:700 26px/1.25 "IBM Plex Sans Thai",sans-serif;margin:52px 0 12px}
+h3{font:700 19px/1.35 "IBM Plex Sans Thai",sans-serif;margin:0 0 6px}
+p{margin:0 0 12px;max-width:70ch}
+a{color:inherit}
+.lead{font-size:18px;color:var(--mut);max-width:62ch}
+.scroll{display:flex;gap:16px;overflow-x:auto;white-space:nowrap;padding:10px 0;border-block:1px solid var(--line);margin:22px 0 8px;font-size:15px}
+.scroll a{flex:none;text-decoration:none;color:var(--mut)}.scroll a:hover{color:var(--ink)}
+@media(min-width:900px){.scroll{position:sticky;top:0;background:var(--bg);z-index:2}}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:22px 0}
+.fig{padding:16px 18px;border:1px solid var(--line);border-radius:14px}
+.fig b{display:block;font:800 40px/1.05 "Manrope",sans-serif}
+.fig.hot{background:var(--y);color:var(--yk);border-color:var(--y)}
+.fig span{font-size:15px}
+.bars{margin:18px 0 6px;display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 14px;align-items:center}
+.bar .t{font-size:15px;line-height:1.35}
+.bar .tr{position:relative;height:26px;background:var(--card);border-radius:7px;overflow:hidden}
+.bar .f{height:100%;background:var(--ink);border-radius:7px}
+.bar .v{position:absolute;inset-inline-start:8px;top:2px;font:700 14px "Manrope";color:var(--bg)}
+.bar .us{grid-column:2;font-size:14px;color:var(--mut)}
+.bar .us.gap{color:var(--warn);font-weight:600}
+.bar .us.ok{color:var(--ok);font-weight:600}
+@media(max-width:600px){.bar{grid-template-columns:1fr}.bar .us{grid-column:1}}
+.note{font-size:14px;color:var(--mut)}
+.good{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.good div{background:var(--card);border-radius:12px;padding:14px 16px;font-size:15.5px}
+.good b{display:block;margin-bottom:2px}
+.rec{border-top:1px solid var(--line);padding:22px 0;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 16px}
+.rec .n{font:800 34px/1 "Manrope";color:var(--mut)}
+.rec.top .n{color:var(--ink)}
+.rec.top .n span{background:var(--y);color:var(--yk);padding:2px 8px;border-radius:8px}
+.kv{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px;font-size:15.5px;margin-top:8px}
+.kv dt{color:var(--mut)}.kv dd{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:13.5px;padding:2px 10px;border-radius:99px;border:1px solid var(--line)}
+.tag.y{background:var(--y);color:var(--yk);border-color:var(--y)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{text-align:start;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--mut)}
+.phase{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:10px}
+.phase div{border:1px solid var(--line);border-radius:14px;padding:16px}
+.phase div.go{border:2px solid var(--ink)}
+.phase small{display:block;color:var(--mut);margin-bottom:4px}
+.phase ul{margin:8px 0 0;padding-inline-start:20px}
+.dont li{margin-bottom:6px}
+ol.src{font-size:14.5px;padding-inline-start:22px}ol.src li{margin-bottom:6px}
+.decide{background:var(--y);color:var(--yk);border-radius:16px;padding:20px 22px;margin-top:40px}
+.decide h2{margin:0 0 8px}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mut);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<p class="note">CEFR for You · รายงานสำหรับบอส · 24 ธ.ค. 2569</p>
+<h1>หลักการของเว็บเราตรงกับงานวิจัยแล้ว จุดที่ต้องแก้คือผู้เรียนยังได้ "เลือกคำตอบ" มากเกินไป และยังไม่มีอะไรดึงให้กลับมาในวันที่ 2</h1>
+<p class="lead">จากงานวิจัยเชิงอภิมาน (meta-analysis) ราว 30 ชิ้น และการดูแอปที่คนใช้มากที่สุด ทางที่คุ้มสุดคือ 4 ข้อแรกในรายงานนี้ ทุกข้อแก้ด้วยโค้ดอย่างเดียว ไม่ใช้ AI ไม่แก้ฐานข้อมูล ไม่เปลี่ยนราคา</p>
+
+<div class="figs">
+  <div class="fig hot"><b>32 / 42</b><span>ข้อของสัปดาห์เป็นแบบเลือกตอบ (B1 สัปดาห์ 1) งานวิจัยพบว่าการนึกคำตอบเองช่วยจำได้นานกว่าการเลือก</span></div>
+  <div class="fig"><b>0 / 2</b><span>ผู้เรียนที่จบเซสชันแรกแล้วกลับมาเรียนวันที่ 2 (ตัวเลข 30 วันถึง 9 ธ.ค.)</span></div>
+  <div class="fig"><b>3 + 1</b><span>ข้อฟัง 3 ข้อ บทอ่าน 1 บทต่อสัปดาห์ ยังน้อยเมื่อเทียบกับปริมาณที่งานวิจัยแนะนำ</span></div>
+</div>
+
+<nav class="scroll">
+  <a href="#evidence">หลักฐานเทียบกับของเรา</a><a href="#right">สิ่งที่ทำถูกแล้ว</a><a href="#recs">8 คำแนะนำ</a><a href="#apps">แอปอื่นทำอะไร</a><a href="#dont">สิ่งที่ไม่ควรทำ</a><a href="#plan">ลำดับงาน</a><a href="#sources">แหล่งอ้างอิง</a>
+</nav>
+
+<h2 id="evidence">ผลของแต่ละวิธีในงานวิจัย เทียบกับเว็บเรา</h2>
+<p>ตัวเลขคือขนาดผล (effect size, d หรือ g) จากงานวิจัยเชิงอภิมาน ประมาณ 0.2 = เล็ก · 0.5 = กลาง · 0.8 ขึ้นไป = ใหญ่ ตัวเลขมาจากห้องเรียนและห้องทดลอง ใช้เทียบน้ำหนักกันได้ แต่บวกกันตรง ๆ ไม่ได้</p>
+<div class="bars" id="bars"></div>
+<p class="note">*การทดสอบด้วยการนึกเอง (recall) ได้ผลมากกว่าการเลือกคำตอบ (recognition) ในงานของ Rowland 2014 · ศัพท์ที่ฝึกด้วยการเลือกความหมายจำได้ราว 39% เมื่อทดสอบซ้ำภายหลัง และถ้าต้องนึกตัวสะกดเองเหลือ 25% (Webb และคณะ 2020) จึงควรฝึกการนึกตั้งแต่ต้น</p>
+
+<h2 id="right">สิ่งที่เว็บเราทำถูกแล้ว ไม่ต้องเปลี่ยน</h2>
+<div class="good">
+  <div><b>สอนกฎตรง ๆ ก่อนฝึก</b>การสอนแบบบอกกฎชัดเจนได้ผลมากกว่าการให้เดาเอง (Norris & Ortega 2000 · Spada & Tomita 2010) ตรงกับกล่องกติกาและไฮไลต์ของเรา</div>
+  <div><b>มีเหตุผลอธิบายทุกตัวเลือก</b>การแก้ข้อผิดพร้อมอธิบายได้ผลระดับกลางและผลคงอยู่ (Li 2010) การบอกเหตุผลเชิงไวยากรณ์ได้ผลกว่าการบอกแค่คำตอบที่ถูก (Sheen 2010)</div>
+  <div><b>ทบทวนข้อผิดตามช่วงเวลา 1 · 3 · 7 · 16 · 35 วัน</b>การเว้นระยะได้ผลกลางถึงใหญ่ และระยะสั้นได้ผลไม่ต่างจากระยะยาวมาก (Kim & Webb 2022) ไม่จำเป็นต้องเปลี่ยนไปใช้สูตรซับซ้อนแบบ FSRS</div>
+  <div><b>ดาว ตรา และคำชม</b>ระบบเกมช่วยเพิ่มผลการเรียนเล็กถึงกลาง (g ≈ 0.49 ด้านความรู้ · Sailer & Homner 2020) เพียงพอแล้ว ไม่ต้องเพิ่มลีกหรือกระดานอันดับ</div>
+  <div><b>เซสชัน 20 นาที วันละครั้ง</b>เว็บบนมือถือได้ผลระดับกลางเมื่อเทียบกับการเรียนแบบเดิม (Chen และคณะ 2020) และในงานศึกษาแอป Duolingo ยิ่งใช้เวลามากยิ่งได้ผลมาก (Loewen และคณะ 2019)</div>
+  <div><b>บทเรียนแบบสมุดโน้ต คำอธิบายภาษาไทย</b>การทำให้กฎเด่นและให้ผู้เรียนรู้สึกว่าทำได้ ช่วยให้เรียนต่อ (ความเชื่อมั่นในตนเองทำนายการเรียนต่อ Jung & Lee 2018)</div>
+</div>
+
+<h2 id="recs">8 คำแนะนำ เรียงจากคุ้มที่สุด</h2>
+<div id="recs-list"></div>
+
+<h2 id="apps">แอปและเว็บที่มีชื่อเสียงทำอะไร และเราควรยืมอะไร</h2>
+<table class="stack">
+<thead><tr><th>แอป / แหล่ง</th><th>วิธีหลักที่ใช้</th><th>หลักฐาน</th><th>ยืมมาใช้</th></tr></thead>
+<tbody id="apps-body"></tbody>
+</table>
+<p class="note">งานศึกษาของ Busuu และ Babbel ส่วนใหญ่บริษัทจ้างทำเอง (ทีมผู้วิจัยชุดเดียวกัน) และของ Duolingo ส่วนใหญ่ทีมของบริษัทเป็นผู้เขียน ใช้เป็นแนวทางได้ แต่ห้ามยกตัวเลขของเขามาโฆษณาเว็บเรา</p>
+
+<h2 id="dont">สิ่งที่ไม่ควรทำ แม้แอปอื่นทำ</h2>
+<ul class="dont">
+  <li><b>ลีกหรือกระดานอันดับสด</b> ผู้เรียนยังน้อย กระดานว่างทำให้ดูเงียบ (กติกาเดียวกับเกมครัว: รอมีผู้ใช้รายวันต่อเนื่องก่อน)</li>
+  <li><b>หัวใจหมดแล้วเรียนต่อไม่ได้ หรือลงโทษเมื่อตอบผิด</b> งานวิจัยพบว่าการพยายามตอบแล้วผิดก็ช่วยให้จำ (Kornell และคณะ 2009) จึงไม่ควรทำให้คนกลัวผิด</li>
+  <li><b>แจ้งเตือนถี่ ๆ แบบเดียวกันทุกวัน</b> การเตือนช่วยให้ทำซ้ำได้ แต่ทำให้ไม่เกิดนิสัยเอง การผูกกับกิจวัตรเดิมได้ผลกว่า (Stawarz และคณะ 2015)</li>
+  <li><b>ยกคำอธิบายจาก English Profile หรือคำอธิบาย CEFR ต้นฉบับมาใส่</b> ขัดเส้นแดง และ English Grammar Profile เปิดใช้ฟรีเฉพาะงานที่ไม่ใช่เชิงพาณิชย์ ใช้ได้แค่เป็นข้อมูลภายในว่าโครงสร้างใดอยู่ระดับใด</li>
+  <li><b>เปลี่ยนสูตรทบทวนเป็นแบบ AI ตอนนี้</b> Duolingo ได้ประโยชน์จากข้อมูลผู้เรียนนับล้าน เรายังมีข้อมูลไม่พอให้สูตรแบบนั้นเรียนรู้</li>
+</ul>
+
+<h2 id="plan">ลำดับงานที่แนะนำ</h2>
+<div class="phase">
+  <div class="go"><small>รอบที่ 1 · แนะนำให้เริ่มก่อน · โค้ดอย่างเดียว</small><h3>ให้จำได้นานขึ้น และกลับมาวันที่ 2</h3><ul><li>ข้อ 1 ข้อที่ผิดกลับมาถามอีกครั้งท้ายเซสชัน</li><li>ข้อ 2 ทบทวนแบบพิมพ์คำตอบเอง</li><li>ข้อ 3 นัดเวลาเรียนและไฟล์ปฏิทิน</li><li>ข้อ 4 แสดงคำที่จำได้แล้ว</li></ul></div>
+  <div><small>รอบที่ 2 · ใช้ไมโครโฟน เสียงไม่ออกจากเครื่อง</small><h3>ฟังและพูดมากขึ้น</h3><ul><li>ข้อ 5 อ่านไปฟังไป</li><li>ข้อ 6 พูดตามแล้วอัดเสียงเทียบเอง</li></ul></div>
+  <div><small>รอบที่ 3 · ต้องเขียนเนื้อหาเพิ่ม บอสตรวจ</small><h3>แยกแยะเรื่องที่สับสน และงานเขียน</h3><ul><li>ข้อ 7 ชุดฝึกแยกแยะสิ่งที่สับสน</li><li>ข้อ 8 ตรวจงานเขียนตามโครงสร้างของสัปดาห์</li></ul></div>
+</div>
+<p style="margin-top:14px">วัดผลด้วย <code>tools/funnel.sql</code> เดิม เป้ารอบที่ 1 คือมีผู้เรียนกลับมาวันที่ 2 อย่างน้อยครึ่งหนึ่งของคนที่จบเซสชันแรก ตอนนี้ยังมีผู้เรียนน้อย ตัวเลขจะผันผวนมาก ให้ดูแนวโน้ม 4 สัปดาห์ขึ้นไป</p>
+
+<div class="decide">
+  <h2>ต้องการให้บอสตัดสินใจ</h2>
+  <p>อนุมัติให้เริ่มรอบที่ 1 (ข้อ 1–4) ไหมครับ ทั้ง 4 ข้อเป็นการแก้โค้ดในเว็บ ไม่แตะฐานข้อมูล ไม่ใช้ AI ไม่เปลี่ยนราคา และไม่เพิ่มเนื้อหาที่ต้องตรวจ · รอบที่ 2 ต้องขออนุญาตใช้ไมโครโฟนในเครื่องผู้เรียน (ไม่อัปโหลด) และรอบที่ 3 ต้องเขียนเนื้อหาใหม่ให้บอสตรวจ</p>
+</div>
+
+<h2 id="sources">แหล่งอ้างอิง</h2>
+<ol class="src" id="src"></ol>
+</main>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const BARS=[
+ {t:'สอนออกเสียงอย่างเป็นระบบ',v:.89,lab:'d ≈ 0.89',us:'ยังไม่มีการฝึกพูดหรือออกเสียง มีแค่ปุ่มฟัง',c:'gap'},
+ {t:'สอนกฎไวยากรณ์ตรง ๆ',v:.8,lab:'ใหญ่',us:'มีแล้ว ทุกบทเรียน',c:'ok'},
+ {t:'เว้นระยะการทบทวน',v:.7,lab:'กลาง–ใหญ่',us:'มีแล้ว แต่ทบทวนเฉพาะข้อที่ผิด',c:'ok'},
+ {t:'ฝึกแยกแยะเรื่องที่คล้ายกันปนกัน',v:.42,lab:'g ≈ 0.42',us:'มีบ้างในชุดย่อยวันที่ 6 ยังไม่มีชุดเทียบเรื่องที่สับสน',c:'gap'},
+ {t:'ฝึกด้วยการทดสอบ แทนการอ่านซ้ำ*',v:.5,lab:'g ≈ 0.50',us:'ข้อพิมพ์มีแค่ 1 ข้อต่อสัปดาห์',c:'gap'},
+ {t:'แก้ข้อผิดพร้อมอธิบาย',v:.61,lab:'d ≈ 0.61',us:'มีแล้ว เหตุผลทุกตัวเลือก',c:'ok'},
+ {t:'ระบบเกม ดาว ตรา',v:.49,lab:'g ≈ 0.49',us:'มีแล้ว',c:'ok'},
+ {t:'อ่านและฟังปริมาณมาก',v:.4,lab:'เล็ก–กลาง',us:'บทอ่าน 1 บท ข้อฟัง 3 ข้อต่อสัปดาห์',c:'gap'}
+];
+document.getElementById('bars').innerHTML=BARS.map(b=>`<div class="bar"><div class="t">${esc(b.t)}</div><div class="tr"><div class="f" style="width:${Math.round(b.v/1*100)}%"></div><span class="v">${esc(b.lab)}</span></div><div class="us ${b.c}">${b.c==='ok'?'✓ ':'△ '}เว็บเรา: ${esc(b.us)}</div></div>`).join('');
+
+const RECS=[
+ {top:1,h:'ข้อที่ตอบผิดในเซสชัน กลับมาถามอีกครั้งท้ายเซสชันเดียวกัน',why:'การนึกซ้ำหลายรอบในการฝึกครั้งเดียว (5–7 รอบ) จำได้ดีกว่า 1–3 รอบ แม้ทดสอบหลัง 2 สัปดาห์ (Nakata 2017) และการพยายามตอบแล้วผิดช่วยให้เรียนรอบถัดไปได้ดีขึ้น (Kornell และคณะ 2009)',now:'ข้อที่ผิดรอไปถึงวันพรุ่งนี้ ("ข้อนี้จะกลับมาให้ลองใหม่พรุ่งนี้")',do:'ก่อนปิดเซสชัน ถามข้อที่ผิดอีก 1 รอบ (สลับตัวเลือก) ตอบถูกได้คำชม แต่ยังนับเป็นข้อที่ต้องทบทวนพรุ่งนี้เหมือนเดิม เพราะตารางทบทวนนับครั้งแรกเท่านั้น',cost:'แก้ player.js · ครึ่งวัน',tags:['โค้ดอย่างเดียว','ไม่แตะฐานข้อมูล']},
+ {top:1,h:'ทบทวนแบบพิมพ์คำตอบเอง เมื่อเคยเจอข้อนั้นแล้ว',why:'การนึกเองได้ผลมากกว่าการเลือก (Rowland 2014 · Adesope และคณะ 2017) ศัพท์ที่ฝึกด้วยการเลือกลืมเร็วเมื่อต้องสะกดเอง (Webb และคณะ 2020)',now:'32 จาก 42 ข้อเป็นเลือกตอบ ข้อที่ทบทวนแสดงแบบเดิมทุกครั้ง',do:'ข้อทบทวนที่คำตอบถูกสั้น (ไม่เกิน 3 คำ เช่น ศัพท์ เติมคำ) แสดงเป็นช่องพิมพ์ มีปุ่ม "ขอดูตัวเลือก" (นับเป็นตอบผิด) ยอมสะกดผิด 1 ตัวเมื่อคำยาว 5 ตัวขึ้นไป แล้วบอกตัวสะกดที่ถูก แบบเดียวกับเกมครัวที่ทำแล้ว (typedOn)',cost:'แก้ items.js + grade.mjs · 1 วัน (ตัวตรวจคำตอบต้องอยู่ที่ grade.mjs ตัวเดียว ฝั่งเซิร์ฟเวอร์ต้อง deploy ใหม่)',tags:['โค้ดอย่างเดียว','deploy exam-api']},
+ {top:1,h:'นัดเวลาเรียนที่ผูกกับกิจวัตรเดิม และเพิ่มลงปฏิทินได้',why:'การเขียนแผนว่า "ถ้า… แล้วจะ…" และอุปกรณ์ผูกมัดตนเอง ทำให้คนเรียนออนไลน์จบคอร์สมากขึ้น (Patterson 2018: จบมากขึ้น 40% · Kizilcec และคณะ 2020 ผลเล็กแต่มีจริงในบางกลุ่ม) การผูกกับเหตุการณ์ประจำวันสร้างนิสัยได้ดีกว่าการตั้งนาฬิกาเตือน (Stawarz และคณะ 2015)',now:'ตั้งแผนแค่ 10/20/40 นาที ไม่มีเวลาและไม่มีสิ่งเตือน ผู้เรียนกลับมาวันที่ 2 = 0',do:'ท้ายเซสชันแรกถาม "จะเรียนพรุ่งนี้ตอนไหน" ให้เลือกกิจวัตร (หลังดื่มกาแฟเช้า · พักเที่ยง · ก่อนนอน) + เวลา แล้วมีปุ่มเพิ่มลงปฏิทิน (ไฟล์ .ics นัดซ้ำทุกวัน ลิงก์กลับเข้าเว็บ) และหน้าวันนี้บอกว่า "พรุ่งนี้จะได้เรียน…" เก็บในเครื่องเท่านั้น · ตามที่ Duolingo พบว่าแยกสตรีคออกจากเป้ารายวันแล้วคนเรียนต่อเนื่องเพิ่มขึ้น เซสชันสั้นควรนับเป็น "วันที่เรียน" ด้วย',cost:'แก้ views.js/player.js · 1 วัน (เป็นตัวแทนของ LINE OA ระยะ 2 ที่ไม่ต้องใช้เซิร์ฟเวอร์)',tags:['โค้ดอย่างเดียว','ข้อมูลอยู่ในเครื่อง']},
+ {top:1,h:'แสดงสิ่งที่ "จำได้แล้ว" ให้เห็นเป็นตัวเลขจริง',why:'ความเชื่อมั่นในตนเองและการเห็นว่าสิ่งที่เรียนมีประโยชน์ ทำนายการเรียนต่อในคอร์สออนไลน์ (Jung & Lee 2018) และผู้เรียนที่รู้ตัวว่าก้าวหน้าแค่ไหนเรียนต่อมากกว่า (Tsai และคณะ 2018)',now:'หน้าผลมีดาวและตรา แต่ยังไม่บอกว่าจำคำ/หลักใดได้แล้ว',do:'จากสถานะทบทวนที่มีอยู่ (mastered) แสดง "คำศัพท์ที่จำได้แล้ว N คำ · หลักไวยากรณ์ที่แม่นแล้ว N เรื่อง" กดดูรายการได้ และติ๊ก can-do ของสัปดาห์เมื่อทำครบ (ข้อความ can-do ที่เขียนเอง ไม่ใช่การรับรองระดับ)',cost:'แก้ views.js · ครึ่งวัน',tags:['โค้ดอย่างเดียว']},
+ {h:'อ่านไปฟังไป: บทอ่านมีปุ่มอ่านให้ฟังทีละประโยคพร้อมไฮไลต์',why:'กลุ่มที่อ่านพร้อมฟังได้ผลด้านการฟังคงที่และมากกว่ากลุ่มอ่านอย่างเดียวหรือฟังอย่างเดียว (Chang & Millett 2014) การอ่านมากช่วยด้านการอ่านและศัพท์ ผลในผู้ใหญ่มากกว่าเด็ก (Jeon & Day 2016)',now:'บทอ่าน 1 บทต่อสัปดาห์ ข้อฟัง 3 ข้อ',do:'เริ่มจากบทอ่านที่มีอยู่: ปุ่มเล่นทีละประโยค ไฮไลต์ประโยคที่กำลังอ่าน ปรับช้าได้ ต่อมาเพิ่ม "เรื่องสั้นระดับเดียวกัน" สัปดาห์ละ 2 เรื่องที่ใช้ศัพท์ของสัปดาห์ซ้ำ (การเจอคำซ้ำช่วยจำ r ≈ 0.34 · Uchihara และคณะ 2019)',cost:'ขั้นแรกโค้ดอย่างเดียว 1 วัน · เรื่องสั้นใหม่ต้องเขียนและให้บอสอนุมัติ',tags:['โค้ด','เนื้อหาใหม่ภายหลัง']},
+ {h:'พูดตาม (shadowing) แล้วอัดเสียงตัวเองฟังเทียบ',why:'การสอนออกเสียงได้ผลใหญ่ (d ≈ 0.89 · Lee, Jang & Plonsky 2015) การฝึกฟังแยกเสียงช่วยให้ออกเสียงดีขึ้นด้วย (Sakai & Moorman 2018) การพูดตามบนมือถือ 10 นาที 4 ครั้งต่อสัปดาห์ทำให้ผู้ฟังเข้าใจง่ายขึ้น (Foote & McDonough 2017)',now:'มีปุ่มฟัง ไม่มีการพูด (ห้องฝึกพูดเป็นการตรวจตนเอง)',do:'ประโยคพร้อมใช้ของแต่ละวัน: ฟัง → อัดเสียงตัวเอง (MediaRecorder ในเครื่อง ไม่อัปโหลด) → เล่นสลับเทียบกับเสียงตัวอย่าง → ติ๊กตรวจตนเอง 3 ข้อ (เน้นคำ จังหวะ เสียงท้ายคำ) และชุดฝึกฟังคู่เสียงที่คนไทยสับสน เช่น ship/sheep, light/right, คำลงท้าย -s/-ed',cost:'1–2 วัน · ต้องขออนุญาตไมโครโฟนจากเบราว์เซอร์ · แก้หน้านโยบายว่าเสียงไม่ออกจากเครื่อง',tags:['โค้ด','บอสอนุมัติข้อความนโยบาย']},
+ {h:'ชุดฝึกแยกแยะเรื่องที่สับสน (ฝึกปนกัน)',why:'การฝึกสลับหลายเรื่องปนกันได้ผลกลาง (g ≈ 0.42) และได้ผลมากที่สุดเมื่อเรื่องที่ปนกันคล้ายกันจนแยกยาก (Brunmair & Richter 2019 · Carvalho & Goldstone 2014) แต่การฝึกออกเสียงตามกฎใหม่ ๆ ฝึกทีละเรื่องได้ผลกว่า (Carpenter & Mueller 2013)',now:'ฝึกทีละหัวข้อในแต่ละวัน ปนกันแค่ในชุดทบทวนและชุดย่อยวันที่ 6',do:'สัปดาห์ละ 1 ชุดสั้น 6 ข้อ เทียบเรื่องที่ชอบสับสนจากสัปดาห์ก่อน ๆ (present simple กับ continuous · since กับ for · -ed กับ -ing adjective) วางในวันที่ 5 ก่อนชุดย่อยวันที่ 6',cost:'เขียนข้อใหม่ราว 6 ข้อต่อสัปดาห์ต่อคอร์ส · บอสอนุมัติ',tags:['เนื้อหาใหม่']},
+ {h:'ตรวจงานเขียนตามโครงสร้างของสัปดาห์ (ไม่ใช้ AI)',why:'การแก้งานเขียนช่วยให้เขียนแม่นขึ้น และได้ผลมากเมื่อเน้นเรื่องเดียว (Kang & Han 2015) และเมื่อได้คำแนะนำทันทีขณะเขียน (Shintani & Aubrey 2016)',now:'checkUse() ตรวจเรื่องทั่วไป (ตัวใหญ่ จุด am/is/are + -ing)',do:'ให้แต่ละสัปดาห์กำหนด "โครงสร้างที่ต้องมี" เป็นรูปแบบตรวจได้ เช่น สัปดาห์ present perfect ตรวจ have/has + กริยาช่อง 3 แล้วบอกตรงจุดว่าประโยคไหนยังไม่ได้ใช้ และให้แก้ทันที',cost:'โค้ด 1 วัน + เขียนรูปแบบตรวจต่อสัปดาห์ · บอสอนุมัติ',tags:['โค้ด','เนื้อหาใหม่']}
+];
+document.getElementById('recs-list').innerHTML=RECS.map((r,i)=>`<div class="rec${r.top?' top':''}"><div class="n">${r.top?`<span>${i+1}</span>`:i+1}</div><div><h3>${esc(r.h)}</h3><dl class="kv"><dt>หลักฐาน</dt><dd>${esc(r.why)}</dd><dt>ตอนนี้</dt><dd>${esc(r.now)}</dd><dt>สิ่งที่จะทำ</dt><dd>${esc(r.do)}</dd><dt>งาน</dt><dd>${esc(r.cost)}</dd></dl><div class="tags">${r.top?'<span class="tag y">รอบที่ 1</span>':''}${r.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div></div>`).join('');
+
+const APPS=[
+ ['Duolingo','บทสั้นมาก สตรีค ทบทวนตามสูตรที่คำนวณจากประวัติการตอบ (half-life regression) ปรับความยากตามผู้เรียน','งานที่ตีพิมพ์ใน CALICO 2024 (ผู้เขียนส่วนใหญ่เป็นทีมบริษัท): จบเนื้อหาระดับ A2 แล้วอ่านและฟังได้ระดับกลางค่อนสูง · บริษัทรายงานว่าแยกสตรีคออกจากเป้ารายวันแล้วคนมีสตรีคเพิ่ม 19% และคนที่มีสตรีค 7 วันเรียนต่อมากกว่า 2.4 เท่า (ตัวเลขของบริษัท)','นับเซสชันสั้นเป็นวันที่เรียน · ข้อความชวนทำต่อที่เป็นคำมั่นของผู้เรียนเอง'],
+ ['Busuu','บทเรียนตามระดับ CEFR และให้เจ้าของภาษาในชุมชนตรวจงานเขียน','งานที่บริษัทจ้างทำ: ราว 22 ชั่วโมงเทียบเท่า 1 ภาคเรียน (ผู้วิจัยชุดเดียวกับของ Babbel)','งานเขียนมีคนตรวจ: ยังทำไม่ได้ตอนนี้ (ต้องมีผู้ใช้มาก) เก็บไว้เป็นแนวคิด "ครูตรวจให้" ในอนาคต'],
+ ['Babbel','สอนกฎชัดเจน บทสนทนาตามสถานการณ์จริง ทบทวนตามช่วงเวลา','งานอิสระของ Michigan State: หลังใช้ 6 ชั่วโมงขึ้นไป 60% ทำแบบทดสอบพูดได้ดีขึ้น','แนวเดียวกับเราอยู่แล้ว (สอนกฎตรง ๆ + ประโยคพร้อมใช้)'],
+ ['Anki / FSRS','บัตรคำแบบผู้เรียนให้คะแนนเองว่าจำได้แค่ไหน สูตร FSRS คาดว่าความจำจะลดลงเมื่อใด','เอกสาร Anki ระบุว่า FSRS ใช้รอบทบทวนน้อยกว่าเพื่อให้จำได้เท่ากัน (ผลทดสอบของโครงการเอง)','ยังไม่ต้องเปลี่ยนสูตร ใช้แนวคิด "นึกเองก่อนเปิดเฉลย" แทน (ข้อ 2)'],
+ ['English Profile (Cambridge)','ฐานข้อมูลคำศัพท์และไวยากรณ์ตามระดับ CEFR จากคลังภาษาของผู้เรียนจริง','งานวิจัยคลังภาษาขนาดใหญ่ · ฉบับไวยากรณ์ใช้ฟรีเฉพาะงานไม่เชิงพาณิชย์','ใช้ตรวจภายในว่าคำและโครงสร้างอยู่ระดับเหมาะไหม ห้ามคัดลอกข้อความ'],
+ ['ELSA และแอปฝึกออกเสียง','ตรวจเสียงด้วย AI แล้วชี้เสียงที่ผิด','ไม่ได้ค้นงานวิจัยอิสระของแอปนี้โดยตรง แต่การฝึกออกเสียงโดยทั่วไปได้ผลใหญ่','ตอนนี้ไม่ใช้ AI: ทำแบบอัดเสียงเทียบเอง (ข้อ 6) ก่อน']
+];
+document.getElementById('apps-body').innerHTML=APPS.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<td><b>${esc(c)}</b></td>`).join('')}</tr>`).join('');
+
+const SRC=[
+ ['Kim & Webb 2022 · The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis','https://scispace.com/papers/the-effects-of-spaced-practice-on-second-language-learning-a-1i5dr0ey'],
+ ['Webb, Yanagisawa & Uchihara 2020 · How Effective Are Intentional Vocabulary-Learning Activities?','https://scispace.com/papers/how-effective-are-intentional-vocabulary-learning-activities-1ycnc3suji'],
+ ['Nakata 2017 · Does repeated practice make perfect? Within-session repeated retrieval','https://scispace.com/papers/does-repeated-practice-make-perfect-the-effects-of-within-1bwemdivpm'],
+ ['Uchihara, Webb & Yanagisawa 2019 · The Effects of Repetition on Incidental Vocabulary Learning','https://scispace.com/papers/the-effects-of-repetition-on-incidental-vocabulary-learning-16dvx9vfgl'],
+ ['Rowland 2014 · The effect of testing versus restudy on retention (meta-analysis)','https://scispace.com/papers/the-effect-of-testing-versus-restudy-on-retention-a-meta-2zxmtj1llz'],
+ ['Adesope, Trevisan & Sundararajan 2017 · Rethinking the Use of Tests: A Meta-Analysis of Practice Testing','https://scispace.com/papers/rethinking-the-use-of-tests-a-meta-analysis-of-practice-16yzugi6f8'],
+ ['Kornell, Hays & Bjork 2009 · Unsuccessful retrieval attempts enhance subsequent learning','https://scispace.com/papers/unsuccessful-retrieval-attempts-enhance-subsequent-learning-4816elyes6'],
+ ['Norris & Ortega 2000 · Effectiveness of L2 Instruction: A Research Synthesis','https://scispace.com/papers/effectiveness-of-l2-instruction-a-research-synthesis-and-33yi5678v3'],
+ ['Spada & Tomita 2010 · Interactions between Type of Instruction and Type of Language Feature','https://scispace.com/papers/interactions-between-type-of-instruction-and-type-of-1c0o9t02op'],
+ ['Li 2010 · The Effectiveness of Corrective Feedback in SLA: A Meta-Analysis','https://scispace.com/papers/the-effectiveness-of-corrective-feedback-in-sla-a-meta-1o88c73qod'],
+ ['Sheen 2010 · Differential effects of oral and written corrective feedback','https://scispace.com/papers/differential-effects-of-oral-and-written-corrective-feedback-5bwpkzn8t7'],
+ ['Kang & Han 2015 · The Efficacy of Written Corrective Feedback in Improving L2 Written Accuracy','https://scispace.com/papers/the-efficacy-of-written-corrective-feedback-in-improving-l2-2l7n7tl308'],
+ ['Shintani & Aubrey 2016 · Synchronous and Asynchronous Written Corrective Feedback','https://scispace.com/papers/the-effectiveness-of-synchronous-and-asynchronous-written-1wbgh1gzdx'],
+ ['Brunmair & Richter 2019 · Similarity matters: A meta-analysis of interleaved learning','https://scispace.com/papers/similarity-matters-a-meta-analysis-of-interleaved-learning-19h58nkbqp'],
+ ['Carvalho & Goldstone 2014 · Category structure and the benefit of interleaved study','https://scispace.com/papers/putting-category-learning-in-order-category-structure-and-1s3n5kjaii'],
+ ['Carpenter & Mueller 2013 · Interleaving versus blocking on foreign language pronunciation','https://scispace.com/papers/the-effects-of-interleaving-versus-blocking-on-foreign-54o9hxxjcr'],
+ ['Lee, Jang & Plonsky 2015 · The Effectiveness of Second Language Pronunciation Instruction','https://scispace.com/papers/the-effectiveness-of-second-language-pronunciation-3ebt70h5f0'],
+ ['Sakai & Moorman 2018 · Can perception training improve the production of L2 phonemes?','https://scispace.com/papers/can-perception-training-improve-the-production-of-second-30m3vjyicc'],
+ ['Foote & McDonough 2017 · Using shadowing with mobile technology to improve L2 pronunciation','https://scispace.com/papers/using-shadowing-with-mobile-technology-to-improve-l2-258t0ukj2s'],
+ ['Chang & Millett 2014 · The effect of extensive listening on developing L2 listening fluency','https://scispace.com/papers/the-effect-of-extensive-listening-on-developing-l2-listening-66bwvcg3t6'],
+ ['Webb & Chang 2015 · Vocabulary learning through extensive reading with audio support','https://scispace.com/papers/second-language-vocabulary-learning-through-extensive-5c5fdy5d3t'],
+ ['Jeon & Day 2016 · The Effectiveness of ER on Reading Proficiency: A Meta-Analysis','https://scispace.com/papers/the-effectiveness-of-er-on-reading-proficiency-a-meta-1sl1edpfxy'],
+ ['Sailer & Homner 2020 · The Gamification of Learning: a Meta-analysis','https://scispace.com/papers/the-gamification-of-learning-a-meta-analysis-37l2w5wxcd'],
+ ['Chen และคณะ 2020 · The effects of using mobile devices on language learning: a meta-analysis','https://scispace.com/papers/the-effects-of-using-mobile-devices-on-language-learning-a-3czxwt2gfm'],
+ ['Loewen, Crowther & Isbell 2019 · Mobile-assisted language learning: A Duolingo case study','https://scispace.com/papers/mobile-assisted-language-learning-a-duolingo-case-study-4qvmqfb737'],
+ ['Kessler, Loewen & Gönülal 2023 · Babbel and Duolingo: comparing L2 learning gains','https://scispace.com/papers/mobile-assisted-language-learning-with-babbel-and-duolingo-2yck4bge'],
+ ['Jung & Lee 2018 · Learning Engagement and Persistence in MOOCs','https://scispace.com/papers/learning-engagement-and-persistence-in-massive-open-online-370bou2dko'],
+ ['Tsai, Lin & Hong 2018 · Metacognition, online learning interest and continuance with MOOCs','https://scispace.com/papers/the-effects-of-metacognition-on-online-learning-interest-and-42lg8ua9tx'],
+ ['Kizilcec และคณะ 2020 · Scaling up behavioral science interventions in online education (PNAS)','https://scispace.com/papers/scaling-up-behavioral-science-interventions-in-online-10t20x7wn0'],
+ ['Patterson 2018 · Can behavioral tools improve online student outcomes?','https://scispace.com/papers/can-behavioral-tools-improve-online-student-outcomes-3mwisgebv6'],
+ ['Stawarz, Cox & Blandford 2015 · Designing Smartphone Apps That Support Habit Formation','https://scispace.com/papers/beyond-self-tracking-and-reminders-designing-smartphone-apps-3ikie691nv'],
+ ['Duolingo · The Effectiveness of Duolingo English Courses in Developing Reading and Listening Proficiency (CALICO)','https://journal.equinoxpub.com/Calico/article/view/26704'],
+ ['Duolingo blog · Improving the streak','https://blog.duolingo.com/improving-the-streak'],
+ ['Settles & Meeder 2016 · A Trainable Spaced Repetition Model (half-life regression)','https://preview.aclanthology.org/fix_video/P16-1174.pdf'],
+ ['Busuu research · University study','https://www.busuu.com/en/research/university-study'],
+ ['Michigan State University · Do Language Learning Apps Really Work?','https://cal.msu.edu/news/do-language-learning-apps-really-work/'],
+ ['Anki manual · What spaced repetition algorithm does Anki use?','https://docs.ankiweb.net/faqs/what-spaced-repetition-algorithm'],
+ ['English Profile (Wikipedia)','https://en.wikipedia.org/wiki/English_Profile']
+];
+document.getElementById('src').innerHTML=SRC.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
+}
+</script>
+</body>
+</html>
