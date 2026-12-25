@@ -164,7 +164,7 @@ sessions:
         - {th: "ใช้กริยาวลีของสัปดาห์", any: ["put off", "putting off", "look after", "looking after", "set up", "setting up"], min: 1}
         - {th: "บอกวิธีติดต่อกลับ", any: ["reach me", "call me", "contact me", "email me", "on 0", "at 0"], min: 1}
       phrases: ["Would you mind putting it off until", "could you leave it with", "She has kindly agreed to look after it", "I look forward to hearing from you"]
-    practice: [cefr-b1-w11-042]
+    practice: [cefr-b1-w11-042, cefr-b1-w11-061, cefr-b1-w11-062, cefr-b1-w11-063, cefr-b1-w11-064]
   - day: 6
     type: mock
     skill: mix

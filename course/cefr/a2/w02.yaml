@@ -160,7 +160,7 @@ sessions:
         - {th: "ใช้คำบอกตำแหน่งอย่างน้อย 2 คำ", any: ["next to", "on", "under", "in", "near", "behind", "in front of", "between", "above"], min: 2}
         - {th: "ใช้ a / an หน้าคำนามเอกพจน์", re: "\\b(a|an)\\s+\\w+", min: 2}
       phrases: ["small but bright", "next to the window", "on the shelf", "near my feet"]
-    practice: [cefr-a2-w02-042]
+    practice: [cefr-a2-w02-042, cefr-a2-w02-061, cefr-a2-w02-062, cefr-a2-w02-063, cefr-a2-w02-064]
   - day: 6
     type: mock
     skill: mix

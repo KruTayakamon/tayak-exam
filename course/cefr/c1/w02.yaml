@@ -163,7 +163,7 @@ sessions:
         - {th: "ปัดความเห็นทั่วไปแล้วแย้ง", any: ["yet", "however", "it would be easy", "it would be convenient"], min: 1}
         - {th: "ปิดด้วยจุดยืน", any: ["it is imperative that", "it is essential that", "we must", "we need to"], min: 1}
       phrases: ["Rarely has food been so abundant", "According to one recent estimate", "It would be convenient to blame", "Yet the evidence"]
-    practice: [cefr-c1-w02-042]
+    practice: [cefr-c1-w02-042, cefr-c1-w02-061, cefr-c1-w02-062, cefr-c1-w02-063, cefr-c1-w02-064]
   - day: 6
     type: mock
     skill: mix

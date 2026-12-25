@@ -1,0 +1,206 @@
+# คอร์ส a2 · ข้อแก้ประโยค (F) และรวมประโยค (J) สัปดาห์ละ 4 ข้อ · แปลงด้วย tools/fix_src/compact_to_yaml.py
+# F <ประโยคผิด> · J <คำที่ต้องใช้> | <ประโยค 1> / <ประโยค 2> · = คำตอบ | คำตอบอื่นที่รับ · ~ ความหมายไทย · ! คำอธิบาย · ? คำสั่งพิเศษ (ถ้ามี)
+@1
+F My sister are a nurse in Chiang Mai.
+= My sister is a nurse in Chiang Mai.
+~ พี่สาวของฉันเป็นพยาบาลที่เชียงใหม่
+! ประธานเป็นคนเดียว (my sister = she) ใช้ ==is== ไม่ใช่ are
+F He have two children and a dog.
+= He has two children and a dog.
+~ เขามีลูกสองคนกับหมาหนึ่งตัว
+! he she it ใช้ ==has== ส่วน I you we they ใช้ have
+J and | My name is Ploy. / I am from Lampang.
+= My name is Ploy and I am from Lampang.
+~ ฉันชื่อพลอยและมาจากลำปาง
+! and เชื่อมสองเรื่องที่ไปทางเดียวกัน ไม่ต้องแยกเป็นสองประโยค
+J but | My brother is tall. / I am short.
+= My brother is tall but I am short.
+~ พี่ชายของฉันตัวสูง แต่ฉันตัวเตี้ย
+! but เชื่อมสองเรื่องที่ตรงข้ามกัน เช่น สูง กับ เตี้ย
+@2
+F I work in a office near the station.
+= I work in an office near the station.
+~ ฉันทำงานในออฟฟิศใกล้สถานี
+! office ขึ้นต้นด้วยเสียงสระ ใช้ ==an== ไม่ใช่ a
+F There is three chairs in the meeting room.
+= There are three chairs in the meeting room.
+~ ในห้องประชุมมีเก้าอี้สามตัว
+! ของหลายชิ้น (three chairs) ใช้ ==there are==
+J and | There is a desk in my room. / There is a lamp on the desk.
+= There is a desk in my room and there is a lamp on the desk. | There is a desk in my room and a lamp on the desk.
+~ ในห้องของฉันมีโต๊ะ และมีโคมไฟอยู่บนโต๊ะ
+! and เชื่อมสองเรื่องที่ไปด้วยกัน ละ there is ตัวที่สองได้ด้วย
+J but | Our office is small. / It is very bright.
+= Our office is small but it is very bright. | Our office is small but very bright.
+~ ออฟฟิศของเราเล็ก แต่สว่างมาก
+! เล็ก กับ สว่าง เป็นข้อเสียกับข้อดี ใช้ but เชื่อม
+@3
+F She go to work by bus every day.
+= She goes to work by bus every day.
+~ เธอไปทำงานด้วยรถเมล์ทุกวัน
+! he she it ทำเป็นประจำ กริยาเติม ==-s/-es== เช่น go → goes
+F My father don't drink coffee.
+= My father doesn't drink coffee.
+~ พ่อของฉันไม่ดื่มกาแฟ
+! ประธานคนเดียว (my father = he) ปฏิเสธด้วย ==doesn't==
+J because | I get up at five. / I start work at seven.
+= I get up at five because I start work at seven.
+~ ฉันตื่นตีห้าเพราะเริ่มงานเจ็ดโมง
+! because ตามด้วยเหตุผล ตื่นเช้าเพราะต้องเริ่มงานเร็ว
+J so | The bus is always late. / I usually walk.
+= The bus is always late so I usually walk.
+~ รถเมล์มาสายตลอด ฉันเลยเดินไปเป็นส่วนใหญ่
+! so ตามด้วยผลที่เกิดขึ้น รถสาย เลยเดิน
+@4
+F The meeting is on 9 o'clock.
+= The meeting is at 9 o'clock. | The meeting is at nine o'clock.
+~ ประชุมตอนเก้าโมง
+! เวลาตามนาฬิกาใช้ ==at== · วันใช้ on · เดือนและปีใช้ in
+F I can to speak a little English.
+= I can speak a little English.
+~ ฉันพูดภาษาอังกฤษได้นิดหน่อย
+! หลัง can ใช้ ==กริยารูปเดิม== ไม่มี to
+J but | I can swim. / I can't ride a bike.
+= I can swim but I can't ride a bike.
+~ ฉันว่ายน้ำได้ แต่ขี่จักรยานไม่เป็น
+! ทำได้ กับ ทำไม่ได้ ตรงข้ามกัน เชื่อมด้วย but
+J or | Do you want to meet on Monday? / Do you want to meet on Tuesday?
+= Do you want to meet on Monday or Tuesday? | Do you want to meet on Monday or on Tuesday?
+~ คุณอยากเจอกันวันจันทร์หรือวันอังคาร
+! or ใช้ให้เลือก ไม่ต้องพูดส่วนที่ซ้ำสองรอบ
+@5
+F How many milk do you need?
+= How much milk do you need?
+~ คุณต้องการนมเท่าไร
+! milk นับเป็นชิ้นไม่ได้ ใช้ ==how much==
+F I'd like two breads, please.
+= I'd like two pieces of bread, please. | I'd like two loaves of bread, please. | I'd like two bread rolls, please.
+~ ขอขนมปังสองชิ้นหน่อย
+! bread นับไม่ได้ ไม่เติม s ให้บอกเป็น ==two pieces of bread==
+J and | I'd like a coffee. / I'd like a piece of cake.
+= I'd like a coffee and a piece of cake.
+~ ขอกาแฟหนึ่งแก้วกับเค้กหนึ่งชิ้น
+! สั่งสองอย่าง พูด I'd like ครั้งเดียวแล้วเชื่อมด้วย and
+J but | We have some rice. / We don't have any eggs.
+= We have some rice but we don't have any eggs.
+~ เรามีข้าวอยู่บ้าง แต่ไม่มีไข่เลย
+! ประโยคบอกเล่าใช้ some · ประโยคปฏิเสธใช้ any
+@6
+F Look! The baby sleep now.
+= Look! The baby is sleeping now. | Look! The baby is sleeping.
+~ ดูสิ ลูกกำลังหลับอยู่
+! กำลังทำอยู่ตอนนี้ใช้ ==is + -ing==
+F Tom is usually walking to work.
+= Tom usually walks to work.
+~ ทอมเดินไปทำงานเป็นประจำ
+! usually บอกว่าทำเป็นประจำ ใช้ ==present simple== ไม่ใช่ -ing
+J but | I usually drive to work. / Today I am taking the train.
+= I usually drive to work but today I am taking the train.
+~ ปกติฉันขับรถไปทำงาน แต่วันนี้นั่งรถไฟ
+! ประจำใช้ present simple · วันนี้ที่ต่างจากปกติใช้ am + -ing
+J because | Nok is staying at home today. / She is not feeling well.
+= Nok is staying at home today because she is not feeling well.
+~ วันนี้นกอยู่บ้านเพราะรู้สึกไม่สบาย
+! because ตามด้วยเหตุผลว่าทำไมนกอยู่บ้าน
+@7
+F We was at the beach last weekend.
+= We were at the beach last weekend.
+~ สุดสัปดาห์ที่แล้วเราอยู่ที่ชายหาด
+! we you they ในอดีตใช้ ==were== ส่วน I he she it ใช้ was
+F I watch a film yesterday evening.
+= I watched a film yesterday evening.
+~ เมื่อวานตอนเย็นฉันดูหนัง
+! yesterday บอกว่าเป็นอดีต กริยาเติม ==-ed==
+J and | I cleaned the house. / I cooked dinner.
+= I cleaned the house and cooked dinner. | I cleaned the house and I cooked dinner.
+~ ฉันทำความสะอาดบ้านและทำอาหารเย็น
+! ประธานเดียวกัน ละ I ตัวที่สองได้
+J so | It was very hot yesterday. / We stayed inside.
+= It was very hot yesterday so we stayed inside.
+~ เมื่อวานร้อนมาก เราเลยอยู่ในบ้าน
+! so ตามด้วยผล ร้อน เลยอยู่ในบ้าน
+@8
+F Last year we goed to Japan.
+= Last year we went to Japan.
+~ ปีที่แล้วเราไปญี่ปุ่น
+! go เป็นกริยาไม่ปกติ อดีตคือ ==went== ไม่ใช่ goed
+F I didn't saw him at the party.
+= I didn't see him at the party.
+~ ฉันไม่เห็นเขาที่งานปาร์ตี้
+! หลัง didn't ใช้ ==กริยารูปเดิม== เพราะ did บอกอดีตไปแล้ว
+J because | I didn't go to work. / I had a headache.
+= I didn't go to work because I had a headache.
+~ ฉันไม่ได้ไปทำงานเพราะปวดหัว
+! because ตามด้วยเหตุผล ปวดหัวเลยไม่ไปทำงาน
+J but | We waited for an hour. / The bus didn't come.
+= We waited for an hour but the bus didn't come.
+~ เรารอเป็นชั่วโมง แต่รถเมล์ไม่มา
+! รอแล้วแต่ไม่ได้ผล ใช้ but เชื่อม
+@9
+F I going to visit my parents this weekend.
+= I am going to visit my parents this weekend.
+~ สุดสัปดาห์นี้ฉันจะไปเยี่ยมพ่อแม่
+! ต้องมี ==am/is/are== ก่อน going to เสมอ
+F Don't worry, I will to help you.
+= Don't worry, I will help you.
+~ ไม่ต้องห่วง ฉันจะช่วยคุณเอง
+! หลัง will ใช้กริยารูปเดิม ==ไม่มี to==
+J so | It's going to rain. / Take an umbrella.
+= It's going to rain so take an umbrella.
+~ ฝนกำลังจะตก พกร่มไปด้วยนะ
+! so ตามด้วยสิ่งที่ควรทำเพราะเหตุนั้น
+J or | We can meet at the café. / We can meet at my office.
+= We can meet at the café or at my office. | We can meet at the café or my office. | We can meet at the cafe or at my office. | We can meet at the cafe or my office.
+~ เราเจอกันที่ร้านกาแฟหรือที่ออฟฟิศของฉันก็ได้
+! or ใช้ให้เลือก พูด We can meet ครั้งเดียวพอ
+@10
+F My new phone is more cheap than my old one.
+= My new phone is cheaper than my old one.
+~ โทรศัพท์เครื่องใหม่ถูกกว่าเครื่องเก่า
+! คำสั้นพยางค์เดียวเติม ==-er== ไม่ใช้ more
+F This is the most good restaurant in town.
+= This is the best restaurant in town.
+~ ร้านนี้เป็นร้านอาหารที่ดีที่สุดในเมือง
+! good เป็นคำพิเศษ good → better → ==the best==
+J than | My sister is 30. / I am 25.
+= My sister is older than me. | My sister is older than I am. | My sister is five years older than me. | My sister is five years older than I am.
+~ พี่สาวของฉันอายุมากกว่าฉัน
+! เปรียบเทียบสองคนใช้ ==-er + than==
+J as | My bag is heavy. / Your bag is heavy too.
+= My bag is as heavy as your bag. | My bag is as heavy as yours.
+~ กระเป๋าของฉันหนักพอ ๆ กับของคุณ
+! เท่ากันใช้ ==as + คำคุณศัพท์ + as==
+@11
+F You should to drink more water.
+= You should drink more water.
+~ คุณควรดื่มน้ำมากขึ้น
+! หลัง should ใช้กริยารูปเดิม ==ไม่มี to==
+F You don't have to smoke here. It's against the rules.
+= You mustn't smoke here. It's against the rules. | You can't smoke here. It's against the rules.
+~ ห้ามสูบบุหรี่ที่นี่ ผิดกฎ
+! ห้ามทำใช้ ==mustn't== ส่วน don't have to แปลว่าไม่จำเป็นต้องทำ
+J because | You should go to bed early. / You have an exam tomorrow.
+= You should go to bed early because you have an exam tomorrow.
+~ คุณควรเข้านอนเร็ว เพราะพรุ่งนี้มีสอบ
+! because ตามด้วยเหตุผลของคำแนะนำ
+J but | You don't have to come. / You can join us if you want.
+= You don't have to come but you can join us if you want.
+~ คุณไม่จำเป็นต้องมาก็ได้ แต่ถ้าอยากมาร่วมก็มาได้
+! don't have to = ไม่บังคับ แล้วใช้ but บอกว่ามาได้ถ้าอยากมา
+@12
+F Please call I when you arrive.
+= Please call me when you arrive.
+~ ถึงแล้วโทรหาฉันด้วยนะ
+! หลังกริยาใช้สรรพนามแบบกรรม I → ==me==
+F I like Tom and I often help he.
+= I like Tom and I often help him.
+~ ฉันชอบทอม และช่วยเขาบ่อย ๆ
+! ทำหน้าที่เป็นกรรม he → ==him==
+J then | First I had breakfast. / I went to work.
+= First I had breakfast, then I went to work. | First I had breakfast and then I went to work. | I had breakfast and then I went to work. | First I had breakfast and then went to work.
+~ ฉันกินข้าวเช้าก่อน แล้วค่อยไปทำงาน
+! then บอกว่าเกิดอะไรต่อจากนั้น ใช้เล่าเรื่องตามลำดับ
+J so | My car broke down. / I took a taxi.
+= My car broke down so I took a taxi.
+~ รถของฉันเสีย ฉันเลยนั่งแท็กซี่
+! so ตามด้วยผล รถเสีย เลยนั่งแท็กซี่

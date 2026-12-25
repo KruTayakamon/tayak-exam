@@ -163,7 +163,7 @@ sessions:
         - {th: "มีข้อแม้หรือค่าใช้จ่าย", any: ["caveat", "cost", "budget", "however", "would require", "baht"], min: 1}
         - {th: "ขึ้นต้นและลงท้ายแบบทางการ", any: ["dear", "yours sincerely", "yours faithfully", "i am writing to", "i would be grateful"], min: 2}
       phrases: ["I am writing to propose the introduction of", "which has resulted in", "I would therefore recommend that", "be installed beside the lifts"]
-    practice: [cefr-c1-w04-042]
+    practice: [cefr-c1-w04-042, cefr-c1-w04-061, cefr-c1-w04-062, cefr-c1-w04-063, cefr-c1-w04-064]
   - day: 6
     type: mock
     skill: mix

@@ -163,7 +163,7 @@ sessions:
         - {th: "ใช้ศัพท์ของสัปดาห์อย่างน้อย 3 คำ", any: ["conflate", "substantiate", "extrapolate", "extrapolating", "refute", "conflates"], min: 2}
         - {th: "มีข้อสรุปของตัวเอง", any: ["taken together", "i'd conclude", "i would conclude", "on balance"], min: 1}
       phrases: ["reach strikingly different conclusions from much the same evidence", "presents the trial as a clear success", "pointing to a one-third fall in", "cautioning against extrapolating too far"]
-    practice: [cefr-c2-w11-042]
+    practice: [cefr-c2-w11-042, cefr-c2-w11-061, cefr-c2-w11-062, cefr-c2-w11-063, cefr-c2-w11-064]
   - day: 6
     type: mock
     skill: mix

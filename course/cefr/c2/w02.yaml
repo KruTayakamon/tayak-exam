@@ -162,7 +162,7 @@ sessions:
         - {th: "มีข้อแย้งและตอบข้อแย้ง", any: ["it is true that", "nobody disputes", "admittedly", "misses the point", "however", "nevertheless"], min: 2}
         - {th: "ปิดด้วยประโยคที่มีน้ำหนัก", any: ["only if", "only when", "in the end", "ultimately"], min: 1}
       phrases: ["offers a picture of the city at its best", "if the council has its way", "will pay twenty baht for the privilege", "The stated reason"]
-    practice: [cefr-c2-w02-042]
+    practice: [cefr-c2-w02-042, cefr-c2-w02-061, cefr-c2-w02-062, cefr-c2-w02-063, cefr-c2-w02-064]
   - day: 6
     type: mock
     skill: mix

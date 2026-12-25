@@ -167,7 +167,7 @@ sessions:
         - {th: "ใช้ on กับวัน", re: "\\bon (monday|tuesday|wednesday|thursday|friday|saturday|sunday)\\b", min: 1}
         - {th: "มีคำขึ้นต้นและลงท้าย", any: ["hi", "dear", "hello", "thanks", "best", "regards", "cheers"], min: 2}
       phrases: ["I won't be able to make", "Would Wednesday at ten be convenient", "If not, I'm also available", "Just let me know what works best"]
-    practice: [cefr-b1-w02-042]
+    practice: [cefr-b1-w02-042, cefr-b1-w02-061, cefr-b1-w02-062, cefr-b1-w02-063, cefr-b1-w02-064]
   - day: 6
     type: mock
     skill: mix

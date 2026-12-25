@@ -164,7 +164,7 @@ sessions:
         - {th: "ใช้ don't have to", re: "\\b(don't|do not|doesn't) have to\\b", min: 1}
         - {th: "บอกเหตุผลของกฎ", any: ["because", "since", "so that"], min: 1}
       phrases: ["let me explain a few important rules", "even if someone holds it open for you", "unless you're meeting a client", "If anything is unclear"]
-    practice: [cefr-b1-w07-042]
+    practice: [cefr-b1-w07-042, cefr-b1-w07-061, cefr-b1-w07-062, cefr-b1-w07-063, cefr-b1-w07-064]
   - day: 6
     type: mock
     skill: mix

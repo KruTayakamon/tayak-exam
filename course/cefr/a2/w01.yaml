@@ -162,7 +162,7 @@ sessions:
         - {th: "บอกเรื่องคนในครอบครัว", any: ["family", "mother", "father", "brother", "sister", "parents", "wife", "husband", "son", "daughter"], min: 2}
         - {th: "ใช้ has กับ he / she / ชื่อคน", re: "\\bhas\\b", min: 1}
       phrases: ["I'm from", "I'm an office worker at", "There are four people in my family", "has a small café"]
-    practice: [cefr-a2-w01-042]
+    practice: [cefr-a2-w01-042, cefr-a2-w01-061, cefr-a2-w01-062, cefr-a2-w01-063, cefr-a2-w01-064]
   - day: 6
     type: mock
     skill: mix

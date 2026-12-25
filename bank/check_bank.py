@@ -10,13 +10,22 @@ ID_RE = re.compile(r'^[a-z]+-[a-z0-9]+-w\d{2}-\d{3}$|^[a-z]+-[a-z0-9]+-cp[abc]-\
 # ชุดวัดผล (course/cefr/_assessment.yaml checkpoint): ไฟล์ bank/cefr/<คอร์ส>/cp_<a|b|c>.yaml ชุดละ 40 คะแนนตามตารางทักษะ
 CP_SKILL = {'gm': 18, 'vo': 10, 'rd': 8, 'li': 4}         # gm = mcq 14 + cloze 3 ช่อง + order 1
 CP_LEVEL = {1: 16, 2: 18, 3: 6}
-KINDS = {'mcq', 'type', 'order', 'cloze', 'read', 'listen'}
+KINDS = {'mcq', 'type', 'order', 'cloze', 'read', 'listen', 'fix'}
 SKILLS = {'gm', 'vo', 'rd', 'li', 'wr', 'sp', 'dlg'}
 STATUS = {'draft', 'approved', 'retired'}
 BANNED = ['ข้อสอบจริง', 'ออกสอบปี', 'ข้อสอบปี 25', 'การันตี', 'ออกแน่', 'Aptis', 'IELTS', 'TOEIC', 'TOEFL', 'EduSynch', 'Linguaskill', 'CU-TEP', 'TU-GET']
 MIN_WHY = 15
 MAX_LONGEST = 0.35      # ข้อถูกเป็นตัวเลือกที่ยาวที่สุดได้ไม่เกิน 35% ของข้อในไฟล์ (เมื่อมี ≥10 ข้อ)
 MAX_SHORTEST = 0.35
+
+# สำเนาของ normS ใน engine/grade.mjs (ต้องตรงกัน · tests/test_grade.mjs เทียบตัวอย่างชุดเดียวกัน)
+_CONTR = [(r"\b(do|does|did|is|are|was|were|ca|have|has|had|would|could|should|must|need)nt\b", r"\1n't"), (r"\bim\b", "i'm"), (r"\bwon't\b", 'will not'), (r"\bcan't\b", 'can not'), (r"\bcannot\b", 'can not'),
+          (r"\bshan't\b", 'shall not'), (r"n't\b", ' not'), (r"'re\b", ' are'), (r"\bi'm\b", 'i am'), (r"'ve\b", ' have'), (r"'ll\b", ' will'), (r"\b(it|that|there|what|he|she|who|here)'s\b", r'\1 is')]
+def normS(s):
+    t = str(s or '').lower().replace('\u2019', "'").replace('\u2018', "'").replace('`', "'")
+    for a, b in _CONTR: t = re.sub(a, b, t)
+    t = re.sub(r"[^a-z0-9' -]+", ' ', t); t = re.sub(r"(^|\s)'|'(\s|$)", ' ', t)
+    return re.sub(r'\s+', ' ', t).strip()
 
 errors, warns = [], []
 def err(where, msg): errors.append(f'ERROR {where}: {msg}')
@@ -103,6 +112,28 @@ def check_item(path, it, seen, stats):
         if not isinstance(ch, list) or len(ch) < 4: err(where, 'order ต้องมี chunks ≥ 4 ชิ้น เรียงตามลำดับที่ถูก')
         if not it.get('sentence') or not it.get('th'): err(where, 'order ต้องมี sentence และ th')
         if not it.get('why') or len(str(it['why'])) < MIN_WHY: err(where, 'order ต้องมี why')
+    elif k == 'fix':   # รอบพัฒนาการเรียน 3: mode fix = แก้ประโยคผิด · join = รวมประโยคด้วยคำที่กำหนด (ตรวจทั้งประโยคด้วย engine/grade.mjs normS)
+        mode, ans = it.get('mode'), it.get('answer')
+        if mode not in ('fix', 'join'): err(where, 'fix ต้องมี mode: fix หรือ join')
+        if not isinstance(ans, str) or not ans.strip(): err(where, 'fix ต้องมี answer (ประโยคที่ถูก)'); return
+        acc = [ans] + list(it.get('accept') or [])
+        for a in acc:
+            if not isinstance(a, str) or re.search(r'[\u0E00-\u0E7F]', a): err(where, f'คำตอบต้องเป็นภาษาอังกฤษ: {a!r}')
+            else: check_voice(f'{where} answer', a, allow_hl=False)
+        if not it.get('th'): err(where, 'fix ต้องมี th (ความหมายภาษาไทยของประโยคที่ถูก)')
+        if not it.get('why') or len(str(it['why'])) < MIN_WHY: err(where, 'fix ต้องมี why')
+        n = lambda x: normS(x)
+        if mode == 'fix':
+            w = it.get('wrong')
+            if not isinstance(w, str) or not w.strip(): err(where, 'mode fix ต้องมี wrong (ประโยคที่ผิด)')
+            elif any(n(w) == n(a) for a in acc if isinstance(a, str)): err(where, 'ประโยคที่ผิดเท่ากับคำตอบหลังทำให้เป็นรูปเดียวกัน (แก้แค่ตัวพิมพ์/วรรคตอนไม่นับ)')
+            else: check_voice(f'{where} wrong', w, allow_hl=False)
+            if isinstance(w, str) and len(w.split()) > 25: warn(where, 'ประโยคยาวเกิน 25 คำ พิมพ์บนมือถือลำบาก')
+        if mode == 'join':
+            ps = it.get('parts')
+            if not isinstance(ps, list) or not 2 <= len(ps) <= 3 or not all(isinstance(x, str) and x.strip() for x in ps): err(where, 'mode join ต้องมี parts 2–3 ประโยค')
+            u = it.get('use')
+            if u and not all(re.search(r'\b' + re.escape(normS(u)) + r'\b', n(a)) for a in acc if isinstance(a, str)): err(where, f'ทุกคำตอบต้องมีคำว่า "{u}"')
     elif k in ('cloze', 'read', 'listen'):
         key = {'cloze': 'text', 'read': 'passage', 'listen': 'script'}[k]
         if not it.get(key): err(where, f'{k} ต้องมี {key}')
@@ -148,6 +179,7 @@ def main():
         tot, sk, lv = 0, collections.Counter(), collections.Counter()
         for it in data:
             if not str(it.get('id', '')).startswith(f'cefr-{course}-cp{form}-'): err(rel, f"id {it.get('id')} ต้องขึ้นต้น cefr-{course}-cp{form}-")
+            if it.get('kind') == 'fix': err(rel, f"{it.get('id')}: ชุดวัดผลไม่ใช้ข้อแก้/รวมประโยค")
             if it.get('kind') == 'type': err(rel, f"{it.get('id')}: ชุดวัดผลไม่ใช้ข้อพิมพ์ (ตรวจคำสะกดบนจอสอบไม่ได้)")
             p_ = points(it); tot += p_; sk[it.get('skill')] += p_; lv[it.get('level')] += p_
         if tot != 40: err(rel, f'ชุดวัดผลต้องมี 40 คะแนน (มี {tot})')

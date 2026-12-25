@@ -163,7 +163,7 @@ sessions:
         - {th: "มีการเน้น", any: ["what stands out", "it was", "what is striking", "the most notable"], min: 1}
         - {th: "แยกข้อเท็จจริงกับการตีความ", any: ["however", "this would seem", "it is likely", "on the whole", "although"], min: 1}
       phrases: ["What stands out most is", "which increased from 22% to 36%", "declined only marginally", "remained unchanged at 5%"]
-    practice: [cefr-b2-w10-042]
+    practice: [cefr-b2-w10-042, cefr-b2-w10-061, cefr-b2-w10-062, cefr-b2-w10-063, cefr-b2-w10-064]
   - day: 6
     type: mock
     skill: mix

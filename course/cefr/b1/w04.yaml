@@ -165,7 +165,7 @@ sessions:
         - {th: "บอกช่วงเวลา since then / already", any: ["since then", "already", "so far", "since"], min: 1}
         - {th: "ให้ความเห็นพร้อมเหตุผล", re: "\\bbecause\\b", min: 1}
       phrases: ["Last month, I attended a", "showed us how to", "Since then, I have", "was worth every baht because"]
-    practice: [cefr-b1-w04-042]
+    practice: [cefr-b1-w04-042, cefr-b1-w04-061, cefr-b1-w04-062, cefr-b1-w04-063, cefr-b1-w04-064]
   - day: 6
     type: mock
     skill: mix

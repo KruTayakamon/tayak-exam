@@ -163,7 +163,7 @@ sessions:
         - {th: "บอกเวลาชัดเจน", any: ["by june", "by the end of", "this time next", "within", "by august", "by december", "next year"], min: 1}
         - {th: "มีอุปสรรคและวิธีรับมือ", any: ["anticipate", "challenge", "problem", "obstacle", "so i'll", "however"], min: 1}
       phrases: ["My main objective over the next twelve months", "this time next month, I'll be studying", "By June, I will have finished", "I anticipate one obvious challenge"]
-    practice: [cefr-b2-w03-042]
+    practice: [cefr-b2-w03-042, cefr-b2-w03-061, cefr-b2-w03-062, cefr-b2-w03-063, cefr-b2-w03-064]
   - day: 6
     type: mock
     skill: mix

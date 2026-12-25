@@ -163,7 +163,7 @@ sessions:
         - {th: "มีปัญหาและสิ่งที่ทำเพื่อแก้", any: ["however", "unfortunately", "problem", "delayed", "issue"], min: 1}
         - {th: "ขึ้นต้นและลงท้ายแบบอีเมลถึงหัวหน้า", any: ["dear", "best regards", "kind regards", "regards", "please let me know"], min: 2}
       phrases: ["here is a brief update on", "So far, we have", "We have been running checks", "Please let me know if you would like"]
-    practice: [cefr-b2-w02-042]
+    practice: [cefr-b2-w02-042, cefr-b2-w02-061, cefr-b2-w02-062, cefr-b2-w02-063, cefr-b2-w02-064]
   - day: 6
     type: mock
     skill: mix

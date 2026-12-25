@@ -162,7 +162,7 @@ sessions:
         - {th: "ใช้คำเชื่อมถูกทิศทางอย่างน้อย 5 คำ", any: ["moreover", "however", "furthermore", "provided that", "on balance", "whereas", "although", "therefore", "in addition", "nevertheless"], min: 5}
         - {th: "ใช้โครงสร้าง B2 (conditional / relative / hedging)", re: "\\b(if|which|who|whose|might|may|likely|tend to|provided)\\b", min: 3}
       phrases: ["is a question that has become increasingly relevant", "While some insist that", "Supporters of classroom learning argue that", "Moreover, the presence of"]
-    practice: [cefr-b2-w12-042]
+    practice: [cefr-b2-w12-042, cefr-b2-w12-061, cefr-b2-w12-062, cefr-b2-w12-063, cefr-b2-w12-064]
   - day: 6
     type: mock
     skill: mix

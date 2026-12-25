@@ -1,5 +1,5 @@
 // ตัวแสดงข้อแต่ละชนิด · ทุกตัวเรียก done({answers:[{q,answer,correct}]}) เมื่อผู้เรียนตอบครบ · ตัวเลือกแสดงเป็น 1 2 3 4 (มติบอส 16 พ.ย.)
-import { grade, recallable, normT } from './engine/grade.mjs';
+import { grade, recallable, normT, wordDiff, normS } from './engine/grade.mjs';
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 export const el = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
@@ -179,6 +179,26 @@ export function renderItem(host, it, done, opts = {}) {
       f.appendChild(el(`<div class="fb ${ok ? 'ok' : 'bad'}"><b>${ok ? '✓ ถูกต้อง' : '✕ ยังไม่ถูก'}</b><span>คำตอบ: <span class="en"><b>${esc(it.answer)}</b></span></span></div>`));
       if (it.why) f.appendChild(el(keepBox(it.why)));
       addSayRight(host, filled(it.stem.replace(/[a-z]_{3,}/i, '____').replace(/\s*\([^)]*[\u0E00-\u0E7F][^)]*\)\s*$/, ''), it.answer));
+      answers.push({ q: 0, answer: v, correct: ok }); finish();
+    });
+    host.appendChild(f);
+  } else if (it.kind === 'fix') {
+    // แก้ประโยคผิด / รวมประโยค (รอบพัฒนาการเรียน 3): พิมพ์ทั้งประโยค ตรวจด้วย grade (ไม่สนตัวพิมพ์ วรรคตอน รูปย่อ)
+    const join = it.mode === 'join';
+    host.appendChild(el(`<p class="small fixtag">${it.stem ? esc(it.stem) : join ? `รวมเป็นประโยคเดียว${it.use ? ` โดยใช้ <b class="en">${esc(it.use)}</b>` : ''}` : 'ประโยคนี้มีจุดผิด แก้ให้ถูกแล้วกดตรวจ'}</p>`));
+    host.appendChild(el(join ? `<div class="fixparts">${it.parts.map((x) => `<p class="en">${esc(x)}</p>`).join('')}</div>` : `<p class="en fixwrong">${esc(it.wrong)}</p>`));
+    const f = el(`<form class="screen"><label class="field">${join ? 'ประโยคที่รวมแล้ว' : 'ประโยคที่แก้แล้ว'}<textarea id="fixIn" rows="3" autocomplete="off" autocapitalize="sentences" spellcheck="false">${join ? '' : esc(it.wrong)}</textarea></label><button class="btn" type="submit">ตรวจคำตอบ</button></form>`);
+    f.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const ta = f.querySelector('textarea'), v = ta.value; if (!v.trim()) return;
+      if (!join && normS(v) === normS(it.wrong)) { if (!f.querySelector('#fixSame')) f.appendChild(el('<p class="note" id="fixSame">ยังเหมือนประโยคเดิมอยู่เลย ลองหาคำที่ผิดแล้วแก้ก่อนนะ</p>')); return; }
+      const ok = grade(it, 0, v);
+      ta.disabled = true; f.querySelector('button').remove(); f.querySelector('#fixSame')?.remove();
+      const diff = ok ? '' : `<p class="small">เทียบกับคำตอบของคุณ</p><p class="en fixdiff" id="fixDiff">${wordDiff(v, it.answer).map((d) => d.t === 'same' ? esc(d.w) : `<span class="df-${d.t}">${esc(d.w)}</span>`).join(' ')}</p><p class="small">ขีดฆ่าแดง = คำที่ไม่ต้องมี · พื้นเขียว = คำที่ควรมี</p>`;
+      f.appendChild(el(`<div class="fb ${ok ? 'ok' : 'bad'}" id="fixFb"><b>${ok ? '✓ ถูกต้อง' : '✕ ยังไม่ถูก'}</b><span class="en">${esc(it.answer)}</span><span class="small">${esc(it.th || '')}</span></div>`));
+      if (diff) f.appendChild(el(`<div>${diff}</div>`));
+      if (it.why) f.appendChild(el(keepBox(it.why)));
+      addSayRight(host, it.answer);
       answers.push({ q: 0, answer: v, correct: ok }); finish();
     });
     host.appendChild(f);

@@ -161,7 +161,7 @@ sessions:
         - {th: "กริยารูปอดีตอย่างน้อย 4 คำ", re: "{PAST}", min: 4}
         - {th: "เล่าเรียงตามเวลา เช้า บ่าย เย็น", any: ["in the morning", "in the afternoon", "in the evening"], min: 3}
       phrases: ["so I didn't go to work", "I stayed inside until", "at her place", "tired but happy"]
-    practice: [cefr-a2-w07-042]
+    practice: [cefr-a2-w07-042, cefr-a2-w07-061, cefr-a2-w07-062, cefr-a2-w07-063, cefr-a2-w07-064]
   - day: 6
     type: mock
     skill: mix

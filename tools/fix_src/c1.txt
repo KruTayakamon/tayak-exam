@@ -1,0 +1,205 @@
+# คอร์ส c1 · ข้อแก้ประโยค (F) และรวมประโยค (J)
+@1
+F I needn't have bought milk, so I didn't buy any.
+= I didn't need to buy milk, so I didn't buy any.
+~ ไม่จำเป็นต้องซื้อนม ฉันเลยไม่ได้ซื้อ
+! ไม่จำเป็นและไม่ได้ทำใช้ ==didn't need to== · needn't have + V3 คือทำไปแล้วแต่ไม่จำเป็น
+F She has been knowing him for years.
+= She has known him for years.
+~ เธอรู้จักเขามาหลายปีแล้ว
+! know เป็นกริยาสภาวะ ใช้ ==has known== ไม่ใช่แบบ continuous
+J bound to | He always forgets meetings. / He will forget this one too.
+= He is bound to forget this meeting. | He is bound to forget this one too. | He always forgets meetings, so he is bound to forget this one too.
+~ เขาลืมประชุมทุกที รอบนี้ก็ต้องลืมแน่ ๆ
+! be bound to + กริยา = แทบแน่นอนว่าจะเกิด
+J needn't have | I took an umbrella. / It didn't rain.
+= I needn't have taken an umbrella. | I needn't have taken an umbrella because it didn't rain. | I needn't have taken an umbrella as it didn't rain. | It didn't rain, so I needn't have taken an umbrella.
+~ ฉันไม่น่าพกร่มไปเลย ฝนไม่ตก
+! needn't have + V3 = ทำไปแล้ว แต่สุดท้ายไม่จำเป็น
+@2
+F Never I have seen such a beautiful sunset.
+= Never have I seen such a beautiful sunset.
+~ ไม่เคยเห็นพระอาทิตย์ตกที่สวยขนาดนี้มาก่อน
+! คำปฏิเสธขึ้นต้นประโยค ต้อง ==สลับกริยาช่วยไว้หน้าประธาน== (have I)
+F Had I know about the delay, I would have taken a later flight.
+= Had I known about the delay, I would have taken a later flight.
+~ ถ้ารู้ว่าเที่ยวบินล่าช้า ฉันคงจองเที่ยวหลังกว่านี้
+! Had I + ==V3== = If I had + V3 แบบทางการ
+J No sooner | I sat down. / The phone rang immediately.
+= No sooner had I sat down than the phone rang.
+~ ฉันเพิ่งนั่งลงปุ๊บ โทรศัพท์ก็ดังทันที
+! No sooner had + ประธาน + V3 + than ... (ใช้ than ไม่ใช่ when)
+J Should | You may need any help. / Please call me.
+= Should you need any help, please call me. | Should you need any help, please do not hesitate to call me. | Should you need any help, please contact me.
+~ หากต้องการความช่วยเหลือ โทรหาฉันได้เลย
+! Should you + กริยา = If you should แบบทางการ ใช้บ่อยในอีเมลงาน
+@3
+F What I need it is a long holiday.
+= What I need is a long holiday.
+~ สิ่งที่ฉันต้องการคือวันหยุดยาว ๆ
+! What I need ทำหน้าที่ประธานแล้ว ==ไม่ต้องมี it== ซ้ำ
+F It was in 2015 when I first visited London.
+= It was in 2015 that I first visited London.
+~ ฉันไปลอนดอนครั้งแรกในปี 2015
+! ประโยคเน้น (cleft) ใช้ ==It was ... that== แม้ส่วนที่เน้นเป็นเวลา
+J What | I really want one thing. / I want more time with my family.
+= What I really want is more time with my family. | What I want is more time with my family.
+~ สิ่งที่ฉันอยากได้จริง ๆ คือเวลากับครอบครัวมากขึ้น
+! What ... is ... ช่วยเน้นส่วนท้ายประโยคให้หนักแน่น
+J It was | Mai found the mistake. / Nobody else did.
+= It was Mai who found the mistake. | It was Mai that found the mistake. | It was Mai who found the mistake, nobody else.
+~ คนที่เจอข้อผิดพลาดคือใหม่
+! It was + คน + who/that ใช้เน้นว่าใครเป็นคนทำ
+@4
+F The doctor insisted that he takes a week off.
+= The doctor insisted that he take a week off. | The doctor insisted that he should take a week off.
+~ หมอยืนยันให้เขาหยุดพักหนึ่งสัปดาห์
+! insist that ใช้กริยารูปเดิมไม่เติม s (subjunctive) ==he take==
+F It is vital that every resident is informing before the work starts.
+= It is vital that every resident be informed before the work starts. | It is vital that every resident is informed before the work starts. | It is vital that every resident should be informed before the work starts.
+~ สำคัญมากที่ต้องแจ้งผู้อยู่อาศัยทุกคนก่อนเริ่มงาน
+! ผู้อยู่อาศัยถูกแจ้ง ใช้ passive ==be informed==
+J recommends | The committee has a suggestion. / Residents should be consulted first.
+= The committee recommends that residents be consulted first. | The committee recommends consulting residents first. | The committee recommends that residents should be consulted first.
+~ คณะกรรมการแนะนำให้ถามความเห็นผู้อยู่อาศัยก่อน
+! recommend that + ประธาน + be + V3 เป็นรูปทางการ
+J introduction | The city introduced a new parking fee. / As a result, traffic fell.
+= The introduction of a new parking fee led to a fall in traffic. | The introduction of a new parking fee resulted in a fall in traffic. | The introduction of a new parking fee caused traffic to fall. | Following the introduction of a new parking fee, traffic fell.
+~ การเริ่มเก็บค่าจอดรถแบบใหม่ทำให้รถติดน้อยลง
+! เปลี่ยนกริยาเป็นนาม (introduce → introduction) ทำให้ประโยคกระชับและเป็นทางการ
+@5
+F Walking into the room, the lights went on automatically.
+= As I walked into the room, the lights went on automatically. | When I walked into the room, the lights went on automatically.
+~ ตอนที่ฉันเดินเข้าห้อง ไฟก็เปิดเองอัตโนมัติ
+! ประธานของ -ing ต้องเป็นคนเดียวกับประโยคหลัก ไฟเดินไม่ได้ ==ต้องบอกว่าใครเดิน==
+F I hadn't read the book, and neither my sister had.
+= I hadn't read the book, and neither had my sister.
+~ ฉันยังไม่ได้อ่านหนังสือเล่มนั้น น้องสาวก็เหมือนกัน
+! neither ต้องตามด้วย ==กริยาช่วย + ประธาน== (neither had my sister)
+J Having | She finished her presentation. / Then she answered questions.
+= Having finished her presentation, she answered questions. | Having finished her presentation, she then answered questions.
+~ พอนำเสนอเสร็จ เธอก็ตอบคำถาม
+! Having + V3 บอกว่าเรื่องแรกเสร็จก่อนเรื่องที่สอง
+J so does | I enjoy cooking. / My husband enjoys cooking too.
+= I enjoy cooking and so does my husband.
+~ ฉันชอบทำอาหาร สามีฉันก็ชอบ
+! so + กริยาช่วย + ประธาน = ก็เหมือนกัน (ละส่วนที่ซ้ำ)
+@6
+F It would appear what the figures are wrong.
+= It would appear that the figures are wrong.
+~ ดูเหมือนว่าตัวเลขจะผิด
+! It would appear ตามด้วย ==that== + ประโยค
+F But for your help, I would never finish on time.
+= But for your help, I would never have finished on time.
+~ ถ้าไม่ได้คุณช่วย ฉันคงทำไม่ทันแน่
+! เรื่องที่จบไปแล้วในอดีต ผลใช้ ==would have + V3==
+J thought | People believe this. / The painting is over 300 years old.
+= The painting is thought to be over 300 years old. | It is thought that the painting is over 300 years old.
+~ เชื่อกันว่าภาพนี้มีอายุกว่า 300 ปี
+! is thought to be ใช้รายงานความเชื่ออย่างไม่ฟันธง
+J were | Imagine the company moves to Chiang Mai. / Would you go with it?
+= If the company were to move to Chiang Mai, would you go with it? | Were the company to move to Chiang Mai, would you go with it? | If the company were to move to Chiang Mai, would you go too?
+~ ถ้าบริษัทย้ายไปเชียงใหม่ คุณจะไปด้วยไหม
+! were to + กริยา ใช้สมมติเรื่องที่ไม่น่าเกิด ฟังเป็นทางการ
+@7
+F The plan was approved, albeit it was expensive.
+= The plan was approved, albeit at a high cost. | The plan was approved, albeit expensive. | The plan was approved, although it was expensive.
+~ แผนผ่านการอนุมัติ แม้จะแพง
+! albeit ตามด้วย ==คำหรือวลี== ไม่ตามด้วยประโยคเต็ม
+F We offer a loan and a grant. The former does not need to be repaid.
+= We offer a loan and a grant. The latter does not need to be repaid.
+~ เรามีทั้งเงินกู้และทุนให้เปล่า ทุนไม่ต้องใช้คืน
+! ทุน (grant) อยู่ตัวหลัง ใช้ ==the latter== · the former = ตัวแรก
+J whereby | The company introduced a scheme. / Under the scheme, staff can work from home two days a week.
+= The company introduced a scheme whereby staff can work from home two days a week.
+~ บริษัทเริ่มโครงการที่ให้พนักงานทำงานจากบ้านได้สัปดาห์ละสองวัน
+! whereby = ซึ่งโดยวิธีนั้น ใช้อธิบายว่าระบบหรือข้อตกลงทำงานอย่างไร
+J notwithstanding | There were some delays. / The project was a success.
+= Notwithstanding some delays, the project was a success. | The project was a success, notwithstanding some delays. | Notwithstanding the delays, the project was a success. | The project was a success, notwithstanding the delays.
+~ แม้จะล่าช้าบ้าง โครงการก็ประสบความสำเร็จ
+! notwithstanding + นาม = แม้จะมี แบบทางการมาก
+@8
+F We should take this opportunity to make a research.
+= We should take this opportunity to do research. | We should take this opportunity to carry out research. | We should take this opportunity to conduct research. | We should take this opportunity to do some research.
+~ เราควรใช้โอกาสนี้ทำวิจัย
+! research นับไม่ได้ และคู่คำคือ ==do/carry out research== ไม่ใช่ make a research
+F The new policy had a big impact to sales.
+= The new policy had a big impact on sales.
+~ นโยบายใหม่ส่งผลต่อยอดขายมาก
+! impact ตามด้วยบุพบท ==on==
+J deters | The fine is high. / People avoid parking illegally because of it.
+= The high fine deters people from parking illegally. | The fine is high, so it deters people from parking illegally.
+~ ค่าปรับที่สูงทำให้คนไม่กล้าจอดรถผิดที่
+! deter + คน + from + -ing = ทำให้ไม่กล้าทำ
+J mitigate | The company planted trees. / It wanted to reduce the effects of flooding.
+= The company planted trees to mitigate the effects of flooding. | The company planted trees in order to mitigate the effects of flooding. | To mitigate the effects of flooding, the company planted trees.
+~ บริษัทปลูกต้นไม้เพื่อลดผลกระทบจากน้ำท่วม
+! mitigate the effects of = บรรเทาผลกระทบ คู่คำที่ใช้บ่อยในรายงาน
+@9
+F It's high time we leave.
+= It's high time we left.
+~ ถึงเวลาที่เราควรไปได้แล้ว
+! It's high time + ประธาน + ==past simple== แม้พูดถึงตอนนี้
+F I'd rather you don't tell anyone.
+= I'd rather you didn't tell anyone.
+~ ฉันอยากให้คุณไม่บอกใคร
+! would rather + คนอื่น + ==past simple==
+J as if | He spoke to us. / He acted like the boss, but he wasn't.
+= He spoke to us as if he were the boss. | He spoke to us as if he was the boss.
+~ เขาพูดกับเราราวกับว่าเป็นเจ้านาย
+! as if + were ใช้กับสิ่งที่ไม่จริง
+J high time | The office printer is very old. / We should replace it.
+= It's high time we replaced the office printer. | It's high time the office printer was replaced. | The office printer is very old, so it's high time we replaced it.
+~ ถึงเวลาเปลี่ยนเครื่องพิมพ์ในออฟฟิศเสียที
+! It's high time + past simple ใช้ตำหนิเบา ๆ ว่าควรทำนานแล้ว
+@10
+F Much as I like him, but I don't trust him.
+= Much as I like him, I don't trust him.
+~ ถึงจะชอบเขาแค่ไหน ฉันก็ไม่ไว้ใจเขา
+! Much as = แม้ว่า ==ใช้คู่กับ but ไม่ได้==
+F The more you practise, the better do you get.
+= The more you practise, the better you get. | The more you practice, the better you get.
+~ ยิ่งฝึกมากก็ยิ่งเก่งขึ้น
+! the more ..., the better ... เรียงแบบ ==ประโยคบอกเล่า== ไม่สลับกริยาช่วย
+J However | The task is difficult. / We must finish it.
+= However difficult the task is, we must finish it. | However difficult the task may be, we must finish it. | We must finish the task, however difficult it is.
+~ ไม่ว่างานจะยากแค่ไหน เราต้องทำให้เสร็จ
+! However + คำคุณศัพท์ + ประธาน + กริยา = ไม่ว่าจะ...แค่ไหน
+J the more | We exercise more. / We feel better.
+= The more we exercise, the better we feel.
+~ ยิ่งออกกำลังกายมาก เราก็ยิ่งรู้สึกดีขึ้น
+! the + ขั้นกว่า ..., the + ขั้นกว่า ... บอกว่าสองอย่างเพิ่มไปด้วยกัน
+@11
+F Despite he was tired, he finished the marathon.
+= Despite being tired, he finished the marathon. | Despite his tiredness, he finished the marathon. | Although he was tired, he finished the marathon. | Despite the fact that he was tired, he finished the marathon.
+~ แม้จะเหนื่อย เขาก็วิ่งมาราธอนจนจบ
+! despite ตามด้วยนามหรือ -ing ==ไม่ตามด้วยประโยคเต็ม==
+F The new manager is very approachful.
+= The new manager is very approachable.
+~ ผู้จัดการคนใหม่เข้าหาง่ายมาก
+! คุณศัพท์ที่ถูกคือ ==approachable== (approach + -able)
+J wish | I didn't learn Japanese in Osaka. / Now I regret it.
+= I wish I had learned Japanese in Osaka. | I wish I had learnt Japanese in Osaka. | I wish I had learned Japanese when I was in Osaka.
+~ เสียดายที่ไม่ได้เรียนภาษาญี่ปุ่นตอนอยู่โอซาก้า
+! wish + had + V3 = เสียดายเรื่องในอดีต
+J had | A technician repaired our air conditioner. / We paid him to do it.
+= We had our air conditioner repaired. | We had our air conditioner repaired by a technician. | We had a technician repair our air conditioner.
+~ เราให้ช่างมาซ่อมแอร์
+! have + สิ่งของ + V3 = ให้คนอื่นทำให้
+@12
+F Rarely we have received so many complaints.
+= Rarely have we received so many complaints.
+~ เราแทบไม่เคยได้รับคำร้องเรียนมากขนาดนี้
+! Rarely ขึ้นต้นประโยค ต้อง ==สลับกริยาช่วย== (have we)
+F It is essential that the form is signing by both parties.
+= It is essential that the form be signed by both parties. | It is essential that the form is signed by both parties. | It is essential that the form should be signed by both parties.
+~ แบบฟอร์มต้องเซ็นโดยทั้งสองฝ่าย
+! แบบฟอร์มถูกเซ็น ใช้ passive ==be signed==
+J Not until | I read the contract carefully. / Only then did I notice the problem.
+= Not until I read the contract carefully did I notice the problem.
+~ จนกระทั่งอ่านสัญญาอย่างละเอียด ฉันถึงเห็นปัญหา
+! Not until + ประโยค แล้วส่วนหลังสลับกริยาช่วย (did I notice)
+J albeit | The results improved. / The improvement was small.
+= The results improved, albeit slightly. | The results improved, albeit only slightly.
+~ ผลดีขึ้น แม้จะเพียงเล็กน้อย
+! albeit + คำวิเศษณ์/วลี ใช้บอกข้อจำกัดอย่างกระชับ

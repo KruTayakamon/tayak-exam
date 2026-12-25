@@ -1,0 +1,205 @@
+# คอร์ส b1 · ข้อแก้ประโยค (F) และรวมประโยค (J)
+@1
+F Usually I am taking the bus, but this week I drive.
+= Usually I take the bus, but this week I am driving. | I usually take the bus, but this week I am driving.
+~ ปกติฉันนั่งรถเมล์ แต่สัปดาห์นี้ขับรถเอง
+! ทำเป็นประจำใช้ present simple · ช่วงนี้ชั่วคราวใช้ ==am + -ing==
+F I am knowing the answer to that question.
+= I know the answer to that question.
+~ ฉันรู้คำตอบของคำถามนั้น
+! know เป็นกริยาบอกสภาวะ ==ไม่ใช้ -ing== แม้จะหมายถึงตอนนี้
+J but | I usually work in Bangkok. / This month I am working in Phuket.
+= I usually work in Bangkok but this month I am working in Phuket.
+~ ปกติฉันทำงานที่กรุงเทพฯ แต่เดือนนี้มาทำที่ภูเก็ต
+! งานประจำใช้ present simple · งานชั่วคราวเดือนนี้ใช้ am + -ing
+J because | Malee is learning English. / She wants a job in tourism.
+= Malee is learning English because she wants a job in tourism.
+~ มาลีกำลังเรียนภาษาอังกฤษเพราะอยากได้งานด้านการท่องเที่ยว
+! because ตามด้วยเหตุผลของสิ่งที่กำลังทำอยู่
+@2
+F I go always to the gym on Mondays.
+= I always go to the gym on Mondays.
+~ ฉันไปยิมทุกวันจันทร์
+! คำบอกความถี่อย่าง ==always== วางหน้ากริยาแท้ (แต่วางหลัง am is are)
+F There are too much cars on the road today.
+= There are too many cars on the road today.
+~ วันนี้มีรถบนถนนเยอะเกินไป
+! cars นับได้และเป็นพหูพจน์ ใช้ ==too many==
+J enough | I have some money. / I can't buy a new laptop with it.
+= I don't have enough money to buy a new laptop. | I haven't got enough money to buy a new laptop. | I don't have enough money for a new laptop.
+~ ฉันมีเงินไม่พอซื้อแล็ปท็อปเครื่องใหม่
+! not enough + นาม + to + กริยา = มีไม่พอที่จะทำ
+J too | The coffee is very hot. / I can't drink it.
+= The coffee is too hot to drink. | The coffee is too hot for me to drink. | The coffee is too hot so I can't drink it.
+~ กาแฟร้อนเกินกว่าจะดื่มได้
+! too + คำคุณศัพท์ + to = มากเกินจนทำไม่ได้
+@3
+F I was cooking when the phone was ringing.
+= I was cooking when the phone rang.
+~ ฉันกำลังทำอาหารอยู่ตอนที่โทรศัพท์ดัง
+! เหตุการณ์สั้นที่แทรกเข้ามาใช้ ==past simple== ส่วนเรื่องที่กำลังทำอยู่ใช้ was + -ing
+F I use to play football every weekend when I was young.
+= I used to play football every weekend when I was young.
+~ ตอนเด็ก ๆ ฉันเคยเตะฟุตบอลทุกสุดสัปดาห์
+! เคยทำเป็นประจำในอดีตใช้ ==used to== มี d เสมอในประโยคบอกเล่า
+J while | I was waiting for the bus. / I saw an old friend.
+= While I was waiting for the bus, I saw an old friend. | I saw an old friend while I was waiting for the bus.
+~ ระหว่างที่รอรถเมล์ ฉันเจอเพื่อนเก่า
+! while ใช้กับเรื่องที่กำลังดำเนินอยู่ (was + -ing)
+J as soon as | I got home. / I took a shower.
+= As soon as I got home, I took a shower. | I took a shower as soon as I got home.
+~ พอถึงบ้านปุ๊บฉันก็อาบน้ำทันที
+! as soon as = ทันทีที่ เรื่องหนึ่งเกิดต่ออีกเรื่องแทบทันที
+@4
+F I have visited Japan last year.
+= I visited Japan last year.
+~ ปีที่แล้วฉันไปเที่ยวญี่ปุ่น
+! มีเวลาในอดีตที่ชัดเจน (last year) ใช้ ==past simple== ไม่ใช่ have + V3
+F She has worked here since five years.
+= She has worked here for five years. | She has been working here for five years.
+~ เธอทำงานที่นี่มาห้าปีแล้ว
+! บอกระยะเวลาใช้ ==for== · บอกจุดเริ่มต้นใช้ since
+J since | I started this job in 2021. / I still work here.
+= I have worked here since 2021. | I have had this job since 2021. | I have been working here since 2021. | I have done this job since 2021.
+~ ฉันทำงานนี้มาตั้งแต่ปี 2021
+! เริ่มในอดีตแล้วยังทำอยู่ใช้ have + V3 + since + จุดเริ่มต้น
+J yet | I started the report this morning. / It is not finished.
+= I haven't finished the report yet. | I started the report this morning but I haven't finished it yet. | I started the report this morning, but I haven't finished yet.
+~ ฉันยังเขียนรายงานไม่เสร็จ
+! yet ใช้ท้ายประโยคปฏิเสธของ present perfect แปลว่า ยัง
+@5
+F If it will rain tomorrow, we will stay at home.
+= If it rains tomorrow, we will stay at home.
+~ ถ้าพรุ่งนี้ฝนตก เราจะอยู่บ้าน
+! หลัง if ใช้ ==present simple== แม้จะพูดถึงอนาคต
+F I'll call you when I will arrive.
+= I'll call you when I arrive.
+~ ถึงแล้วฉันจะโทรหานะ
+! หลัง when ที่หมายถึงอนาคตใช้ ==present simple== เหมือน if
+J unless | Leave now. / Otherwise you will miss the train.
+= You will miss the train unless you leave now. | Unless you leave now, you will miss the train.
+~ ถ้าไม่ออกตอนนี้ คุณจะตกรถไฟ
+! unless = ถ้าไม่ ตามด้วยประโยคบอกเล่า (ไม่ใช่ don't)
+J if | It may be sunny on Saturday. / Then we will go to the beach.
+= If it is sunny on Saturday, we will go to the beach. | We will go to the beach if it is sunny on Saturday.
+~ ถ้าวันเสาร์แดดดี เราจะไปทะเล
+! first conditional: if + present simple, will + กริยา
+@6
+F This hotel is much more better than the last one.
+= This hotel is much better than the last one.
+~ โรงแรมนี้ดีกว่าที่แล้วมาก
+! better เป็นขั้นกว่าอยู่แล้ว ==ไม่ต้องมี more== ใช้ much ขยายได้เลย
+F I suggest to take the early train.
+= I suggest taking the early train. | I suggest that we take the early train. | I suggest we take the early train.
+~ ฉันแนะนำให้นั่งรถไฟเที่ยวเช้า
+! suggest ตามด้วย ==-ing== หรือ that + ประโยค ไม่ตามด้วย to
+J as | The new phone is expensive. / The old phone was cheaper.
+= The old phone was not as expensive as the new one. | The old phone was not as expensive as the new phone. | The new phone is not as cheap as the old one.
+~ เครื่องเก่าไม่แพงเท่าเครื่องใหม่
+! not as + คำคุณศัพท์ + as = ไม่...เท่า
+J recommend | The fish soup here is excellent. / You should try it.
+= I recommend the fish soup here. | I recommend trying the fish soup here. | I recommend that you try the fish soup here. | I recommend you try the fish soup here.
+~ ฉันแนะนำซุปปลาของที่นี่
+! recommend ตามด้วยนาม -ing หรือ that + ประโยค
+@7
+F Staff are not allowed use their phones during meetings.
+= Staff are not allowed to use their phones during meetings.
+~ พนักงานไม่ได้รับอนุญาตให้ใช้โทรศัพท์ระหว่างประชุม
+! be allowed ตามด้วย ==to + กริยา== เสมอ
+F The office is clean every evening.
+= The office is cleaned every evening.
+~ ออฟฟิศถูกทำความสะอาดทุกเย็น
+! ออฟฟิศไม่ได้ทำเอง มีคนมาทำให้ ใช้ passive ==is cleaned==
+J by | The new logo looks great. / Somchai designed it.
+= The new logo was designed by Somchai and it looks great. | The new logo was designed by Somchai and looks great. | The new logo, which was designed by Somchai, looks great.
+~ โลโก้ใหม่ออกแบบโดยสมชาย และดูดีมาก
+! passive ใช้ was + V3 แล้วบอกผู้ทำด้วย by
+J has to | The form is important. / Everyone needs to sign it.
+= Everyone has to sign the form. | The form is important so everyone has to sign it. | Everyone has to sign the form because it is important.
+~ ทุกคนต้องเซ็นแบบฟอร์ม
+! has to = จำเป็นต้องทำ (กฎหรือหน้าที่) everyone ใช้ has
+@8
+F If I would have more time, I would learn Japanese.
+= If I had more time, I would learn Japanese.
+~ ถ้ามีเวลามากกว่านี้ ฉันจะเรียนภาษาญี่ปุ่น
+! สมมติเรื่องปัจจุบัน: if + ==past simple== ส่วนผลใช้ would
+F I wish I can speak French.
+= I wish I could speak French.
+~ อยากพูดภาษาฝรั่งเศสได้จัง
+! wish ถอยกริยาไปรูปอดีต can → ==could==
+J If | I don't have a car. / I can't drive to work.
+= If I had a car, I could drive to work. | If I had a car, I would drive to work. | I could drive to work if I had a car. | I would drive to work if I had a car.
+~ ถ้าฉันมีรถ ฉันจะขับไปทำงานได้
+! สมมติสิ่งที่ไม่จริงตอนนี้ใช้ if + past simple, would/could + กริยา
+J were | I think you should talk to your manager. / That is my advice.
+= If I were you, I would talk to your manager. | If I were you, I'd talk to your manager.
+~ ถ้าฉันเป็นคุณ ฉันจะคุยกับหัวหน้าของคุณ
+! ให้คำแนะนำด้วย If I were you ใช้ were กับ I ได้
+@9
+F She told that she was tired.
+= She said that she was tired. | She said she was tired. | She told me that she was tired. | She told me she was tired.
+~ เธอบอกว่าเธอเหนื่อย
+! tell ต้องมีคนตามหลังเสมอ ถ้าไม่บอกว่าบอกใครให้ใช้ ==said==
+F He asked me where did I live.
+= He asked me where I lived.
+~ เขาถามว่าฉันอยู่ที่ไหน
+! คำถามที่เล่าต่อเรียงแบบ ==ประโยคบอกเล่า== ไม่มี did
+J asked | My manager spoke to me. / She said, "Please send the report today."
+= My manager asked me to send the report today. | My manager asked me to send her the report today.
+~ หัวหน้าขอให้ฉันส่งรายงานวันนี้
+! เล่าคำขอใช้ asked + คน + to + กริยา
+J told | Dao spoke to us. / She said, "The office will close early on Friday."
+= Dao told us that the office would close early on Friday. | Dao told us the office would close early on Friday. | Dao told us that the office will close early on Friday. | Dao told us the office will close early on Friday.
+~ ดาวบอกพวกเราว่าวันศุกร์ออฟฟิศจะปิดเร็ว
+! told + คน + (that) + ประโยค · will มักถอยเป็น would
+@10
+F The woman which lives next door is a doctor.
+= The woman who lives next door is a doctor. | The woman that lives next door is a doctor.
+~ ผู้หญิงที่อยู่บ้านข้าง ๆ เป็นหมอ
+! พูดถึงคนใช้ ==who== หรือ that · which ใช้กับสิ่งของ
+F Although it was raining, but we went out.
+= Although it was raining, we went out. | It was raining, but we went out.
+~ แม้ฝนจะตก เราก็ออกไปข้างนอก
+! although กับ but ==ใช้คู่กันไม่ได้== เลือกใช้อย่างใดอย่างหนึ่ง
+J who | I have a colleague. / She speaks four languages.
+= I have a colleague who speaks four languages.
+~ ฉันมีเพื่อนร่วมงานที่พูดได้สี่ภาษา
+! who ใช้ขยายคน แทน she ในประโยคที่สอง
+J although | The hotel was expensive. / We enjoyed our stay.
+= Although the hotel was expensive, we enjoyed our stay. | We enjoyed our stay although the hotel was expensive.
+~ แม้โรงแรมจะแพง แต่เราก็พักอย่างมีความสุข
+! although = แม้ว่า ใช้กับสองเรื่องที่ขัดกัน
+@11
+F I'm looking forward to meet you.
+= I'm looking forward to meeting you.
+~ รอคอยที่จะได้พบคุณ
+! to ใน look forward to เป็นบุพบท จึงตามด้วย ==-ing==
+F Would you mind to close the window?
+= Would you mind closing the window?
+~ ช่วยปิดหน้าต่างหน่อยได้ไหม
+! would you mind ตามด้วย ==-ing== เสมอ
+J in order to | I'm writing this email. / I want to ask about the course fees.
+= I'm writing this email in order to ask about the course fees. | I'm writing in order to ask about the course fees.
+~ ฉันเขียนอีเมลนี้เพื่อสอบถามค่าเรียน
+! in order to + กริยา = เพื่อ (บอกจุดประสงค์ ฟังสุภาพ)
+J Could you | I need the file. / Please send it to me by Friday.
+= Could you send me the file by Friday? | Could you send the file to me by Friday? | Could you please send me the file by Friday? | Could you please send the file to me by Friday?
+~ ช่วยส่งไฟล์ให้ฉันภายในวันศุกร์ได้ไหม
+! Could you + กริยา ใช้ขออย่างสุภาพแทนคำสั่ง
+@12
+F She must be at home. Her car isn't there.
+= She can't be at home. Her car isn't there.
+~ เธอไม่น่าจะอยู่บ้านหรอก รถไม่อยู่
+! หลักฐานบอกว่าไม่ใช่แน่ ๆ ใช้ ==can't be== ส่วน must be ใช้เมื่อมั่นใจว่าใช่
+F You're coming to the meeting, isn't it?
+= You're coming to the meeting, aren't you?
+~ คุณจะมาประชุมใช่ไหม
+! question tag ใช้กริยาช่วยและประธานเดียวกับประโยค ==aren't you==
+J must | The lights are off. / I'm sure they are out.
+= The lights are off, so they must be out. | They must be out because the lights are off.
+~ ไฟปิดอยู่ พวกเขาคงไม่อยู่บ้าน
+! must be ใช้คาดเดาเมื่อมีหลักฐานและค่อนข้างมั่นใจ
+J because | He might be late. / There is a lot of traffic.
+= He might be late because there is a lot of traffic.
+~ เขาอาจจะมาสายเพราะรถติดมาก
+! might = อาจจะ (ไม่แน่ใจ) แล้วต่อด้วยเหตุผลหลัง because

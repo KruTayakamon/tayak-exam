@@ -164,7 +164,7 @@ sessions:
         - {th: "ใช้คำบอกลำดับ", any: ["at first", "then", "in the end", "suddenly", "finally", "after that", "eventually"], min: 2}
         - {th: "บอกความรู้สึก", re: "\\b(felt|was|were)\\s+(a bit\\s+|very\\s+|so\\s+|really\\s+)?(embarrassed|happy|surprised|scared|shocked|excited|nervous|worried|angry|sad|lucky|relieved|confused|upset)", min: 1}
       phrases: ["when someone suddenly called my name", "At first I was a bit embarrassed", "ended up having lunch together", "I think of that lucky day"]
-    practice: [cefr-b1-w03-042]
+    practice: [cefr-b1-w03-042, cefr-b1-w03-061, cefr-b1-w03-062, cefr-b1-w03-063, cefr-b1-w03-064]
   - day: 6
     type: mock
     skill: mix

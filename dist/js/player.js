@@ -16,7 +16,7 @@ const CHEER_TRY = ['ไม่เป็นไรนะ ข้อนี้จะ�
 const CHEER_RETRY = ['ไม่เป็นไรนะ ท้ายบทได้แก้มือข้อนี้อีกครั้ง', 'เกือบแล้ว! อ่านหลักที่ควรจำไว้ เดี๋ยวท้ายบทได้ลองใหม่', 'พลาดได้ ท้ายบทข้อนี้วนกลับมาให้แก้มือ'];
 // แก้มือท้ายเซสชัน (รอบพัฒนาการเรียน 24 ธ.ค. · Nakata 2017: นึกซ้ำในครั้งเดียวกันช่วยจำ) · ไม่ส่งคำตอบไปเซิร์ฟเวอร์ ตารางทบทวนยังนับครั้งแรก
 export const RETRY_MAX = 5;
-export const retryable = (it) => !!it && ['mcq', 'type', 'order'].includes(it.kind);
+export const retryable = (it) => !!it && ['mcq', 'type', 'order', 'fix'].includes(it.kind);
 /** ข้อเลือกตอบสลับตำแหน่งตัวเลือก (เลื่อนไป 1 ช่อง) ให้ไม่จำแค่ตำแหน่ง */
 export function rotated(it) {
   if (it.kind !== 'mcq' || it.choices.length < 2) return it;

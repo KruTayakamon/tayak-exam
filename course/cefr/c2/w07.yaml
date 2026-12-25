@@ -163,7 +163,7 @@ sessions:
         - {th: "ใช้สำนวนตายตัว", any: ["a fish out of water", "learning experience", "a classic case of", "in at the deep end", "the tip of the iceberg", "break the ice"], min: 2}
         - {th: "มีข้อคิดตอนท้าย", any: ["if that experience taught me anything", "looking back", "i learned"], min: 1}
       phrases: ["It was, to put it mildly, a learning experience", "I felt like a fish out of water", "which, given the restaurant, was rather appropriate", "like dancers who had rehearsed for years"]
-    practice: [cefr-c2-w07-042]
+    practice: [cefr-c2-w07-042, cefr-c2-w07-061, cefr-c2-w07-062, cefr-c2-w07-063, cefr-c2-w07-064]
   - day: 6
     type: mock
     skill: mix

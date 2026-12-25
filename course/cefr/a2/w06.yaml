@@ -160,7 +160,7 @@ sessions:
         - {th: "บอกตำแหน่งอย่างน้อย 1 ครั้ง", any: ["next to", "in front of", "behind", "near", "on", "under", "in the picture"], min: 1}
         - {th: "ใช้ are กับหลายคน", re: "\\bare\\s+{ING}", min: 1}
       phrases: ["the market is busy", "is going up into the sky", "are sitting on a bench", "walking around and taking photos"]
-    practice: [cefr-a2-w06-042]
+    practice: [cefr-a2-w06-042, cefr-a2-w06-061, cefr-a2-w06-062, cefr-a2-w06-063, cefr-a2-w06-064]
   - day: 6
     type: mock
     skill: mix

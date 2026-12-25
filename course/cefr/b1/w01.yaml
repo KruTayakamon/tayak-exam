@@ -165,7 +165,7 @@ sessions:
         - {th: "บอกช่วงเวลา this month / at the moment", any: ["this month", "this week", "at the moment", "currently", "these days", "right now"], min: 1}
         - {th: "บอกเหตุผลที่ชอบงาน", re: "\\b(because|enjoy|love|like)\\b", min: 1}
       phrases: ["I work as a", "I'm responsible for", "which is keeping us very busy", "What I enjoy most about my job is"]
-    practice: [cefr-b1-w01-042]
+    practice: [cefr-b1-w01-042, cefr-b1-w01-061, cefr-b1-w01-062, cefr-b1-w01-063, cefr-b1-w01-064]
   - day: 6
     type: mock
     skill: mix

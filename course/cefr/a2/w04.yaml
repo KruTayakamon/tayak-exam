@@ -162,7 +162,7 @@ sessions:
         - {th: "มีคำถามท้ายข้อความ", re: "\\?", min: 1}
         - {th: "ทักทายและลงท้ายแบบเป็นมิตร", any: ["hi", "hello", "see you", "let me know", "thanks", "bye"], min: 2}
       phrases: ["Tomorrow is a busy day", "after that", "I'm free from", "Let me know!"]
-    practice: [cefr-a2-w04-042]
+    practice: [cefr-a2-w04-042, cefr-a2-w04-061, cefr-a2-w04-062, cefr-a2-w04-063, cefr-a2-w04-064]
   - day: 6
     type: mock
     skill: mix

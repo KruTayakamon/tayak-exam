@@ -163,7 +163,7 @@ sessions:
         - {th: "มีส่วนข้อจำกัด", any: ["not without cost", "limitation", "however", "drawback", "would require"], min: 1}
         - {th: "ใช้ subjunctive ปิดท้าย", re: "\\brecommend\\w*\\s+that\\s+[\\w\\s,-]{1,60}?\\bbe\\b", min: 1}
       phrases: ["This brief summarises the causes of", "The data reveal that", "considerably higher than the industry average", "Exit interviews suggest that"]
-    practice: [cefr-c1-w08-042]
+    practice: [cefr-c1-w08-042, cefr-c1-w08-061, cefr-c1-w08-062, cefr-c1-w08-063, cefr-c1-w08-064]
   - day: 6
     type: mock
     skill: mix

@@ -163,7 +163,7 @@ sessions:
         - {th: "ใช้ stance adverb อย่างน้อย 2 คำ", any: ["admittedly", "nevertheless", "in practice", "understandably", "regrettably"], min: 2}
         - {th: "ลงท้ายแบบจดหมายทางการ", any: ["dear", "yours sincerely", "yours faithfully"], min: 2}
       phrases: ["Thank you for your letter of", "We fully appreciate the financial pressures you describe", "we concur that some adjustment is unavoidable", "With the greatest respect, however"]
-    practice: [cefr-c2-w06-042]
+    practice: [cefr-c2-w06-042, cefr-c2-w06-061, cefr-c2-w06-062, cefr-c2-w06-063, cefr-c2-w06-064]
   - day: 6
     type: mock
     skill: mix

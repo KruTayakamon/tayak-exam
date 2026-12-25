@@ -1,0 +1,580 @@
+# คอร์ส c1 · ข้อแก้ประโยค (mode fix) และรวมประโยค (mode join) สัปดาห์ละ 4 ข้อ · สร้างจาก tools/fix_src/c1.txt ห้ามแก้ไฟล์นี้ตรง
+- id: cefr-c1-w01-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: tense-aspect-nuance
+  level: 2
+  wrong: "I needn't have bought milk, so I didn't buy any."
+  answer: "I didn't need to buy milk, so I didn't buy any."
+  th: "ไม่จำเป็นต้องซื้อนม ฉันเลยไม่ได้ซื้อ"
+  why: "ไม่จำเป็นและไม่ได้ทำใช้ ==didn't need to== · needn't have + V3 คือทำไปแล้วแต่ไม่จำเป็น"
+  status: approved
+- id: cefr-c1-w01-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: modality-advanced
+  level: 2
+  wrong: "She has been knowing him for years."
+  answer: "She has known him for years."
+  th: "เธอรู้จักเขามาหลายปีแล้ว"
+  why: "know เป็นกริยาสภาวะ ใช้ ==has known== ไม่ใช่แบบ continuous"
+  status: approved
+- id: cefr-c1-w01-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "bound to"
+  parts: ["He always forgets meetings.", "He will forget this one too."]
+  answer: "He is bound to forget this meeting."
+  accept: ["He is bound to forget this one too.", "He always forgets meetings, so he is bound to forget this one too."]
+  th: "เขาลืมประชุมทุกที รอบนี้ก็ต้องลืมแน่ ๆ"
+  why: "be bound to + กริยา = แทบแน่นอนว่าจะเกิด"
+  status: approved
+- id: cefr-c1-w01-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "needn't have"
+  parts: ["I took an umbrella.", "It didn't rain."]
+  answer: "I needn't have taken an umbrella."
+  accept: ["I needn't have taken an umbrella because it didn't rain.", "I needn't have taken an umbrella as it didn't rain.", "It didn't rain, so I needn't have taken an umbrella."]
+  th: "ฉันไม่น่าพกร่มไปเลย ฝนไม่ตก"
+  why: "needn't have + V3 = ทำไปแล้ว แต่สุดท้ายไม่จำเป็น"
+  status: approved
+- id: cefr-c1-w02-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: negative-inversion
+  level: 2
+  wrong: "Never I have seen such a beautiful sunset."
+  answer: "Never have I seen such a beautiful sunset."
+  th: "ไม่เคยเห็นพระอาทิตย์ตกที่สวยขนาดนี้มาก่อน"
+  why: "คำปฏิเสธขึ้นต้นประโยค ต้อง ==สลับกริยาช่วยไว้หน้าประธาน== (have I)"
+  status: approved
+- id: cefr-c1-w02-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: inverted-conditionals
+  level: 2
+  wrong: "Had I know about the delay, I would have taken a later flight."
+  answer: "Had I known about the delay, I would have taken a later flight."
+  th: "ถ้ารู้ว่าเที่ยวบินล่าช้า ฉันคงจองเที่ยวหลังกว่านี้"
+  why: "Had I + ==V3== = If I had + V3 แบบทางการ"
+  status: approved
+- id: cefr-c1-w02-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "No sooner"
+  parts: ["I sat down.", "The phone rang immediately."]
+  answer: "No sooner had I sat down than the phone rang."
+  th: "ฉันเพิ่งนั่งลงปุ๊บ โทรศัพท์ก็ดังทันที"
+  why: "No sooner had + ประธาน + V3 + than ... (ใช้ than ไม่ใช่ when)"
+  status: approved
+- id: cefr-c1-w02-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Should"
+  parts: ["You may need any help.", "Please call me."]
+  answer: "Should you need any help, please call me."
+  accept: ["Should you need any help, please do not hesitate to call me.", "Should you need any help, please contact me."]
+  th: "หากต้องการความช่วยเหลือ โทรหาฉันได้เลย"
+  why: "Should you + กริยา = If you should แบบทางการ ใช้บ่อยในอีเมลงาน"
+  status: approved
+- id: cefr-c1-w03-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: cleft-sentences
+  level: 2
+  wrong: "What I need it is a long holiday."
+  answer: "What I need is a long holiday."
+  th: "สิ่งที่ฉันต้องการคือวันหยุดยาว ๆ"
+  why: "What I need ทำหน้าที่ประธานแล้ว ==ไม่ต้องมี it== ซ้ำ"
+  status: approved
+- id: cefr-c1-w03-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: fronting-emphasis
+  level: 2
+  wrong: "It was in 2015 when I first visited London."
+  answer: "It was in 2015 that I first visited London."
+  th: "ฉันไปลอนดอนครั้งแรกในปี 2015"
+  why: "ประโยคเน้น (cleft) ใช้ ==It was ... that== แม้ส่วนที่เน้นเป็นเวลา"
+  status: approved
+- id: cefr-c1-w03-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "What"
+  parts: ["I really want one thing.", "I want more time with my family."]
+  answer: "What I really want is more time with my family."
+  accept: ["What I want is more time with my family."]
+  th: "สิ่งที่ฉันอยากได้จริง ๆ คือเวลากับครอบครัวมากขึ้น"
+  why: "What ... is ... ช่วยเน้นส่วนท้ายประโยคให้หนักแน่น"
+  status: approved
+- id: cefr-c1-w03-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "It was"
+  parts: ["Mai found the mistake.", "Nobody else did."]
+  answer: "It was Mai who found the mistake."
+  accept: ["It was Mai that found the mistake.", "It was Mai who found the mistake, nobody else."]
+  th: "คนที่เจอข้อผิดพลาดคือใหม่"
+  why: "It was + คน + who/that ใช้เน้นว่าใครเป็นคนทำ"
+  status: approved
+- id: cefr-c1-w04-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: subjunctive-formal
+  level: 2
+  wrong: "The doctor insisted that he takes a week off."
+  answer: "The doctor insisted that he take a week off."
+  accept: ["The doctor insisted that he should take a week off."]
+  th: "หมอยืนยันให้เขาหยุดพักหนึ่งสัปดาห์"
+  why: "insist that ใช้กริยารูปเดิมไม่เติม s (subjunctive) ==he take=="
+  status: approved
+- id: cefr-c1-w04-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: nominalisation
+  level: 2
+  wrong: "It is vital that every resident is informing before the work starts."
+  answer: "It is vital that every resident be informed before the work starts."
+  accept: ["It is vital that every resident is informed before the work starts.", "It is vital that every resident should be informed before the work starts."]
+  th: "สำคัญมากที่ต้องแจ้งผู้อยู่อาศัยทุกคนก่อนเริ่มงาน"
+  why: "ผู้อยู่อาศัยถูกแจ้ง ใช้ passive ==be informed=="
+  status: approved
+- id: cefr-c1-w04-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "recommends"
+  parts: ["The committee has a suggestion.", "Residents should be consulted first."]
+  answer: "The committee recommends that residents be consulted first."
+  accept: ["The committee recommends consulting residents first.", "The committee recommends that residents should be consulted first."]
+  th: "คณะกรรมการแนะนำให้ถามความเห็นผู้อยู่อาศัยก่อน"
+  why: "recommend that + ประธาน + be + V3 เป็นรูปทางการ"
+  status: approved
+- id: cefr-c1-w04-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "introduction"
+  parts: ["The city introduced a new parking fee.", "As a result, traffic fell."]
+  answer: "The introduction of a new parking fee led to a fall in traffic."
+  accept: ["The introduction of a new parking fee resulted in a fall in traffic.", "The introduction of a new parking fee caused traffic to fall.", "Following the introduction of a new parking fee, traffic fell."]
+  th: "การเริ่มเก็บค่าจอดรถแบบใหม่ทำให้รถติดน้อยลง"
+  why: "เปลี่ยนกริยาเป็นนาม (introduce → introduction) ทำให้ประโยคกระชับและเป็นทางการ"
+  status: approved
+- id: cefr-c1-w05-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: participle-clauses-advanced
+  level: 2
+  wrong: "Walking into the room, the lights went on automatically."
+  answer: "As I walked into the room, the lights went on automatically."
+  accept: ["When I walked into the room, the lights went on automatically."]
+  th: "ตอนที่ฉันเดินเข้าห้อง ไฟก็เปิดเองอัตโนมัติ"
+  why: "ประธานของ -ing ต้องเป็นคนเดียวกับประโยคหลัก ไฟเดินไม่ได้ ==ต้องบอกว่าใครเดิน=="
+  status: approved
+- id: cefr-c1-w05-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: ellipsis-substitution
+  level: 2
+  wrong: "I hadn't read the book, and neither my sister had."
+  answer: "I hadn't read the book, and neither had my sister."
+  th: "ฉันยังไม่ได้อ่านหนังสือเล่มนั้น น้องสาวก็เหมือนกัน"
+  why: "neither ต้องตามด้วย ==กริยาช่วย + ประธาน== (neither had my sister)"
+  status: approved
+- id: cefr-c1-w05-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Having"
+  parts: ["She finished her presentation.", "Then she answered questions."]
+  answer: "Having finished her presentation, she answered questions."
+  accept: ["Having finished her presentation, she then answered questions."]
+  th: "พอนำเสนอเสร็จ เธอก็ตอบคำถาม"
+  why: "Having + V3 บอกว่าเรื่องแรกเสร็จก่อนเรื่องที่สอง"
+  status: approved
+- id: cefr-c1-w05-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "so does"
+  parts: ["I enjoy cooking.", "My husband enjoys cooking too."]
+  answer: "I enjoy cooking and so does my husband."
+  th: "ฉันชอบทำอาหาร สามีฉันก็ชอบ"
+  why: "so + กริยาช่วย + ประธาน = ก็เหมือนกัน (ละส่วนที่ซ้ำ)"
+  status: approved
+- id: cefr-c1-w06-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: hedging-distancing
+  level: 2
+  wrong: "It would appear what the figures are wrong."
+  answer: "It would appear that the figures are wrong."
+  th: "ดูเหมือนว่าตัวเลขจะผิด"
+  why: "It would appear ตามด้วย ==that== + ประโยค"
+  status: approved
+- id: cefr-c1-w06-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: conditionals-advanced
+  level: 2
+  wrong: "But for your help, I would never finish on time."
+  answer: "But for your help, I would never have finished on time."
+  th: "ถ้าไม่ได้คุณช่วย ฉันคงทำไม่ทันแน่"
+  why: "เรื่องที่จบไปแล้วในอดีต ผลใช้ ==would have + V3=="
+  status: approved
+- id: cefr-c1-w06-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "thought"
+  parts: ["People believe this.", "The painting is over 300 years old."]
+  answer: "The painting is thought to be over 300 years old."
+  accept: ["It is thought that the painting is over 300 years old."]
+  th: "เชื่อกันว่าภาพนี้มีอายุกว่า 300 ปี"
+  why: "is thought to be ใช้รายงานความเชื่ออย่างไม่ฟันธง"
+  status: approved
+- id: cefr-c1-w06-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "were"
+  parts: ["Imagine the company moves to Chiang Mai.", "Would you go with it?"]
+  answer: "If the company were to move to Chiang Mai, would you go with it?"
+  accept: ["Were the company to move to Chiang Mai, would you go with it?", "If the company were to move to Chiang Mai, would you go too?"]
+  th: "ถ้าบริษัทย้ายไปเชียงใหม่ คุณจะไปด้วยไหม"
+  why: "were to + กริยา ใช้สมมติเรื่องที่ไม่น่าเกิด ฟังเป็นทางการ"
+  status: approved
+- id: cefr-c1-w07-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: advanced-linking
+  level: 2
+  wrong: "The plan was approved, albeit it was expensive."
+  answer: "The plan was approved, albeit at a high cost."
+  accept: ["The plan was approved, albeit expensive.", "The plan was approved, although it was expensive."]
+  th: "แผนผ่านการอนุมัติ แม้จะแพง"
+  why: "albeit ตามด้วย ==คำหรือวลี== ไม่ตามด้วยประโยคเต็ม"
+  status: approved
+- id: cefr-c1-w07-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: discourse-reference
+  level: 2
+  wrong: "We offer a loan and a grant. The former does not need to be repaid."
+  answer: "We offer a loan and a grant. The latter does not need to be repaid."
+  th: "เรามีทั้งเงินกู้และทุนให้เปล่า ทุนไม่ต้องใช้คืน"
+  why: "ทุน (grant) อยู่ตัวหลัง ใช้ ==the latter== · the former = ตัวแรก"
+  status: approved
+- id: cefr-c1-w07-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "whereby"
+  parts: ["The company introduced a scheme.", "Under the scheme, staff can work from home two days a week."]
+  answer: "The company introduced a scheme whereby staff can work from home two days a week."
+  th: "บริษัทเริ่มโครงการที่ให้พนักงานทำงานจากบ้านได้สัปดาห์ละสองวัน"
+  why: "whereby = ซึ่งโดยวิธีนั้น ใช้อธิบายว่าระบบหรือข้อตกลงทำงานอย่างไร"
+  status: approved
+- id: cefr-c1-w07-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "notwithstanding"
+  parts: ["There were some delays.", "The project was a success."]
+  answer: "Notwithstanding some delays, the project was a success."
+  accept: ["The project was a success, notwithstanding some delays.", "Notwithstanding the delays, the project was a success.", "The project was a success, notwithstanding the delays."]
+  th: "แม้จะล่าช้าบ้าง โครงการก็ประสบความสำเร็จ"
+  why: "notwithstanding + นาม = แม้จะมี แบบทางการมาก"
+  status: approved
+- id: cefr-c1-w08-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: collocation-advanced
+  level: 2
+  wrong: "We should take this opportunity to make a research."
+  answer: "We should take this opportunity to do research."
+  accept: ["We should take this opportunity to carry out research.", "We should take this opportunity to conduct research.", "We should take this opportunity to do some research."]
+  th: "เราควรใช้โอกาสนี้ทำวิจัย"
+  why: "research นับไม่ได้ และคู่คำคือ ==do/carry out research== ไม่ใช่ make a research"
+  status: approved
+- id: cefr-c1-w08-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: prepositions-phrasal-register
+  level: 2
+  wrong: "The new policy had a big impact to sales."
+  answer: "The new policy had a big impact on sales."
+  th: "นโยบายใหม่ส่งผลต่อยอดขายมาก"
+  why: "impact ตามด้วยบุพบท ==on=="
+  status: approved
+- id: cefr-c1-w08-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "deters"
+  parts: ["The fine is high.", "People avoid parking illegally because of it."]
+  answer: "The high fine deters people from parking illegally."
+  accept: ["The fine is high, so it deters people from parking illegally."]
+  th: "ค่าปรับที่สูงทำให้คนไม่กล้าจอดรถผิดที่"
+  why: "deter + คน + from + -ing = ทำให้ไม่กล้าทำ"
+  status: approved
+- id: cefr-c1-w08-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "mitigate"
+  parts: ["The company planted trees.", "It wanted to reduce the effects of flooding."]
+  answer: "The company planted trees to mitigate the effects of flooding."
+  accept: ["The company planted trees in order to mitigate the effects of flooding.", "To mitigate the effects of flooding, the company planted trees."]
+  th: "บริษัทปลูกต้นไม้เพื่อลดผลกระทบจากน้ำท่วม"
+  why: "mitigate the effects of = บรรเทาผลกระทบ คู่คำที่ใช้บ่อยในรายงาน"
+  status: approved
+- id: cefr-c1-w09-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: tone-register
+  level: 2
+  wrong: "It's high time we leave."
+  answer: "It's high time we left."
+  th: "ถึงเวลาที่เราควรไปได้แล้ว"
+  why: "It's high time + ประธาน + ==past simple== แม้พูดถึงตอนนี้"
+  status: approved
+- id: cefr-c1-w09-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: unreal-past-structures
+  level: 2
+  wrong: "I'd rather you don't tell anyone."
+  answer: "I'd rather you didn't tell anyone."
+  th: "ฉันอยากให้คุณไม่บอกใคร"
+  why: "would rather + คนอื่น + ==past simple=="
+  status: approved
+- id: cefr-c1-w09-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "as if"
+  parts: ["He spoke to us.", "He acted like the boss, but he wasn't."]
+  answer: "He spoke to us as if he were the boss."
+  accept: ["He spoke to us as if he was the boss."]
+  th: "เขาพูดกับเราราวกับว่าเป็นเจ้านาย"
+  why: "as if + were ใช้กับสิ่งที่ไม่จริง"
+  status: approved
+- id: cefr-c1-w09-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "high time"
+  parts: ["The office printer is very old.", "We should replace it."]
+  answer: "It's high time we replaced the office printer."
+  accept: ["It's high time the office printer was replaced.", "The office printer is very old, so it's high time we replaced it."]
+  th: "ถึงเวลาเปลี่ยนเครื่องพิมพ์ในออฟฟิศเสียที"
+  why: "It's high time + past simple ใช้ตำหนิเบา ๆ ว่าควรทำนานแล้ว"
+  status: approved
+- id: cefr-c1-w10-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: concessive-structures
+  level: 2
+  wrong: "Much as I like him, but I don't trust him."
+  answer: "Much as I like him, I don't trust him."
+  th: "ถึงจะชอบเขาแค่ไหน ฉันก็ไม่ไว้ใจเขา"
+  why: "Much as = แม้ว่า ==ใช้คู่กับ but ไม่ได้=="
+  status: approved
+- id: cefr-c1-w10-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: comparison-advanced
+  level: 2
+  wrong: "The more you practise, the better do you get."
+  answer: "The more you practise, the better you get."
+  accept: ["The more you practice, the better you get."]
+  th: "ยิ่งฝึกมากก็ยิ่งเก่งขึ้น"
+  why: "the more ..., the better ... เรียงแบบ ==ประโยคบอกเล่า== ไม่สลับกริยาช่วย"
+  status: approved
+- id: cefr-c1-w10-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "However"
+  parts: ["The task is difficult.", "We must finish it."]
+  answer: "However difficult the task is, we must finish it."
+  accept: ["However difficult the task may be, we must finish it.", "We must finish the task, however difficult it is."]
+  th: "ไม่ว่างานจะยากแค่ไหน เราต้องทำให้เสร็จ"
+  why: "However + คำคุณศัพท์ + ประธาน + กริยา = ไม่ว่าจะ...แค่ไหน"
+  status: approved
+- id: cefr-c1-w10-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "the more"
+  parts: ["We exercise more.", "We feel better."]
+  answer: "The more we exercise, the better we feel."
+  th: "ยิ่งออกกำลังกายมาก เราก็ยิ่งรู้สึกดีขึ้น"
+  why: "the + ขั้นกว่า ..., the + ขั้นกว่า ... บอกว่าสองอย่างเพิ่มไปด้วยกัน"
+  status: approved
+- id: cefr-c1-w11-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: transformations
+  level: 2
+  wrong: "Despite he was tired, he finished the marathon."
+  answer: "Despite being tired, he finished the marathon."
+  accept: ["Despite his tiredness, he finished the marathon.", "Although he was tired, he finished the marathon.", "Despite the fact that he was tired, he finished the marathon."]
+  th: "แม้จะเหนื่อย เขาก็วิ่งมาราธอนจนจบ"
+  why: "despite ตามด้วยนามหรือ -ing ==ไม่ตามด้วยประโยคเต็ม=="
+  status: approved
+- id: cefr-c1-w11-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: word-formation-advanced
+  level: 2
+  wrong: "The new manager is very approachful."
+  answer: "The new manager is very approachable."
+  th: "ผู้จัดการคนใหม่เข้าหาง่ายมาก"
+  why: "คุณศัพท์ที่ถูกคือ ==approachable== (approach + -able)"
+  status: approved
+- id: cefr-c1-w11-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "wish"
+  parts: ["I didn't learn Japanese in Osaka.", "Now I regret it."]
+  answer: "I wish I had learned Japanese in Osaka."
+  accept: ["I wish I had learnt Japanese in Osaka.", "I wish I had learned Japanese when I was in Osaka."]
+  th: "เสียดายที่ไม่ได้เรียนภาษาญี่ปุ่นตอนอยู่โอซาก้า"
+  why: "wish + had + V3 = เสียดายเรื่องในอดีต"
+  status: approved
+- id: cefr-c1-w11-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "had"
+  parts: ["A technician repaired our air conditioner.", "We paid him to do it."]
+  answer: "We had our air conditioner repaired."
+  accept: ["We had our air conditioner repaired by a technician.", "We had a technician repair our air conditioner."]
+  th: "เราให้ช่างมาซ่อมแอร์"
+  why: "have + สิ่งของ + V3 = ให้คนอื่นทำให้"
+  status: approved
+- id: cefr-c1-w12-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: review-c1-a
+  level: 2
+  wrong: "Rarely we have received so many complaints."
+  answer: "Rarely have we received so many complaints."
+  th: "เราแทบไม่เคยได้รับคำร้องเรียนมากขนาดนี้"
+  why: "Rarely ขึ้นต้นประโยค ต้อง ==สลับกริยาช่วย== (have we)"
+  status: approved
+- id: cefr-c1-w12-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: review-c1-b
+  level: 2
+  wrong: "It is essential that the form is signing by both parties."
+  answer: "It is essential that the form be signed by both parties."
+  accept: ["It is essential that the form is signed by both parties.", "It is essential that the form should be signed by both parties."]
+  th: "แบบฟอร์มต้องเซ็นโดยทั้งสองฝ่าย"
+  why: "แบบฟอร์มถูกเซ็น ใช้ passive ==be signed=="
+  status: approved
+- id: cefr-c1-w12-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Not until"
+  parts: ["I read the contract carefully.", "Only then did I notice the problem."]
+  answer: "Not until I read the contract carefully did I notice the problem."
+  th: "จนกระทั่งอ่านสัญญาอย่างละเอียด ฉันถึงเห็นปัญหา"
+  why: "Not until + ประโยค แล้วส่วนหลังสลับกริยาช่วย (did I notice)"
+  status: approved
+- id: cefr-c1-w12-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "albeit"
+  parts: ["The results improved.", "The improvement was small."]
+  answer: "The results improved, albeit slightly."
+  accept: ["The results improved, albeit only slightly."]
+  th: "ผลดีขึ้น แม้จะเพียงเล็กน้อย"
+  why: "albeit + คำวิเศษณ์/วลี ใช้บอกข้อจำกัดอย่างกระชับ"
+  status: approved

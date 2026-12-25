@@ -162,7 +162,7 @@ sessions:
         - {th: "ใช้ don't have to", re: "\\b(don't|do not|doesn't) have to\\b", min: 1}
         - {th: "ให้คำแนะนำด้วย should", re: "\\bshould\\s+\\w+", min: 1}
       phrases: ["a few rules you should know", "every time you come in", "just go when it's free", "they're really helpful"]
-    practice: [cefr-a2-w11-042]
+    practice: [cefr-a2-w11-042, cefr-a2-w11-061, cefr-a2-w11-062, cefr-a2-w11-063, cefr-a2-w11-064]
   - day: 6
     type: mock
     skill: mix

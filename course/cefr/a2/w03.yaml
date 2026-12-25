@@ -161,7 +161,7 @@ sessions:
         - {th: "ใช้ at กับเวลา", re: "\\bat (\\d|six|seven|eight|nine|ten|eleven|twelve|one|two|three|four|five|about|noon|night)", min: 2}
         - {th: "เล่าเรียงตามเวลา เช้าถึงกลางคืน", any: ["morning", "in the evening", "before work", "after work", "at night", "go to bed", "get up"], min: 2}
       phrases: ["so I'm never late", "I usually have", "on Fridays I often stay late", "I always go to bed at about"]
-    practice: [cefr-a2-w03-042]
+    practice: [cefr-a2-w03-042, cefr-a2-w03-061, cefr-a2-w03-062, cefr-a2-w03-063, cefr-a2-w03-064]
   - day: 6
     type: mock
     skill: mix

@@ -165,7 +165,7 @@ sessions:
         - {th: "มีข้อเสีย", any: ["disadvantage", "but", "however", "although"], min: 2}
         - {th: "มีคำทักทายและคำลงท้าย", any: ["hi", "dear", "let me know", "best", "cheers", "see you"], min: 2}
       phrases: ["I'd strongly recommend", "It's much simpler than", "The only real disadvantage is that", "If I were you, I'd start with"]
-    practice: [cefr-b1-w06-042]
+    practice: [cefr-b1-w06-042, cefr-b1-w06-061, cefr-b1-w06-062, cefr-b1-w06-063, cefr-b1-w06-064]
   - day: 6
     type: mock
     skill: mix

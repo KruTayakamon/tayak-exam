@@ -162,7 +162,7 @@ sessions:
         - {th: "ใช้ศัพท์ของสัปดาห์", any: ["motivate", "motivates", "reinforce", "reinforces", "effective", "sustain", "priority", "priorities"], min: 2}
         - {th: "บอกเหตุผลและข้อควรระวัง", any: ["because", "however", "as long as", "only works", "be careful"], min: 2}
       phrases: ["has made a real difference to", "Basically, it involves", "It's effective because", "it also reinforces a sense of progress"]
-    practice: [cefr-b2-w11-042]
+    practice: [cefr-b2-w11-042, cefr-b2-w11-061, cefr-b2-w11-062, cefr-b2-w11-063, cefr-b2-w11-064]
   - day: 6
     type: mock
     skill: mix

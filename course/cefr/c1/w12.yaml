@@ -163,7 +163,7 @@ sessions:
         - {th: "ยอมรับข้อแย้งแล้วตอบกลับ", any: ["it could be argued", "that said", "admittedly", "nevertheless"], min: 2}
         - {th: "มีบทสรุป", any: ["in conclusion", "to conclude", "overall"], min: 1}
       phrases: ["Rarely has everyday life been transformed as rapidly", "can now be summoned with a few taps", "In this essay, I will argue that", "it has not necessarily made it better"]
-    practice: [cefr-c1-w12-042]
+    practice: [cefr-c1-w12-042, cefr-c1-w12-061, cefr-c1-w12-062, cefr-c1-w12-063, cefr-c1-w12-064]
   - day: 6
     type: mock
     skill: mix

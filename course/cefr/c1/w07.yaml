@@ -162,7 +162,7 @@ sessions:
         - {th: "ใช้ signposting เปลี่ยนส่วนอย่างน้อย 3 ครั้ง", any: ["let's start with", "turning now to", "to sum up", "moving on", "that said", "finally"], min: 3}
         - {th: "ใช้คำอ้างอิงหรือคำเชื่อมทางการ", any: ["the former", "the latter", "such", "albeit", "insofar as", "by contrast"], min: 2}
       phrases: ["I'll divide this into three parts", "Let's start with home working", "beyond the obvious savings in time and money", "slightly misleading"]
-    practice: [cefr-c1-w07-042]
+    practice: [cefr-c1-w07-042, cefr-c1-w07-061, cefr-c1-w07-062, cefr-c1-w07-063, cefr-c1-w07-064]
   - day: 6
     type: mock
     skill: mix

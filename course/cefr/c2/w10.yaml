@@ -163,7 +163,7 @@ sessions:
         - {th: "ใช้ศัพท์ของสัปดาห์อย่างน้อย 2 คำ", any: ["disingenuous", "caricature", "scathing", "deride", "derides", "dismisses"], min: 2}
         - {th: "เสนอข้อโต้แย้งที่ดีกว่า", any: ["a stronger argument", "a more convincing", "a more persuasive", "would be to"], min: 1}
       phrases: ["The writer contends that", "It would be disingenuous to deny that", "rests on remarkably thin foundations", "The only evidence offered is a single anecdote"]
-    practice: [cefr-c2-w10-042]
+    practice: [cefr-c2-w10-042, cefr-c2-w10-061, cefr-c2-w10-062, cefr-c2-w10-063, cefr-c2-w10-064]
   - day: 6
     type: mock
     skill: mix

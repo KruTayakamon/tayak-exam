@@ -1,0 +1,205 @@
+# คอร์ส b2 · ข้อแก้ประโยค (F) และรวมประโยค (J)
+@1
+F When I arrived at the station, the train already left.
+= When I arrived at the station, the train had already left.
+~ ตอนที่ฉันไปถึงสถานี รถไฟออกไปแล้ว
+! เกิดก่อนอีกเหตุการณ์ในอดีตใช้ ==had + V3==
+F When I was a child, I would live in Hat Yai.
+= When I was a child, I used to live in Hat Yai. | When I was a child, I lived in Hat Yai.
+~ ตอนเด็ก ๆ ฉันเคยอาศัยอยู่ที่หาดใหญ่
+! สภาวะอย่าง live ใช้ would ไม่ได้ ต้องใช้ ==used to==
+J by the time | The guests arrived. / We had finished cooking before that.
+= By the time the guests arrived, we had finished cooking. | We had finished cooking by the time the guests arrived.
+~ กว่าแขกจะมาถึง เราก็ทำอาหารเสร็จแล้ว
+! by the time + past simple แล้วอีกเหตุการณ์ที่เสร็จก่อนใช้ had + V3
+J after | She had worked in sales for ten years. / Then she started her own business.
+= After she had worked in sales for ten years, she started her own business. | She started her own business after she had worked in sales for ten years. | After working in sales for ten years, she started her own business. | She started her own business after working in sales for ten years.
+~ หลังจากทำงานขายมาสิบปี เธอก็เปิดธุรกิจของตัวเอง
+! after + had + V3 หรือ after + -ing บอกเรื่องที่เกิดก่อน
+@2
+F I've been writing three reports this week.
+= I've written three reports this week.
+~ สัปดาห์นี้ฉันเขียนรายงานไปสามฉบับแล้ว
+! บอกจำนวนชิ้นที่ทำเสร็จใช้ ==present perfect simple== ไม่ใช่แบบ continuous
+F I usually go to the bed at eleven.
+= I usually go to bed at eleven.
+~ ปกติฉันเข้านอนห้าทุ่ม
+! go to bed เป็นสำนวน ==ไม่ใส่ the== (เหมือน go to work)
+J for | She is still waiting. / She started waiting two hours ago.
+= She has been waiting for two hours.
+~ เธอรอมาสองชั่วโมงแล้ว
+! ทำต่อเนื่องจนถึงตอนนี้ใช้ have been + -ing + for + ระยะเวลา
+J neither | Anan didn't come to the meeting. / Nok didn't come either.
+= Neither Anan nor Nok came to the meeting.
+~ ทั้งอนันต์และนกไม่ได้มาประชุม
+! neither A nor B = ไม่ใช่ทั้งคู่ กริยาเป็นบอกเล่า (came) เพราะ neither ปฏิเสธแล้ว
+@3
+F By the end of the year, I will finish my degree.
+= By the end of the year, I will have finished my degree.
+~ ภายในสิ้นปีนี้ ฉันจะเรียนจบแล้ว
+! by + เวลาในอนาคต บอกว่าเสร็จก่อนถึงตอนนั้น ใช้ ==will have + V3==
+F You are supposed to wearing a helmet.
+= You are supposed to wear a helmet.
+~ คุณควรจะต้องใส่หมวกกันน็อก
+! be supposed ตามด้วย ==to + กริยารูปเดิม==
+J about to | The meeting is going to start. / It will start in one minute.
+= The meeting is about to start.
+~ ประชุมกำลังจะเริ่มแล้ว
+! be about to = กำลังจะเกิดในอีกไม่กี่วินาที/นาที
+J flying | Tomorrow at ten I will be on a plane. / I will be on my way to Tokyo.
+= Tomorrow at ten I will be flying to Tokyo. | At ten tomorrow I will be flying to Tokyo. | This time tomorrow I will be flying to Tokyo.
+~ พรุ่งนี้สิบโมงฉันจะกำลังบินไปโตเกียว
+! will be + -ing บอกว่ากำลังทำอะไรอยู่ ณ เวลาหนึ่งในอนาคต
+@4
+F The results will announce next week.
+= The results will be announced next week.
+~ ผลจะประกาศสัปดาห์หน้า
+! ผลถูกประกาศ (ไม่ได้ประกาศเอง) ใช้ ==will be + V3==
+F I cut my hair yesterday at a salon.
+= I had my hair cut yesterday at a salon. | I got my hair cut yesterday at a salon.
+~ เมื่อวานฉันไปตัดผมที่ร้าน
+! ให้คนอื่นทำให้ใช้ ==have/get + สิ่งของ + V3==
+J said | People say this. / The company is losing money.
+= The company is said to be losing money. | It is said that the company is losing money.
+~ ว่ากันว่าบริษัทกำลังขาดทุน
+! It is said that... หรือ ประธาน + is said to + กริยา ใช้เล่าข่าวลือหรือความเห็นทั่วไป
+J being | I don't like it. / People interrupt me when I speak.
+= I don't like being interrupted when I speak. | I don't like being interrupted when I am speaking.
+~ ฉันไม่ชอบถูกขัดจังหวะเวลาพูด
+! หลัง like ใช้ passive แบบ -ing คือ being + V3
+@5
+F If I would have known, I would have told you.
+= If I had known, I would have told you.
+~ ถ้าฉันรู้ ฉันคงบอกคุณไปแล้ว
+! third conditional: if + ==had + V3== ไม่ใช้ would ในส่วน if
+F If I had taken that job, I would be live in Singapore now.
+= If I had taken that job, I would be living in Singapore now. | If I had taken that job, I would live in Singapore now.
+~ ถ้าตอนนั้นรับงานนั้น ตอนนี้ฉันคงอยู่สิงคโปร์
+! เงื่อนไขผสม ผลถึงปัจจุบันใช้ ==would + กริยา== (หรือ would be + -ing)
+J If | I didn't check the address. / I went to the wrong building.
+= If I had checked the address, I wouldn't have gone to the wrong building. | I wouldn't have gone to the wrong building if I had checked the address.
+~ ถ้าฉันเช็กที่อยู่ ฉันคงไม่ไปผิดตึก
+! เสียดายเรื่องอดีต: if + had + V3, would(n't) have + V3
+J as long as | You can borrow my car. / You must bring it back by six.
+= You can borrow my car as long as you bring it back by six. | As long as you bring it back by six, you can borrow my car.
+~ ยืมรถฉันได้ ขอแค่เอามาคืนก่อนหกโมง
+! as long as = ตราบใดที่ ตามด้วย present simple
+@6
+F I wish I didn't eat so much last night.
+= I wish I hadn't eaten so much last night.
+~ ไม่น่ากินเยอะขนาดนั้นเมื่อคืนเลย
+! เสียดายเรื่องในอดีตใช้ wish + ==had + V3==
+F You should have tell me earlier.
+= You should have told me earlier.
+~ คุณน่าจะบอกฉันเร็วกว่านี้
+! should have ตามด้วย ==V3== เสมอ
+J must have | The ground is wet. / I think it rained last night.
+= It must have rained last night because the ground is wet. | The ground is wet, so it must have rained last night.
+~ พื้นเปียก เมื่อคืนฝนคงตก
+! must have + V3 = คาดว่าเกิดขึ้นแล้วแน่ ๆ จากหลักฐาน
+J time | It's late. / We should go home.
+= It's time we went home. | It's time to go home. | It's time for us to go home. | It's late, so it's time we went home.
+~ ได้เวลากลับบ้านแล้ว
+! It's time + ประธาน + past simple หรือ It's time to + กริยา
+@7
+F He denied to take the money.
+= He denied taking the money. | He denied having taken the money.
+~ เขาปฏิเสธว่าไม่ได้เอาเงินไป
+! deny ตามด้วย ==-ing== ไม่ตามด้วย to
+F I don't know what does she want.
+= I don't know what she wants.
+~ ฉันไม่รู้ว่าเธอต้องการอะไร
+! wh- ที่อยู่กลางประโยคเรียงแบบ ==ประโยคบอกเล่า==
+J reminded | Nok spoke to Ken. / She said, "Don't forget to lock the door."
+= Nok reminded Ken to lock the door.
+~ นกเตือนเคนให้ล็อกประตู
+! remind + คน + to + กริยา ใช้เล่าคำเตือนความจำ
+J whether | I'm not sure. / Will the meeting go ahead?
+= I'm not sure whether the meeting will go ahead. | I'm not sure whether or not the meeting will go ahead. | I'm not sure whether the meeting will go ahead or not.
+~ ฉันไม่แน่ใจว่าประชุมจะยังมีอยู่ไหม
+! whether ใช้แทนคำถามแบบใช่/ไม่ใช่ เรียงแบบบอกเล่า
+@8
+F My brother, that lives in Perth, is a pilot.
+= My brother, who lives in Perth, is a pilot.
+~ พี่ชายของฉันซึ่งอยู่ที่เพิร์ทเป็นนักบิน
+! ส่วนขยายที่มีจุลภาค (non-defining) ==ใช้ that ไม่ได้== ใช้ who
+F Having finish the report, she went home.
+= Having finished the report, she went home.
+~ พอเขียนรายงานเสร็จ เธอก็กลับบ้าน
+! Having ตามด้วย ==V3== บอกว่าเสร็จก่อน
+J which | The company opened a new branch. / This surprised everyone.
+= The company opened a new branch, which surprised everyone.
+~ บริษัทเปิดสาขาใหม่ ซึ่งทำให้ทุกคนแปลกใจ
+! , which ขยายทั้งประโยคข้างหน้าได้
+J whose | I met a woman. / Her son works with me.
+= I met a woman whose son works with me.
+~ ฉันเจอผู้หญิงคนหนึ่งที่ลูกชายทำงานกับฉัน
+! whose = ของคนนั้น ใช้แทน her
+@9
+F Despite of the rain, the event went ahead.
+= Despite the rain, the event went ahead. | In spite of the rain, the event went ahead.
+~ แม้ฝนจะตก งานก็ยังจัดต่อ
+! despite ==ไม่มี of== (in spite of มี of)
+F I left early so that I can catch the last bus.
+= I left early so that I could catch the last bus.
+~ ฉันออกเร็วจะได้ทันรถเมล์เที่ยวสุดท้าย
+! เล่าเรื่องอดีต หลัง so that ใช้ ==could==
+J despite | The phone was very expensive. / Many people bought it.
+= Despite the high price, many people bought the phone. | Many people bought the phone despite the high price. | Despite its high price, many people bought the phone. | Many people bought the phone despite its high price. | Despite being very expensive, the phone sold well. | Despite the fact that it was very expensive, many people bought the phone.
+~ แม้จะแพงมาก แต่ก็มีคนซื้อโทรศัพท์รุ่นนี้เยอะ
+! despite ตามด้วยนามหรือ -ing ไม่ตามด้วยประโยคเต็ม
+J whereas | Anan prefers working from home. / Mai prefers working in the office.
+= Anan prefers working from home, whereas Mai prefers working in the office. | Whereas Anan prefers working from home, Mai prefers working in the office.
+~ อนันต์ชอบทำงานที่บ้าน ส่วนใหม่ชอบทำที่ออฟฟิศ
+! whereas เทียบสองสิ่งที่ต่างกัน (ไม่ใช่ขัดแย้งกัน)
+@10
+F Not only she speaks Japanese, but she also speaks Korean.
+= Not only does she speak Japanese, but she also speaks Korean.
+~ เธอไม่ได้พูดแค่ภาษาญี่ปุ่น แต่ยังพูดเกาหลีได้ด้วย
+! Not only ขึ้นต้นประโยค ต้อง ==สลับกริยาช่วย== (does she speak)
+F Prices seem rising this year.
+= Prices seem to be rising this year.
+~ ปีนี้ราคาดูเหมือนจะสูงขึ้น
+! seem ตามด้วย ==to + กริยา==
+J It was | The manager made the decision. / The team didn't.
+= It was the manager who made the decision, not the team. | It was the manager that made the decision, not the team. | It was the manager who made the decision.
+~ คนที่ตัดสินใจคือผู้จัดการ ไม่ใช่ทีม
+! It was ... who/that ... ใช้เน้นว่าใครเป็นคนทำ
+J likely | Prices will probably rise. / That is what experts think.
+= Experts think prices are likely to rise. | Experts think that prices are likely to rise. | Experts think it is likely that prices will rise.
+~ ผู้เชี่ยวชาญคิดว่าราคาน่าจะสูงขึ้น
+! be likely to = น่าจะ ใช้พูดอย่างระวังแทนการฟันธง
+@11
+F She is very depend on her parents.
+= She is very dependent on her parents.
+~ เธอพึ่งพ่อแม่มาก
+! หลัง is ต้องใช้คำคุณศัพท์ depend → ==dependent==
+F We discussed about the budget yesterday.
+= We discussed the budget yesterday.
+~ เมื่อวานเราคุยเรื่องงบประมาณ
+! discuss ==ไม่มี about== ตามหลัง (แต่ talk about มี)
+J responsible | Somchai looks after the budget. / That is his job.
+= Somchai is responsible for the budget.
+~ สมชายเป็นผู้ดูแลงบประมาณ
+! be responsible for = รับผิดชอบ ใช้บุพบท for
+J interested | I'd like to join the course. / It looks very interesting to me.
+= I am interested in joining the course. | I am very interested in joining the course.
+~ ฉันสนใจเข้าร่วมคอร์สนี้
+! interested in + -ing · คนรู้สึกใช้ -ed (interested) สิ่งที่ทำให้รู้สึกใช้ -ing
+@12
+F I stopped to smoke five years ago.
+= I stopped smoking five years ago.
+~ ฉันเลิกสูบบุหรี่มาห้าปีแล้ว
+! เลิกทำ = stop + ==-ing== · stop to = หยุดเพื่อไปทำอย่างอื่น
+F Did you remember locking the door when you left?
+= Did you remember to lock the door when you left?
+~ ตอนออกจากบ้านคุณจำได้ไหมว่าต้องล็อกประตู
+! จำได้ว่าต้องทำ (ก่อนทำ) ใช้ ==remember to==
+J tried | The room was hot. / I opened the window to see if it helped.
+= I tried opening the window. | I tried opening the window because the room was hot. | The room was hot, so I tried opening the window. | Because the room was hot, I tried opening the window.
+~ ห้องร้อน ฉันเลยลองเปิดหน้าต่างดู
+! try + -ing = ลองทำดูว่าช่วยได้ไหม
+J regret | I didn't study harder at school. / I feel bad about it now.
+= I regret not studying harder at school. | I regret not having studied harder at school.
+~ ฉันเสียดายที่ไม่ได้ตั้งใจเรียนตอนอยู่โรงเรียน
+! regret + not + -ing = เสียดายที่ไม่ได้ทำ

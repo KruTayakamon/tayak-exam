@@ -162,7 +162,7 @@ sessions:
         - {th: "ใช้ศัพท์ของสัปดาห์", any: ["dilemma", "regret", "reasonable", "consequence", "hindsight"], min: 2}
         - {th: "สรุปว่าเสียใจหรือไม่", any: ["do i regret", "i don't regret", "i regret", "on balance", "looking back"], min: 1}
       phrases: ["I faced a real dilemma", "At the time, the car seemed the more reasonable choice", "If I had waited just one more year", "I'd be paying a mortgage now"]
-    practice: [cefr-b2-w05-042]
+    practice: [cefr-b2-w05-042, cefr-b2-w05-061, cefr-b2-w05-062, cefr-b2-w05-063, cefr-b2-w05-064]
   - day: 6
     type: mock
     skill: mix

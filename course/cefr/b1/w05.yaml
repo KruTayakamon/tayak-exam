@@ -163,7 +163,7 @@ sessions:
         - {th: "มีประโยค If + present, will", re: "\\bif\\b[^.]*\\b(will|'ll|won't)\\b", min: 1}
         - {th: "บอกเวลาและสถานที่", any: ["on", "at", "next month", "next week", "evening", "morning", "restaurant", "park", "hall"], min: 2}
       phrases: ["It's going to take place on", "My brother is booking", "If the weather is bad, we'll", "won't find out before the day"]
-    practice: [cefr-b1-w05-042]
+    practice: [cefr-b1-w05-042, cefr-b1-w05-061, cefr-b1-w05-062, cefr-b1-w05-063, cefr-b1-w05-064]
   - day: 6
     type: mock
     skill: mix

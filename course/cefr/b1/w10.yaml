@@ -164,7 +164,7 @@ sessions:
         - {th: "ยอมรับข้อแย้งด้วย although / however", any: ["although", "however", "even though"], min: 1}
         - {th: "ใช้ who / which / where", re: "\\b(who|which|where)\\b", min: 1}
       phrases: ["would be a smart move", "people who suffer from", "a place where families can walk", "Although some shop owners worry"]
-    practice: [cefr-b1-w10-042]
+    practice: [cefr-b1-w10-042, cefr-b1-w10-061, cefr-b1-w10-062, cefr-b1-w10-063, cefr-b1-w10-064]
   - day: 6
     type: mock
     skill: mix

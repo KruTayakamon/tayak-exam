@@ -163,7 +163,7 @@ sessions:
         - {th: "เล่าคำขอด้วย asked + คน + to", re: "\\basked\\s+\\w+\\s+to\\b", min: 1}
         - {th: "บอกข้อตกลงของที่ประชุม", any: ["agreed", "decided", "in the end"], min: 1}
       phrases: ["let me give you a quick summary", "told us that the office would", "complained that this would be", "asked me to remind you to"]
-    practice: [cefr-b1-w09-042]
+    practice: [cefr-b1-w09-042, cefr-b1-w09-061, cefr-b1-w09-062, cefr-b1-w09-063, cefr-b1-w09-064]
   - day: 6
     type: mock
     skill: mix

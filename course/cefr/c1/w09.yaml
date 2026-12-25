@@ -163,7 +163,7 @@ sessions:
         - {th: "เสนอทางแก้", any: ["i'd suggest", "i would suggest", "you could", "if it were me", "how about"], min: 1}
         - {th: "ปิดด้วยการให้กำลังใจ", any: ["overall", "with a few small changes", "great job", "really strong", "well done"], min: 1}
       phrases: ["I really liked the way you opened with", "set up the problem far better than", "One thing I wonder about is whether", "could perhaps be tightened a little"]
-    practice: [cefr-c1-w09-042]
+    practice: [cefr-c1-w09-042, cefr-c1-w09-061, cefr-c1-w09-062, cefr-c1-w09-063, cefr-c1-w09-064]
   - day: 6
     type: mock
     skill: mix

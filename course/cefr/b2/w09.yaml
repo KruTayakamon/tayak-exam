@@ -161,7 +161,7 @@ sessions:
         - {th: "ใช้คำเชื่อมอย่างน้อย 5 คำ", any: ["on the one hand", "on the other hand", "moreover", "furthermore", "however", "despite", "therefore", "as a result", "so that", "in addition", "although"], min: 5}
         - {th: "สรุปจุดยืนชัดเจน", any: ["on balance", "overall", "in conclusion", "i believe"], min: 1}
       phrases: ["which has become surprisingly controversial", "On the one hand, the advantages are obvious", "there are real drawbacks", "can be isolating"]
-    practice: [cefr-b2-w09-042]
+    practice: [cefr-b2-w09-042, cefr-b2-w09-061, cefr-b2-w09-062, cefr-b2-w09-063, cefr-b2-w09-064]
   - day: 6
     type: mock
     skill: mix

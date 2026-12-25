@@ -1,0 +1,579 @@
+# คอร์ส b1 · ข้อแก้ประโยค (mode fix) และรวมประโยค (mode join) สัปดาห์ละ 4 ข้อ · สร้างจาก tools/fix_src/b1.txt ห้ามแก้ไฟล์นี้ตรง
+- id: cefr-b1-w01-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: present-simple-vs-continuous
+  level: 2
+  wrong: "Usually I am taking the bus, but this week I drive."
+  answer: "Usually I take the bus, but this week I am driving."
+  accept: ["I usually take the bus, but this week I am driving."]
+  th: "ปกติฉันนั่งรถเมล์ แต่สัปดาห์นี้ขับรถเอง"
+  why: "ทำเป็นประจำใช้ present simple · ช่วงนี้ชั่วคราวใช้ ==am + -ing=="
+  status: approved
+- id: cefr-b1-w01-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: stative-verbs-questions
+  level: 2
+  wrong: "I am knowing the answer to that question."
+  answer: "I know the answer to that question."
+  th: "ฉันรู้คำตอบของคำถามนั้น"
+  why: "know เป็นกริยาบอกสภาวะ ==ไม่ใช้ -ing== แม้จะหมายถึงตอนนี้"
+  status: approved
+- id: cefr-b1-w01-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "but"
+  parts: ["I usually work in Bangkok.", "This month I am working in Phuket."]
+  answer: "I usually work in Bangkok but this month I am working in Phuket."
+  th: "ปกติฉันทำงานที่กรุงเทพฯ แต่เดือนนี้มาทำที่ภูเก็ต"
+  why: "งานประจำใช้ present simple · งานชั่วคราวเดือนนี้ใช้ am + -ing"
+  status: approved
+- id: cefr-b1-w01-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "because"
+  parts: ["Malee is learning English.", "She wants a job in tourism."]
+  answer: "Malee is learning English because she wants a job in tourism."
+  th: "มาลีกำลังเรียนภาษาอังกฤษเพราะอยากได้งานด้านการท่องเที่ยว"
+  why: "because ตามด้วยเหตุผลของสิ่งที่กำลังทำอยู่"
+  status: approved
+- id: cefr-b1-w02-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: frequency-time-expressions
+  level: 2
+  wrong: "I go always to the gym on Mondays."
+  answer: "I always go to the gym on Mondays."
+  th: "ฉันไปยิมทุกวันจันทร์"
+  why: "คำบอกความถี่อย่าง ==always== วางหน้ากริยาแท้ (แต่วางหลัง am is are)"
+  status: approved
+- id: cefr-b1-w02-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: quantifiers
+  level: 2
+  wrong: "There are too much cars on the road today."
+  answer: "There are too many cars on the road today."
+  th: "วันนี้มีรถบนถนนเยอะเกินไป"
+  why: "cars นับได้และเป็นพหูพจน์ ใช้ ==too many=="
+  status: approved
+- id: cefr-b1-w02-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "enough"
+  parts: ["I have some money.", "I can't buy a new laptop with it."]
+  answer: "I don't have enough money to buy a new laptop."
+  accept: ["I haven't got enough money to buy a new laptop.", "I don't have enough money for a new laptop."]
+  th: "ฉันมีเงินไม่พอซื้อแล็ปท็อปเครื่องใหม่"
+  why: "not enough + นาม + to + กริยา = มีไม่พอที่จะทำ"
+  status: approved
+- id: cefr-b1-w02-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "too"
+  parts: ["The coffee is very hot.", "I can't drink it."]
+  answer: "The coffee is too hot to drink."
+  accept: ["The coffee is too hot for me to drink.", "The coffee is too hot so I can't drink it."]
+  th: "กาแฟร้อนเกินกว่าจะดื่มได้"
+  why: "too + คำคุณศัพท์ + to = มากเกินจนทำไม่ได้"
+  status: approved
+- id: cefr-b1-w03-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: past-simple-vs-continuous
+  level: 2
+  wrong: "I was cooking when the phone was ringing."
+  answer: "I was cooking when the phone rang."
+  th: "ฉันกำลังทำอาหารอยู่ตอนที่โทรศัพท์ดัง"
+  why: "เหตุการณ์สั้นที่แทรกเข้ามาใช้ ==past simple== ส่วนเรื่องที่กำลังทำอยู่ใช้ was + -ing"
+  status: approved
+- id: cefr-b1-w03-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: time-clauses-used-to
+  level: 2
+  wrong: "I use to play football every weekend when I was young."
+  answer: "I used to play football every weekend when I was young."
+  th: "ตอนเด็ก ๆ ฉันเคยเตะฟุตบอลทุกสุดสัปดาห์"
+  why: "เคยทำเป็นประจำในอดีตใช้ ==used to== มี d เสมอในประโยคบอกเล่า"
+  status: approved
+- id: cefr-b1-w03-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "while"
+  parts: ["I was waiting for the bus.", "I saw an old friend."]
+  answer: "While I was waiting for the bus, I saw an old friend."
+  accept: ["I saw an old friend while I was waiting for the bus."]
+  th: "ระหว่างที่รอรถเมล์ ฉันเจอเพื่อนเก่า"
+  why: "while ใช้กับเรื่องที่กำลังดำเนินอยู่ (was + -ing)"
+  status: approved
+- id: cefr-b1-w03-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "as soon as"
+  parts: ["I got home.", "I took a shower."]
+  answer: "As soon as I got home, I took a shower."
+  accept: ["I took a shower as soon as I got home."]
+  th: "พอถึงบ้านปุ๊บฉันก็อาบน้ำทันที"
+  why: "as soon as = ทันทีที่ เรื่องหนึ่งเกิดต่ออีกเรื่องแทบทันที"
+  status: approved
+- id: cefr-b1-w04-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: present-perfect-vs-past-simple
+  level: 2
+  wrong: "I have visited Japan last year."
+  answer: "I visited Japan last year."
+  th: "ปีที่แล้วฉันไปเที่ยวญี่ปุ่น"
+  why: "มีเวลาในอดีตที่ชัดเจน (last year) ใช้ ==past simple== ไม่ใช่ have + V3"
+  status: approved
+- id: cefr-b1-w04-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: for-since-already-yet
+  level: 2
+  wrong: "She has worked here since five years."
+  answer: "She has worked here for five years."
+  accept: ["She has been working here for five years."]
+  th: "เธอทำงานที่นี่มาห้าปีแล้ว"
+  why: "บอกระยะเวลาใช้ ==for== · บอกจุดเริ่มต้นใช้ since"
+  status: approved
+- id: cefr-b1-w04-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "since"
+  parts: ["I started this job in 2021.", "I still work here."]
+  answer: "I have worked here since 2021."
+  accept: ["I have had this job since 2021.", "I have been working here since 2021.", "I have done this job since 2021."]
+  th: "ฉันทำงานนี้มาตั้งแต่ปี 2021"
+  why: "เริ่มในอดีตแล้วยังทำอยู่ใช้ have + V3 + since + จุดเริ่มต้น"
+  status: approved
+- id: cefr-b1-w04-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "yet"
+  parts: ["I started the report this morning.", "It is not finished."]
+  answer: "I haven't finished the report yet."
+  accept: ["I started the report this morning but I haven't finished it yet.", "I started the report this morning, but I haven't finished yet."]
+  th: "ฉันยังเขียนรายงานไม่เสร็จ"
+  why: "yet ใช้ท้ายประโยคปฏิเสธของ present perfect แปลว่า ยัง"
+  status: approved
+- id: cefr-b1-w05-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: future-forms
+  level: 2
+  wrong: "If it will rain tomorrow, we will stay at home."
+  answer: "If it rains tomorrow, we will stay at home."
+  th: "ถ้าพรุ่งนี้ฝนตก เราจะอยู่บ้าน"
+  why: "หลัง if ใช้ ==present simple== แม้จะพูดถึงอนาคต"
+  status: approved
+- id: cefr-b1-w05-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: first-conditional-time-clauses
+  level: 2
+  wrong: "I'll call you when I will arrive."
+  answer: "I'll call you when I arrive."
+  th: "ถึงแล้วฉันจะโทรหานะ"
+  why: "หลัง when ที่หมายถึงอนาคตใช้ ==present simple== เหมือน if"
+  status: approved
+- id: cefr-b1-w05-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "unless"
+  parts: ["Leave now.", "Otherwise you will miss the train."]
+  answer: "You will miss the train unless you leave now."
+  accept: ["Unless you leave now, you will miss the train."]
+  th: "ถ้าไม่ออกตอนนี้ คุณจะตกรถไฟ"
+  why: "unless = ถ้าไม่ ตามด้วยประโยคบอกเล่า (ไม่ใช่ don't)"
+  status: approved
+- id: cefr-b1-w05-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "if"
+  parts: ["It may be sunny on Saturday.", "Then we will go to the beach."]
+  answer: "If it is sunny on Saturday, we will go to the beach."
+  accept: ["We will go to the beach if it is sunny on Saturday."]
+  th: "ถ้าวันเสาร์แดดดี เราจะไปทะเล"
+  why: "first conditional: if + present simple, will + กริยา"
+  status: approved
+- id: cefr-b1-w06-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: comparison
+  level: 2
+  wrong: "This hotel is much more better than the last one."
+  answer: "This hotel is much better than the last one."
+  th: "โรงแรมนี้ดีกว่าที่แล้วมาก"
+  why: "better เป็นขั้นกว่าอยู่แล้ว ==ไม่ต้องมี more== ใช้ much ขยายได้เลย"
+  status: approved
+- id: cefr-b1-w06-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: advice-suggestions
+  level: 2
+  wrong: "I suggest to take the early train."
+  answer: "I suggest taking the early train."
+  accept: ["I suggest that we take the early train.", "I suggest we take the early train."]
+  th: "ฉันแนะนำให้นั่งรถไฟเที่ยวเช้า"
+  why: "suggest ตามด้วย ==-ing== หรือ that + ประโยค ไม่ตามด้วย to"
+  status: approved
+- id: cefr-b1-w06-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "as"
+  parts: ["The new phone is expensive.", "The old phone was cheaper."]
+  answer: "The old phone was not as expensive as the new one."
+  accept: ["The old phone was not as expensive as the new phone.", "The new phone is not as cheap as the old one."]
+  th: "เครื่องเก่าไม่แพงเท่าเครื่องใหม่"
+  why: "not as + คำคุณศัพท์ + as = ไม่...เท่า"
+  status: approved
+- id: cefr-b1-w06-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "recommend"
+  parts: ["The fish soup here is excellent.", "You should try it."]
+  answer: "I recommend the fish soup here."
+  accept: ["I recommend trying the fish soup here.", "I recommend that you try the fish soup here.", "I recommend you try the fish soup here."]
+  th: "ฉันแนะนำซุปปลาของที่นี่"
+  why: "recommend ตามด้วยนาม -ing หรือ that + ประโยค"
+  status: approved
+- id: cefr-b1-w07-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: obligation-permission
+  level: 2
+  wrong: "Staff are not allowed use their phones during meetings."
+  answer: "Staff are not allowed to use their phones during meetings."
+  th: "พนักงานไม่ได้รับอนุญาตให้ใช้โทรศัพท์ระหว่างประชุม"
+  why: "be allowed ตามด้วย ==to + กริยา== เสมอ"
+  status: approved
+- id: cefr-b1-w07-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: passive-present-past
+  level: 2
+  wrong: "The office is clean every evening."
+  answer: "The office is cleaned every evening."
+  th: "ออฟฟิศถูกทำความสะอาดทุกเย็น"
+  why: "ออฟฟิศไม่ได้ทำเอง มีคนมาทำให้ ใช้ passive ==is cleaned=="
+  status: approved
+- id: cefr-b1-w07-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "by"
+  parts: ["The new logo looks great.", "Somchai designed it."]
+  answer: "The new logo was designed by Somchai and it looks great."
+  accept: ["The new logo was designed by Somchai and looks great.", "The new logo, which was designed by Somchai, looks great."]
+  th: "โลโก้ใหม่ออกแบบโดยสมชาย และดูดีมาก"
+  why: "passive ใช้ was + V3 แล้วบอกผู้ทำด้วย by"
+  status: approved
+- id: cefr-b1-w07-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "has to"
+  parts: ["The form is important.", "Everyone needs to sign it."]
+  answer: "Everyone has to sign the form."
+  accept: ["The form is important so everyone has to sign it.", "Everyone has to sign the form because it is important."]
+  th: "ทุกคนต้องเซ็นแบบฟอร์ม"
+  why: "has to = จำเป็นต้องทำ (กฎหรือหน้าที่) everyone ใช้ has"
+  status: approved
+- id: cefr-b1-w08-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: second-conditional
+  level: 2
+  wrong: "If I would have more time, I would learn Japanese."
+  answer: "If I had more time, I would learn Japanese."
+  th: "ถ้ามีเวลามากกว่านี้ ฉันจะเรียนภาษาญี่ปุ่น"
+  why: "สมมติเรื่องปัจจุบัน: if + ==past simple== ส่วนผลใช้ would"
+  status: approved
+- id: cefr-b1-w08-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: conditionals-review-wish
+  level: 2
+  wrong: "I wish I can speak French."
+  answer: "I wish I could speak French."
+  th: "อยากพูดภาษาฝรั่งเศสได้จัง"
+  why: "wish ถอยกริยาไปรูปอดีต can → ==could=="
+  status: approved
+- id: cefr-b1-w08-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "If"
+  parts: ["I don't have a car.", "I can't drive to work."]
+  answer: "If I had a car, I could drive to work."
+  accept: ["If I had a car, I would drive to work.", "I could drive to work if I had a car.", "I would drive to work if I had a car."]
+  th: "ถ้าฉันมีรถ ฉันจะขับไปทำงานได้"
+  why: "สมมติสิ่งที่ไม่จริงตอนนี้ใช้ if + past simple, would/could + กริยา"
+  status: approved
+- id: cefr-b1-w08-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "were"
+  parts: ["I think you should talk to your manager.", "That is my advice."]
+  answer: "If I were you, I would talk to your manager."
+  accept: ["If I were you, I'd talk to your manager."]
+  th: "ถ้าฉันเป็นคุณ ฉันจะคุยกับหัวหน้าของคุณ"
+  why: "ให้คำแนะนำด้วย If I were you ใช้ were กับ I ได้"
+  status: approved
+- id: cefr-b1-w09-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: reported-statements
+  level: 2
+  wrong: "She told that she was tired."
+  answer: "She said that she was tired."
+  accept: ["She said she was tired.", "She told me that she was tired.", "She told me she was tired."]
+  th: "เธอบอกว่าเธอเหนื่อย"
+  why: "tell ต้องมีคนตามหลังเสมอ ถ้าไม่บอกว่าบอกใครให้ใช้ ==said=="
+  status: approved
+- id: cefr-b1-w09-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: reported-questions-indirect
+  level: 2
+  wrong: "He asked me where did I live."
+  answer: "He asked me where I lived."
+  th: "เขาถามว่าฉันอยู่ที่ไหน"
+  why: "คำถามที่เล่าต่อเรียงแบบ ==ประโยคบอกเล่า== ไม่มี did"
+  status: approved
+- id: cefr-b1-w09-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "asked"
+  parts: ["My manager spoke to me.", "She said, \"Please send the report today.\""]
+  answer: "My manager asked me to send the report today."
+  accept: ["My manager asked me to send her the report today."]
+  th: "หัวหน้าขอให้ฉันส่งรายงานวันนี้"
+  why: "เล่าคำขอใช้ asked + คน + to + กริยา"
+  status: approved
+- id: cefr-b1-w09-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "told"
+  parts: ["Dao spoke to us.", "She said, \"The office will close early on Friday.\""]
+  answer: "Dao told us that the office would close early on Friday."
+  accept: ["Dao told us the office would close early on Friday.", "Dao told us that the office will close early on Friday.", "Dao told us the office will close early on Friday."]
+  th: "ดาวบอกพวกเราว่าวันศุกร์ออฟฟิศจะปิดเร็ว"
+  why: "told + คน + (that) + ประโยค · will มักถอยเป็น would"
+  status: approved
+- id: cefr-b1-w10-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: relative-clauses
+  level: 2
+  wrong: "The woman which lives next door is a doctor."
+  answer: "The woman who lives next door is a doctor."
+  accept: ["The woman that lives next door is a doctor."]
+  th: "ผู้หญิงที่อยู่บ้านข้าง ๆ เป็นหมอ"
+  why: "พูดถึงคนใช้ ==who== หรือ that · which ใช้กับสิ่งของ"
+  status: approved
+- id: cefr-b1-w10-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: linkers-contrast-reason-purpose
+  level: 2
+  wrong: "Although it was raining, but we went out."
+  answer: "Although it was raining, we went out."
+  accept: ["It was raining, but we went out."]
+  th: "แม้ฝนจะตก เราก็ออกไปข้างนอก"
+  why: "although กับ but ==ใช้คู่กันไม่ได้== เลือกใช้อย่างใดอย่างหนึ่ง"
+  status: approved
+- id: cefr-b1-w10-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "who"
+  parts: ["I have a colleague.", "She speaks four languages."]
+  answer: "I have a colleague who speaks four languages."
+  th: "ฉันมีเพื่อนร่วมงานที่พูดได้สี่ภาษา"
+  why: "who ใช้ขยายคน แทน she ในประโยคที่สอง"
+  status: approved
+- id: cefr-b1-w10-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "although"
+  parts: ["The hotel was expensive.", "We enjoyed our stay."]
+  answer: "Although the hotel was expensive, we enjoyed our stay."
+  accept: ["We enjoyed our stay although the hotel was expensive."]
+  th: "แม้โรงแรมจะแพง แต่เราก็พักอย่างมีความสุข"
+  why: "although = แม้ว่า ใช้กับสองเรื่องที่ขัดกัน"
+  status: approved
+- id: cefr-b1-w11-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: gerund-infinitive
+  level: 2
+  wrong: "I'm looking forward to meet you."
+  answer: "I'm looking forward to meeting you."
+  th: "รอคอยที่จะได้พบคุณ"
+  why: "to ใน look forward to เป็นบุพบท จึงตามด้วย ==-ing=="
+  status: approved
+- id: cefr-b1-w11-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: phrasal-verbs-polite-requests
+  level: 2
+  wrong: "Would you mind to close the window?"
+  answer: "Would you mind closing the window?"
+  th: "ช่วยปิดหน้าต่างหน่อยได้ไหม"
+  why: "would you mind ตามด้วย ==-ing== เสมอ"
+  status: approved
+- id: cefr-b1-w11-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "in order to"
+  parts: ["I'm writing this email.", "I want to ask about the course fees."]
+  answer: "I'm writing this email in order to ask about the course fees."
+  accept: ["I'm writing in order to ask about the course fees."]
+  th: "ฉันเขียนอีเมลนี้เพื่อสอบถามค่าเรียน"
+  why: "in order to + กริยา = เพื่อ (บอกจุดประสงค์ ฟังสุภาพ)"
+  status: approved
+- id: cefr-b1-w11-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Could you"
+  parts: ["I need the file.", "Please send it to me by Friday."]
+  answer: "Could you send me the file by Friday?"
+  accept: ["Could you send the file to me by Friday?", "Could you please send me the file by Friday?", "Could you please send the file to me by Friday?"]
+  th: "ช่วยส่งไฟล์ให้ฉันภายในวันศุกร์ได้ไหม"
+  why: "Could you + กริยา ใช้ขออย่างสุภาพแทนคำสั่ง"
+  status: approved
+- id: cefr-b1-w12-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: modals-deduction
+  level: 2
+  wrong: "She must be at home. Her car isn't there."
+  answer: "She can't be at home. Her car isn't there."
+  th: "เธอไม่น่าจะอยู่บ้านหรอก รถไม่อยู่"
+  why: "หลักฐานบอกว่าไม่ใช่แน่ ๆ ใช้ ==can't be== ส่วน must be ใช้เมื่อมั่นใจว่าใช่"
+  status: approved
+- id: cefr-b1-w12-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: review-b1
+  level: 2
+  wrong: "You're coming to the meeting, isn't it?"
+  answer: "You're coming to the meeting, aren't you?"
+  th: "คุณจะมาประชุมใช่ไหม"
+  why: "question tag ใช้กริยาช่วยและประธานเดียวกับประโยค ==aren't you=="
+  status: approved
+- id: cefr-b1-w12-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "must"
+  parts: ["The lights are off.", "I'm sure they are out."]
+  answer: "The lights are off, so they must be out."
+  accept: ["They must be out because the lights are off."]
+  th: "ไฟปิดอยู่ พวกเขาคงไม่อยู่บ้าน"
+  why: "must be ใช้คาดเดาเมื่อมีหลักฐานและค่อนข้างมั่นใจ"
+  status: approved
+- id: cefr-b1-w12-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "because"
+  parts: ["He might be late.", "There is a lot of traffic."]
+  answer: "He might be late because there is a lot of traffic."
+  th: "เขาอาจจะมาสายเพราะรถติดมาก"
+  why: "might = อาจจะ (ไม่แน่ใจ) แล้วต่อด้วยเหตุผลหลัง because"
+  status: approved

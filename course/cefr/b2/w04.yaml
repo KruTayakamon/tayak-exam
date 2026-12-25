@@ -163,7 +163,7 @@ sessions:
         - {th: "มีข้อเสนอแนะ", any: ["it is recommended that", "it is therefore recommended", "recommended"], min: 1}
         - {th: "ไม่ใช้ I / we มากเกินไป", re: "^(?![\\s\\S]*(\\b(i|we)\\b[\\s\\S]*){3})", min: 1}
       phrases: ["Usage was significantly higher than expected", "compared with an original estimate of", "Feedback collected from 300 users indicates", "It is therefore recommended that"]
-    practice: [cefr-b2-w04-042]
+    practice: [cefr-b2-w04-042, cefr-b2-w04-061, cefr-b2-w04-062, cefr-b2-w04-063, cefr-b2-w04-064]
   - day: 6
     type: mock
     skill: mix

@@ -162,7 +162,7 @@ sessions:
         - {th: "ใช้ not as ... as", re: "\\b(isn't|aren't|is not|are not|not)\\s+as\\s+\\w+\\s+as\\b", min: 1}
         - {th: "บอกเหตุผลด้วย because", re: "\\bbecause\\b", min: 1}
       phrases: ["much bigger than", "more popular with", "isn't as clean as", "quieter and more comfortable"]
-    practice: [cefr-a2-w10-042]
+    practice: [cefr-a2-w10-042, cefr-a2-w10-061, cefr-a2-w10-062, cefr-a2-w10-063, cefr-a2-w10-064]
   - day: 6
     type: mock
     skill: mix

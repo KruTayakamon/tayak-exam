@@ -163,7 +163,7 @@ sessions:
         - {th: "พูดถึงปัญหาตรงไปตรงมา", any: ["however", "challenges", "incurred", "unexpected", "exceeded"], min: 2}
         - {th: "ไม่ใช้กริยาวลีภาษาพูด", re: "^(?![\\s\\S]*\\b(sort out|find out|put off|get rid of|look into|figure out|come up with)\\b)", min: 1}
       phrases: ["a year of considerable achievement", "tempered by some genuine challenges", "has met with remarkable success", "over 70% of participants"]
-    practice: [cefr-c2-w08-042]
+    practice: [cefr-c2-w08-042, cefr-c2-w08-061, cefr-c2-w08-062, cefr-c2-w08-063, cefr-c2-w08-064]
   - day: 6
     type: mock
     skill: mix

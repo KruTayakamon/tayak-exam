@@ -163,7 +163,7 @@ sessions:
         - {th: "ใช้ hedging อย่างน้อย 3 แบบ", any: ["appears to", "arguably", "may", "might", "tend to", "it would be fairer to say", "somewhat", "likely"], min: 3}
         - {th: "เงื่อนไขระดับสูง (Were ... to / Should ...)", re: "\\b(were\\s+\\w+\\s+to|should\\s+\\w+\\s+\\w+,|had\\s+\\w+\\s+\\w+,)\\b", min: 1}
       phrases: ["appears to support this", "were somewhat less likely to", "the link is arguably more tenuous than the headlines suggest", "it would be fairer to say"]
-    practice: [cefr-c1-w06-042]
+    practice: [cefr-c1-w06-042, cefr-c1-w06-061, cefr-c1-w06-062, cefr-c1-w06-063, cefr-c1-w06-064]
   - day: 6
     type: mock
     skill: mix

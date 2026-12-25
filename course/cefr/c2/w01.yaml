@@ -163,7 +163,7 @@ sessions:
         - {th: "ใช้ modal บอกความหมายแฝงอย่างน้อย 2 จุด", any: ["may well", "may be", "might", "shall", "would", "could", "i'd suggest"], min: 2}
         - {th: "บอกว่าทำไมความต่างสำคัญ", any: ["this distinction matters", "matters because", "admittedly", "whereas", "by contrast"], min: 2}
       phrases: ["strictly speaking they point in opposite directions", "Confidence denotes a belief", "arrogance, by contrast, refers to", "remains open to correction"]
-    practice: [cefr-c2-w01-042]
+    practice: [cefr-c2-w01-042, cefr-c2-w01-061, cefr-c2-w01-062, cefr-c2-w01-063, cefr-c2-w01-064]
   - day: 6
     type: mock
     skill: mix

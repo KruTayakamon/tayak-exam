@@ -162,7 +162,7 @@ sessions:
         - {th: "สุภาพด้วย please และ thank you", any: ["please", "thank you", "thanks"], min: 2}
         - {th: "ไม่ใช้ I want", re: "^(?![\\s\\S]*\\bi want\\b)", min: 1}
       phrases: ["could I have", "Not too spicy, please", "How much is that altogether?", "have a nice day"]
-    practice: [cefr-a2-w05-042]
+    practice: [cefr-a2-w05-042, cefr-a2-w05-061, cefr-a2-w05-062, cefr-a2-w05-063, cefr-a2-w05-064]
   - day: 6
     type: mock
     skill: mix

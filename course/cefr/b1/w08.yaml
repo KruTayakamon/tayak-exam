@@ -164,7 +164,7 @@ sessions:
         - {th: "บอกเหตุผลด้วย because / since", any: ["because", "since"], min: 1}
         - {th: "บอกผลด้วย As a result / so", any: ["as a result", "so"], min: 1}
       phrases: ["rather than spend it in one day", "because I hate owing money", "since it could help me", "I wish it were real"]
-    practice: [cefr-b1-w08-042]
+    practice: [cefr-b1-w08-042, cefr-b1-w08-061, cefr-b1-w08-062, cefr-b1-w08-063, cefr-b1-w08-064]
   - day: 6
     type: mock
     skill: mix

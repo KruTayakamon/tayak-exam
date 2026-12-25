@@ -163,7 +163,7 @@ sessions:
         - {th: "participle clause", any: ["wishing", "having", "those on", "anyone wishing"], min: 1}
         - {th: "มีข้อยกเว้นและเหตุผล", any: ["excluded", "except", "exception", "exceptional", "unless", "the main reason", "the main purpose", "because"], min: 2}
       phrases: ["which was introduced last year", "It applies to all permanent staff", "Anyone wishing to take time off must first", "Having chosen suitable dates"]
-    practice: [cefr-b2-w08-042]
+    practice: [cefr-b2-w08-042, cefr-b2-w08-061, cefr-b2-w08-062, cefr-b2-w08-063, cefr-b2-w08-064]
   - day: 6
     type: mock
     skill: mix

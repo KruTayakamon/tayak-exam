@@ -163,7 +163,7 @@ sessions:
         - {th: "ใช้ศัพท์ของสัปดาห์", any: ["proficient", "resilient", "impartial", "insightful"], min: 2}
         - {th: "ตอบคำถามต่อเนื่องครบ", any: ["what stops", "as for who should pay", "should pay", "provided that"], min: 2}
       phrases: ["My answer, put simply, is that", "took up English at sixty-two", "proficient enough to", "To put it another way"]
-    practice: [cefr-c1-w11-042]
+    practice: [cefr-c1-w11-042, cefr-c1-w11-061, cefr-c1-w11-062, cefr-c1-w11-063, cefr-c1-w11-064]
   - day: 6
     type: mock
     skill: mix

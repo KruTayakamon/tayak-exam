@@ -163,7 +163,7 @@ sessions:
         - {th: "มีข้อเท็จจริงชัดเจน (ครั้ง วัน เวลา)", re: "\\b(\\d+|once|twice|three times|four times|monday|tuesday|wednesday|thursday|friday|saturday|sunday|last week|last month)\\b", min: 2}
         - {th: "มีข้อเสนอที่สุภาพ", any: ["i would be grateful if you could", "i would appreciate", "could you please"], min: 1}
       phrases: ["I am writing to express my concern about", "over the past month", "the repairs must have been temporary", "I would be grateful if you could"]
-    practice: [cefr-b2-w06-042]
+    practice: [cefr-b2-w06-042, cefr-b2-w06-061, cefr-b2-w06-062, cefr-b2-w06-063, cefr-b2-w06-064]
   - day: 6
     type: mock
     skill: mix

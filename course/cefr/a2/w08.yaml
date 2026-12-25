@@ -161,7 +161,7 @@ sessions:
         - {th: "มี didn't + กริยารูปเดิม", re: "\\bdidn'?t\\s+\\w+", min: 1}
         - {th: "เล่าเรียงลำดับด้วย so / then / in the end", any: ["so", "then", "in the end", "after that", "finally"], min: 2}
       phrases: ["on my way to work", "I didn't notice until", "so I borrowed a phone", "to say thank you"]
-    practice: [cefr-a2-w08-042]
+    practice: [cefr-a2-w08-042, cefr-a2-w08-061, cefr-a2-w08-062, cefr-a2-w08-063, cefr-a2-w08-064]
   - day: 6
     type: mock
     skill: mix

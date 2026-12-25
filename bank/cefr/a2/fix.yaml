@@ -1,0 +1,565 @@
+# คอร์ส a2 · ข้อแก้ประโยค (mode fix) และรวมประโยค (mode join) สัปดาห์ละ 4 ข้อ · สร้างจาก tools/fix_src/a2.txt ห้ามแก้ไฟล์นี้ตรง
+- id: cefr-a2-w01-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: be-present
+  level: 2
+  wrong: "My sister are a nurse in Chiang Mai."
+  answer: "My sister is a nurse in Chiang Mai."
+  th: "พี่สาวของฉันเป็นพยาบาลที่เชียงใหม่"
+  why: "ประธานเป็นคนเดียว (my sister = she) ใช้ ==is== ไม่ใช่ are"
+  status: approved
+- id: cefr-a2-w01-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: possessives-have
+  level: 2
+  wrong: "He have two children and a dog."
+  answer: "He has two children and a dog."
+  th: "เขามีลูกสองคนกับหมาหนึ่งตัว"
+  why: "he she it ใช้ ==has== ส่วน I you we they ใช้ have"
+  status: approved
+- id: cefr-a2-w01-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "and"
+  parts: ["My name is Ploy.", "I am from Lampang."]
+  answer: "My name is Ploy and I am from Lampang."
+  th: "ฉันชื่อพลอยและมาจากลำปาง"
+  why: "and เชื่อมสองเรื่องที่ไปทางเดียวกัน ไม่ต้องแยกเป็นสองประโยค"
+  status: approved
+- id: cefr-a2-w01-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "but"
+  parts: ["My brother is tall.", "I am short."]
+  answer: "My brother is tall but I am short."
+  th: "พี่ชายของฉันตัวสูง แต่ฉันตัวเตี้ย"
+  why: "but เชื่อมสองเรื่องที่ตรงข้ามกัน เช่น สูง กับ เตี้ย"
+  status: approved
+- id: cefr-a2-w02-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: articles-plurals
+  level: 2
+  wrong: "I work in a office near the station."
+  answer: "I work in an office near the station."
+  th: "ฉันทำงานในออฟฟิศใกล้สถานี"
+  why: "office ขึ้นต้นด้วยเสียงสระ ใช้ ==an== ไม่ใช่ a"
+  status: approved
+- id: cefr-a2-w02-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: there-is-place
+  level: 2
+  wrong: "There is three chairs in the meeting room."
+  answer: "There are three chairs in the meeting room."
+  th: "ในห้องประชุมมีเก้าอี้สามตัว"
+  why: "ของหลายชิ้น (three chairs) ใช้ ==there are=="
+  status: approved
+- id: cefr-a2-w02-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "and"
+  parts: ["There is a desk in my room.", "There is a lamp on the desk."]
+  answer: "There is a desk in my room and there is a lamp on the desk."
+  accept: ["There is a desk in my room and a lamp on the desk."]
+  th: "ในห้องของฉันมีโต๊ะ และมีโคมไฟอยู่บนโต๊ะ"
+  why: "and เชื่อมสองเรื่องที่ไปด้วยกัน ละ there is ตัวที่สองได้ด้วย"
+  status: approved
+- id: cefr-a2-w02-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "but"
+  parts: ["Our office is small.", "It is very bright."]
+  answer: "Our office is small but it is very bright."
+  accept: ["Our office is small but very bright."]
+  th: "ออฟฟิศของเราเล็ก แต่สว่างมาก"
+  why: "เล็ก กับ สว่าง เป็นข้อเสียกับข้อดี ใช้ but เชื่อม"
+  status: approved
+- id: cefr-a2-w03-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: present-simple
+  level: 2
+  wrong: "She go to work by bus every day."
+  answer: "She goes to work by bus every day."
+  th: "เธอไปทำงานด้วยรถเมล์ทุกวัน"
+  why: "he she it ทำเป็นประจำ กริยาเติม ==-s/-es== เช่น go → goes"
+  status: approved
+- id: cefr-a2-w03-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: present-simple-questions
+  level: 2
+  wrong: "My father don't drink coffee."
+  answer: "My father doesn't drink coffee."
+  th: "พ่อของฉันไม่ดื่มกาแฟ"
+  why: "ประธานคนเดียว (my father = he) ปฏิเสธด้วย ==doesn't=="
+  status: approved
+- id: cefr-a2-w03-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "because"
+  parts: ["I get up at five.", "I start work at seven."]
+  answer: "I get up at five because I start work at seven."
+  th: "ฉันตื่นตีห้าเพราะเริ่มงานเจ็ดโมง"
+  why: "because ตามด้วยเหตุผล ตื่นเช้าเพราะต้องเริ่มงานเร็ว"
+  status: approved
+- id: cefr-a2-w03-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "so"
+  parts: ["The bus is always late.", "I usually walk."]
+  answer: "The bus is always late so I usually walk."
+  th: "รถเมล์มาสายตลอด ฉันเลยเดินไปเป็นส่วนใหญ่"
+  why: "so ตามด้วยผลที่เกิดขึ้น รถสาย เลยเดิน"
+  status: approved
+- id: cefr-a2-w04-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: time-prepositions-wh
+  level: 2
+  wrong: "The meeting is on 9 o'clock."
+  answer: "The meeting is at 9 o'clock."
+  accept: ["The meeting is at nine o'clock."]
+  th: "ประชุมตอนเก้าโมง"
+  why: "เวลาตามนาฬิกาใช้ ==at== · วันใช้ on · เดือนและปีใช้ in"
+  status: approved
+- id: cefr-a2-w04-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: can-imperatives
+  level: 2
+  wrong: "I can to speak a little English."
+  answer: "I can speak a little English."
+  th: "ฉันพูดภาษาอังกฤษได้นิดหน่อย"
+  why: "หลัง can ใช้ ==กริยารูปเดิม== ไม่มี to"
+  status: approved
+- id: cefr-a2-w04-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "but"
+  parts: ["I can swim.", "I can't ride a bike."]
+  answer: "I can swim but I can't ride a bike."
+  th: "ฉันว่ายน้ำได้ แต่ขี่จักรยานไม่เป็น"
+  why: "ทำได้ กับ ทำไม่ได้ ตรงข้ามกัน เชื่อมด้วย but"
+  status: approved
+- id: cefr-a2-w04-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "or"
+  parts: ["Do you want to meet on Monday?", "Do you want to meet on Tuesday?"]
+  answer: "Do you want to meet on Monday or Tuesday?"
+  accept: ["Do you want to meet on Monday or on Tuesday?"]
+  th: "คุณอยากเจอกันวันจันทร์หรือวันอังคาร"
+  why: "or ใช้ให้เลือก ไม่ต้องพูดส่วนที่ซ้ำสองรอบ"
+  status: approved
+- id: cefr-a2-w05-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: countable-some-any
+  level: 2
+  wrong: "How many milk do you need?"
+  answer: "How much milk do you need?"
+  th: "คุณต้องการนมเท่าไร"
+  why: "milk นับเป็นชิ้นไม่ได้ ใช้ ==how much=="
+  status: approved
+- id: cefr-a2-w05-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: how-much-would-like
+  level: 2
+  wrong: "I'd like two breads, please."
+  answer: "I'd like two pieces of bread, please."
+  accept: ["I'd like two loaves of bread, please.", "I'd like two bread rolls, please."]
+  th: "ขอขนมปังสองชิ้นหน่อย"
+  why: "bread นับไม่ได้ ไม่เติม s ให้บอกเป็น ==two pieces of bread=="
+  status: approved
+- id: cefr-a2-w05-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "and"
+  parts: ["I'd like a coffee.", "I'd like a piece of cake."]
+  answer: "I'd like a coffee and a piece of cake."
+  th: "ขอกาแฟหนึ่งแก้วกับเค้กหนึ่งชิ้น"
+  why: "สั่งสองอย่าง พูด I'd like ครั้งเดียวแล้วเชื่อมด้วย and"
+  status: approved
+- id: cefr-a2-w05-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "but"
+  parts: ["We have some rice.", "We don't have any eggs."]
+  answer: "We have some rice but we don't have any eggs."
+  th: "เรามีข้าวอยู่บ้าง แต่ไม่มีไข่เลย"
+  why: "ประโยคบอกเล่าใช้ some · ประโยคปฏิเสธใช้ any"
+  status: approved
+- id: cefr-a2-w06-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: present-continuous
+  level: 2
+  wrong: "Look! The baby sleep now."
+  answer: "Look! The baby is sleeping now."
+  accept: ["Look! The baby is sleeping."]
+  th: "ดูสิ ลูกกำลังหลับอยู่"
+  why: "กำลังทำอยู่ตอนนี้ใช้ ==is + -ing=="
+  status: approved
+- id: cefr-a2-w06-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: present-simple-vs-continuous-basic
+  level: 2
+  wrong: "Tom is usually walking to work."
+  answer: "Tom usually walks to work."
+  th: "ทอมเดินไปทำงานเป็นประจำ"
+  why: "usually บอกว่าทำเป็นประจำ ใช้ ==present simple== ไม่ใช่ -ing"
+  status: approved
+- id: cefr-a2-w06-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "but"
+  parts: ["I usually drive to work.", "Today I am taking the train."]
+  answer: "I usually drive to work but today I am taking the train."
+  th: "ปกติฉันขับรถไปทำงาน แต่วันนี้นั่งรถไฟ"
+  why: "ประจำใช้ present simple · วันนี้ที่ต่างจากปกติใช้ am + -ing"
+  status: approved
+- id: cefr-a2-w06-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "because"
+  parts: ["Nok is staying at home today.", "She is not feeling well."]
+  answer: "Nok is staying at home today because she is not feeling well."
+  th: "วันนี้นกอยู่บ้านเพราะรู้สึกไม่สบาย"
+  why: "because ตามด้วยเหตุผลว่าทำไมนกอยู่บ้าน"
+  status: approved
+- id: cefr-a2-w07-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: was-were
+  level: 2
+  wrong: "We was at the beach last weekend."
+  answer: "We were at the beach last weekend."
+  th: "สุดสัปดาห์ที่แล้วเราอยู่ที่ชายหาด"
+  why: "we you they ในอดีตใช้ ==were== ส่วน I he she it ใช้ was"
+  status: approved
+- id: cefr-a2-w07-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: past-simple-regular
+  level: 2
+  wrong: "I watch a film yesterday evening."
+  answer: "I watched a film yesterday evening."
+  th: "เมื่อวานตอนเย็นฉันดูหนัง"
+  why: "yesterday บอกว่าเป็นอดีต กริยาเติม ==-ed=="
+  status: approved
+- id: cefr-a2-w07-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "and"
+  parts: ["I cleaned the house.", "I cooked dinner."]
+  answer: "I cleaned the house and cooked dinner."
+  accept: ["I cleaned the house and I cooked dinner."]
+  th: "ฉันทำความสะอาดบ้านและทำอาหารเย็น"
+  why: "ประธานเดียวกัน ละ I ตัวที่สองได้"
+  status: approved
+- id: cefr-a2-w07-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "so"
+  parts: ["It was very hot yesterday.", "We stayed inside."]
+  answer: "It was very hot yesterday so we stayed inside."
+  th: "เมื่อวานร้อนมาก เราเลยอยู่ในบ้าน"
+  why: "so ตามด้วยผล ร้อน เลยอยู่ในบ้าน"
+  status: approved
+- id: cefr-a2-w08-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: past-simple-irregular
+  level: 2
+  wrong: "Last year we goed to Japan."
+  answer: "Last year we went to Japan."
+  th: "ปีที่แล้วเราไปญี่ปุ่น"
+  why: "go เป็นกริยาไม่ปกติ อดีตคือ ==went== ไม่ใช่ goed"
+  status: approved
+- id: cefr-a2-w08-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: past-simple-neg-questions
+  level: 2
+  wrong: "I didn't saw him at the party."
+  answer: "I didn't see him at the party."
+  th: "ฉันไม่เห็นเขาที่งานปาร์ตี้"
+  why: "หลัง didn't ใช้ ==กริยารูปเดิม== เพราะ did บอกอดีตไปแล้ว"
+  status: approved
+- id: cefr-a2-w08-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "because"
+  parts: ["I didn't go to work.", "I had a headache."]
+  answer: "I didn't go to work because I had a headache."
+  th: "ฉันไม่ได้ไปทำงานเพราะปวดหัว"
+  why: "because ตามด้วยเหตุผล ปวดหัวเลยไม่ไปทำงาน"
+  status: approved
+- id: cefr-a2-w08-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "but"
+  parts: ["We waited for an hour.", "The bus didn't come."]
+  answer: "We waited for an hour but the bus didn't come."
+  th: "เรารอเป็นชั่วโมง แต่รถเมล์ไม่มา"
+  why: "รอแล้วแต่ไม่ได้ผล ใช้ but เชื่อม"
+  status: approved
+- id: cefr-a2-w09-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: going-to
+  level: 2
+  wrong: "I going to visit my parents this weekend."
+  answer: "I am going to visit my parents this weekend."
+  th: "สุดสัปดาห์นี้ฉันจะไปเยี่ยมพ่อแม่"
+  why: "ต้องมี ==am/is/are== ก่อน going to เสมอ"
+  status: approved
+- id: cefr-a2-w09-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: will-future-arrangements
+  level: 2
+  wrong: "Don't worry, I will to help you."
+  answer: "Don't worry, I will help you."
+  th: "ไม่ต้องห่วง ฉันจะช่วยคุณเอง"
+  why: "หลัง will ใช้กริยารูปเดิม ==ไม่มี to=="
+  status: approved
+- id: cefr-a2-w09-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "so"
+  parts: ["It's going to rain.", "Take an umbrella."]
+  answer: "It's going to rain so take an umbrella."
+  th: "ฝนกำลังจะตก พกร่มไปด้วยนะ"
+  why: "so ตามด้วยสิ่งที่ควรทำเพราะเหตุนั้น"
+  status: approved
+- id: cefr-a2-w09-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "or"
+  parts: ["We can meet at the café.", "We can meet at my office."]
+  answer: "We can meet at the café or at my office."
+  accept: ["We can meet at the café or my office.", "We can meet at the cafe or at my office.", "We can meet at the cafe or my office."]
+  th: "เราเจอกันที่ร้านกาแฟหรือที่ออฟฟิศของฉันก็ได้"
+  why: "or ใช้ให้เลือก พูด We can meet ครั้งเดียวพอ"
+  status: approved
+- id: cefr-a2-w10-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: comparatives
+  level: 2
+  wrong: "My new phone is more cheap than my old one."
+  answer: "My new phone is cheaper than my old one."
+  th: "โทรศัพท์เครื่องใหม่ถูกกว่าเครื่องเก่า"
+  why: "คำสั้นพยางค์เดียวเติม ==-er== ไม่ใช้ more"
+  status: approved
+- id: cefr-a2-w10-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: superlatives-as-as
+  level: 2
+  wrong: "This is the most good restaurant in town."
+  answer: "This is the best restaurant in town."
+  th: "ร้านนี้เป็นร้านอาหารที่ดีที่สุดในเมือง"
+  why: "good เป็นคำพิเศษ good → better → ==the best=="
+  status: approved
+- id: cefr-a2-w10-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "than"
+  parts: ["My sister is 30.", "I am 25."]
+  answer: "My sister is older than me."
+  accept: ["My sister is older than I am.", "My sister is five years older than me.", "My sister is five years older than I am."]
+  th: "พี่สาวของฉันอายุมากกว่าฉัน"
+  why: "เปรียบเทียบสองคนใช้ ==-er + than=="
+  status: approved
+- id: cefr-a2-w10-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "as"
+  parts: ["My bag is heavy.", "Your bag is heavy too."]
+  answer: "My bag is as heavy as your bag."
+  accept: ["My bag is as heavy as yours."]
+  th: "กระเป๋าของฉันหนักพอ ๆ กับของคุณ"
+  why: "เท่ากันใช้ ==as + คำคุณศัพท์ + as=="
+  status: approved
+- id: cefr-a2-w11-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: should
+  level: 2
+  wrong: "You should to drink more water."
+  answer: "You should drink more water."
+  th: "คุณควรดื่มน้ำมากขึ้น"
+  why: "หลัง should ใช้กริยารูปเดิม ==ไม่มี to=="
+  status: approved
+- id: cefr-a2-w11-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: must-have-to
+  level: 2
+  wrong: "You don't have to smoke here. It's against the rules."
+  answer: "You mustn't smoke here. It's against the rules."
+  accept: ["You can't smoke here. It's against the rules."]
+  th: "ห้ามสูบบุหรี่ที่นี่ ผิดกฎ"
+  why: "ห้ามทำใช้ ==mustn't== ส่วน don't have to แปลว่าไม่จำเป็นต้องทำ"
+  status: approved
+- id: cefr-a2-w11-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "because"
+  parts: ["You should go to bed early.", "You have an exam tomorrow."]
+  answer: "You should go to bed early because you have an exam tomorrow."
+  th: "คุณควรเข้านอนเร็ว เพราะพรุ่งนี้มีสอบ"
+  why: "because ตามด้วยเหตุผลของคำแนะนำ"
+  status: approved
+- id: cefr-a2-w11-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "but"
+  parts: ["You don't have to come.", "You can join us if you want."]
+  answer: "You don't have to come but you can join us if you want."
+  th: "คุณไม่จำเป็นต้องมาก็ได้ แต่ถ้าอยากมาร่วมก็มาได้"
+  why: "don't have to = ไม่บังคับ แล้วใช้ but บอกว่ามาได้ถ้าอยากมา"
+  status: approved
+- id: cefr-a2-w12-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: linkers-basic
+  level: 2
+  wrong: "Please call I when you arrive."
+  answer: "Please call me when you arrive."
+  th: "ถึงแล้วโทรหาฉันด้วยนะ"
+  why: "หลังกริยาใช้สรรพนามแบบกรรม I → ==me=="
+  status: approved
+- id: cefr-a2-w12-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: review-a2
+  level: 2
+  wrong: "I like Tom and I often help he."
+  answer: "I like Tom and I often help him."
+  th: "ฉันชอบทอม และช่วยเขาบ่อย ๆ"
+  why: "ทำหน้าที่เป็นกรรม he → ==him=="
+  status: approved
+- id: cefr-a2-w12-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "then"
+  parts: ["First I had breakfast.", "I went to work."]
+  answer: "First I had breakfast, then I went to work."
+  accept: ["First I had breakfast and then I went to work.", "I had breakfast and then I went to work.", "First I had breakfast and then went to work."]
+  th: "ฉันกินข้าวเช้าก่อน แล้วค่อยไปทำงาน"
+  why: "then บอกว่าเกิดอะไรต่อจากนั้น ใช้เล่าเรื่องตามลำดับ"
+  status: approved
+- id: cefr-a2-w12-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "so"
+  parts: ["My car broke down.", "I took a taxi."]
+  answer: "My car broke down so I took a taxi."
+  th: "รถของฉันเสีย ฉันเลยนั่งแท็กซี่"
+  why: "so ตามด้วยผล รถเสีย เลยนั่งแท็กซี่"
+  status: approved

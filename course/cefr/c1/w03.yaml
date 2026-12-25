@@ -162,7 +162,7 @@ sessions:
         - {th: "ยอมรับข้อกังวลก่อนตอบ", any: ["i do understand", "i appreciate", "i realise", "i realize", "i know that", "however"], min: 2}
         - {th: "จบด้วยคำขอชัดเจน", any: ["what i'm asking for", "i'm asking", "i would ask", "approve", "vote", "budget"], min: 1}
       phrases: ["What I'd like to propose this evening is", "The real problem in our community isn't", "What this project would do is", "a reason"]
-    practice: [cefr-c1-w03-042]
+    practice: [cefr-c1-w03-042, cefr-c1-w03-061, cefr-c1-w03-062, cefr-c1-w03-063, cefr-c1-w03-064]
   - day: 6
     type: mock
     skill: mix

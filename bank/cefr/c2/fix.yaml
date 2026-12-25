@@ -1,0 +1,582 @@
+# คอร์ส c2 · ข้อแก้ประโยค (mode fix) และรวมประโยค (mode join) สัปดาห์ละ 4 ข้อ · สร้างจาก tools/fix_src/c2.txt ห้ามแก้ไฟล์นี้ตรง
+- id: cefr-c2-w01-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: modality-nuance
+  level: 2
+  wrong: "She would always to complain about the coffee."
+  answer: "She would always complain about the coffee."
+  th: "เธอชอบบ่นเรื่องกาแฟอยู่เรื่อย"
+  why: "would + always บอกนิสัยในอดีต ตามด้วย ==กริยารูปเดิม== ไม่มี to"
+  status: approved
+- id: cefr-c2-w01-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: time-reference-advanced
+  level: 2
+  wrong: "I knew she will be late, so I brought a book."
+  answer: "I knew she would be late, so I brought a book."
+  th: "ฉันรู้อยู่แล้วว่าเธอจะมาสาย เลยพกหนังสือมาด้วย"
+  why: "อนาคตที่มองจากอดีต (future in the past) ใช้ ==would=="
+  status: approved
+- id: cefr-c2-w01-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "may well"
+  parts: ["It is possible that the meeting will be cancelled.", "That is quite likely."]
+  answer: "The meeting may well be cancelled."
+  th: "ประชุมค่อนข้างมีโอกาสถูกยกเลิก"
+  why: "may well = ค่อนข้างเป็นไปได้ หนักแน่นกว่า may เฉย ๆ"
+  status: approved
+- id: cefr-c2-w01-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "might as well"
+  parts: ["The last bus has gone.", "There is no reason not to walk."]
+  answer: "The last bus has gone, so we might as well walk."
+  accept: ["We might as well walk because the last bus has gone.", "We might as well walk, since the last bus has gone."]
+  th: "รถเมล์เที่ยวสุดท้ายไปแล้ว เดินไปเลยดีกว่า"
+  why: "might as well = ทำแบบนี้ก็ไม่เสียอะไร เพราะไม่มีทางเลือกที่ดีกว่า"
+  status: approved
+- id: cefr-c2-w02-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: inversion-full
+  level: 2
+  wrong: "Only after the results were published the board admitted the error."
+  answer: "Only after the results were published did the board admit the error."
+  th: "หลังผลถูกเผยแพร่แล้วเท่านั้น คณะกรรมการถึงยอมรับข้อผิดพลาด"
+  why: "Only after + ประโยค แล้วส่วนหลังต้อง ==สลับกริยาช่วย== (did the board admit)"
+  status: approved
+- id: cefr-c2-w02-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: information-structure
+  level: 2
+  wrong: "So successful the campaign was that it ran for another year."
+  answer: "So successful was the campaign that it ran for another year."
+  th: "แคมเปญประสบความสำเร็จมากจนได้ทำต่ออีกปี"
+  why: "So + คำคุณศัพท์ ขึ้นต้น ต้อง ==สลับกริยากับประธาน== (was the campaign)"
+  status: approved
+- id: cefr-c2-w02-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Little"
+  parts: ["She didn't realise it.", "Her life was about to change."]
+  answer: "Little did she realise that her life was about to change."
+  accept: ["Little did she realise her life was about to change.", "Little did she realize that her life was about to change.", "Little did she realize her life was about to change."]
+  th: "เธอไม่รู้เลยว่าชีวิตกำลังจะเปลี่ยน"
+  why: "Little did + ประธาน + กริยา = ไม่รู้ตัวเลยสักนิด ใช้เล่าเรื่องให้มีน้ำหนัก"
+  status: approved
+- id: cefr-c2-w02-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Such"
+  parts: ["The demand was very high.", "The shop ran out of stock in an hour."]
+  answer: "Such was the demand that the shop ran out of stock in an hour."
+  accept: ["Such was the demand that the shop ran out of stock within an hour."]
+  th: "ความต้องการสูงจนร้านของหมดภายในชั่วโมงเดียว"
+  why: "Such was + นาม + that ... ใช้เน้นว่ามากจนเกิดผลบางอย่าง"
+  status: approved
+- id: cefr-c2-w03-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: subjunctive-fixed
+  level: 2
+  wrong: "Come what will, we will finish this project."
+  answer: "Come what may, we will finish this project."
+  th: "ไม่ว่าจะเกิดอะไรขึ้น เราจะทำโครงการนี้ให้เสร็จ"
+  why: "สำนวนตายตัวคือ ==come what may== เปลี่ยนคำไม่ได้"
+  status: approved
+- id: cefr-c2-w03-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: conditionals-implied
+  level: 2
+  wrong: "If it was not for your support, I would have given up."
+  answer: "Had it not been for your support, I would have given up."
+  accept: ["If it had not been for your support, I would have given up."]
+  th: "ถ้าไม่ได้คุณสนับสนุน ฉันคงยอมแพ้ไปแล้ว"
+  why: "ผลเป็นอดีต (would have given up) ส่วนเงื่อนไขต้องใช้ ==had not been=="
+  status: approved
+- id: cefr-c2-w03-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "in the event"
+  parts: ["There may be a fire.", "Use the stairs, not the lift."]
+  answer: "In the event of a fire, use the stairs, not the lift."
+  accept: ["In the event that there is a fire, use the stairs, not the lift.", "In the event of a fire, use the stairs rather than the lift.", "In the event that there is a fire, use the stairs rather than the lift."]
+  th: "หากเกิดไฟไหม้ ให้ใช้บันได ไม่ใช่ลิฟต์"
+  why: "in the event of + นาม หรือ in the event that + ประโยค = หากเกิด แบบทางการ"
+  status: approved
+- id: cefr-c2-w03-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "on condition that"
+  parts: ["We will sign the contract.", "You must deliver by March."]
+  answer: "We will sign the contract on condition that you deliver by March."
+  accept: ["On condition that you deliver by March, we will sign the contract."]
+  th: "เราจะเซ็นสัญญา โดยมีเงื่อนไขว่าคุณต้องส่งของภายในเดือนมีนาคม"
+  why: "on condition that + present simple ใช้ตั้งเงื่อนไขในการเจรจา"
+  status: approved
+- id: cefr-c2-w04-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: noun-phrase-complex
+  level: 2
+  wrong: "Weather permitted, we will eat outside."
+  answer: "Weather permitting, we will eat outside."
+  th: "ถ้าอากาศเป็นใจ เราจะกินข้าวกลางแจ้ง"
+  why: "วลีตายตัว (absolute) คือ ==weather permitting== ใช้รูป -ing"
+  status: approved
+- id: cefr-c2-w04-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: non-finite-verbless
+  level: 2
+  wrong: "The rapid increase of prices have worried consumers."
+  answer: "The rapid increase in prices has worried consumers."
+  th: "ราคาที่พุ่งขึ้นเร็วทำให้ผู้บริโภคกังวล"
+  why: "increase ตามด้วย in และประธานคือ increase (เอกพจน์) จึงใช้ ==has=="
+  status: approved
+- id: cefr-c2-w04-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "With"
+  parts: ["The deadline was approaching.", "Everyone worked late."]
+  answer: "With the deadline approaching, everyone worked late."
+  th: "เมื่อเส้นตายใกล้เข้ามา ทุกคนก็ทำงานดึก"
+  why: "with + นาม + -ing บอกสถานการณ์รอบ ๆ อย่างกระชับ"
+  status: approved
+- id: cefr-c2-w04-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "decision"
+  parts: ["The council decided to close the library.", "Residents were angry."]
+  answer: "The council's decision to close the library angered residents."
+  accept: ["The council's decision to close the library made residents angry.", "Residents were angered by the council's decision to close the library.", "Residents were angry about the council's decision to close the library."]
+  th: "การตัดสินใจปิดห้องสมุดของสภาเมืองทำให้ชาวบ้านโกรธ"
+  why: "เปลี่ยนกริยา decide เป็นนาม decision เพื่อรวมสองเรื่องเป็นประธานเดียว"
+  status: approved
+- id: cefr-c2-w05-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: ellipsis-advanced
+  level: 2
+  wrong: "She earns more than I'm."
+  answer: "She earns more than I do."
+  accept: ["She earns more than me."]
+  th: "เธอได้เงินมากกว่าฉัน"
+  why: "ท้ายประโยคเปรียบเทียบใช้กริยาช่วยแทนส่วนที่ละ ==I do== (หรือ me) ไม่ใช้รูปย่อ I'm"
+  status: approved
+- id: cefr-c2-w05-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: cohesion-long-text
+  level: 2
+  wrong: "I hoped to finish by Friday, but I didn't manage."
+  answer: "I hoped to finish by Friday, but I didn't manage to."
+  accept: ["I hoped to finish by Friday, but I didn't manage it."]
+  th: "ฉันตั้งใจจะทำให้เสร็จภายในวันศุกร์ แต่ทำไม่ทัน"
+  why: "manage ต้องมี ==to== ค้างไว้แทนกริยาที่ละ (didn't manage to)"
+  status: approved
+- id: cefr-c2-w05-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "did so"
+  parts: ["The manager promised to reply.", "She replied the next day."]
+  answer: "The manager promised to reply and did so the next day."
+  accept: ["The manager promised to reply, and she did so the next day."]
+  th: "ผู้จัดการสัญญาว่าจะตอบ และก็ตอบในวันถัดมา"
+  why: "do so ใช้แทนกริยาที่พูดไปแล้ว ไม่ต้องพูด reply ซ้ำ"
+  status: approved
+- id: cefr-c2-w05-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  stem: "รวมเป็นประโยคเดียวด้วย and โดยละกริยาที่ซ้ำ (gapping)"
+  use: "and"
+  parts: ["Anan ordered the fish.", "Mai ordered the chicken."]
+  answer: "Anan ordered the fish and Mai the chicken."
+  th: "อนันต์สั่งปลา ส่วนใหม่สั่งไก่"
+  why: "เมื่อกริยาซ้ำกัน ละกริยาตัวที่สองได้ (gapping) ใช้มากในงานเขียน"
+  status: approved
+- id: cefr-c2-w06-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: stance
+  level: 2
+  wrong: "Admittedly the plan has flaws, it is still our best option."
+  answer: "Admittedly, the plan has flaws, but it is still our best option."
+  th: "ยอมรับว่าแผนมีจุดอ่อน แต่ก็ยังเป็นทางเลือกที่ดีที่สุด"
+  why: "admittedly ยอมรับก่อน แล้วต้องต่อด้วย ==but== หรือขึ้นประโยคใหม่"
+  status: approved
+- id: cefr-c2-w06-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: indirectness
+  level: 2
+  wrong: "The results were not unsatisfied."
+  answer: "The results were not unsatisfactory."
+  th: "ผลก็ไม่ได้แย่นัก"
+  why: "พูดอ้อมด้วยปฏิเสธซ้อน ใช้คุณศัพท์ของสิ่ง ==unsatisfactory== (unsatisfied ใช้กับคน)"
+  status: approved
+- id: cefr-c2-w06-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Admittedly"
+  parts: ["The price is high.", "The quality is excellent."]
+  answer: "Admittedly, the price is high, but the quality is excellent."
+  accept: ["Admittedly, the price is high; however, the quality is excellent."]
+  th: "ยอมรับว่าราคาสูง แต่คุณภาพดีเยี่ยม"
+  why: "Admittedly ยอมรับข้อเสียก่อน แล้วค่อยหักด้วยข้อดี"
+  status: approved
+- id: cefr-c2-w06-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "not unreasonable"
+  parts: ["They asked for more time.", "That request is reasonable."]
+  answer: "Their request for more time is not unreasonable."
+  accept: ["Their request for more time was not unreasonable.", "They asked for more time, which is not unreasonable.", "They asked for more time, which was not unreasonable."]
+  th: "คำขอเวลาเพิ่มของพวกเขาก็ไม่ได้ไม่มีเหตุผล"
+  why: "not unreasonable เป็นการพูดอ้อม (understatement) ฟังสุภาพและระวังกว่า reasonable"
+  status: approved
+- id: cefr-c2-w07-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: idioms-fixed
+  level: 2
+  wrong: "Let's not reinvent the circle."
+  answer: "Let's not reinvent the wheel."
+  th: "อย่าเสียเวลาคิดใหม่ในสิ่งที่มีคนทำไว้ดีแล้ว"
+  why: "สำนวนตายตัวคือ ==reinvent the wheel== เปลี่ยนคำไม่ได้"
+  status: approved
+- id: cefr-c2-w07-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: figurative-language
+  level: 2
+  wrong: "We need to think outside of the square."
+  answer: "We need to think outside the box."
+  th: "เราต้องคิดนอกกรอบ"
+  why: "สำนวนคือ ==think outside the box=="
+  status: approved
+- id: cefr-c2-w07-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "the tip of the iceberg"
+  parts: ["The complaints we received are only a small part.", "Many more customers are unhappy."]
+  answer: "The complaints we received are only the tip of the iceberg."
+  accept: ["The complaints we received are just the tip of the iceberg.", "The complaints we have received are only the tip of the iceberg.", "The complaints we have received are just the tip of the iceberg."]
+  th: "คำร้องเรียนที่ได้รับเป็นแค่ยอดภูเขาน้ำแข็ง"
+  why: "the tip of the iceberg = ส่วนเล็ก ๆ ที่เห็น ของปัญหาที่ใหญ่กว่ามาก"
+  status: approved
+- id: cefr-c2-w07-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "back to square one"
+  parts: ["The plan failed.", "We have to start again from the beginning."]
+  answer: "The plan failed, so we are back to square one."
+  accept: ["The plan failed and we are back to square one.", "The plan failed, so it's back to square one."]
+  th: "แผนล้มเหลว เราต้องกลับไปเริ่มใหม่"
+  why: "back to square one = กลับไปเริ่มต้นใหม่หมด"
+  status: approved
+- id: cefr-c2-w08-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: collocation-precision
+  level: 2
+  wrong: "The government took strong efforts to reduce poverty."
+  answer: "The government made strong efforts to reduce poverty."
+  th: "รัฐบาลพยายามอย่างหนักเพื่อลดความยากจน"
+  why: "คู่คำคือ ==make efforts== ไม่ใช่ take efforts"
+  status: approved
+- id: cefr-c2-w08-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: phrasal-prepositional-idioms
+  level: 2
+  wrong: "She gave a big contribution to the project."
+  answer: "She made a big contribution to the project."
+  accept: ["She made a major contribution to the project.", "She made a significant contribution to the project."]
+  th: "เธอมีส่วนช่วยโครงการมาก"
+  why: "คู่คำคือ ==make a contribution=="
+  status: approved
+- id: cefr-c2-w08-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "garnered"
+  parts: ["The campaign was very popular.", "It received a lot of support online."]
+  answer: "The campaign garnered a lot of support online."
+  accept: ["The campaign garnered widespread support online."]
+  th: "แคมเปญได้รับการสนับสนุนทางออนไลน์อย่างมาก"
+  why: "garner support = ได้รับแรงสนับสนุน คู่คำทางการ"
+  status: approved
+- id: cefr-c2-w08-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "incurred"
+  parts: ["The project went over budget.", "We had extra costs of 50,000 baht."]
+  answer: "The project incurred extra costs of 50,000 baht."
+  accept: ["We incurred extra costs of 50,000 baht."]
+  th: "โครงการมีค่าใช้จ่ายเกินมา 50,000 บาท"
+  why: "incur costs = เกิดค่าใช้จ่าย คู่คำที่ใช้ในรายงาน"
+  status: approved
+- id: cefr-c2-w09-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: register-shifting
+  level: 2
+  wrong: "Dear Sir, I wanna complain about the service."
+  answer: "Dear Sir, I would like to complain about the service."
+  accept: ["Dear Sir, I wish to complain about the service.", "Dear Sir, I am writing to complain about the service."]
+  th: "เรียนท่าน ดิฉันขอร้องเรียนเรื่องการบริการ"
+  why: "จดหมายทางการห้ามใช้ภาษาพูดอย่าง ==wanna== ใช้ would like to แทน"
+  status: approved
+- id: cefr-c2-w09-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: genre-conventions
+  level: 2
+  wrong: "The findings is consistent with earlier studies."
+  answer: "The findings are consistent with earlier studies."
+  th: "ผลการศึกษาสอดคล้องกับงานวิจัยก่อนหน้า"
+  why: "findings เป็นพหูพจน์ ใช้ ==are=="
+  status: approved
+- id: cefr-c2-w09-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "which"
+  parts: ["The proposal was rejected.", "This was disappointing."]
+  answer: "The proposal was rejected, which was disappointing."
+  th: "ข้อเสนอถูกปฏิเสธ ซึ่งน่าผิดหวัง"
+  why: ", which ขยายทั้งประโยค ช่วยให้งานเขียนทางการลื่นไหลกว่าเริ่มประโยคใหม่ด้วย This"
+  status: approved
+- id: cefr-c2-w09-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Furthermore"
+  parts: ["The plan is expensive.", "It is also difficult to implement."]
+  answer: "The plan is expensive. Furthermore, it is difficult to implement."
+  accept: ["The plan is expensive; furthermore, it is difficult to implement."]
+  th: "แผนนี้แพง ยิ่งไปกว่านั้นยังทำได้ยาก"
+  why: "Furthermore ใช้เพิ่มเหตุผลอีกข้อในงานเขียนทางการ ไม่ต้องมี also ซ้ำ"
+  status: approved
+- id: cefr-c2-w10-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: implication-attitude
+  level: 2
+  wrong: "The data are suggest a link between sleep and memory."
+  answer: "The data suggest a link between sleep and memory."
+  accept: ["The data suggests a link between sleep and memory."]
+  th: "ข้อมูลชี้ว่าการนอนหลับเกี่ยวข้องกับความจำ"
+  why: "ใช้ ==are หรือ suggest อย่างใดอย่างหนึ่ง== กริยาสองตัวซ้อนกันไม่ได้"
+  status: approved
+- id: cefr-c2-w10-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: argument-evaluation
+  level: 2
+  wrong: "This argument is based in a single anecdote."
+  answer: "This argument is based on a single anecdote."
+  th: "ข้อโต้แย้งนี้อาศัยเรื่องเล่าเพียงเรื่องเดียว"
+  why: "based ใช้คู่กับบุพบท ==on=="
+  status: approved
+- id: cefr-c2-w10-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "nevertheless"
+  parts: ["The evidence is limited.", "The conclusion is plausible."]
+  answer: "The evidence is limited; nevertheless, the conclusion is plausible."
+  accept: ["The evidence is limited. Nevertheless, the conclusion is plausible.", "The evidence is limited, but the conclusion is nevertheless plausible."]
+  th: "หลักฐานมีจำกัด ถึงอย่างนั้นข้อสรุปก็ฟังขึ้น"
+  why: "nevertheless = ถึงอย่างนั้น ยอมรับข้อจำกัดแล้วยืนยันข้อสรุป"
+  status: approved
+- id: cefr-c2-w10-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "prove"
+  parts: ["Sales rose after the campaign.", "That doesn't mean the campaign caused the rise."]
+  answer: "The fact that sales rose after the campaign does not prove that the campaign caused the rise."
+  accept: ["Sales rose after the campaign, but this does not prove that the campaign caused the rise.", "Sales rose after the campaign, but that does not prove the campaign caused the rise.", "Sales rose after the campaign, but this does not prove the campaign caused the rise."]
+  th: "ยอดขายขึ้นหลังแคมเปญ แต่ก็ไม่ได้พิสูจน์ว่าแคมเปญเป็นสาเหตุ"
+  why: "เกิดตามกันไม่ได้แปลว่าเป็นเหตุเป็นผลกัน ใช้ does not prove ชี้จุดนี้"
+  status: approved
+- id: cefr-c2-w11-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: synthesis-paraphrase
+  level: 2
+  wrong: "Both texts agrees that the trial was short."
+  answer: "Both texts agree that the trial was short."
+  th: "บทอ่านทั้งสองเห็นตรงกันว่าการทดลองสั้นเกินไป"
+  why: "both texts เป็นพหูพจน์ ใช้ ==agree== ไม่เติม s"
+  status: approved
+- id: cefr-c2-w11-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: transformations-c2
+  level: 2
+  wrong: "Text A argues that school should start later, whereas Text B argues it."
+  answer: "Text A argues that school should start later, whereas Text B argues the opposite."
+  accept: ["Text A argues that school should start later, whereas Text B disagrees."]
+  th: "บท A เสนอว่าโรงเรียนควรเริ่มสายขึ้น ส่วนบท B เสนอตรงกันข้าม"
+  why: "อ้างถึงจุดยืนตรงข้ามใช้ ==the opposite== (argues it ไม่มีความหมาย)"
+  status: approved
+- id: cefr-c2-w11-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "whereas"
+  parts: ["Text A focuses on costs.", "Text B focuses on learning outcomes."]
+  answer: "Text A focuses on costs, whereas Text B focuses on learning outcomes."
+  accept: ["Whereas Text A focuses on costs, Text B focuses on learning outcomes."]
+  th: "บท A เน้นเรื่องค่าใช้จ่าย ส่วนบท B เน้นผลการเรียน"
+  why: "whereas ใช้เทียบสองแหล่งที่มุมต่างกันในงานสังเคราะห์"
+  status: approved
+- id: cefr-c2-w11-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Both"
+  parts: ["Text A says the trial was successful.", "Text B also says the trial was successful."]
+  answer: "Both texts say the trial was successful."
+  accept: ["Both texts say that the trial was successful.", "Both texts agree that the trial was successful."]
+  th: "บทอ่านทั้งสองบอกว่าการทดลองประสบความสำเร็จ"
+  why: "Both texts + กริยาพหูพจน์ ใช้รวมจุดที่สองแหล่งเห็นตรงกัน"
+  status: approved
+- id: cefr-c2-w12-061
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: review-c2-a
+  level: 2
+  wrong: "Seldom the committee has received such strong support."
+  answer: "Seldom has the committee received such strong support."
+  th: "คณะกรรมการแทบไม่เคยได้รับการสนับสนุนมากขนาดนี้"
+  why: "Seldom ขึ้นต้นประโยค ต้อง ==สลับกริยาช่วย== (has the committee)"
+  status: approved
+- id: cefr-c2-w12-062
+  kind: fix
+  mode: fix
+  skill: gm
+  topic: review-c2-b
+  level: 2
+  wrong: "Suffice to say, the launch did not go to plan."
+  answer: "Suffice it to say, the launch did not go to plan."
+  accept: ["Suffice it to say that the launch did not go to plan."]
+  th: "พูดสั้น ๆ ว่าการเปิดตัวไม่เป็นไปตามแผน"
+  why: "สำนวนตายตัวคือ ==suffice it to say== ต้องมี it"
+  status: approved
+- id: cefr-c2-w12-063
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Were it not"
+  parts: ["Our volunteers are essential.", "Without them, the festival could not take place."]
+  answer: "Were it not for our volunteers, the festival could not take place."
+  accept: ["Were it not for the volunteers, the festival could not take place."]
+  th: "ถ้าไม่มีอาสาสมัคร งานเทศกาลคงจัดไม่ได้"
+  why: "Were it not for + นาม = ถ้าไม่มี แบบทางการ (เรื่องปัจจุบัน)"
+  status: approved
+- id: cefr-c2-w12-064
+  kind: fix
+  mode: join
+  skill: wr
+  topic: sentence-combining
+  level: 2
+  use: "Hardly"
+  parts: ["I had just arrived.", "Then it started to rain."]
+  answer: "Hardly had I arrived when it started to rain."
+  accept: ["Hardly had I arrived when it began to rain."]
+  th: "ฉันเพิ่งมาถึงปุ๊บ ฝนก็ตก"
+  why: "Hardly had + ประธาน + V3 + when ... ใช้กับเรื่องที่เกิดต่อกันทันที"
+  status: approved

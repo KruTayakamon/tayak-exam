@@ -162,7 +162,7 @@ sessions:
         - {th: "ใช้ participle clause หรือการละ/แทน", any: ["drawing on", "having read", "having", "based on", "published in", "managers included", "do so"], min: 2}
         - {th: "แยกสิ่งที่ผู้เขียนพูดกับความเห็นตัวเอง", any: ["argues", "shows", "claims", "in my view", "i think", "less convincing"], min: 2}
       phrases: ["Drawing on interviews with", "the author shows that", "not because the topic is complex but because", "The most"]
-    practice: [cefr-c1-w05-042]
+    practice: [cefr-c1-w05-042, cefr-c1-w05-061, cefr-c1-w05-062, cefr-c1-w05-063, cefr-c1-w05-064]
   - day: 6
     type: mock
     skill: mix

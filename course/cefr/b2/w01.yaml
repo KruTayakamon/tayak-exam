@@ -164,7 +164,7 @@ sessions:
         - {th: "ใช้คำบอกลำดับ", any: ["initially", "eventually", "by the time", "at first", "in the end", "afterwards"], min: 1}
         - {th: "มีข้อคิดในตอนท้าย", any: ["looking back", "i learned", "i realised", "i realized", "the lesson"], min: 1}
       phrases: ["I had been working there for barely", "Initially, I froze", "to my relief", "what they remember is whether"]
-    practice: [cefr-b2-w01-042]
+    practice: [cefr-b2-w01-042, cefr-b2-w01-061, cefr-b2-w01-062, cefr-b2-w01-063, cefr-b2-w01-064]
   - day: 6
     type: mock
     skill: mix

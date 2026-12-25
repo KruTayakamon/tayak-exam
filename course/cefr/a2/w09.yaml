@@ -162,7 +162,7 @@ sessions:
         - {th: "เสนอทางเลือกด้วย How about", re: "\\bhow about\\b", min: 1}
         - {th: "บอกวันและเวลา", any: ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "o'clock", "evening", "lunch", "dinner", "at"], min: 2}
       phrases: ["I hope you're well", "it's a lovely garden restaurant", "how about Sunday lunch?", "Let me know by Thursday"]
-    practice: [cefr-a2-w09-042]
+    practice: [cefr-a2-w09-042, cefr-a2-w09-061, cefr-a2-w09-062, cefr-a2-w09-063, cefr-a2-w09-064]
   - day: 6
     type: mock
     skill: mix

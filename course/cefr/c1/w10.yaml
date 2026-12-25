@@ -163,7 +163,7 @@ sessions:
         - {th: "การเปรียบเทียบระดับสูง", re: "\\b(the more\\b[^.]*\\bthe more|the more\\b[^.]*\\bthe less|not so much\\b[^.]*\\bas|by far)\\b", min: 1}
         - {th: "สรุปจุดยืนพร้อมเงื่อนไข", any: ["on balance", "provided that", "which is why", "unless"], min: 1}
       phrases: ["There are two broad approaches to", "is relatively simple to introduce", "Much as taxes are rarely popular", "evidence from countries"]
-    practice: [cefr-c1-w10-042]
+    practice: [cefr-c1-w10-042, cefr-c1-w10-061, cefr-c1-w10-062, cefr-c1-w10-063, cefr-c1-w10-064]
   - day: 6
     type: mock
     skill: mix

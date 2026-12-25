@@ -162,7 +162,7 @@ sessions:
         - {th: "ใช้ nominalisation อย่างน้อย 4 จุด", any: ["proliferation", "increase", "intervention", "reduction", "implementation", "introduction", "participation", "improvement", "adoption", "behaviour"], min: 4}
         - {th: "ใช้ภาษาระวังกับผล", any: ["suggest", "suggests", "appear", "appears", "approximately", "roughly", "may"], min: 2}
       phrases: ["The proliferation of online shopping has led to", "a marked increase in", "This project investigated whether", "a low-cost intervention"]
-    practice: [cefr-c2-w04-042]
+    practice: [cefr-c2-w04-042, cefr-c2-w04-061, cefr-c2-w04-062, cefr-c2-w04-063, cefr-c2-w04-064]
   - day: 6
     type: mock
     skill: mix

@@ -162,7 +162,7 @@ sessions:
         - {th: "ใช้ subjunctive หรือสำนวนตายตัว", any: ["if need be", "so be it", "suggest that", "be it"], min: 1}
         - {th: "บอกจุดที่ยอมได้และยอมไม่ได้", any: ["we could also", "however", "preclude", "so be it", "cannot", "we would be willing"], min: 2}
       phrases: ["Thank you for taking the time to meet us", "In brief, we'd like to propose that", "on condition that the library makes the space available", "for an initial year"]
-    practice: [cefr-c2-w03-042]
+    practice: [cefr-c2-w03-042, cefr-c2-w03-061, cefr-c2-w03-062, cefr-c2-w03-063, cefr-c2-w03-064]
   - day: 6
     type: mock
     skill: mix

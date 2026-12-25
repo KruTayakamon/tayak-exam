@@ -8,7 +8,7 @@ let fails = 0;
 const ok = (c, name) => { console.log((c ? 'PASS ' : 'FAIL ') + name); if (!c) fails++; };
 
 /** ตอบการ์ดปัจจุบันแล้วไปต่อ · wrong = จงใจตอบผิด (เฉพาะข้อเลือกตอบ) · คืนชนิดของการ์ด */
-const NB = new Set(), USE = {}, LAB = {}, CHEER = { ok: 0, try: 0 }, VO_LOCK = [], RT = { n: 0, ok: 0, recall: 0, hint: 0 };   // RT = แก้มือท้ายเซสชัน + ทบทวนแบบพิมพ์เอง   // โทนสีหน้าสมุดโน้ตที่เจอ (d1–d6 ตามวัน) · ผลตรวจข้อเขียน · คำชม/คำปลอบที่เจอ
+const NB = new Set(), USE = {}, LAB = {}, FX = {}, CHEER = { ok: 0, try: 0 }, VO_LOCK = [], RT = { n: 0, ok: 0, recall: 0, hint: 0 };   // RT = แก้มือท้ายเซสชัน + ทบทวนแบบพิมพ์เอง   // โทนสีหน้าสมุดโน้ตที่เจอ (d1–d6 ตามวัน) · ผลตรวจข้อเขียน · คำชม/คำปลอบที่เจอ
 async function step(p, wrong = false) {
   const nb = await p.$('#nbPage'); if (nb) NB.add(await nb.getAttribute('class'));
   if (await p.$('#useIn') && !USE.done) {                     // ข้อเขียน: ตรวจแล้วต้องมีคำติชม จุดตรวจ และตัวอย่าง
@@ -28,6 +28,18 @@ async function step(p, wrong = false) {
     await p.evaluate(() => document.querySelectorAll('#card input[type=checkbox]').forEach((c) => { c.checked = true; c.dispatchEvent(new Event('change', { bubbles: true })); }));
     LAB.done = 1;
   }
+  const fxIt = await p.evaluate(() => { const h = document.querySelector('[data-item]'); const it = h && window.DEMO_DATA.items[h.dataset.item]; return it && it.kind === 'fix' && h.querySelector('#fixIn') && !h.querySelector('#fixFb') && !document.querySelector('#retryHost') ? it : null; });
+  if (fxIt && fxIt.mode === 'fix' && !FX.same) {          // แก้ประโยค: กดตรวจโดยยังไม่แก้ → เตือน ไม่นับคำตอบ
+    await p.click('[data-item] form .btn'); FX.same = (await p.locator('#fixSame').count()) === 1 && (await p.locator('#fixFb').count()) === 0;
+    await p.screenshot({ path: path.join(SHOTS, 'app_fix.png'), fullPage: true });
+  }
+  if (fxIt && fxIt.mode === 'join' && !FX.diff) {          // รวมประโยค: ตอบผิดจงใจ 1 ครั้ง → เห็นคำตอบที่ถูก + เทียบทีละคำ (แล้วกลับมาแก้มือท้ายบท)
+    await p.fill('#fixIn', fxIt.parts.join(' ')); await p.click('[data-item] form .btn'); await p.waitForSelector('#fixFb');
+    FX.diff = (await p.locator('#fixFb.bad').count()) === 1 && (await p.locator('#fixDiff .df-add, #fixDiff .df-miss').count()) > 0 && await noOverflow(p);
+    await p.screenshot({ path: path.join(SHOTS, 'app_join.png'), fullPage: true });
+    if (await p.$('#comeBack')) CHEER.try++;
+    await p.click('#nextBtn'); return 'fix';
+  }
   const lk = await p.evaluate(() => { const h = document.querySelector('[data-item]'); const it = h && window.DEMO_DATA.items[h.dataset.item]; return it && it.skill === 'vo' && !h.querySelector('.opt.ok,.fb') ? h.dataset.nolookup === '1' : null; });
   if (lk !== null) VO_LOCK.push(lk);
   const kind = await p.evaluate((wrong) => {
@@ -43,6 +55,7 @@ async function step(p, wrong = false) {
       const key = it.choices[it.answer].t, opts = [...host.querySelectorAll('.opt')];
       (wrong ? opts.find((o) => o.querySelector('.ct').textContent !== key) : opts.find((o) => o.querySelector('.ct').textContent === key)).click(); return retry ? 'retry' : 'mcq';
     }
+    if (it.kind === 'fix') { host.querySelector('#fixIn').value = it.answer; host.querySelector('form').requestSubmit(); return retry ? 'retry' : 'fix'; }
     if (it.kind === 'type') { host.querySelector('#typeIn').value = it.answer; host.querySelector('form').requestSubmit(); return retry ? 'retry' : 'type'; }
     if (it.kind === 'order') {
       for (const c of it.chunks) [...host.querySelectorAll('#orderSrc .chunk')].find((b) => !b.disabled && b.textContent === c).click();
@@ -214,6 +227,7 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   st = await state(p); ok(st.enrol.week === 2 && st.enrol.day === 1 && st.sessions.filter((x) => x.kind !== 'short').length === 6, 'ทำครบ 6 เซสชันของสัปดาห์');
   for (const r of ['course', 'extra', 'results', 'buy', 'account']) { await p.goto(base + '/dist-demo/app.html#' + r); await p.waitForSelector('#view h1'); ok(await noOverflow(p), `หน้า ${r} เปิดได้และไม่ล้นจอ`); }
   await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#view h1'); await p.screenshot({ path: path.join(SHOTS, 'app_results.png'), fullPage: true });
+  ok(FX.same && FX.diff, 'ข้อแก้ประโยค: ยังไม่แก้กดตรวจได้คำเตือน · ข้อรวมประโยคตอบผิดเห็นคำตอบและเทียบทีละคำ');
   ok(LAB.d1 && LAB.d2 && LAB.wide, 'ห้องฝึกเขียน: ร่าง 1 เห็นจุดที่ขาดและวลีเด่น ร่าง 2 ผ่านครบ มีระบายสีและเทียบผล ไม่ล้นจอ');
   ok((await p.textContent('#journalCard')).includes('สมุดงานเขียน 1 ชิ้น'), 'หน้าผลมีการ์ดสมุดงานเขียน');
   await p.click('#journalCard'); await p.waitForSelector('.jitem'); await p.click('.jitem summary');

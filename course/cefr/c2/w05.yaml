@@ -163,7 +163,7 @@ sessions:
         - {th: "ใช้คำเชื่อมของสัปดาห์อย่างน้อย 3 คำ", any: ["namely", "conversely", "hence", "chiefly", "whereas", "thereby"], min: 3}
         - {th: "มีข้อสรุปของตัวเอง", any: ["on balance", "i'd suggest", "i would suggest", "i'd recommend"], min: 1}
       phrases: ["their positions overlap more than they might first appear", "focused chiefly on retention", "raised the opposite", "in her view"]
-    practice: [cefr-c2-w05-042]
+    practice: [cefr-c2-w05-042, cefr-c2-w05-061, cefr-c2-w05-062, cefr-c2-w05-063, cefr-c2-w05-064]
   - day: 6
     type: mock
     skill: mix

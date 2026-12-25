@@ -162,7 +162,7 @@ sessions:
         - {th: "แยกคนเสนอ คนค้าน และมติ", any: ["opposed", "objected", "disagreed", "in the end", "agreed", "decided"], min: 2}
         - {th: "บอกสิ่งที่ผู้ฟังต้องทำพร้อมกำหนดเวลา", any: ["you've been asked", "you have been asked", "please", "by friday", "by monday", "by the end of"], min: 1}
       phrases: ["here's a quick summary", "which has been out of action", "was strongly opposed to it", "pointing out that"]
-    practice: [cefr-b2-w07-042]
+    practice: [cefr-b2-w07-042, cefr-b2-w07-061, cefr-b2-w07-062, cefr-b2-w07-063, cefr-b2-w07-064]
   - day: 6
     type: mock
     skill: mix

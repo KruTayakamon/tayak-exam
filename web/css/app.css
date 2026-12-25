@@ -309,3 +309,12 @@ a.tag{text-decoration:none}
 .jitem summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px}
 .jitem summary small{color:var(--muted,#667)}
 @media (prefers-color-scheme:dark){.wrtext{background:#26231B;border-color:#4A4230}.wrtext mark.wk{background:#2F5D3D}.phr{background:#3A2C55;color:#E3D2FF}.phr.used{background:#294A26;color:#CDEFC6}}
+/* ข้อแก้ประโยค / รวมประโยค (รอบพัฒนาการเรียน 3) */
+.fixtag b{background:var(--accent-soft);padding:1px 8px;border-radius:8px}
+.fixwrong{background:#FFF1F1;border-left:4px solid #E06666;border-radius:10px;padding:8px 12px}
+.fixparts p{background:#F3F6FF;border-left:4px solid #7A9CE0;border-radius:10px;padding:6px 12px;margin:6px 0}
+#fixIn{font-family:'IBM Plex Serif',serif;font-size:1.02rem;line-height:1.6}
+.fixdiff{line-height:2}
+.df-add{color:#C0392B;text-decoration:line-through;text-decoration-thickness:2px}
+.df-miss{background:#C8F2D4;color:#1D5E2C;border-radius:4px;padding:0 3px;font-weight:600}
+@media (prefers-color-scheme:dark){.fixwrong{background:#3A2222}.fixparts p{background:#222A3A}.df-miss{background:#2F5D3D;color:#D6F5DE}.df-add{color:#FF8A80}}
