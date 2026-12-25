@@ -146,16 +146,23 @@ sessions:
       model_pass: "There are two broad approaches to reducing sugar consumption: a sugar tax and public education campaigns. The first is a tax on sweet drinks. It is easy to introduce and it raises money for health services. Much as some people dislike new taxes, evidence from several countries suggests that prices do affect what people buy. The second approach, by contrast, is to educate people about healthy eating. However attractive this may seem, campaigns are often expensive and their effect is difficult to measure. The more information people receive, the more they may simply ignore it. On balance, the problem is not so much a lack of knowledge as the low price of unhealthy food, which is why I believe a tax is the more feasible option. However, the money it raises should be used to support healthy food in schools."
       model_good: "There are two broad approaches to reducing sugar consumption: taxing sugary products and investing in public education. The first, a tax on sweetened drinks, is relatively simple to introduce and generates revenue that can be directed towards health services. Much as taxes are rarely popular, evidence from countries that have adopted them suggests that even modest price rises lead to measurable changes in what people buy. Education campaigns, by contrast, aim to change behaviour by changing understanding. However attractive this may seem, such campaigns are costly, slow to show tangible results and tend to reach the people who are already health-conscious. Indeed, the more advice people receive, the easier it often becomes to ignore. Nevertheless, a tax alone is arguably less equitable, since it takes a larger share of income from poorer households. On balance, the problem is not so much a lack of knowledge as the price and availability of unhealthy food, which is why a tax appears the more feasible starting point, provided its revenue is used to make healthy options cheaper for precisely those families."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกปัญหาและสองแนวทางของคุณ จดข้อดีและข้อจำกัดอย่างละ 1–2 ข้อ
-        - เติมโครง 5 ส่วน แล้วเขียนให้ได้ประมาณ 230–270 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนแล้วเพิ่มประโยคยอมรับอีกฝ่ายอีก 1 ประโยค
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 250 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - เสนอทั้งสองแนวทางอย่างยุติธรรมก่อนตัดสิน
-        - ใช้โครงสร้างยอมรับก่อนแย้งอย่างน้อย 2 แบบ (Much as · However + adj · No matter)
-        - ใช้การเปรียบเทียบระดับสูงอย่างน้อย 1 แบบ (the more ... the more · not so much ... as · by far)
-        - สรุปจุดยืนชัดพร้อมเงื่อนไข และยาวประมาณ 250 คำ
+        - "เสนอทั้งสองแนวทางอย่างยุติธรรมก่อนตัดสิน"
+        - "ใช้โครงสร้างยอมรับก่อนแย้งอย่างน้อย 2 แบบ (Much as · However + adj · No matter)"
+        - "ใช้การเปรียบเทียบระดับสูงอย่างน้อย 1 แบบ (the more ... the more · not so much ... as · by far)"
+        - "สรุปจุดยืนชัดพร้อมเงื่อนไข และยาวประมาณ 250 คำ"
+      words: 250
+      checks:
+        - {th: "เสนอทั้งสองแนวทาง", any: ["the first", "the second", "two broad approaches", "by contrast"], min: 2}
+        - {th: "โครงสร้างยอมรับก่อนแย้ง (Much as / However + adj / No matter)", re: "\\b(much as|however\\s+\\w+\\s+(it|they|this)|no matter)\\b", min: 1}
+        - {th: "การเปรียบเทียบระดับสูง", re: "\\b(the more\\b[^.]*\\bthe more|the more\\b[^.]*\\bthe less|not so much\\b[^.]*\\bas|by far)\\b", min: 1}
+        - {th: "สรุปจุดยืนพร้อมเงื่อนไข", any: ["on balance", "provided that", "which is why", "unless"], min: 1}
+      phrases: ["There are two broad approaches to", "is relatively simple to introduce", "Much as taxes are rarely popular", "evidence from countries"]
     practice: [cefr-c1-w10-042]
   - day: 6
     type: mock

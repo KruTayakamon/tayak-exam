@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "That's not an idle metaphor.", th: "นั่นไม่ใช่แค่การเปรียบลอย ๆ"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด เล่าประสบการณ์โดยใช้การเปรียบให้เห็นภาพ 3 นาที
+    title_th: ห้องฝึกเขียน เล่าประสบการณ์โดยใช้การเปรียบให้เห็นภาพ 120 คำ
     lab:
-      mode: speak
-      prompt_th: "พูด 3 นาทีเล่าประสบการณ์หนึ่งที่จำได้ชัด (วันแรกที่ทำงาน · เดินทางคนเดียวครั้งแรก · การย้ายบ้าน · ครั้งแรกที่ต้องพูดต่อหน้าคนมาก) ใช้การเปรียบ สำนวน และอารมณ์ขันเล็กน้อยให้ผู้ฟังเห็นภาพ"
+      mode: write
+      prompt_th: "เขียน 120 คำเล่าประสบการณ์หนึ่งที่จำได้ชัด (วันแรกที่ทำงาน · เดินทางคนเดียวครั้งแรก · การย้ายบ้าน · ครั้งแรกที่ต้องพูดต่อหน้าคนมาก) ใช้การเปรียบ สำนวน และอารมณ์ขันเล็กน้อยให้ผู้อ่านเห็นภาพ"
       frame:
         - "I'll never forget ____. It was, shall we say, ____."
         - "At first, I felt like ____."
@@ -146,16 +146,23 @@ sessions:
       model_pass: "I'll never forget my first day as a waiter in a busy restaurant in Phuket. It was, shall we say, a learning experience. At first, I felt like a fish out of water. Everyone else knew exactly where to go, and I just stood in the middle of the room holding three plates. The kitchen was as hot as an oven, and the chef shouted at me like a football coach. Then I dropped a whole plate of noodles on a customer's shoes. Looking back, it was a classic case of trying to run before I could walk. If that experience taught me anything, it's that everyone starts somewhere, and the second day is always easier than the first."
       model_good: "I'll never forget my first evening as a waiter in a seafood restaurant in Phuket. It was, to put it mildly, a learning experience. Within ten minutes I felt like a fish out of water, which, given the restaurant, was rather appropriate. The other staff moved around the tables like dancers who had rehearsed for years, while I stood in the middle of the room clutching three plates and wondering which of the forty identical tables was number twelve. The kitchen was as hot as the inside of a volcano, and the head chef barked orders at me like a drill sergeant who had lost his patience in about 1985. The climax, inevitably, came when I tipped an entire plate of chilli crab onto a tourist's brand-new white trainers. Looking back, it was a classic case of trying to run before I could walk. If that evening taught me anything, it's that dignity is overrated, and that the second night, however bad, is never quite as bad as the first."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกประสบการณ์จริงแล้วจดเหตุการณ์ 3 ช่วง และภาพเปรียบที่ใช้ได้
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 120 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ simile หรือ metaphor อย่างน้อย 3 จุดที่เห็นภาพชัด
-        - ใช้สำนวนตายตัวอย่างน้อย 2 สำนวนอย่างถูกต้อง (ไม่ผสมกัน)
-        - มีอารมณ์ขันหรือ understatement อย่างน้อย 1 จุด
-        - มีข้อคิดตอนท้าย และพูดได้ประมาณ 3 นาทีอย่างลื่นไหล
+        - "ใช้ simile หรือ metaphor อย่างน้อย 3 จุดที่เห็นภาพชัด"
+        - "ใช้สำนวนตายตัวอย่างน้อย 2 สำนวนอย่างถูกต้อง (ไม่ผสมกัน)"
+        - "มีอารมณ์ขันหรือ understatement อย่างน้อย 1 จุด"
+        - "มีข้อคิดตอนท้าย และยาวประมาณ 120 คำ"
+      words: 120
+      checks:
+        - {th: "ใช้ simile หรือ metaphor", any: ["like a", "like an", "as if", "as though", "felt like"], min: 2}
+        - {th: "เปรียบด้วย like / as ... as", re: "\\b(like (a|an|the)\\s+\\w+|as \\w+ as)\\b", min: 2}
+        - {th: "ใช้สำนวนตายตัว", any: ["a fish out of water", "learning experience", "a classic case of", "in at the deep end", "the tip of the iceberg", "break the ice"], min: 2}
+        - {th: "มีข้อคิดตอนท้าย", any: ["if that experience taught me anything", "looking back", "i learned"], min: 1}
+      phrases: ["It was, to put it mildly, a learning experience", "I felt like a fish out of water", "which, given the restaurant, was rather appropriate", "like dancers who had rehearsed for years"]
     practice: [cefr-c2-w07-042]
   - day: 6
     type: mock

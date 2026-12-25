@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "Let's call it off for today.", th: "วันนี้ยกเลิกไปก่อนเถอะ"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด แนะนำวิธีทำงานที่ได้ผลให้เพื่อนร่วมงาน 2 นาที
+    title_th: ห้องฝึกเขียน แนะนำวิธีทำงานที่ได้ผลให้เพื่อนร่วมงาน 85 คำ
     lab:
-      mode: speak
-      prompt_th: พูด 2 นาทีแนะนำวิธีทำงานหนึ่งอย่างที่ได้ผลสำหรับคุณ (เช่น จัดลำดับงาน ประชุมสั้น เรียนรู้จากเพื่อนร่วมงาน) ให้เพื่อนร่วมงานใหม่ บอกว่าคืออะไร ทำอย่างไร ทำไมได้ผล และข้อควรระวัง
+      mode: write
+      prompt_th: "เขียน 85 คำแนะนำวิธีทำงานหนึ่งอย่างที่ได้ผลสำหรับคุณ (เช่น จัดลำดับงาน ประชุมสั้น เรียนรู้จากเพื่อนร่วมงาน) ให้เพื่อนร่วมงานใหม่ บอกว่าคืออะไร ทำอย่างไร ทำไมได้ผล และข้อควรระวัง"
       frame:
         - "I'd like to share one habit that has really helped me: ____."
         - "Basically, it involves ____."
@@ -146,16 +146,22 @@ sessions:
       model_pass: "I'd like to share one habit that has really helped me: writing a short to-do list every morning. Basically, it involves choosing three important tasks before I open my emails. It's effective because I focus on what really matters, and it also motivates me when I tick things off. However, it only works as long as the list is short. If you write twenty things, you'll feel stressed. If you try it, I think you'll find that you're less tired at the end of the day."
       model_good: "I'd like to share one habit that has made a real difference to my working day: deciding on just three priorities every morning before I look at my inbox. Basically, it involves taking five minutes with a coffee to ask myself which tasks will genuinely move my work forward. It's effective because it stops other people's requests from taking over my day, and it also reinforces a sense of progress, which keeps me motivated. However, it only works as long as you're realistic. If you're too ambitious and write down ten things, you'll end up frustrated rather than productive. My manager was sceptical at first, but she's now come round to the idea and uses it herself. If you give it a try for a couple of weeks, I think you'll find that you finish the day feeling far more in control."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกวิธีทำงานจริงของคุณ แล้วจดคำสำคัญตามโครง 5 ส่วน
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 85 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ collocation หรือ phrasal verb อย่างน้อย 3 จุด ถูกบุพบท
-        - ใช้คำศัพท์ของสัปดาห์อย่างน้อย 2 คำ (เช่น motivate reinforce)
-        - มีเหตุผลว่าทำไมได้ผล และข้อควรระวัง
-        - พูดได้ประมาณ 2 นาทีโดยไม่หยุดนานเกิน 3 วินาที
+        - "ใช้ collocation หรือ phrasal verb อย่างน้อย 3 จุด ถูกบุพบท"
+        - "ใช้คำศัพท์ของสัปดาห์อย่างน้อย 2 คำ (เช่น motivate reinforce)"
+        - "มีเหตุผลว่าทำไมได้ผล และข้อควรระวัง"
+        - "ยาวประมาณ 85 คำ"
+      words: 85
+      checks:
+        - {th: "ใช้ collocation หรือ phrasal verb อย่างน้อย 3 จุด", re: "\\b(?:(?:make|makes|made|making)\\s+(?:a\\s+)?(?:real\\s+|big\\s+)?difference|(?:take|takes|took|taking|taken)\\s+over|move\\s+[\\w\\s]{0,15}?forward|end(?:s|ed)?\\s+up|come\\s+round\\s+to|give\\s+it\\s+a\\s+try|set\\s+aside|focus(?:es|ed)?\\s+on|deal(?:s|t)?\\s+with|keep\\s+track\\s+of|stick(?:s)?\\s+to|put(?:s)?\\s+off|come\\s+up\\s+with)\\b", min: 3}
+        - {th: "ใช้ศัพท์ของสัปดาห์", any: ["motivate", "motivates", "reinforce", "reinforces", "effective", "sustain", "priority", "priorities"], min: 2}
+        - {th: "บอกเหตุผลและข้อควรระวัง", any: ["because", "however", "as long as", "only works", "be careful"], min: 2}
+      phrases: ["has made a real difference to", "Basically, it involves", "It's effective because", "it also reinforces a sense of progress"]
     practice: [cefr-b2-w11-042]
   - day: 6
     type: mock

@@ -38,6 +38,13 @@ def main():
     courses = {}
     for path in sorted(glob.glob(os.path.join(ROOT, 'course', '*', '*', 'w*.yaml'))):
         w = yaml.safe_load(open(path, encoding='utf-8'))
+        # ห้องฝึกเขียนรู้ศัพท์ของสัปดาห์ (คำวันที่ 2) เพื่อนับว่าผู้เรียนใช้ไปกี่คำ (รอบพัฒนาการเรียน 2)
+        d2 = next((s for s in w.get('sessions', []) if s.get('day') == 2), {}) or {}
+        vocab = [x.get('w') for x in (d2.get('lesson') or {}).get('words', []) if x.get('w')]
+        for s in w.get('sessions', []):
+            if s.get('type') == 'lab':
+                s['lab'].update(week=w['week'], title=s.get('title_th', ''))
+                if vocab: s['lab']['vocab'] = vocab
         courses.setdefault(w['course'], []).append(w)
     for cid, weeks in courses.items():
         weeks.sort(key=lambda w: w['week'])

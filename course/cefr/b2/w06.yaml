@@ -146,16 +146,23 @@ sessions:
       model_pass: "Dear Building Manager, I am writing to express my concern about the lift in Building B. Over the past month, it has stopped working four times, and last Tuesday an elderly resident was stuck inside for twenty minutes. I assume the repairs must have been done quickly and cheaply, because the same problem keeps happening. Residents should have been informed about the problem and the repair plans. I wish there were a notice board in the lobby with this information. I would be grateful if you could arrange a full inspection and let us know the results. Yours sincerely, Malee Srisuk, Room 1204"
       model_good: "Dear Building Manager, I am writing to express my concern about the lift in Building B, which has broken down four times over the past month. Last Tuesday, an elderly resident was trapped inside for nearly twenty minutes before help arrived. I appreciate that the maintenance team responded each time; however, the repairs must have been temporary, since the same fault keeps recurring. I am not suggesting that anyone has been careless, but residents should have been kept informed. Many of us only found out about the problem when we were waiting in the lobby. I wish there were a simple notice system so that people with mobility problems could plan ahead. I would be grateful if you could arrange a full inspection by an independent company and share the results with residents. Thank you for your attention to this matter. Yours sincerely, Malee Srisuk, Room 1204"
       steps_th:
-        - เลือกเรื่องจริงที่คุณเคยกังวล แล้วจดสิ่งที่เกิด สาเหตุที่คาด ข้อเสนอ
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ส่วนแล้วเขียนให้ได้ประมาณ 120–160 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนดูว่าไม่มีคำที่ฟังกล่าวหาหรือหยาบ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 140 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ modal perfect (must have / should have) อย่างน้อย 1 จุด และ wish หรือ would rather 1 จุด
-        - มีข้อเท็จจริงชัดเจน (ครั้ง วัน เวลา)
-        - มีข้อเสนอแนะที่ทำได้จริงพร้อม I would be grateful if you could ...
-        - น้ำเสียงหนักแน่นแต่สุภาพ และยาวประมาณ 140 คำ
+        - "ใช้ modal perfect (must have / should have) อย่างน้อย 1 จุด และ wish หรือ would rather 1 จุด"
+        - "มีข้อเท็จจริงชัดเจน (ครั้ง วัน เวลา)"
+        - "มีข้อเสนอแนะที่ทำได้จริงพร้อม I would be grateful if you could ..."
+        - "น้ำเสียงหนักแน่นแต่สุภาพ และยาวประมาณ 140 คำ"
+      words: 140
+      checks:
+        - {th: "modal perfect (must / should have + ช่อง 3)", re: "\\b(must|should|could|might)\\s+have\\s+(been\\s+)?{PP}", min: 1}
+        - {th: "ใช้ wish หรือ would rather", any: ["i wish", "would rather"], min: 1}
+        - {th: "มีข้อเท็จจริงชัดเจน (ครั้ง วัน เวลา)", re: "\\b(\\d+|once|twice|three times|four times|monday|tuesday|wednesday|thursday|friday|saturday|sunday|last week|last month)\\b", min: 2}
+        - {th: "มีข้อเสนอที่สุภาพ", any: ["i would be grateful if you could", "i would appreciate", "could you please"], min: 1}
+      phrases: ["I am writing to express my concern about", "over the past month", "the repairs must have been temporary", "I would be grateful if you could"]
     practice: [cefr-b2-w06-042]
   - day: 6
     type: mock

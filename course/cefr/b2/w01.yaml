@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "Looking back, I'm glad it happened.", th: "มองย้อนกลับไป ก็ดีใจที่มันเกิดขึ้น"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด เล่าปัญหาที่เคยแก้ได้ในงาน 90 วินาที
+    title_th: ห้องฝึกเขียน เล่าปัญหาที่เคยแก้ได้ในงาน 85 คำ
     lab:
-      mode: speak
-      prompt_th: เล่าปัญหาหนึ่งที่คุณเคยเจอในการทำงานหรือชีวิตประจำวันและแก้ได้สำเร็จ 90 วินาที บอกสถานการณ์ สิ่งที่เกิดขึ้นก่อน วิธีแก้ และผลลัพธ์ พร้อมข้อคิดที่ได้
+      mode: write
+      prompt_th: "เล่าปัญหาหนึ่งที่คุณเคยเจอในการทำงานหรือชีวิตประจำวันและแก้ได้สำเร็จ 85 คำ บอกสถานการณ์ สิ่งที่เกิดขึ้นก่อน วิธีแก้ และผลลัพธ์ พร้อมข้อคิดที่ได้"
       frame:
         - "A few years ago, I was working as ____."
         - "One day, ____ when ____."
@@ -146,16 +146,24 @@ sessions:
       model_pass: "A few years ago, I was working as a receptionist at a hotel in Phuket. One day, I was checking in a family when the computer system suddenly crashed. I had been working there for only two weeks, so I didn't know what to do. Initially, I panicked, but then I wrote down their details by hand and gave them a key. Eventually, the system came back and I entered everything. Looking back, I learned that staying calm is more important than knowing everything."
       model_good: "A few years ago, I was working on the front desk of a busy hotel in Phuket. One evening, I was checking in a family of six when the booking system suddenly crashed. I had been working there for barely two weeks, and nobody had ever explained what to do in that situation. Initially, I froze, but I could see the children were exhausted, so I took their passport details by hand, gave them a room I knew was empty and promised to sort everything out later. Eventually, the system came back online and, to my relief, everything matched. Looking back, I learned that customers rarely expect perfection; what they remember is whether you stayed calm and took care of them."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - นึกถึงเรื่องจริงของคุณ แล้วจดคำสำคัญตามโครง 5 ส่วน
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 85 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ past simple past continuous และ past perfect อย่างน้อยอย่างละครั้ง
-        - ใช้คำบอกลำดับ (initially · eventually · by the time) ให้ผู้ฟังตามได้
-        - มีข้อคิดหรือบทเรียนในตอนท้าย
-        - พูดได้ประมาณ 90 วินาทีโดยไม่หยุดนานเกิน 3 วินาที
+        - "ใช้ past simple past continuous และ past perfect อย่างน้อยอย่างละครั้ง"
+        - "ใช้คำบอกลำดับ (initially · eventually · by the time) ให้ผู้อ่านตามได้"
+        - "มีข้อคิดหรือบทเรียนในตอนท้าย"
+        - "ยาวประมาณ 85 คำ"
+      words: 85
+      checks:
+        - {th: "past simple อย่างน้อย 3 คำ", re: "{PAST}", min: 3}
+        - {th: "past continuous (was/were + -ing)", re: "\\b(was|were)\\s+{ING}", min: 1}
+        - {th: "past perfect (had + ช่อง 3)", re: "\\bhad\\s+(been\\s+|never\\s+|already\\s+|just\\s+)?{PP}", min: 1}
+        - {th: "ใช้คำบอกลำดับ", any: ["initially", "eventually", "by the time", "at first", "in the end", "afterwards"], min: 1}
+        - {th: "มีข้อคิดในตอนท้าย", any: ["looking back", "i learned", "i realised", "i realized", "the lesson"], min: 1}
+      phrases: ["I had been working there for barely", "Initially, I froze", "to my relief", "what they remember is whether"]
     practice: [cefr-b2-w01-042]
   - day: 6
     type: mock

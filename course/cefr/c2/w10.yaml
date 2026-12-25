@@ -146,16 +146,23 @@ sessions:
       model_pass: "The writer argues that adults no longer need to learn English because translation apps can do everything. While translation technology has certainly improved, the argument has several weaknesses. First, the only evidence offered is a single story about a cousin who travelled in Japan. One holiday cannot tell us whether apps are good enough for work, study or building relationships. A tourist buying food is very different from a nurse explaining treatment to a patient. Second, the writer suggests that anyone who pays for language lessons is simply out of date. This attacks people instead of answering their reasons. Many learners study because they want to understand others directly, not only to get information. Third, the final sentence claims that if we keep requiring language study, people will have no time for important subjects. No evidence is given for this, and it ignores the fact that language learning can support other subjects. A stronger argument would compare the accuracy of apps in different situations and would accept that apps and language learning can work together."
       model_good: "The writer contends that adults no longer need to learn English because translation apps have made it redundant. It would be disingenuous to deny that translation technology has improved dramatically; nevertheless, the argument rests on remarkably thin foundations. The only evidence offered is a single anecdote about a cousin who visited Japan. A holiday spent ordering food and buying train tickets tells us very little about whether an app can support a nurse explaining a diagnosis, a teacher responding to a parent's concern, or two colleagues negotiating a delicate disagreement. Generalising from one tourist's experience to every adult learner is, at best, premature. The writer then dismisses anyone who still pays for lessons as being 'behind the times'. This is not an argument but a caricature; it attacks the learners rather than engaging with their reasons, many of which have nothing to do with information and everything to do with connection, confidence and respect. Finally, the claim that requiring language study will leave people with 'no time for anything important' is a classic slippery slope, offered without a shred of evidence and ignoring the considerable research suggesting that language learning strengthens, rather than displaces, other skills. A more persuasive case would compare the accuracy of translation tools across different contexts and acknowledge that technology and learning are complementary rather than competing."
       steps_th:
-        - อ่านข้อโต้แย้งแล้วขีดเส้นใต้ข้ออ้างแต่ละข้อ และหาเหตุผลวิบัติสามจุด
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ส่วนแล้วเขียนให้ได้ประมาณ 270–320 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนดูว่าแย้งข้อโต้แย้ง ไม่ได้โจมตีผู้เขียน
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 300 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ชี้จุดอ่อนอย่างน้อย 3 จุด พร้อมบอกชื่อชนิดของเหตุผลวิบัติ
-        - ยอมรับส่วนที่ถูกของอีกฝ่ายอย่างน้อย 1 จุด
-        - ใช้คำศัพท์ของสัปดาห์อย่างน้อย 3 คำ (disingenuous · caricature · scathing · deride)
-        - น้ำเสียงหนักแน่นแต่สุภาพ ไม่โจมตีบุคคล และยาวประมาณ 300 คำ
+        - "ชี้จุดอ่อนอย่างน้อย 3 จุด พร้อมบอกชื่อชนิดของเหตุผลวิบัติ"
+        - "ยอมรับส่วนที่ถูกของอีกฝ่ายอย่างน้อย 1 จุด"
+        - "ใช้คำศัพท์ของสัปดาห์อย่างน้อย 3 คำ (disingenuous · caricature · scathing · deride)"
+        - "น้ำเสียงหนักแน่นแต่สุภาพ ไม่โจมตีบุคคล และยาวประมาณ 300 คำ"
+      words: 300
+      checks:
+        - {th: "ชี้จุดอ่อนพร้อมชื่อเหตุผลวิบัติ", any: ["anecdote", "false choice", "slippery slope", "personal attack", "ad hominem", "generalisation", "straw man"], min: 2}
+        - {th: "ยอมรับส่วนที่ถูกของอีกฝ่าย", any: ["it would be disingenuous to deny", "admittedly", "while", "it is true that"], min: 1}
+        - {th: "ใช้ศัพท์ของสัปดาห์อย่างน้อย 2 คำ", any: ["disingenuous", "caricature", "scathing", "deride", "derides", "dismisses"], min: 2}
+        - {th: "เสนอข้อโต้แย้งที่ดีกว่า", any: ["a stronger argument", "a more convincing", "a more persuasive", "would be to"], min: 1}
+      phrases: ["The writer contends that", "It would be disingenuous to deny that", "rests on remarkably thin foundations", "The only evidence offered is a single anecdote"]
     practice: [cefr-c2-w10-042]
   - day: 6
     type: mock

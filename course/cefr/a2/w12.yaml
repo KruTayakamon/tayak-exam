@@ -145,15 +145,23 @@ sessions:
       model_pass: "Hi Bee, I'm writing because I need your help. Can I borrow your camera? I need it because my sister is getting married on Saturday. I'll give it back to you on Monday. Thanks a lot! Nok"
       model_good: "Hi Bee, I hope you're well. I'm writing because I need a big favour. Could I borrow your camera this weekend? My sister is getting married on Saturday, and my phone camera isn't very good. I'll be careful with it, and I'll give it back to you on Monday morning. Thanks a lot! Love, Nok"
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกของที่จะยืมและเหตุผลจริง
-        - เติมโครง 5 บรรทัด ให้ได้ประมาณ 40 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 40 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ borrow (เรายืม) ไม่ใช่ lend
-        - มีเหตุผลด้วย because
-        - บอกวันคืนด้วย I'll + กริยารูปเดิม
-        - มีคำทักทายและคำขอบคุณ ยาวประมาณ 40 คำ
+        - "ใช้ borrow (เรายืม) ไม่ใช่ lend"
+        - "มีเหตุผลด้วย because"
+        - "บอกวันคืนด้วย I'll + กริยารูปเดิม"
+        - "มีคำทักทายและคำขอบคุณ ยาวประมาณ 40 คำ"
+      words: 40
+      checks:
+        - {th: "ใช้ borrow (เรายืม)", re: "\\bborrow\\b", min: 1}
+        - {th: "บอกเหตุผลด้วย because", re: "\\bbecause\\b", min: 1}
+        - {th: "บอกวันคืนด้วย I'll + กริยา", re: "\\b(i'll|i will)\\s+(give|bring|return|send)\\b", min: 1}
+        - {th: "มีคำทักทายและคำขอบคุณ", any: ["hi", "dear", "hello", "thanks", "thank you"], min: 2}
+      phrases: ["I hope you're well", "I need a big favour", "I'll be careful with it", "Thanks a lot!"]
     practice: [cefr-a2-w12-042]
   - day: 6
     type: mock

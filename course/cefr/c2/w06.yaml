@@ -146,16 +146,23 @@ sessions:
       model_pass: "Dear Building Manager, Thank you for your letter explaining the proposed 40% increase in the monthly service charge. We fully appreciate that maintenance costs have risen, and we concur that some increase is unavoidable. With respect, however, we are not entirely convinced that an increase of this size is justified. The letter mentions repairs to the swimming pool and the lifts, but it does not explain how the total figure was calculated. Admittedly, the lifts are old and need attention; nevertheless, many residents are retired and live on fixed incomes, and a sudden rise of this kind would cause real hardship. We would not wish to appear ungrateful for the work your team does. We do wonder, though, whether the increase might be introduced in stages over two years, and whether some of the pool repairs could be postponed. We would also be grateful for a detailed breakdown of the costs. We would welcome the opportunity to discuss these points at the next residents' meeting before any final decision is taken. Yours sincerely, Kanya Wong, on behalf of Building C residents"
       model_good: "Dear Building Manager, Thank you for your letter of 3 November setting out the proposed 40% increase in the monthly service charge. We fully appreciate the financial pressures you describe, and we concur that some adjustment is unavoidable after several years without one. With the greatest respect, however, we are not entirely convinced that an increase of this magnitude is either necessary or fair. The letter refers in general terms to the lifts and the swimming pool, but offers no breakdown of how the overall figure was reached. Admittedly, the lifts are overdue for replacement; nevertheless, it is not unreasonable for residents to ask why the full cost should fall on a single year's budget. Many of us are retired and live on fixed incomes, and a rise of this kind would, in practice, force some long-standing residents to consider leaving. We would not wish to appear ungrateful for the considerable work your team undertakes. We do wonder, though, whether the increase might be phased in over two or three years, and whether the more cosmetic pool improvements could be deferred. A detailed account of the projected costs would also go a long way towards reassuring residents. We would welcome the opportunity to discuss these alternatives at the next residents' meeting, before any final decision is taken. Yours sincerely, Kanya Wong, on behalf of the residents of Building C"
       steps_th:
-        - เลือกข้อเสนอแล้วจดสิ่งที่ยอมรับได้ สิ่งที่แย้ง หลักฐาน และทางเลือก
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ส่วนแล้วเขียนให้ได้ประมาณ 250–300 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนหาคำที่ฟังกล่าวหาหรือแรงเกินไป แล้วปรับให้อ้อมขึ้น
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 280 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - มีครบสี่ขั้น ขอบคุณ ยอมรับ แย้ง เสนอทางเลือก
-        - ใช้ภาษาอ้อมอย่างน้อย 3 จุด (not entirely · I wonder whether · with respect · not unreasonable)
-        - ใช้ stance adverb อย่างน้อย 2 คำ (admittedly · nevertheless · in practice)
-        - หนักแน่นแต่ไม่หยาบ ไม่กล่าวหา และยาวประมาณ 280 คำ
+        - "มีครบสี่ขั้น ขอบคุณ ยอมรับ แย้ง เสนอทางเลือก"
+        - "ใช้ภาษาอ้อมอย่างน้อย 3 จุด (not entirely · I wonder whether · with respect · not unreasonable)"
+        - "ใช้ stance adverb อย่างน้อย 2 คำ (admittedly · nevertheless · in practice)"
+        - "หนักแน่นแต่ไม่หยาบ ไม่กล่าวหา และยาวประมาณ 280 คำ"
+      words: 280
+      checks:
+        - {th: "มีครบสี่ขั้น", any: ["thank you", "we fully appreciate", "we concur", "however", "we would welcome", "we wonder whether"], min: 4}
+        - {th: "ใช้ภาษาอ้อมอย่างน้อย 3 จุด", any: ["not entirely", "i wonder whether", "we wonder whether", "with respect", "with the greatest respect", "not unreasonable", "might"], min: 3}
+        - {th: "ใช้ stance adverb อย่างน้อย 2 คำ", any: ["admittedly", "nevertheless", "in practice", "understandably", "regrettably"], min: 2}
+        - {th: "ลงท้ายแบบจดหมายทางการ", any: ["dear", "yours sincerely", "yours faithfully"], min: 2}
+      phrases: ["Thank you for your letter of", "We fully appreciate the financial pressures you describe", "we concur that some adjustment is unavoidable", "With the greatest respect, however"]
     practice: [cefr-c2-w06-042]
   - day: 6
     type: mock

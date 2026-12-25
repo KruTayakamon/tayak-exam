@@ -146,16 +146,23 @@ sessions:
       model_pass: "Dear Khun Somsak, here is a quick update on the office move. So far, we have packed all the files and booked the moving company. We have been checking the new building since Monday, and the internet is now working. However, the furniture delivery has been delayed by three days. Next week, we will set up the computers and test the phones. Please let me know if you would like to visit the new office before we move. Best regards, Nok"
       model_good: "Dear Khun Somsak, here is a brief update on the office relocation. So far, we have packed and labelled all the files, and the moving company has been booked for the 15th. We have been running checks in the new building since Monday; the internet connection is now stable, although the meeting room projector still needs replacing. However, the furniture supplier has informed us that delivery will be delayed by three days, which may affect our first week. Neither option they offered is ideal, so I have asked for a partial delivery. Next week, we will install the computers and test every phone line. Please let me know if you would like to inspect the new office before the move. Best regards, Nok"
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกงานจริงของคุณ แล้วจดสิ่งที่เสร็จ กำลังทำ ปัญหา และแผน
-        - เติมโครง 5 ส่วน แล้วเขียนให้ได้ประมาณ 100–140 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนเฉพาะ article (a/the/ไม่ใส่) ทุกจุด
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 120 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ present perfect simple กับสิ่งที่เสร็จ และ continuous กับสิ่งที่ทำต่อเนื่อง
-        - มีปัญหา 1 ข้อพร้อมสิ่งที่ทำเพื่อแก้
-        - ใช้ article ถูกทุกจุด (โดยเฉพาะนามนับได้เอกพจน์)
-        - ขึ้นต้นและลงท้ายแบบอีเมลถึงหัวหน้า และยาวประมาณ 120 คำ
+        - "ใช้ present perfect simple กับสิ่งที่เสร็จ และ continuous กับสิ่งที่ทำต่อเนื่อง"
+        - "มีปัญหา 1 ข้อพร้อมสิ่งที่ทำเพื่อแก้"
+        - "ใช้ article ถูกทุกจุด (โดยเฉพาะนามนับได้เอกพจน์)"
+        - "ขึ้นต้นและลงท้ายแบบอีเมลถึงหัวหน้า และยาวประมาณ 120 คำ"
+      words: 120
+      checks:
+        - {th: "present perfect simple กับสิ่งที่เสร็จ", re: "\\b(have|has|'ve)\\s+(already\\s+|now\\s+)?{PP}", min: 2}
+        - {th: "present perfect continuous", re: "\\b(have|has|'ve)\\s+been\\s+{ING}", min: 1}
+        - {th: "มีปัญหาและสิ่งที่ทำเพื่อแก้", any: ["however", "unfortunately", "problem", "delayed", "issue"], min: 1}
+        - {th: "ขึ้นต้นและลงท้ายแบบอีเมลถึงหัวหน้า", any: ["dear", "best regards", "kind regards", "regards", "please let me know"], min: 2}
+      phrases: ["here is a brief update on", "So far, we have", "We have been running checks", "Please let me know if you would like"]
     practice: [cefr-b2-w02-042]
   - day: 6
     type: mock

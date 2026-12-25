@@ -146,16 +146,22 @@ sessions:
       model_pass: "The rapid growth of online shopping has led to a large increase in packaging waste in office buildings. This project aimed to reduce the amount of plastic and cardboard thrown away at a company in Bangkok with 300 employees. Over six months, recycling bins were placed on every floor, and staff were given short training sessions on how to sort waste. A small reward was offered to the department with the best results each month. The weight of waste sent to landfill was measured every week. The findings suggest that the project reduced landfill waste by about 35 per cent. The biggest improvement was seen in the first two months, after which progress slowed. Staff feedback indicated that the training was more effective than the rewards. These results have implications for other companies that want to reduce waste, as they show that clear information may be more important than incentives. Further research is needed to see whether the improvement lasts."
       model_good: "The proliferation of online shopping has led to a marked increase in packaging waste in workplaces, much of which is sent to landfill rather than recycled. This project investigated whether a low-cost intervention could change waste-sorting behaviour in a Bangkok office of 300 employees. Over six months, sorting stations were installed on every floor, staff attended two fifteen-minute training sessions, and a monthly reward was offered to the best-performing department. The weight of landfill waste was recorded weekly and compared with a three-month baseline. Landfill waste fell by approximately 35 per cent, with the sharpest reduction occurring in the first eight weeks. Thereafter, the trajectory flattened, suggesting that initial enthusiasm alone is insufficient to sustain change. Staff feedback indicated that the training was perceived as considerably more useful than the reward scheme. These findings, though limited to a single site, have implications for organisations seeking to reduce waste without significant investment: clear information appears to be a prerequisite for change, whereas incentives may play only a marginal role. A longer follow-up period is needed to establish whether the reduction is maintained."
       steps_th:
-        - จดหัวข้อห้าส่วน ปัญหา จุดประสงค์ วิธี ผล ความหมาย
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครงแล้วเขียนให้ได้ประมาณ 180–220 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนเฉพาะนามวลี ดูว่ากริยาตรงกับคำนามหลักทุกจุด
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 200 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ครบห้าส่วนตามลำดับของบทคัดย่อ
-        - ใช้ nominalisation อย่างน้อย 4 จุด และไม่ซ้อนจนอ่านยาก
-        - ใช้ภาษาระวังกับผลที่ได้ (suggest · appear · approximately)
-        - ใช้คำศัพท์ของสัปดาห์อย่างน้อย 2 คำ และยาวประมาณ 200 คำ
+        - "ครบห้าส่วนตามลำดับของบทคัดย่อ"
+        - "ใช้ nominalisation อย่างน้อย 4 จุด และไม่ซ้อนจนอ่านยาก"
+        - "ใช้ภาษาระวังกับผลที่ได้ (suggest · appear · approximately)"
+        - "ใช้คำศัพท์ของสัปดาห์อย่างน้อย 2 คำ และยาวประมาณ 200 คำ"
+      words: 200
+      checks:
+        - {th: "ครบห้าส่วนของบทคัดย่อ", any: ["concerns", "aims to", "aim", "over", "were", "findings", "suggest", "implications"], min: 4}
+        - {th: "ใช้ nominalisation อย่างน้อย 4 จุด", any: ["proliferation", "increase", "intervention", "reduction", "implementation", "introduction", "participation", "improvement", "adoption", "behaviour"], min: 4}
+        - {th: "ใช้ภาษาระวังกับผล", any: ["suggest", "suggests", "appear", "appears", "approximately", "roughly", "may"], min: 2}
+      phrases: ["The proliferation of online shopping has led to", "a marked increase in", "This project investigated whether", "a low-cost intervention"]
     practice: [cefr-c2-w04-042]
   - day: 6
     type: mock

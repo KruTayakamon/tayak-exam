@@ -145,15 +145,23 @@ sessions:
       model_pass: "Hi Bee! Tomorrow I have a meeting at nine. After that, I go to the bank in the afternoon. I'm free at five. Can you meet me at the café?"
       model_good: "Hi Bee! Tomorrow is a busy day. I have a meeting at nine, and after that I need to go to the bank in the afternoon. I'm free from five o'clock. Can you meet me at the café near the station? Let me know!"
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - จดสิ่งที่คุณจะทำพรุ่งนี้ 2–3 อย่างพร้อมเวลา
-        - เติมโครง 5 บรรทัดเป็นข้อความถึงเพื่อน
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 30 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ at กับเวลา และ in the afternoon / evening ถูกต้อง
-        - บอกกิจกรรมอย่างน้อย 2 อย่าง
-        - มีคำถามท้ายข้อความ 1 ประโยค
-        - ขึ้นต้นด้วยคำทักและลงท้ายเป็นมิตร
+        - "ใช้ at กับเวลา และ in the afternoon / evening ถูกต้อง"
+        - "บอกกิจกรรมอย่างน้อย 2 อย่าง"
+        - "มีคำถามท้ายข้อความ 1 ประโยค"
+        - "ขึ้นต้นด้วยคำทักและลงท้ายเป็นมิตร"
+      words: 30
+      checks:
+        - {th: "ใช้ at กับเวลา", re: "\\bat (\\d|six|seven|eight|nine|ten|eleven|twelve|one|two|three|four|five|noon)", min: 1}
+        - {th: "ใช้ in the morning / afternoon / evening", any: ["in the morning", "in the afternoon", "in the evening"], min: 1}
+        - {th: "มีคำถามท้ายข้อความ", re: "\\?", min: 1}
+        - {th: "ทักทายและลงท้ายแบบเป็นมิตร", any: ["hi", "hello", "see you", "let me know", "thanks", "bye"], min: 2}
+      phrases: ["Tomorrow is a busy day", "after that", "I'm free from", "Let me know!"]
     practice: [cefr-a2-w04-042]
   - day: 6
     type: mock

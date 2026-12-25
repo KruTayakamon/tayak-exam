@@ -146,16 +146,23 @@ sessions:
       model_pass: "Rarely has food been so cheap, and never have we thrown so much of it away. According to a recent report, an average Thai family wastes about a quarter of the food it buys. It would be easy to blame restaurants and supermarkets. Yet most waste happens at home, in our own fridges. We buy too much, forget what we have, and throw it away. Were every family to plan its meals for just one week, the amount of waste would fall dramatically. It is imperative that we start treating food as something valuable again, not something we can always replace."
       model_good: "Rarely has food been so abundant, and never before have we discarded so much of it with so little thought. According to one recent estimate, a typical household in Thailand throws away roughly a quarter of everything it buys, a figure that would be unthinkable to our grandparents. It would be convenient to blame supermarkets for their discounts or restaurants for their oversized portions. Yet the evidence points somewhere far less comfortable: our own kitchens. Were each of us to plan meals a few days ahead and check the fridge before shopping, the impact on household budgets, and on landfill sites, would be substantial. It is imperative that we stop treating food as disposable and start treating waste as the avoidable problem it is."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกปัญหาของคุณ แล้วหาตัวเลขหรือข้อเท็จจริงที่เชื่อถือได้ 1 ข้อ
-        - เติมโครง 5 ส่วน แล้วเขียนเป็นย่อหน้าเดียวประมาณ 130–170 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - เขียนใหม่โดยเปลี่ยนประโยคแรกเป็นโครงสร้างเน้นอีกแบบ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 150 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ประโยคแรกใช้การสลับลำดับเพื่อเน้น และเรียงกริยาช่วยถูก
-        - มีข้อมูลหรือตัวเลข 1 จุดพร้อมบอกที่มา
-        - ปัดความเห็นทั่วไปแล้วแย้งด้วย Yet หรือ However
-        - ปิดด้วยจุดยืนชัดเจน และยาวประมาณ 150 คำ
+        - "ประโยคแรกใช้การสลับลำดับเพื่อเน้น และเรียงกริยาช่วยถูก"
+        - "มีข้อมูลหรือตัวเลข 1 จุดพร้อมบอกที่มา"
+        - "ปัดความเห็นทั่วไปแล้วแย้งด้วย Yet หรือ However"
+        - "ปิดด้วยจุดยืนชัดเจน และยาวประมาณ 150 คำ"
+      words: 150
+      checks:
+        - {th: "ประโยคแรกสลับลำดับเพื่อเน้น", re: "^\\s*(rarely|never|seldom|not only|little|nowhere|only)\\s+(has|have|had|is|are|was|were|do|does|did|can|will)", min: 1}
+        - {th: "มีข้อมูลพร้อมที่มา", any: ["according to", "a recent", "survey", "study", "report", "estimate"], min: 1}
+        - {th: "ปัดความเห็นทั่วไปแล้วแย้ง", any: ["yet", "however", "it would be easy", "it would be convenient"], min: 1}
+        - {th: "ปิดด้วยจุดยืน", any: ["it is imperative that", "it is essential that", "we must", "we need to"], min: 1}
+      phrases: ["Rarely has food been so abundant", "According to one recent estimate", "It would be convenient to blame", "Yet the evidence"]
     practice: [cefr-c1-w02-042]
   - day: 6
     type: mock

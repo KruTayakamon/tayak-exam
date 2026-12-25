@@ -130,12 +130,12 @@ sessions:
     classroom: {en: "Is it fifteen or fifty?", th: "สิบห้าหรือห้าสิบ"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 20
-    title_th: ห้องฝึกพูด สั่งอาหารและถามราคาในโรงอาหาร
+    title_th: ห้องฝึกเขียน สั่งอาหารและถามราคาในโรงอาหาร 30 คำ
     lab:
-      mode: speak
-      prompt_th: พูดสั่งอาหารและเครื่องดื่มในโรงอาหารหรือร้านอาหาร ถามราคา และขอบคุณ (พูดบทของลูกค้า 30 วินาที)
+      mode: write
+      prompt_th: "เขียนบทของลูกค้าที่สั่งอาหารและเครื่องดื่มในโรงอาหารหรือร้านอาหาร ถามราคา และขอบคุณ ประมาณ 30 คำ"
       frame:
         - "Hello. I'd like ____, please."
         - "Could I have ____ too?"
@@ -145,16 +145,23 @@ sessions:
       model_pass: "Hello. I'd like a plate of chicken fried rice, please. Could I have an iced tea too? No chilli, please. How much is it? Here you are. Thank you!"
       model_good: "Hi there. I'd like a plate of chicken fried rice, please, and could I have an iced lemon tea too? Not too spicy, please — no chilli for me. How much is that altogether? Sixty-five? Here you are. Thanks a lot, and have a nice day!"
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกอาหารและเครื่องดื่มที่คุณชอบ แล้วเติมโครง 5 บรรทัด
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเสียงตัวเองเทียบกับตัวอย่าง แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 30 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ I'd like หรือ Could I have แทน I want
-        - ใช้ a / some ถูกกับนามนับได้และนับไม่ได้
-        - ถามราคาด้วย How much
-        - มี please และ thank you
+        - "ใช้ I'd like หรือ Could I have แทน I want"
+        - "ใช้ a / some ถูกกับนามนับได้และนับไม่ได้"
+        - "ถามราคาด้วย How much"
+        - "มี please และ thank you"
+      words: 30
+      checks:
+        - {th: "สั่งด้วย I'd like หรือ Could I have", any: ["i'd like", "i would like", "could i have", "can i have"], min: 1}
+        - {th: "ถามราคาด้วย How much", re: "\\bhow much\\b", min: 1}
+        - {th: "สุภาพด้วย please และ thank you", any: ["please", "thank you", "thanks"], min: 2}
+        - {th: "ไม่ใช้ I want", re: "^(?![\\s\\S]*\\bi want\\b)", min: 1}
+      phrases: ["could I have", "Not too spicy, please", "How much is that altogether?", "have a nice day"]
     practice: [cefr-a2-w05-042]
   - day: 6
     type: mock

@@ -148,16 +148,23 @@ sessions:
       model_pass: "Recently, I attended a workshop on social media marketing. It took place in Chiang Mai and lasted two days. I learned how to plan posts and take better photos of our products. Since then, I have started a new page for our shop, and we have got more customers. I think the course was useful because the trainer gave us a lot of practical examples."
       model_good: "Last month, I attended a two-day workshop on social media marketing for small businesses in Chiang Mai. The trainer showed us how to plan a month of posts, write short captions and take clear photos with a phone. Since then, I have redesigned our shop's page and posted three times a week. We have already received twenty new orders online. The workshop was worth every baht because everything we practised could be used the next day."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ประโยคด้วยเรื่องจริงของคุณ
-        - เขียนลงช่อง แล้วนับคำให้ได้ประมาณ 60–80 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - เขียนอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 70 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ past simple เล่าการอบรมที่จบแล้วพร้อมเวลา
-        - ใช้ have/has + ช่อง 3 บอกสิ่งที่ทำได้ตั้งแต่นั้นจนถึงตอนนี้
-        - ให้ความเห็นพร้อมเหตุผลด้วย because
-        - ยาวประมาณ 70 คำ
+        - "ใช้ past simple เล่าการอบรมที่จบแล้วพร้อมเวลา"
+        - "ใช้ have/has + ช่อง 3 บอกสิ่งที่ทำได้ตั้งแต่นั้นจนถึงตอนนี้"
+        - "ให้ความเห็นพร้อมเหตุผลด้วย because"
+        - "ยาวประมาณ 70 คำ"
+      words: 70
+      checks:
+        - {th: "past simple เล่าการอบรมที่จบแล้ว", re: "{PAST}", min: 3}
+        - {th: "have / has + ช่อง 3", re: "\\b(have|has|'ve|'s)\\s+(already\\s+|also\\s+)?{PP}", min: 1}
+        - {th: "บอกช่วงเวลา since then / already", any: ["since then", "already", "so far", "since"], min: 1}
+        - {th: "ให้ความเห็นพร้อมเหตุผล", re: "\\bbecause\\b", min: 1}
+      phrases: ["Last month, I attended a", "showed us how to", "Since then, I have", "was worth every baht because"]
     practice: [cefr-b1-w04-042]
   - day: 6
     type: mock

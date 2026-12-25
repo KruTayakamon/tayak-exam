@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "So, to sum up, we've agreed to ...", th: "สรุปคือ เราตกลงกันว่า..."}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด สรุปผลการประชุมให้คนที่ไม่ได้เข้า 90 วินาที
+    title_th: ห้องฝึกเขียน สรุปผลการประชุมให้คนที่ไม่ได้เข้า 85 คำ
     lab:
-      mode: speak
-      prompt_th: พูด 90 วินาทีสรุปการประชุมหรือการคุยกันเรื่องหนึ่ง (งาน ครอบครัว ชุมชน) ให้คนที่ไม่ได้เข้าฟัง บอกหัวข้อ ใครเสนอหรือค้านอะไร มติ และสิ่งที่ผู้ฟังต้องทำ
+      mode: write
+      prompt_th: "เขียน 85 คำสรุปการประชุมหรือการคุยกันเรื่องหนึ่ง (งาน ครอบครัว ชุมชน) ให้คนที่ไม่ได้เข้าประชุม บอกหัวข้อ ใครเสนอหรือค้านอะไร มติ และสิ่งที่ผู้อ่านต้องทำ"
       frame:
         - "You missed the meeting on ____, so here's a quick summary."
         - "The main issue was ____."
@@ -146,16 +146,22 @@ sessions:
       model_pass: "You missed the meeting on Monday, so here's a quick summary. The main issue was the office air conditioning, which has been broken for two weeks. Krit proposed buying portable fans, but Nam was opposed to it because they are noisy. Our manager acknowledged that it was a serious problem and promised to call the repair company again. In the end, we agreed to work from home on the hottest afternoons. You've been asked to tell the manager which days you would prefer by Wednesday."
       model_good: "Since you missed Monday's meeting, here's a quick summary. The main issue was the air conditioning, which has been out of action for almost two weeks now. Krit proposed buying portable fans as a short-term fix, but Nam was strongly opposed to it, pointing out that they're noisy and would make phone calls difficult. Our manager acknowledged that the situation was unacceptable, apologised for the delay and promised to escalate it with the repair company. She also clarified that nobody would be expected to work in the office if the temperature went above thirty-two degrees. In the end, we agreed to let people work from home on the hottest afternoons. You've been asked to let her know which days you'd prefer by Wednesday, so don't forget!"
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกการประชุมหรือการคุยจริง แล้วจดคำสำคัญตามโครง 5 ส่วน
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 85 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้กริยารายงานอย่างน้อย 3 ตัว (เช่น proposed acknowledged promised) และรูปที่ตามมาถูก
-        - แยกให้ชัดว่าใครเสนอ ใครค้าน และมติคืออะไร
-        - บอกสิ่งที่ผู้ฟังต้องทำพร้อมกำหนดเวลา
-        - พูดได้ประมาณ 90 วินาทีโดยไม่หยุดนานเกิน 3 วินาที
+        - "ใช้กริยารายงานอย่างน้อย 3 ตัว (เช่น proposed acknowledged promised) และรูปที่ตามมาถูก"
+        - "แยกให้ชัดว่าใครเสนอ ใครค้าน และมติคืออะไร"
+        - "บอกสิ่งที่ผู้อ่านต้องทำพร้อมกำหนดเวลา"
+        - "ยาวประมาณ 85 คำ"
+      words: 85
+      checks:
+        - {th: "ใช้กริยารายงานอย่างน้อย 3 ตัว", any: ["proposed", "acknowledged", "promised", "suggested", "agreed", "pointed out", "explained", "insisted", "complained", "recommended"], min: 3}
+        - {th: "แยกคนเสนอ คนค้าน และมติ", any: ["opposed", "objected", "disagreed", "in the end", "agreed", "decided"], min: 2}
+        - {th: "บอกสิ่งที่ผู้ฟังต้องทำพร้อมกำหนดเวลา", any: ["you've been asked", "you have been asked", "please", "by friday", "by monday", "by the end of"], min: 1}
+      phrases: ["here's a quick summary", "which has been out of action", "was strongly opposed to it", "pointing out that"]
     practice: [cefr-b2-w07-042]
   - day: 6
     type: mock

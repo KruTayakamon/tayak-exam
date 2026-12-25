@@ -1,0 +1,411 @@
+# กติกาตรวจงานเขียนของห้องฝึก (รอบพัฒนาการเรียน 2 · 25 ธ.ค. 2569)
+# แปลงลงไฟล์คอร์สด้วย: python3 tools/lab_src/apply_checks.py
+# @<คอร์ส> <สัปดาห์>
+# T <ป้าย> | <คำหรือวลี คั่นด้วยจุลภาค> | <ต้องเจออย่างน้อยกี่คำ (ค่าเริ่ม 1)>
+# R <ป้าย> | <regex> | <ต้องเจออย่างน้อยกี่ครั้ง (ค่าเริ่ม 1)>
+#   ตัวช่วยใน regex: {PAST} กริยาอดีต · {PP} กริยาช่อง 3 · {ING} คำลงท้าย -ing · {BE} am/is/are/was/were
+# P <วลีเด่นจากตัวอย่างระดับดี คั่นด้วย |>  (แสดงหลังตรวจ ว่าใช้แล้วหรือยัง)
+# ตรวจอัตโนมัติทุกห้อง (ไม่ต้องเขียน): จำนวนคำ · ภาษาอังกฤษล้วน · ตัวใหญ่และจุด · ใช้โครงกี่บรรทัด · ศัพท์ของสัปดาห์
+
+@a2 1
+T บอกชื่อ อายุ และบ้านเกิด | my name is, i'm, i am, years old, from | 2
+R ใช้ am / is / are | \b(am|is|are|'m|'s|'re)\b | 3
+T บอกเรื่องคนในครอบครัว | family, mother, father, brother, sister, parents, wife, husband, son, daughter | 2
+R ใช้ has กับ he / she / ชื่อคน | \bhas\b
+P I'm from | I'm an office worker at | There are four people in my family | has a small café
+
+@a2 2
+R ใช้ there is / there are | \bthere (is|are|'s)\b | 2
+T ใช้คำบอกตำแหน่งอย่างน้อย 2 คำ | next to, on, under, in, near, behind, in front of, between, above | 2
+R ใช้ a / an หน้าคำนามเอกพจน์ | \b(a|an)\s+\w+ | 2
+P small but bright | next to the window | on the shelf | near my feet
+
+@a2 3
+T ใช้คำบอกความถี่อย่างน้อย 3 คำ | always, usually, often, sometimes, never, every day, rarely | 3
+R ใช้ at กับเวลา | \bat (\d|six|seven|eight|nine|ten|eleven|twelve|one|two|three|four|five|about|noon|night) | 2
+T เล่าเรียงตามเวลา เช้าถึงกลางคืน | morning, in the evening, before work, after work, at night, go to bed, get up | 2
+P so I'm never late | I usually have | on Fridays I often stay late | I always go to bed at about
+
+@a2 4
+R ใช้ at กับเวลา | \bat (\d|six|seven|eight|nine|ten|eleven|twelve|one|two|three|four|five|noon) | 1
+T ใช้ in the morning / afternoon / evening | in the morning, in the afternoon, in the evening | 1
+R มีคำถามท้ายข้อความ | \? | 1
+T ทักทายและลงท้ายแบบเป็นมิตร | hi, hello, see you, let me know, thanks, bye | 2
+P Tomorrow is a busy day | after that | I'm free from | Let me know!
+
+@a2 5
+T สั่งด้วย I'd like หรือ Could I have | i'd like, i would like, could i have, can i have | 1
+R ถามราคาด้วย How much | \bhow much\b
+T สุภาพด้วย please และ thank you | please, thank you, thanks | 2
+R ไม่ใช้ I want | ^(?![\s\S]*\bi want\b) | 1
+P could I have | Not too spicy, please | How much is that altogether? | have a nice day
+
+@a2 6
+R ใช้ is / are + -ing | \b(is|are|'s|'re)\s+{ING} | 3
+T บอกตำแหน่งอย่างน้อย 1 ครั้ง | next to, in front of, behind, near, on, under, in the picture | 1
+R ใช้ are กับหลายคน | \bare\s+{ING} | 1
+P the market is busy | is going up into the sky | are sitting on a bench | walking around and taking photos
+
+@a2 7
+R ใช้ was / were | \b(was|were)\b | 2
+R กริยารูปอดีตอย่างน้อย 4 คำ | {PAST} | 4
+T เล่าเรียงตามเวลา เช้า บ่าย เย็น | in the morning, in the afternoon, in the evening | 3
+P so I didn't go to work | I stayed inside until | at her place | tired but happy
+
+@a2 8
+R กริยารูปอดีตอย่างน้อย 4 คำ | {PAST} | 4
+R มี didn't + กริยารูปเดิม | \bdidn'?t\s+\w+ | 1
+T เล่าเรียงลำดับด้วย so / then / in the end | so, then, in the end, after that, finally | 2
+P on my way to work | I didn't notice until | so I borrowed a phone | to say thank you
+
+@a2 9
+R ใช้ going to กับแผน | \bgoing to\s+\w+ | 1
+R ใช้ I'll กับสิ่งที่สัญญา | \b(i'll|i will)\s+\w+ | 1
+R เสนอทางเลือกด้วย How about | \bhow about\b
+T บอกวันและเวลา | monday, tuesday, wednesday, thursday, friday, saturday, sunday, o'clock, evening, lunch, dinner, at | 2
+P I hope you're well | it's a lovely garden restaurant | how about Sunday lunch? | Let me know by Thursday
+
+@a2 10
+R ใช้ -er + than | \b\w+er than\b | 1
+R ใช้ more + คำคุณศัพท์ | \bmore \w+ | 1
+R ใช้ not as ... as | \b(isn't|aren't|is not|are not|not)\s+as\s+\w+\s+as\b | 1
+R บอกเหตุผลด้วย because | \bbecause\b
+P much bigger than | more popular with | isn't as clean as | quieter and more comfortable
+
+@a2 11
+R ใช้ have to | \b(have|has) to\s+\w+ | 1
+R ใช้ mustn't | \b(mustn't|must not)\s+\w+ | 1
+R ใช้ don't have to | \b(don't|do not|doesn't) have to\b | 1
+R ให้คำแนะนำด้วย should | \bshould\s+\w+ | 1
+P a few rules you should know | every time you come in | just go when it's free | they're really helpful
+
+@a2 12
+R ใช้ borrow (เรายืม) | \bborrow\b
+R บอกเหตุผลด้วย because | \bbecause\b
+R บอกวันคืนด้วย I'll + กริยา | \b(i'll|i will)\s+(give|bring|return|send)\b | 1
+T มีคำทักทายและคำขอบคุณ | hi, dear, hello, thanks, thank you | 2
+P I hope you're well | I need a big favour | I'll be careful with it | Thanks a lot!
+
+@b1 1
+R ใช้ present simple กับงานประจำ | \b(i|she|he)\s+(usually|always|often|sometimes)?\s*(work|teach|deal|help|look|manage|start|check|answer|take|make|do|have|go|spend|works|teaches|deals|helps|manages)\b | 2
+R ใช้ present continuous กับงานช่วงนี้ | \b(am|is|are|'m|'s|'re)\s+(also\s+)?{ING} | 1
+T บอกช่วงเวลา this month / at the moment | this month, this week, at the moment, currently, these days, right now | 1
+R บอกเหตุผลที่ชอบงาน | \b(because|enjoy|love|like)\b | 1
+P I work as a | I'm responsible for | which is keeping us very busy | What I enjoy most about my job is
+
+@b1 2
+T ขอโทษและบอกเหตุผล | sorry, because, unfortunately, has asked me | 2
+R เสนอเวลาด้วย Would ... be convenient | \bwould\s+[\w\s]{1,25}\s+be convenient\b | 1
+R ใช้ on กับวัน | \bon (monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b | 1
+T มีคำขึ้นต้นและลงท้าย | hi, dear, hello, thanks, best, regards, cheers | 2
+P I won't be able to make | Would Wednesday at ten be convenient | If not, I'm also available | Just let me know what works best
+
+@b1 3
+R ฉากหลังด้วย was / were + -ing | \b(was|were)\s+{ING} | 1
+R past simple เล่าเหตุการณ์อย่างน้อย 4 คำ | {PAST} | 4
+T ใช้คำบอกลำดับ | at first, then, in the end, suddenly, finally, after that, eventually | 2
+R บอกความรู้สึก | \b(felt|was|were)\s+(a bit\s+|very\s+|so\s+|really\s+)?(embarrassed|happy|surprised|scared|shocked|excited|nervous|worried|angry|sad|lucky|relieved|confused|upset) | 1
+P when someone suddenly called my name | At first I was a bit embarrassed | ended up having lunch together | I think of that lucky day
+
+@b1 4
+R past simple เล่าการอบรมที่จบแล้ว | {PAST} | 3
+R have / has + ช่อง 3 | \b(have|has|'ve|'s)\s+(already\s+|also\s+)?{PP} | 1
+T บอกช่วงเวลา since then / already | since then, already, so far, since | 1
+R ให้ความเห็นพร้อมเหตุผล | \bbecause\b
+P Last month, I attended a | showed us how to | Since then, I have | was worth every baht because
+
+@b1 5
+R ใช้ be going to หรือ present continuous กับแผน | \b(going to\s+\w+|(am|is|are|'m|'s|'re)\s+{ING}) | 2
+R มีประโยค If + present, will | \bif\b[^.]*\b(will|'ll|won't)\b | 1
+T บอกเวลาและสถานที่ | on, at, next month, next week, evening, morning, restaurant, park, hall | 2
+P It's going to take place on | My brother is booking | If the weather is bad, we'll | won't find out before the day
+
+@b1 6
+R มีประโยคเปรียบเทียบขั้นกว่า | \b(\w+er|more \w+|less \w+) than\b | 1
+T ใช้ recommend / suggest / If I were you | recommend, suggest, if i were you | 1
+T มีข้อเสีย | disadvantage, but, however, although | 2
+T มีคำทักทายและคำลงท้าย | hi, dear, let me know, best, cheers, see you | 2
+P I'd strongly recommend | It's much simpler than | The only real disadvantage is that | If I were you, I'd start with
+
+@b1 7
+R ใช้ have to | \b(have|has) to\s+\w+ | 1
+R ใช้ mustn't | \b(mustn't|must not)\s+\w+ | 1
+R ใช้ don't have to | \b(don't|do not|doesn't) have to\b | 1
+T บอกเหตุผลของกฎ | because, since, so that | 1
+P let me explain a few important rules | even if someone holds it open for you | unless you're meeting a client | If anything is unclear
+
+@b1 8
+R If + อดีต และ would | \bif\b[^.]*\b(gave|had|won|got|were|was)\b | 1
+R ใช้ would / I'd อย่างน้อย 2 ครั้ง | \b(would|i'd|'d)\b | 2
+T บอกเหตุผลด้วย because / since | because, since | 1
+T บอกผลด้วย As a result / so | as a result, so | 1
+P rather than spend it in one day | because I hate owing money | since it could help me | I wish it were real
+
+@b1 9
+R ใช้กริยาเล่าคำพูด (said told reported complained asked) | \b(said|told|reported|complained|explained|asked|mentioned|announced)\b | 2
+R ถอย tense เช่น will → would | \b(would|had|was|were|could)\b | 2
+R เล่าคำขอด้วย asked + คน + to | \basked\s+\w+\s+to\b | 1
+T บอกข้อตกลงของที่ประชุม | agreed, decided, in the end | 1
+P let me give you a quick summary | told us that the office would | complained that this would be | asked me to remind you to
+
+@b1 10
+T บอกความเห็นชัดเจน | in my opinion, i think, i believe, i feel | 1
+T มีเหตุผลอย่างน้อย 2 ข้อ | the main reason, also, another, firstly, secondly, because, especially | 2
+T ยอมรับข้อแย้งด้วย although / however | although, however, even though | 1
+R ใช้ who / which / where | \b(who|which|where)\b | 1
+P would be a smart move | people who suffer from | a place where families can walk | Although some shop owners worry
+
+@b1 11
+T แนะนำตัวและบอกเหตุผลที่ติดต่อ | this is, my name is, i'm calling about, i'm writing about, about order | 1
+T ขออย่างสุภาพด้วย Would you mind / Could you | would you mind, could you | 1
+T ใช้กริยาวลีของสัปดาห์ | put off, putting off, look after, looking after, set up, setting up | 1
+T บอกวิธีติดต่อกลับ | reach me, call me, contact me, email me, on 0, at 0 | 1
+P Would you mind putting it off until | could you leave it with | She has kindly agreed to look after it | I look forward to hearing from you
+
+@b1 12
+R ใช้ present perfect (have been working) | \b(have|has|'ve|'s)\s+been\s+{ING} | 1
+R ใช้ past simple กับ years ago | \bago\b | 1
+T ใช้ although หรือ might / can't / must | although, might, can't, must, may | 1
+T ปิดด้วย In conclusion | in conclusion, to sum up, overall | 1
+P I've been working as | I made the difficult decision to | it taught me how to | experience from your first career is never wasted
+
+@b2 1
+R past simple อย่างน้อย 3 คำ | {PAST} | 3
+R past continuous (was/were + -ing) | \b(was|were)\s+{ING} | 1
+R past perfect (had + ช่อง 3) | \bhad\s+(been\s+|never\s+|already\s+|just\s+)?{PP} | 1
+T ใช้คำบอกลำดับ | initially, eventually, by the time, at first, in the end, afterwards | 1
+T มีข้อคิดในตอนท้าย | looking back, i learned, i realised, i realized, the lesson | 1
+P I had been working there for barely | Initially, I froze | to my relief | what they remember is whether
+
+@b2 2
+R present perfect simple กับสิ่งที่เสร็จ | \b(have|has|'ve)\s+(already\s+|now\s+)?{PP} | 2
+R present perfect continuous | \b(have|has|'ve)\s+been\s+{ING} | 1
+T มีปัญหาและสิ่งที่ทำเพื่อแก้ | however, unfortunately, problem, delayed, issue | 1
+T ขึ้นต้นและลงท้ายแบบอีเมลถึงหัวหน้า | dear, best regards, kind regards, regards, please let me know | 2
+P here is a brief update on | So far, we have | We have been running checks | Please let me know if you would like
+
+@b2 3
+R ใช้ will be + -ing | \b(will|'ll)\s+be\s+{ING} | 1
+R ใช้ will have + ช่อง 3 | \b(will|'ll)\s+have\s+{PP} | 1
+T บอกเวลาชัดเจน | by june, by the end of, this time next, within, by august, by december, next year | 1
+T มีอุปสรรคและวิธีรับมือ | anticipate, challenge, problem, obstacle, so i'll, however | 1
+P My main objective over the next twelve months | this time next month, I'll be studying | By June, I will have finished | I anticipate one obvious challenge
+
+@b2 4
+R ใช้ passive อย่างน้อย 4 จุด | \b(is|are|was|were|be|been|being)\s+(\w+ly\s+)?{PP} | 4
+R มีตัวเลขเทียบกับที่คาด | \d | 2
+T มีข้อเสนอแนะ | it is recommended that, it is therefore recommended, recommended | 1
+R ไม่ใช้ I / we มากเกินไป | ^(?![\s\S]*(\b(i|we)\b[\s\S]*){3}) | 1
+P Usage was significantly higher than expected | compared with an original estimate of | Feedback collected from 300 users indicates | It is therefore recommended that
+
+@b2 5
+R third conditional (If + had + ช่อง 3, would have) | \bif\b[^.]*\bhad\b[^.]*\bwould have\b | 1
+R เงื่อนไขผสม (would + ตอนนี้) | \b(would|wouldn't|'d)\s+(be|have|live|own)\b[^.]*\bnow\b | 1
+T ใช้ศัพท์ของสัปดาห์ | dilemma, regret, reasonable, consequence, hindsight | 2
+T สรุปว่าเสียใจหรือไม่ | do i regret, i don't regret, i regret, on balance, looking back | 1
+P I faced a real dilemma | At the time, the car seemed the more reasonable choice | If I had waited just one more year | I'd be paying a mortgage now
+
+@b2 6
+R modal perfect (must / should have + ช่อง 3) | \b(must|should|could|might)\s+have\s+(been\s+)?{PP} | 1
+T ใช้ wish หรือ would rather | i wish, would rather | 1
+R มีข้อเท็จจริงชัดเจน (ครั้ง วัน เวลา) | \b(\d+|once|twice|three times|four times|monday|tuesday|wednesday|thursday|friday|saturday|sunday|last week|last month)\b | 2
+T มีข้อเสนอที่สุภาพ | i would be grateful if you could, i would appreciate, could you please | 1
+P I am writing to express my concern about | over the past month | the repairs must have been temporary | I would be grateful if you could
+
+@b2 7
+T ใช้กริยารายงานอย่างน้อย 3 ตัว | proposed, acknowledged, promised, suggested, agreed, pointed out, explained, insisted, complained, recommended | 3
+T แยกคนเสนอ คนค้าน และมติ | opposed, objected, disagreed, in the end, agreed, decided | 2
+T บอกสิ่งที่ผู้ฟังต้องทำพร้อมกำหนดเวลา | you've been asked, you have been asked, please, by friday, by monday, by the end of | 1
+P here's a quick summary | which has been out of action | was strongly opposed to it | pointing out that
+
+@b2 8
+R relative clause อย่างน้อย 3 จุด | \b(which|who|whose|where|when|that)\b | 3
+R non-defining relative clause (มีจุลภาคก่อน) | ,\s*(which|who|whose|where) | 1
+T participle clause | wishing, having, those on, anyone wishing | 1
+T มีข้อยกเว้นและเหตุผล | excluded, except, exception, exceptional, unless, the main reason, the main purpose, because | 2
+P which was introduced last year | It applies to all permanent staff | Anyone wishing to take time off must first | Having chosen suitable dates
+
+@b2 9
+T ใช้คำเชื่อมอย่างน้อย 5 คำ | on the one hand, on the other hand, moreover, furthermore, however, despite, therefore, as a result, so that, in addition, although | 5
+T สรุปจุดยืนชัดเจน | on balance, overall, in conclusion, i believe | 1
+P which has become surprisingly controversial | On the one hand, the advantages are obvious | there are real drawbacks | can be isolating
+
+@b2 10
+R บรรยายตัวเลขอย่างน้อย 4 จุด | \d+\s*(%|per cent|percent) | 4
+T ใช้ภาษาระวังอย่างน้อย 3 จุด | seem, seems, likely, may, might, tend to, appears, suggest, possibly, probably | 3
+T มีการเน้น | what stands out, it was, what is striking, the most notable | 1
+T แยกข้อเท็จจริงกับการตีความ | however, this would seem, it is likely, on the whole, although | 1
+P What stands out most is | which increased from 22% to 36% | declined only marginally | remained unchanged at 5%
+
+@b2 11
+R ใช้ collocation หรือ phrasal verb อย่างน้อย 3 จุด | \b(?:(?:make|makes|made|making)\s+(?:a\s+)?(?:real\s+|big\s+)?difference|(?:take|takes|took|taking|taken)\s+over|move\s+[\w\s]{0,15}?forward|end(?:s|ed)?\s+up|come\s+round\s+to|give\s+it\s+a\s+try|set\s+aside|focus(?:es|ed)?\s+on|deal(?:s|t)?\s+with|keep\s+track\s+of|stick(?:s)?\s+to|put(?:s)?\s+off|come\s+up\s+with)\b | 3
+T ใช้ศัพท์ของสัปดาห์ | motivate, motivates, reinforce, reinforces, effective, sustain, priority, priorities | 2
+T บอกเหตุผลและข้อควรระวัง | because, however, as long as, only works, be careful | 2
+P has made a real difference to | Basically, it involves | It's effective because | it also reinforces a sense of progress
+
+@b2 12
+T มีสองมุมมองและความเห็นตัวเอง | while some, others, supporters, on the other hand, in my view, in my opinion | 3
+T ใช้คำเชื่อมถูกทิศทางอย่างน้อย 5 คำ | moreover, however, furthermore, provided that, on balance, whereas, although, therefore, in addition, nevertheless | 5
+R ใช้โครงสร้าง B2 (conditional / relative / hedging) | \b(if|which|who|whose|might|may|likely|tend to|provided)\b | 3
+P is a question that has become increasingly relevant | While some insist that | Supporters of classroom learning argue that | Moreover, the presence of
+
+@c1 1
+T นิยามแนวคิดสั้น ๆ | put simply, in simple terms, basically, is the | 1
+T มีตัวอย่างจากชีวิตจริง | to give you an example, for example, for instance, once | 1
+R ใช้โครงสร้างของสัปดาห์ (perfect/continuous · ระดับความแน่ใจ) | \b(have been \w+ing|has been \w+ing|had \w+ed|had made|needn't have|didn't need to|(is|are) (likely|bound) to|tend to|must have|might have|may have|could have) | 1
+T เชื่อมแต่ละส่วนด้วยวลีนำ | to give you an example, in fact, a common misunderstanding, this matters because, so, if there's one thing | 3
+P Put simply, trust in a team is | To give you an example, a former manager of mine | A common misunderstanding is that | In fact, it's built far more
+
+@c1 2
+R ประโยคแรกสลับลำดับเพื่อเน้น | ^\s*(rarely|never|seldom|not only|little|nowhere|only)\s+(has|have|had|is|are|was|were|do|does|did|can|will) | 1
+T มีข้อมูลพร้อมที่มา | according to, a recent, survey, study, report, estimate | 1
+T ปัดความเห็นทั่วไปแล้วแย้ง | yet, however, it would be easy, it would be convenient | 1
+T ปิดด้วยจุดยืน | it is imperative that, it is essential that, we must, we need to | 1
+P Rarely has food been so abundant | According to one recent estimate | It would be convenient to blame | Yet the evidence
+
+@c1 3
+T ใช้โครงสร้างเน้นอย่างน้อย 3 ครั้ง | what i'd like to, what this project would do, the real problem, isn't, it's that, i do understand, what i'm asking | 3
+T ยอมรับข้อกังวลก่อนตอบ | i do understand, i appreciate, i realise, i realize, i know that, however | 2
+T จบด้วยคำขอชัดเจน | what i'm asking for, i'm asking, i would ask, approve, vote, budget | 1
+P What I'd like to propose this evening is | The real problem in our community isn't | What this project would do is | a reason
+
+@c1 4
+R ใช้ subjunctive อย่างน้อย 2 ครั้ง | \b(recommend|suggest|essential|vital|important|propose|request)\w*\s+that\s+[\w\s,-]{1,60}?\b(be|have|receive|install|introduce|consider)\b | 2
+T ใช้รูปนามอย่างน้อย 3 คำ | introduction, implementation, reduction, installation, provision, consideration, improvement, approval, allocation, proposal, sale, workload | 3
+T มีข้อแม้หรือค่าใช้จ่าย | caveat, cost, budget, however, would require, baht | 1
+T ขึ้นต้นและลงท้ายแบบทางการ | dear, yours sincerely, yours faithfully, i am writing to, i would be grateful | 2
+P I am writing to propose the introduction of | which has resulted in | I would therefore recommend that | be installed beside the lifts
+
+@c1 5
+T บอกประเด็นหลักในประโยคแรก | argues that, contends that, claims that, the main point | 1
+T ใช้ participle clause หรือการละ/แทน | drawing on, having read, having, based on, published in, managers included, do so | 2
+T แยกสิ่งที่ผู้เขียนพูดกับความเห็นตัวเอง | argues, shows, claims, in my view, i think, less convincing | 2
+P Drawing on interviews with | the author shows that | not because the topic is complex but because | The most
+
+@c1 6
+T แยกข้ออ้างกับหลักฐาน | it is often claimed, it is frequently claimed, a recent study, a widely reported study, appears to support | 2
+T มีคำอธิบายอื่นที่เป็นไปได้ | alternative explanation, another explanation, could be explained, it may be that, plausible | 1
+T ใช้ hedging อย่างน้อย 3 แบบ | appears to, arguably, may, might, tend to, it would be fairer to say, somewhat, likely | 3
+R เงื่อนไขระดับสูง (Were ... to / Should ...) | \b(were\s+\w+\s+to|should\s+\w+\s+\w+,|had\s+\w+\s+\w+,)\b | 1
+P appears to support this | were somewhat less likely to | the link is arguably more tenuous than the headlines suggest | it would be fairer to say
+
+@c1 7
+T บอกโครงการนำเสนอตั้งแต่ต้น | i'll divide this into, first, second, finally, three parts | 2
+T ใช้ signposting เปลี่ยนส่วนอย่างน้อย 3 ครั้ง | let's start with, turning now to, to sum up, moving on, that said, finally | 3
+T ใช้คำอ้างอิงหรือคำเชื่อมทางการ | the former, the latter, such, albeit, insofar as, by contrast | 2
+P I'll divide this into three parts | Let's start with home working | beyond the obvious savings in time and money | slightly misleading
+
+@c1 8
+T ใช้คู่คำทางการ | staff turnover, considerably higher, largely due to, limited access, not without cost, take measures, pose a risk, raise awareness, meet demand, play a role, address the issue, two measures | 2
+T ใช้ศัพท์ของสัปดาห์ | mitigate, hamper, curtail, deter | 2
+T มีส่วนข้อจำกัด | not without cost, limitation, however, drawback, would require | 1
+R ใช้ subjunctive ปิดท้าย | \brecommend\w*\s+that\s+[\w\s,-]{1,60}?\bbe\b | 1
+P This brief summarises the causes of | The data reveal that | considerably higher than the industry average | Exit interviews suggest that
+
+@c1 9
+T เริ่มด้วยคำชมเจาะจง | first of all, i really liked, i liked the way, what worked well | 1
+T ติด้วยตัวลดความแรงอย่างน้อย 2 แบบ | i wonder, could perhaps, a little, slightly, might, maybe, perhaps | 2
+T เสนอทางแก้ | i'd suggest, i would suggest, you could, if it were me, how about | 1
+T ปิดด้วยการให้กำลังใจ | overall, with a few small changes, great job, really strong, well done | 1
+P I really liked the way you opened with | set up the problem far better than | One thing I wonder about is whether | could perhaps be tightened a little
+
+@c1 10
+T เสนอทั้งสองแนวทาง | the first, the second, two broad approaches, by contrast | 2
+R โครงสร้างยอมรับก่อนแย้ง (Much as / However + adj / No matter) | \b(much as|however\s+\w+\s+(it|they|this)|no matter)\b | 1
+R การเปรียบเทียบระดับสูง | \b(the more\b[^.]*\bthe more|the more\b[^.]*\bthe less|not so much\b[^.]*\bas|by far)\b | 1
+T สรุปจุดยืนพร้อมเงื่อนไข | on balance, provided that, which is why, unless | 1
+P There are two broad approaches to | is relatively simple to introduce | Much as taxes are rarely popular | evidence from countries
+
+@c1 11
+T ตอบตรงคำถามในประโยคแรก | my answer, put simply, in short, simply put | 1
+T ใช้การเรียบเรียงใหม่อย่างน้อย 2 ครั้ง | to put it another way, in other words, wish i had, that is to say, what i mean is | 2
+T ใช้ศัพท์ของสัปดาห์ | proficient, resilient, impartial, insightful | 2
+T ตอบคำถามต่อเนื่องครบ | what stops, as for who should pay, should pay, provided that | 2
+P My answer, put simply, is that | took up English at sixty-two | proficient enough to | To put it another way
+
+@c1 12
+T บทนำบอกจุดยืนชัด | in this essay, i will argue that | 1
+T ใช้โครงสร้างจากคอร์สอย่างน้อย 4 แบบ | rarely has, what is less often noticed, much as, it is high time, albeit, such, it could be argued | 4
+T ยอมรับข้อแย้งแล้วตอบกลับ | it could be argued, that said, admittedly, nevertheless | 2
+T มีบทสรุป | in conclusion, to conclude, overall | 1
+P Rarely has everyday life been transformed as rapidly | can now be summoned with a few taps | In this essay, I will argue that | it has not necessarily made it better
+
+@c2 1
+T ใช้ศัพท์ของสัปดาห์ | denote, denotes, strictly speaking, equivocal, connotation, refers to | 3
+T มีตัวอย่างที่แสดงความต่าง | take, for example, for instance, consider | 1
+T ใช้ modal บอกความหมายแฝงอย่างน้อย 2 จุด | may well, may be, might, shall, would, could, i'd suggest | 2
+T บอกว่าทำไมความต่างสำคัญ | this distinction matters, matters because, admittedly, whereas, by contrast | 2
+P strictly speaking they point in opposite directions | Confidence denotes a belief | arrogance, by contrast, refers to | remains open to correction
+
+@c2 2
+R ใช้โครงสร้างเน้นอย่างน้อย 3 แบบ | \b(rarely|never|such is|only if|what is really|what is|it is \w+ that|not \w+ but)\b | 3
+T มีข้อแย้งและตอบข้อแย้ง | it is true that, nobody disputes, admittedly, misses the point, however, nevertheless | 2
+T ปิดด้วยประโยคที่มีน้ำหนัก | only if, only when, in the end, ultimately | 1
+P offers a picture of the city at its best | if the council has its way | will pay twenty baht for the privilege | The stated reason
+
+@c2 3
+T ใช้เงื่อนไขทางการอย่างน้อย 3 แบบ | on condition that, in the event that, were you to, provided that, should you | 3
+T ใช้ subjunctive หรือสำนวนตายตัว | if need be, so be it, suggest that, be it | 1
+T บอกจุดที่ยอมได้และยอมไม่ได้ | we could also, however, preclude, so be it, cannot, we would be willing | 2
+P Thank you for taking the time to meet us | In brief, we'd like to propose that | on condition that the library makes the space available | for an initial year
+
+@c2 4
+T ครบห้าส่วนของบทคัดย่อ | concerns, aims to, aim, over, were, findings, suggest, implications | 4
+T ใช้ nominalisation อย่างน้อย 4 จุด | proliferation, increase, intervention, reduction, implementation, introduction, participation, improvement, adoption, behaviour | 4
+T ใช้ภาษาระวังกับผล | suggest, suggests, appear, appears, approximately, roughly, may | 2
+P The proliferation of online shopping has led to | a marked increase in | This project investigated whether | a low-cost intervention
+
+@c2 5
+T สรุปความเห็นครบสามคน | noi, ton, fon | 3
+T ชี้จุดที่ตรงกันและต่างกัน | where noi and fon agree, agree, overlap, differ, conversely, by contrast | 2
+T ใช้คำเชื่อมของสัปดาห์อย่างน้อย 3 คำ | namely, conversely, hence, chiefly, whereas, thereby | 3
+T มีข้อสรุปของตัวเอง | on balance, i'd suggest, i would suggest, i'd recommend | 1
+P their positions overlap more than they might first appear | focused chiefly on retention | raised the opposite | in her view
+
+@c2 6
+T มีครบสี่ขั้น | thank you, we fully appreciate, we concur, however, we would welcome, we wonder whether | 4
+T ใช้ภาษาอ้อมอย่างน้อย 3 จุด | not entirely, i wonder whether, we wonder whether, with respect, with the greatest respect, not unreasonable, might | 3
+T ใช้ stance adverb อย่างน้อย 2 คำ | admittedly, nevertheless, in practice, understandably, regrettably | 2
+T ลงท้ายแบบจดหมายทางการ | dear, yours sincerely, yours faithfully | 2
+P Thank you for your letter of | We fully appreciate the financial pressures you describe | we concur that some adjustment is unavoidable | With the greatest respect, however
+
+@c2 7
+T ใช้ simile หรือ metaphor | like a, like an, as if, as though, felt like | 2
+R เปรียบด้วย like / as ... as | \b(like (a|an|the)\s+\w+|as \w+ as)\b | 2
+T ใช้สำนวนตายตัว | a fish out of water, learning experience, a classic case of, in at the deep end, the tip of the iceberg, break the ice | 2
+T มีข้อคิดตอนท้าย | if that experience taught me anything, looking back, i learned | 1
+P It was, to put it mildly, a learning experience | I felt like a fish out of water | which, given the restaurant, was rather appropriate | like dancers who had rehearsed for years
+
+@c2 8
+T ใช้คู่คำและกริยาทางการอย่างน้อย 6 จุด | met with, garnered, incurred, acknowledge, adopted, tempered by, considerable, prioritise, sustain, secure, allocate, implement | 4
+R มีตัวเลขที่วัดได้อย่างน้อย 2 จุด | \d+ | 2
+T พูดถึงปัญหาตรงไปตรงมา | however, challenges, incurred, unexpected, exceeded | 2
+R ไม่ใช้กริยาวลีภาษาพูด | ^(?![\s\S]*\b(sort out|find out|put off|get rid of|look into|figure out|come up with)\b) | 1
+P a year of considerable achievement | tempered by some genuine challenges | has met with remarkable success | over 70% of participants
+
+@c2 9
+T วิจารณ์ทั้งเนื้อหาและสำนวน | central argument, prose, style, tone, structure, writing | 2
+T ใช้ศัพท์ของสัปดาห์อย่างน้อย 3 คำ | pithy, jargon, prose, florid, verbose, lucid | 3
+T มีทั้งจุดแข็งและจุดอ่อน | strength, it is a pity, however, weakness, though | 2
+P The piece I'd like to discuss is | which caused quite a stir | Its central argument is that | have yet to notice the cost
+
+@c2 10
+T ชี้จุดอ่อนพร้อมชื่อเหตุผลวิบัติ | anecdote, false choice, slippery slope, personal attack, ad hominem, generalisation, straw man | 2
+T ยอมรับส่วนที่ถูกของอีกฝ่าย | it would be disingenuous to deny, admittedly, while, it is true that | 1
+T ใช้ศัพท์ของสัปดาห์อย่างน้อย 2 คำ | disingenuous, caricature, scathing, deride, derides, dismisses | 2
+T เสนอข้อโต้แย้งที่ดีกว่า | a stronger argument, a more convincing, a more persuasive, would be to | 1
+P The writer contends that | It would be disingenuous to deny that | rests on remarkably thin foundations | The only evidence offered is a single anecdote
+
+@c2 11
+T สรุปทั้งสองบท | text a, text b | 2
+T ชี้จุดที่ตรงกันและต่างกัน | where they agree, where the texts agree, where they differ, where they diverge, by contrast, both | 2
+T ใช้ศัพท์ของสัปดาห์อย่างน้อย 3 คำ | conflate, substantiate, extrapolate, extrapolating, refute, conflates | 2
+T มีข้อสรุปของตัวเอง | taken together, i'd conclude, i would conclude, on balance | 1
+P reach strikingly different conclusions from much the same evidence | presents the trial as a clear success | pointing to a one-third fall in | cautioning against extrapolating too far
+
+@c2 12
+T สรุปทั้งสองฝ่าย และจุดที่ตรงกัน | text a, text b, both texts, where they agree, shared assumption | 3
+T ประเมินหลักฐาน | substantiate, correlation, nuanced, evidence, cites, figure, prove, data | 2
+R ใช้โครงสร้าง C2 อย่างน้อย 3 แบบ | \b(rarely|what is|it is \w+ that|arguably|appears|arguing|citing|having|not only)\b | 3
+T มีข้อสรุปพร้อมเงื่อนไข | taken together, provided that, on balance | 1
+P yet they arrive at opposing conclusions | what is, at heart, a shared assumption | Text A contends that | arguing that those who contribute more deserve more

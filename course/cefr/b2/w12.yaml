@@ -146,16 +146,22 @@ sessions:
       model_pass: "How adults should learn is a question many people ask. While some believe classroom learning is best, others prefer to study online at their own pace. Supporters of classroom learning argue that a teacher can correct mistakes immediately. Moreover, studying with other people keeps learners motivated. On the other hand, online learning is much more flexible. People with jobs and families can study whenever they have time. Furthermore, online courses are often cheaper. In my view, online learning can be just as effective as a classroom, provided that the learner is disciplined. I studied English online for three months and I improved a lot, because I studied every day. However, I sometimes wished I had a teacher to ask. On balance, I think the best option is to combine both: study online most of the time and join a class or meet a tutor sometimes."
       model_good: "Whether adults learn more effectively in a classroom or online is a question that has become increasingly relevant. While some insist that nothing can replace a teacher, others value the freedom of studying at their own pace. Supporters of classroom learning argue that immediate feedback is crucial; a teacher can notice and correct mistakes before they become habits. Moreover, the presence of classmates tends to motivate people who might otherwise give up. On the other hand, online learning offers flexibility that many working adults simply cannot do without. Furthermore, learners can replay explanations as often as they need, which is arguably more efficient than waiting for a teacher's attention. In my view, online learning can be every bit as effective, provided that learners set clear goals and reflect regularly on their progress. Having studied this way myself, I can say that consistency mattered far more than the format. On balance, however, the ideal approach is probably a combination: independent online study, supported by occasional sessions with a teacher who can offer insight that no app can."
       steps_th:
-        - อ่านคำถามแล้วจดเหตุผลฝั่งละสองข้อ และจุดยืนของคุณ
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ส่วน แล้วเขียนให้ได้ประมาณ 160–200 คำ ภายใน 30 นาที
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนหาโครงสร้างจากคอร์สนี้ที่ใช้ได้อีก 1–2 จุด
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 180 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - มีสองมุมมองและความเห็นของตัวเองชัดเจน
-        - ใช้คำเชื่อมถูกทิศทางอย่างน้อย 5 คำ (moreover however furthermore provided that on balance)
-        - ใช้โครงสร้าง B2 อย่างน้อย 3 แบบ (เช่น conditional · relative clause · hedging · participle)
-        - มีย่อหน้าชัดเจน และยาวประมาณ 180 คำ
+        - "มีสองมุมมองและความเห็นของตัวเองชัดเจน"
+        - "ใช้คำเชื่อมถูกทิศทางอย่างน้อย 5 คำ (moreover however furthermore provided that on balance)"
+        - "ใช้โครงสร้าง B2 อย่างน้อย 3 แบบ (เช่น conditional · relative clause · hedging · participle)"
+        - "มีย่อหน้าชัดเจน และยาวประมาณ 180 คำ"
+      words: 180
+      checks:
+        - {th: "มีสองมุมมองและความเห็นตัวเอง", any: ["while some", "others", "supporters", "on the other hand", "in my view", "in my opinion"], min: 3}
+        - {th: "ใช้คำเชื่อมถูกทิศทางอย่างน้อย 5 คำ", any: ["moreover", "however", "furthermore", "provided that", "on balance", "whereas", "although", "therefore", "in addition", "nevertheless"], min: 5}
+        - {th: "ใช้โครงสร้าง B2 (conditional / relative / hedging)", re: "\\b(if|which|who|whose|might|may|likely|tend to|provided)\\b", min: 3}
+      phrases: ["is a question that has become increasingly relevant", "While some insist that", "Supporters of classroom learning argue that", "Moreover, the presence of"]
     practice: [cefr-b2-w12-042]
   - day: 6
     type: mock

@@ -132,12 +132,12 @@ sessions:
     classroom: {en: "What happened next?", th: "แล้วเกิดอะไรต่อ (ชวนให้อีกฝ่ายเล่าต่อ)"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด เล่าเหตุการณ์ที่เกิดกับคุณ 60 วินาที
+    title_th: ห้องฝึกเขียน เล่าเหตุการณ์ที่เกิดกับคุณ 55 คำ
     lab:
-      mode: speak
-      prompt_th: เล่าเหตุการณ์ที่น่าจดจำที่เกิดกับคุณ (เรื่องตลก เรื่องตกใจ หรือเรื่องโชคดี) 60 วินาที บอกว่าเกิดเมื่อไร ตอนนั้นกำลังทำอะไร เกิดอะไรขึ้น และรู้สึกอย่างไร
+      mode: write
+      prompt_th: "เล่าเหตุการณ์ที่น่าจดจำที่เกิดกับคุณ (เรื่องตลก เรื่องตกใจ หรือเรื่องโชคดี) 55 คำ บอกว่าเกิดเมื่อไร ตอนนั้นกำลังทำอะไร เกิดอะไรขึ้น และรู้สึกอย่างไร"
       frame:
         - "I'd like to tell you about something that happened ____ (เมื่อไร)."
         - "I was ____ (กำลังทำอะไร) when ____ (เกิดอะไรขึ้น)."
@@ -147,16 +147,23 @@ sessions:
       model_pass: "I'd like to tell you about something that happened last year. I was waiting for a train in Bangkok when I saw my old teacher. At first I felt embarrassed, but then we talked for a long time. In the end, we had lunch together. Now, whenever I take the train, I remember that day."
       model_good: "I'd like to tell you about something that happened to me last December. I was standing on a crowded train platform, checking my phone, when someone suddenly called my name. It was my primary school teacher, whom I hadn't seen for almost twenty years. At first I was a bit embarrassed because I didn't recognise her, but she remembered everything about me. We missed our trains and ended up having lunch together. Now, whenever I take the train, I think of that lucky day."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกเรื่องจริงของคุณ แล้วเติมโครง 5 ประโยค
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเสียงตัวเองเทียบกับตัวอย่าง แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 55 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - บอกเวลาที่เกิดเรื่อง และฉากหลังด้วย was/were + -ing
-        - ใช้ past simple กับเหตุการณ์ที่เกิดขึ้น และกริยาผิดปกติถูกรูป
-        - ใช้คำบอกลำดับอย่าง at first, then, in the end
-        - พูดได้ประมาณ 60 วินาทีโดยไม่หยุดนานเกิน 3 วินาที
+        - "บอกเวลาที่เกิดเรื่อง และฉากหลังด้วย was/were + -ing"
+        - "ใช้ past simple กับเหตุการณ์ที่เกิดขึ้น และกริยาผิดปกติถูกรูป"
+        - "ใช้คำบอกลำดับอย่าง at first, then, in the end"
+        - "ยาวประมาณ 55 คำ"
+      words: 55
+      checks:
+        - {th: "ฉากหลังด้วย was / were + -ing", re: "\\b(was|were)\\s+{ING}", min: 1}
+        - {th: "past simple เล่าเหตุการณ์อย่างน้อย 4 คำ", re: "{PAST}", min: 4}
+        - {th: "ใช้คำบอกลำดับ", any: ["at first", "then", "in the end", "suddenly", "finally", "after that", "eventually"], min: 2}
+        - {th: "บอกความรู้สึก", re: "\\b(felt|was|were)\\s+(a bit\\s+|very\\s+|so\\s+|really\\s+)?(embarrassed|happy|surprised|scared|shocked|excited|nervous|worried|angry|sad|lucky|relieved|confused|upset)", min: 1}
+      phrases: ["when someone suddenly called my name", "At first I was a bit embarrassed", "ended up having lunch together", "I think of that lucky day"]
     practice: [cefr-b1-w03-042]
   - day: 6
     type: mock

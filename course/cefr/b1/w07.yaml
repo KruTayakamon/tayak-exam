@@ -132,12 +132,12 @@ sessions:
     classroom: {en: "Sorry, I didn't know that wasn't allowed.", th: "ขอโทษนะ ไม่ทราบว่าห้าม"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด อธิบายระเบียบให้คนใหม่ฟัง 60 วินาที
+    title_th: ห้องฝึกเขียน อธิบายระเบียบให้คนใหม่ 55 คำ
     lab:
-      mode: speak
-      prompt_th: มีเพื่อนร่วมงานหรือสมาชิกใหม่มาวันแรก พูดอธิบายระเบียบสำคัญของที่ทำงาน ฟิตเนส หรือคอนโดของคุณ 60 วินาที บอกสิ่งที่ต้องทำ ห้ามทำ ไม่จำเป็นต้องทำ และถ้ามีปัญหาให้ติดต่อใคร
+      mode: write
+      prompt_th: "มีเพื่อนร่วมงานหรือสมาชิกใหม่มาวันแรก เขียนอธิบายระเบียบสำคัญของที่ทำงาน ฟิตเนส หรือคอนโดของคุณ 55 คำ บอกสิ่งที่ต้องทำ ห้ามทำ ไม่จำเป็นต้องทำ และถ้ามีปัญหาให้ติดต่อใคร"
       frame:
         - "Welcome to ____. Let me tell you about a few rules."
         - "First, you have to ____."
@@ -147,16 +147,23 @@ sessions:
       model_pass: "Welcome to our office. Let me tell you about a few rules. First, you have to scan your card at the door every morning. You mustn't eat at your desk, because we want to keep the computers clean. You don't have to wear a tie. If you have any problems, please contact Nok in HR."
       model_good: "Welcome to the team! Before you start, let me explain a few important rules. First, you have to scan your staff card at the main door, even if someone holds it open for you, because every entry is recorded. You mustn't eat at your desk, since crumbs have damaged keyboards before, but drinks in closed bottles are fine. You don't have to wear formal clothes unless you're meeting a client. If anything is unclear, Nok in HR is really helpful, and her office is next to the lift."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกสถานที่จริงของคุณ แล้วเติมโครง 5 ประโยค
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเสียงตัวเองเทียบกับตัวอย่าง แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 55 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ have to, mustn't และ don't have to ถูกความหมาย
-        - บอกเหตุผลของกฎอย่างน้อย 1 ข้อด้วย because
-        - บอกว่าถ้ามีปัญหาให้ติดต่อใคร
-        - พูดได้ประมาณ 60 วินาทีโดยไม่หยุดนานเกิน 3 วินาที
+        - "ใช้ have to, mustn't และ don't have to ถูกความหมาย"
+        - "บอกเหตุผลของกฎอย่างน้อย 1 ข้อด้วย because"
+        - "บอกว่าถ้ามีปัญหาให้ติดต่อใคร"
+        - "ยาวประมาณ 55 คำ"
+      words: 55
+      checks:
+        - {th: "ใช้ have to", re: "\\b(have|has) to\\s+\\w+", min: 1}
+        - {th: "ใช้ mustn't", re: "\\b(mustn't|must not)\\s+\\w+", min: 1}
+        - {th: "ใช้ don't have to", re: "\\b(don't|do not|doesn't) have to\\b", min: 1}
+        - {th: "บอกเหตุผลของกฎ", any: ["because", "since", "so that"], min: 1}
+      phrases: ["let me explain a few important rules", "even if someone holds it open for you", "unless you're meeting a client", "If anything is unclear"]
     practice: [cefr-b1-w07-042]
   - day: 6
     type: mock

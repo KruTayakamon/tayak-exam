@@ -145,15 +145,23 @@ sessions:
       model_pass: "Hua Hin and Pattaya are two beaches I know well. Pattaya is bigger than Hua Hin. Pattaya is more crowded than Hua Hin. But Hua Hin isn't as noisy as Pattaya. I like Hua Hin better because it is quiet."
       model_good: "Hua Hin and Pattaya are two seaside towns I know well. Pattaya is much bigger than Hua Hin, and it's more popular with foreign tourists. The nightlife in Pattaya is more exciting, but the beach isn't as clean as Hua Hin's. I like Hua Hin better because it's quieter and more comfortable for a family weekend."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกสองสถานที่ แล้วจดความต่าง 3 ข้อ
-        - เติมโครง 5 ประโยค
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 40 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ -er กับคำสั้น และ more กับคำยาวอย่างละ 1 ครั้ง
-        - ใช้ than ทุกครั้งที่มีขั้นกว่า
-        - ใช้ not as ... as 1 ครั้ง
-        - บอกเหตุผลด้วย because
+        - "ใช้ -er กับคำสั้น และ more กับคำยาวอย่างละ 1 ครั้ง"
+        - "ใช้ than ทุกครั้งที่มีขั้นกว่า"
+        - "ใช้ not as ... as 1 ครั้ง"
+        - "บอกเหตุผลด้วย because"
+      words: 40
+      checks:
+        - {th: "ใช้ -er + than", re: "\\b\\w+er than\\b", min: 1}
+        - {th: "ใช้ more + คำคุณศัพท์", re: "\\bmore \\w+", min: 1}
+        - {th: "ใช้ not as ... as", re: "\\b(isn't|aren't|is not|are not|not)\\s+as\\s+\\w+\\s+as\\b", min: 1}
+        - {th: "บอกเหตุผลด้วย because", re: "\\bbecause\\b", min: 1}
+      phrases: ["much bigger than", "more popular with", "isn't as clean as", "quieter and more comfortable"]
     practice: [cefr-a2-w10-042]
   - day: 6
     type: mock

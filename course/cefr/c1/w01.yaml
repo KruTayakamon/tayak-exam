@@ -132,12 +132,12 @@ sessions:
     classroom: {en: "Just to be clear, what exactly do you need and by when?", th: "ขอให้ชัดนะ ต้องการอะไรและภายในเมื่อไร"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด อธิบายแนวคิดนามธรรมให้คนทั่วไปเข้าใจ 2 นาที
+    title_th: ห้องฝึกเขียน อธิบายแนวคิดนามธรรมให้คนทั่วไปเข้าใจ 90 คำ
     lab:
-      mode: speak
-      prompt_th: เลือกแนวคิดนามธรรม 1 เรื่อง (เช่น ความไว้ใจในทีม เวลาส่วนตัว ความยุติธรรม) แล้วพูดอธิบายให้คนที่ไม่รู้เรื่องนี้เข้าใจใน 2 นาที นิยามสั้น ๆ ยกตัวอย่างจากชีวิตจริง บอกสิ่งที่คนมักเข้าใจผิด และสรุปในประโยคเดียว
+      mode: write
+      prompt_th: "เลือกแนวคิดนามธรรม 1 เรื่อง (เช่น ความไว้ใจในทีม เวลาส่วนตัว ความยุติธรรม) แล้วเขียนอธิบายให้คนที่ไม่รู้เรื่องนี้เข้าใจใน 90 คำ นิยามสั้น ๆ ยกตัวอย่างจากชีวิตจริง บอกสิ่งที่คนมักเข้าใจผิด และสรุปในประโยคเดียว"
       frame:
         - "Put simply, ____ is ____."
         - "To give you an example, ____."
@@ -147,16 +147,23 @@ sessions:
       model_pass: "Put simply, trust in a team is the feeling that you can make a mistake without being punished. To give you an example, when I started my job, my manager told me she had also made mistakes in her first year. A common misunderstanding is that trust comes from being friendly. In fact, it comes from how people react when something goes wrong. This matters because people who feel safe ask more questions. So, if there's one thing to remember, it's that trust is built in difficult moments, not easy ones."
       model_good: "Put simply, trust in a team is the confidence that you can admit a mistake without being judged for it. To give you an example, a former manager of mine once opened a meeting by describing an error she had made that week, and it completely changed how the rest of us spoke up. A common misunderstanding is that trust comes from team-building activities or being friendly. In fact, it's built far more quietly, through hundreds of small reactions when things go wrong. This matters because teams with high trust tend to spot problems earlier, simply because people aren't afraid to mention them. So, if there's one thing to remember, it's that trust isn't declared, it's demonstrated."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกแนวคิดของคุณ แล้วจดคำสำคัญของแต่ละส่วนในโครง 5 ส่วน (ไม่เขียนเต็มประโยค)
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเสียงตัวเองเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยดูแค่คำสำคัญ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 90 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - นิยามแนวคิดในประโยคเดียวที่คนทั่วไปเข้าใจ
-        - มีตัวอย่างจากชีวิตจริงที่เจาะจง (คน สถานที่ หรือเหตุการณ์)
-        - ใช้โครงสร้างของสัปดาห์อย่างน้อย 2 แบบ เช่น have been -ing · needn't have · is likely to
-        - พูดได้ประมาณ 2 นาที เชื่อมแต่ละส่วนด้วยวลีนำ (To give you an example · In fact)
+        - "นิยามแนวคิดในประโยคเดียวที่คนทั่วไปเข้าใจ"
+        - "มีตัวอย่างจากชีวิตจริงที่เจาะจง (คน สถานที่ หรือเหตุการณ์)"
+        - "ใช้โครงสร้างของสัปดาห์อย่างน้อย 2 แบบ เช่น have been -ing · needn't have · is likely to"
+        - "ยาวประมาณ 90 คำ"
+      words: 90
+      checks:
+        - {th: "นิยามแนวคิดสั้น ๆ", any: ["put simply", "in simple terms", "basically", "is the"], min: 1}
+        - {th: "มีตัวอย่างจากชีวิตจริง", any: ["to give you an example", "for example", "for instance", "once"], min: 1}
+        - {th: "ใช้โครงสร้างของสัปดาห์ (perfect/continuous · ระดับความแน่ใจ)", re: "\\b(have been \\w+ing|has been \\w+ing|had \\w+ed|had made|needn't have|didn't need to|(is|are) (likely|bound) to|tend to|must have|might have|may have|could have)", min: 1}
+        - {th: "เชื่อมแต่ละส่วนด้วยวลีนำ", any: ["to give you an example", "in fact", "a common misunderstanding", "this matters because", "so", "if there's one thing"], min: 3}
+      phrases: ["Put simply, trust in a team is", "To give you an example, a former manager of mine", "A common misunderstanding is that", "In fact, it's built far more"]
     practice: [cefr-c1-w01-042]
   - day: 6
     type: mock

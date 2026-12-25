@@ -147,16 +147,23 @@ sessions:
       model_pass: "In my opinion, cars should not be allowed in the city centre on Sundays. The main reason is that the air would be cleaner. Also, families could walk and cycle safely, especially children. Although some people say shops would lose customers, I think more people would come to walk around. So, I would like to try it for one month."
       model_good: "In my opinion, closing the city centre to cars on Sundays would be a smart move. The main reason is that air pollution in our city is serious, and even one car-free day each week would help people who suffer from breathing problems. Also, it would turn the streets into a place where families can walk, cycle and meet, especially children who rarely play outside. Although some shop owners worry about losing customers, cities that have tried this often see more visitors, not fewer. So, I believe we should test it for three months."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - ตัดสินใจว่าเห็นด้วยหรือไม่ แล้วหาเหตุผล 2 ข้อ เติมโครง 5 ส่วน
-        - เขียนลงช่อง แล้วนับคำให้ได้ประมาณ 70–90 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านออกเสียงสิ่งที่เขียน 1 รอบ แล้วเขียนอีกรอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 80 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - บอกความเห็นชัดในประโยคแรก
-        - มีเหตุผลอย่างน้อย 2 ข้อ และตัวอย่าง 1 ข้อ
-        - ใช้ although หรือ however ยอมรับข้อแย้ง (ไม่ซ้อน although กับ but)
-        - ใช้ who / which / where อย่างน้อย 1 ครั้ง
+        - "บอกความเห็นชัดในประโยคแรก"
+        - "มีเหตุผลอย่างน้อย 2 ข้อ และตัวอย่าง 1 ข้อ"
+        - "ใช้ although หรือ however ยอมรับข้อแย้ง (ไม่ซ้อน although กับ but)"
+        - "ใช้ who / which / where อย่างน้อย 1 ครั้ง"
+      words: 80
+      checks:
+        - {th: "บอกความเห็นชัดเจน", any: ["in my opinion", "i think", "i believe", "i feel"], min: 1}
+        - {th: "มีเหตุผลอย่างน้อย 2 ข้อ", any: ["the main reason", "also", "another", "firstly", "secondly", "because", "especially"], min: 2}
+        - {th: "ยอมรับข้อแย้งด้วย although / however", any: ["although", "however", "even though"], min: 1}
+        - {th: "ใช้ who / which / where", re: "\\b(who|which|where)\\b", min: 1}
+      phrases: ["would be a smart move", "people who suffer from", "a place where families can walk", "Although some shop owners worry"]
     practice: [cefr-b1-w10-042]
   - day: 6
     type: mock

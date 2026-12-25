@@ -144,15 +144,22 @@ sessions:
       model_pass: "My bedroom is small. There is a bed next to the window. There are two books on the desk. My bag is under the chair."
       model_good: "My office is small but bright. There is a big desk next to the window, so I can see the garden. There are three plants and a clock on the shelf. My bag is always under the desk, near my feet."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - มองไปรอบห้องแล้วจดของ 4 อย่างที่เห็น
-        - เติมโครง 4 ประโยคด้วยของในห้องของคุณ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 25 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ there is กับของชิ้นเดียว และ there are กับของหลายชิ้น
-        - ใส่ a/an หน้าคำนามเอกพจน์ทุกตัว
-        - ใช้คำบอกตำแหน่งอย่างน้อย 2 คำ
-        - เติม -s ท้ายคำนามที่มีมากกว่าหนึ่ง
+        - "ใช้ there is กับของชิ้นเดียว และ there are กับของหลายชิ้น"
+        - "ใส่ a/an หน้าคำนามเอกพจน์ทุกตัว"
+        - "ใช้คำบอกตำแหน่งอย่างน้อย 2 คำ"
+        - "เติม -s ท้ายคำนามที่มีมากกว่าหนึ่ง"
+      words: 25
+      checks:
+        - {th: "ใช้ there is / there are", re: "\\bthere (is|are|'s)\\b", min: 2}
+        - {th: "ใช้คำบอกตำแหน่งอย่างน้อย 2 คำ", any: ["next to", "on", "under", "in", "near", "behind", "in front of", "between", "above"], min: 2}
+        - {th: "ใช้ a / an หน้าคำนามเอกพจน์", re: "\\b(a|an)\\s+\\w+", min: 2}
+      phrases: ["small but bright", "next to the window", "on the shelf", "near my feet"]
     practice: [cefr-a2-w02-042]
   - day: 6
     type: mock

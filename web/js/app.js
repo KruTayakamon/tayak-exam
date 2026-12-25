@@ -8,6 +8,7 @@ import { SITE, setCourse, rememberSrc } from './config.js';
 import { authInit, signIn } from './auth.js';
 import { viewCheckpoint } from './checkpoint.js';
 import { installLookup } from './lookup.js';
+import { viewJournal } from './writing.js';
 
 const TABS = [['today', 'วันนี้'], ['course', 'คอร์ส'], ['extra', 'ฝึกเพิ่ม'], ['results', 'ผล']];
 const VIEWS = { today: viewToday, course: viewCourse, extra: viewExtra, results: viewResults, buy: viewBuy, account: viewAccount };
@@ -52,6 +53,7 @@ async function render() {
     });
     return;
   }
+  if (route === 'journal') { viewJournal(main, go); return; }
   if (/^cp-[123]$/.test(route)) { await viewCheckpoint(main, go, Number(route.slice(3))); return; }
   await (VIEWS[route] || viewToday)(main, go);
   const nav = el('<nav class="nav" aria-label="เมนูหลัก">' + TABS.map(([r, t]) => `<button data-route="${r}" class="${r === route ? 'on' : ''}">${t}</button>`).join('') + '</nav>');

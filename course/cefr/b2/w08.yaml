@@ -146,16 +146,23 @@ sessions:
       model_pass: "At my company, there is a policy on annual leave, which was introduced last year. It applies to all full-time staff, but people on short-term contracts are excluded. Anyone wishing to take leave must first check the team calendar, which shows who is already away. Having chosen their dates, they should then fill in an online form and send it to their manager at least two weeks in advance. Requests made during the busy period in December are usually refused. The main reason for this policy is to make sure that there are always enough people in the office. Most staff think it is fair, although some people find the two-week rule difficult when there is a family emergency."
       model_good: "At the logistics company where I work, there is a clear policy on annual leave, which was introduced last year after several busy periods when half the team were away at once. It applies to all permanent staff, while those on temporary contracts, whose leave is agreed individually, are excluded. Anyone wishing to take time off must first check the shared team calendar. Having chosen suitable dates, they then submit an online request, which must reach their manager at least two weeks in advance. Requests for the first two weeks of December, our busiest time of year, are only approved in exceptional circumstances. The main purpose of the policy is to guarantee a minimum number of staff on every shift. Although a few colleagues feel the two-week rule is too strict, especially for family emergencies, most agree that the procedure is fair and transparent."
       steps_th:
-        - เลือกนโยบายหรือขั้นตอนที่คุณรู้จักดี แล้วจดห้าหัวข้อตามโครง
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครงแล้วเขียนให้ได้ประมาณ 130–170 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนเฉพาะจุลภาคหน้า who / which ว่าถูกชนิดไหม
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 150 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ relative clause อย่างน้อย 3 จุด (มี non-defining อย่างน้อย 1)
-        - ใช้ participle clause อย่างน้อย 1 จุด (wishing · having + ช่อง 3)
-        - มีข้อยกเว้นและเหตุผลของนโยบาย
-        - ใช้คำศัพท์ของสัปดาห์อย่างน้อย 3 คำ และยาวประมาณ 150 คำ
+        - "ใช้ relative clause อย่างน้อย 3 จุด (มี non-defining อย่างน้อย 1)"
+        - "ใช้ participle clause อย่างน้อย 1 จุด (wishing · having + ช่อง 3)"
+        - "มีข้อยกเว้นและเหตุผลของนโยบาย"
+        - "ใช้คำศัพท์ของสัปดาห์อย่างน้อย 3 คำ และยาวประมาณ 150 คำ"
+      words: 150
+      checks:
+        - {th: "relative clause อย่างน้อย 3 จุด", re: "\\b(which|who|whose|where|when|that)\\b", min: 3}
+        - {th: "non-defining relative clause (มีจุลภาคก่อน)", re: ",\\s*(which|who|whose|where)", min: 1}
+        - {th: "participle clause", any: ["wishing", "having", "those on", "anyone wishing"], min: 1}
+        - {th: "มีข้อยกเว้นและเหตุผล", any: ["excluded", "except", "exception", "exceptional", "unless", "the main reason", "the main purpose", "because"], min: 2}
+      phrases: ["which was introduced last year", "It applies to all permanent staff", "Anyone wishing to take time off must first", "Having chosen suitable dates"]
     practice: [cefr-b2-w08-042]
   - day: 6
     type: mock

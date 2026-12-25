@@ -292,3 +292,20 @@ a.tag{text-decoration:none}
 .knowngrid div{background:var(--accent-soft);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column}
 .knowngrid b{font-size:1.6rem;line-height:1.1;color:var(--accent)}
 .knowngrid small{color:var(--ink2);font-size:.8rem}
+/* ห้องฝึกเขียน: ผลตรวจ ร่าง 1 → 2 และสมุดงานเขียน (25 ธ.ค. 2569) */
+.wc{margin:4px 0 8px;text-align:right}
+.wrfb{margin-top:12px}
+.wrscore{font-weight:700;font-size:1.1rem;background:var(--accent);color:#fff;border-radius:999px;padding:2px 12px}
+.cklist{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}
+.cklist li{display:flex;gap:8px;align-items:flex-start;font-size:.95rem;line-height:1.5}
+.cklist li b{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;color:#fff}
+.cklist .ck-ok b{background:#2E9E5B} .cklist .ck-bad b{background:#D9534F}
+.cklist small{display:block;color:var(--muted,#667);font-size:.82rem}
+.wrtext{background:#FFFDF5;border:1px solid #EADFC0;border-radius:12px;padding:10px 12px;line-height:1.8;margin:8px 0;overflow-wrap:anywhere}
+.wrtext mark.wk{background:#C8F2D4;color:inherit;border-radius:4px;padding:0 2px}
+.phrs{display:flex;flex-wrap:wrap;gap:6px}
+.phr{font-family:'IBM Plex Serif',serif;font-size:.9rem;background:#F0E3FF;color:#5B2D9E;border-radius:10px;padding:3px 10px}
+.phr.used{background:#E2F7D9;color:#246B1E}
+.jitem summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px}
+.jitem summary small{color:var(--muted,#667)}
+@media (prefers-color-scheme:dark){.wrtext{background:#26231B;border-color:#4A4230}.wrtext mark.wk{background:#2F5D3D}.phr{background:#3A2C55;color:#E3D2FF}.phr.used{background:#294A26;color:#CDEFC6}}

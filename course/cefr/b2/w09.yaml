@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "On balance, I'd support it.", th: "ชั่งดูแล้ว ฉันสนับสนุน"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด ชั่งข้อดีข้อเสียแล้วสรุปจุดยืน 2 นาที
+    title_th: ห้องฝึกเขียน ชั่งข้อดีข้อเสียแล้วสรุปจุดยืน 105 คำ
     lab:
-      mode: speak
-      prompt_th: "พูด 2 นาทีเรื่องประเด็นหนึ่งที่คนเห็นต่างกัน (เช่น ทำงานจากบ้าน · ห้ามรถเข้าใจกลางเมือง · ให้เด็กมีโทรศัพท์) บอกข้อดีสองข้อ ข้อเสียสองข้อ แล้วสรุปจุดยืนของคุณพร้อมเหตุผล"
+      mode: write
+      prompt_th: "เขียน 105 คำเรื่องประเด็นหนึ่งที่คนเห็นต่างกัน (เช่น ทำงานจากบ้าน · ห้ามรถเข้าใจกลางเมือง · ให้เด็กมีโทรศัพท์) บอกข้อดีสองข้อ ข้อเสียสองข้อ แล้วสรุปจุดยืนของคุณพร้อมเหตุผล"
       frame:
         - "Today I'd like to talk about ____, which is quite controversial."
         - "On the one hand, ____. Moreover, ____."
@@ -146,16 +146,21 @@ sessions:
       model_pass: "Today I'd like to talk about working from home, which is quite controversial. On the one hand, it saves time because you don't have to travel. Moreover, many people find they can concentrate better at home. On the other hand, it can be lonely. Furthermore, some managers find it hard to know what their team is doing. Despite these problems, I believe working from home is a good idea for most office jobs. On balance, I think the best solution is to work from home two or three days a week, so that people can enjoy the benefits but still see their colleagues."
       model_good: "Today I'd like to talk about working from home, which has become surprisingly controversial since the pandemic. On the one hand, the advantages are obvious. Employees save hours every week on commuting, and, moreover, many of them report that they concentrate far better without office interruptions. On the other hand, there are real drawbacks. Working alone can be isolating, especially for younger staff, and furthermore, managers often find it harder to support people they rarely see. Some companies have consequently started asking everyone to return full-time. Despite these concerns, I believe that a complete return to the office would be a mistake. On balance, a hybrid model, with two or three days at home, is arguably the most sensible approach, so that people keep the flexibility they value while still benefiting from face-to-face contact."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกประเด็นแล้วจดข้อดีสองข้อ ข้อเสียสองข้อ และจุดยืน
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 105 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้คำเชื่อมอย่างน้อย 5 คำ และถูกทิศทาง (เพิ่ม แย้ง ผล จุดประสงค์)
-        - มีทั้งสองด้านอย่างละอย่างน้อยสองข้อ
-        - สรุปจุดยืนชัดเจนพร้อมเหตุผล (On balance, ...)
-        - พูดได้ประมาณ 2 นาทีโดยไม่หยุดนานเกิน 3 วินาที
+        - "ใช้คำเชื่อมอย่างน้อย 5 คำ และถูกทิศทาง (เพิ่ม แย้ง ผล จุดประสงค์)"
+        - "มีทั้งสองด้านอย่างละอย่างน้อยสองข้อ"
+        - "สรุปจุดยืนชัดเจนพร้อมเหตุผล (On balance, ...)"
+        - "ยาวประมาณ 105 คำ"
+      words: 105
+      checks:
+        - {th: "ใช้คำเชื่อมอย่างน้อย 5 คำ", any: ["on the one hand", "on the other hand", "moreover", "furthermore", "however", "despite", "therefore", "as a result", "so that", "in addition", "although"], min: 5}
+        - {th: "สรุปจุดยืนชัดเจน", any: ["on balance", "overall", "in conclusion", "i believe"], min: 1}
+      phrases: ["which has become surprisingly controversial", "On the one hand, the advantages are obvious", "there are real drawbacks", "can be isolating"]
     practice: [cefr-b2-w09-042]
   - day: 6
     type: mock

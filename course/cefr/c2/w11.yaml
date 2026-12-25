@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "Where do the two views overlap?", th: "สองความเห็นนี้ทับซ้อนกันตรงไหน"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด สรุปและประเมินบทอ่านสองชิ้น 3 นาที
+    title_th: ห้องฝึกเขียน สรุปและประเมินบทอ่านสองชิ้น 120 คำ
     lab:
-      mode: speak
-      prompt_th: "พูด 3 นาทีสรุปและประเมินบทอ่านสองชิ้นเรื่องโรงเรียนสี่วัน (หรือสองบทความที่คุณอ่านในเรื่องเดียวกัน) บอกใจความของแต่ละบท จุดที่ตรงกัน จุดที่ต่าง บทไหนมีหลักฐานหนักแน่นกว่า และข้อสรุปของคุณ"
+      mode: write
+      prompt_th: "เขียน 120 คำสรุปและประเมินบทอ่านสองชิ้นเรื่องโรงเรียนสี่วัน (หรือสองบทความที่คุณอ่านในเรื่องเดียวกัน) บอกใจความของแต่ละบท จุดที่ตรงกัน จุดที่ต่าง บทไหนมีหลักฐานหนักแน่นกว่า และข้อสรุปของคุณ"
       frame:
         - "The two texts both deal with ____."
         - "Text A argues that ____, pointing to ____."
@@ -146,16 +146,23 @@ sessions:
       model_pass: "The two texts both deal with the four-day school week trialled in northern Thailand. Text A argues that the scheme has been a success, pointing to lower teacher absence, savings on transport and stable test scores. Text B, by contrast, says the praise is based on weak reasoning. It argues that scores were already low, and that the extra day creates childcare problems for poor families. Where they agree is that test scores did not fall; where they differ is in what that means. In my view, Text B makes a stronger point, because it considers children and parents, not just teachers. Taken together, I'd conclude that the scheme has some benefits, although more research is needed before it is expanded."
       model_good: "Both texts address the four-day school week recently trialled in three northern districts, yet they reach strikingly different conclusions from much the same evidence. Text A presents the trial as a clear success, pointing to a one-third fall in teacher absence, transport savings and stable test scores, while carefully cautioning against extrapolating too far. Text B accepts that scores remained stable but argues that this tells us little, since results were already low and had little room to fall. Its more serious charge is that supporters conflate what benefits teachers with what benefits children, overlooking the childcare burden on poorer families. Where the texts agree, then, is on the basic facts; where they diverge is on whose interests count. Of the two, Text B strikes me as the more rigorous, not because its conclusion is necessarily right, but because it asks the harder question. Taken together, I'd conclude that the scheme deserves further study, although neither text has yet substantiated its central claim with long-term data."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - ทำตารางสามช่อง A คิด / B คิด / ตรงกัน แล้วจดคำสำคัญ
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 120 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - สรุปทั้งสองบทอย่างเที่ยงตรง ไม่ทำให้ข้ออ้างแรงหรืออ่อนกว่าต้นฉบับ
-        - ระบุจุดที่ตรงกันและต่างกันอย่างน้อยอย่างละ 1 จุด
-        - ใช้คำศัพท์ของสัปดาห์อย่างน้อย 3 คำ (conflate · substantiate · extrapolate · refute)
-        - มีข้อสรุปของตัวเองพร้อมเหตุผล และพูดได้ประมาณ 3 นาที
+        - "สรุปทั้งสองบทอย่างเที่ยงตรง ไม่ทำให้ข้ออ้างแรงหรืออ่อนกว่าต้นฉบับ"
+        - "ระบุจุดที่ตรงกันและต่างกันอย่างน้อยอย่างละ 1 จุด"
+        - "ใช้คำศัพท์ของสัปดาห์อย่างน้อย 3 คำ (conflate · substantiate · extrapolate · refute)"
+        - "มีข้อสรุปของตัวเองพร้อมเหตุผล และยาวประมาณ 120 คำ"
+      words: 120
+      checks:
+        - {th: "สรุปทั้งสองบท", any: ["text a", "text b"], min: 2}
+        - {th: "ชี้จุดที่ตรงกันและต่างกัน", any: ["where they agree", "where the texts agree", "where they differ", "where they diverge", "by contrast", "both"], min: 2}
+        - {th: "ใช้ศัพท์ของสัปดาห์อย่างน้อย 3 คำ", any: ["conflate", "substantiate", "extrapolate", "extrapolating", "refute", "conflates"], min: 2}
+        - {th: "มีข้อสรุปของตัวเอง", any: ["taken together", "i'd conclude", "i would conclude", "on balance"], min: 1}
+      phrases: ["reach strikingly different conclusions from much the same evidence", "presents the trial as a clear success", "pointing to a one-third fall in", "cautioning against extrapolating too far"]
     practice: [cefr-c2-w11-042]
   - day: 6
     type: mock

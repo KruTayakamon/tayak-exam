@@ -145,15 +145,22 @@ sessions:
       model_pass: "Last month, I had a problem. I lost my phone on the train. I didn't know what to do. So I went to the station office. In the end, a staff member found it."
       model_good: "Last month, I had a big problem on my way to work. I left my phone on the train, and I didn't notice until I got to the office. I didn't have my colleagues' numbers, so I borrowed a phone and called the station. In the end, a kind staff member found it and kept it for me. I bought him a coffee to say thank you."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกปัญหาที่เคยเจอจริง 1 เรื่อง
-        - เติมโครง 5 ประโยค
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 35 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - กริยาทุกตัวเป็นอดีต รวมถึงกริยาไม่ปกติ (lost, went, found)
-        - มี didn't + กริยารูปเดิม อย่างน้อย 1 ครั้ง
-        - ใช้ so / then / in the end เล่าเรียงลำดับ
-        - เขียนครบ 5 ประโยค
+        - "กริยาทุกตัวเป็นอดีต รวมถึงกริยาไม่ปกติ (lost, went, found)"
+        - "มี didn't + กริยารูปเดิม อย่างน้อย 1 ครั้ง"
+        - "ใช้ so / then / in the end เล่าเรียงลำดับ"
+        - "เขียนครบ 5 ประโยค"
+      words: 35
+      checks:
+        - {th: "กริยารูปอดีตอย่างน้อย 4 คำ", re: "{PAST}", min: 4}
+        - {th: "มี didn't + กริยารูปเดิม", re: "\\bdidn'?t\\s+\\w+", min: 1}
+        - {th: "เล่าเรียงลำดับด้วย so / then / in the end", any: ["so", "then", "in the end", "after that", "finally"], min: 2}
+      phrases: ["on my way to work", "I didn't notice until", "so I borrowed a phone", "to say thank you"]
     practice: [cefr-a2-w08-042]
   - day: 6
     type: mock

@@ -144,15 +144,22 @@ sessions:
       model_pass: "In the picture, a woman is selling grilled chicken. Next to the stall, two boys are eating ice cream. A man is wearing a big hat. Some people are walking and taking photos."
       model_good: "In the picture, it's Friday evening and the market is busy. An old woman is selling grilled chicken, and the smoke is going up into the sky. Next to her stall, two boys are sitting on a bench and eating ice cream. A tourist is wearing a big straw hat, and some young people are walking around and taking photos."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - จดคน 4 คนในภาพ และสิ่งที่แต่ละคนกำลังทำ
-        - เติมโครง 4 ประโยค
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 35 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ทุกประโยคมี is / are + -ing
-        - สะกด -ing ถูก (sitting, taking)
-        - บอกตำแหน่งอย่างน้อย 1 ครั้ง
-        - ใช้ is กับคนเดียว และ are กับหลายคน
+        - "ทุกประโยคมี is / are + -ing"
+        - "สะกด -ing ถูก (sitting, taking)"
+        - "บอกตำแหน่งอย่างน้อย 1 ครั้ง"
+        - "ใช้ is กับคนเดียว และ are กับหลายคน"
+      words: 35
+      checks:
+        - {th: "ใช้ is / are + -ing", re: "\\b(is|are|'s|'re)\\s+{ING}", min: 3}
+        - {th: "บอกตำแหน่งอย่างน้อย 1 ครั้ง", any: ["next to", "in front of", "behind", "near", "on", "under", "in the picture"], min: 1}
+        - {th: "ใช้ are กับหลายคน", re: "\\bare\\s+{ING}", min: 1}
+      phrases: ["the market is busy", "is going up into the sky", "are sitting on a bench", "walking around and taking photos"]
     practice: [cefr-a2-w06-042]
   - day: 6
     type: mock

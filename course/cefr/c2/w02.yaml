@@ -146,16 +146,22 @@ sessions:
       model_pass: "Every weekend, thousands of families walk, run and picnic in Rama Park without paying a single baht. Next year, if the city's plan goes ahead, they will pay twenty baht each. The council says the money is needed for maintenance. What is really at stake, however, is not money but access. Parks are among the few places where rich and poor share the same space as equals. Never has that been more important than now, when so much of city life is divided by income. Such is the value of free public space that many cities spend more, not less, on their parks during hard times. It is true that the park needs repairs, and that someone must pay for them. This, however, misses the point. A small entrance fee will hardly worry a wealthy family, but for a parent with three children it may be the difference between going and staying at home. There are fairer options, such as sponsorship from local businesses or a modest charge for car parking. Only if the council considers these alternatives will it be able to protect both the park and the people who use it."
       model_good: "On any Sunday morning, Rama Park offers a picture of the city at its best: retired teachers practising tai chi beside teenagers on skateboards, office workers jogging past families unpacking breakfast. From next year, if the council has its way, each of them will pay twenty baht for the privilege. The stated reason is maintenance. What is really at stake, though, is not the cost of mowing the grass but the principle of shared public space. Rarely do rich and poor meet as equals in a modern city; the park is one of the few places where they still do. Such is the value of that encounter that, during the last recession, several cities chose to protect their parks while cutting almost everything else. Nobody disputes that the paths are cracked and the toilets need replacing. To present a fee as the only solution, however, is disingenuous. For a wealthy family, twenty baht is invisible; for a single mother with three children, it is a reason to stay at home. Local businesses already benefit from the crowds the park attracts, and a modest parking charge would fall on those most able to pay. Only if the council looks seriously at such alternatives will it avoid turning a public good into a private pleasure."
       steps_th:
-        - เลือกหัวข้อแล้วจดจุดยืน เหตุผลสองข้อ และข้อแย้งหนึ่งข้อ
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ส่วนแล้วเขียนให้ได้ประมาณ 250–300 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านออกเสียงหนึ่งรอบ ดูว่าจังหวะไม่หนักเกินและไม่ใช้ inversion ถี่เกินไป
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 280 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้โครงสร้างเน้นอย่างน้อย 3 แบบต่างกัน (inversion · cleft · What ... is · fronting)
-        - มีข้อแย้งและตอบข้อแย้งอย่างมีเหตุผล
-        - ใช้คำศัพท์ของสัปดาห์อย่างน้อย 3 คำ ถูกคู่คำ
-        - ย่อหน้าชัดเจน ปิดด้วยประโยคที่มีน้ำหนัก และยาวประมาณ 280 คำ
+        - "ใช้โครงสร้างเน้นอย่างน้อย 3 แบบต่างกัน (inversion · cleft · What ... is · fronting)"
+        - "มีข้อแย้งและตอบข้อแย้งอย่างมีเหตุผล"
+        - "ใช้คำศัพท์ของสัปดาห์อย่างน้อย 3 คำ ถูกคู่คำ"
+        - "ย่อหน้าชัดเจน ปิดด้วยประโยคที่มีน้ำหนัก และยาวประมาณ 280 คำ"
+      words: 280
+      checks:
+        - {th: "ใช้โครงสร้างเน้นอย่างน้อย 3 แบบ", re: "\\b(rarely|never|such is|only if|what is really|what is|it is \\w+ that|not \\w+ but)\\b", min: 3}
+        - {th: "มีข้อแย้งและตอบข้อแย้ง", any: ["it is true that", "nobody disputes", "admittedly", "misses the point", "however", "nevertheless"], min: 2}
+        - {th: "ปิดด้วยประโยคที่มีน้ำหนัก", any: ["only if", "only when", "in the end", "ultimately"], min: 1}
+      phrases: ["offers a picture of the city at its best", "if the council has its way", "will pay twenty baht for the privilege", "The stated reason"]
     practice: [cefr-c2-w02-042]
   - day: 6
     type: mock

@@ -1,4 +1,5 @@
 // จอนอกเซสชัน: ตั้งแผน · วันนี้ · คอร์ส · ฝึกเพิ่ม · ผล · ซื้อ · บัญชี (ตามต้นแบบ design/cefr_prototype.html)
+import { journalCard } from './writing.js';
 import { api } from './api.js';
 import { getSession, clearSession, getPrefs, putPrefs, getStars, mergeStars } from './store.js';
 import { el, esc } from './items.js';
@@ -117,6 +118,7 @@ export async function viewResults(root) {
   mergeStars(h.stars);
   root.appendChild(el(trophyCard()));
   root.appendChild(el(knownCard(h.known)));
+  root.appendChild(el(journalCard()));
   root.appendChild(el(`<p class="small">สัปดาห์ ${h.pointer.week} จาก 12 · เซสชันเต็ม ${h.full_sessions} ครั้ง · เรียนแล้ว ${Math.floor(h.minutes / 60)} ชม. ${h.minutes % 60} นาที</p>`));
   root.appendChild(el(`<div class="card"><h2>ความพร้อมรายทักษะ</h2>${readyRows(h.readiness)}<p class="small">คำนวณจากคำตอบครั้งแรกใน 14 วันล่าสุด เป็นการประเมินจากแบบฝึกของเรา ไม่ใช่ผลสอบ</p></div>`));
   root.appendChild(el(cpCard(h)));

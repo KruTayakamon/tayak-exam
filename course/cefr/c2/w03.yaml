@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "We could agree to that, on one condition.", th: "เราตกลงได้ แต่มีเงื่อนไขหนึ่งข้อ"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด เจรจาเงื่อนไขความร่วมมือระหว่างสองหน่วยงาน 3 นาที
+    title_th: ห้องฝึกเขียน เจรจาเงื่อนไขความร่วมมือระหว่างสองหน่วยงาน 105 คำ
     lab:
-      mode: speak
-      prompt_th: "พูด 3 นาทีในบทผู้แทนหน่วยงานหนึ่ง เสนอความร่วมมือกับอีกหน่วยงาน (เช่น ร้านกาแฟกับห้องสมุดชุมชน · โรงพยาบาลกับมหาวิทยาลัย · บริษัทกับโรงเรียน) บอกสิ่งที่แต่ละฝ่ายให้ เงื่อนไขสำคัญ สิ่งที่จะเกิดถ้ามีปัญหา และจุดที่คุณยอมได้กับยอมไม่ได้"
+      mode: write
+      prompt_th: "เขียน 105 คำในบทผู้แทนหน่วยงานหนึ่ง เสนอความร่วมมือกับอีกหน่วยงาน (เช่น ร้านกาแฟกับห้องสมุดชุมชน · โรงพยาบาลกับมหาวิทยาลัย · บริษัทกับโรงเรียน) บอกสิ่งที่แต่ละฝ่ายให้ เงื่อนไขสำคัญ สิ่งที่จะเกิดถ้ามีปัญหา และจุดที่คุณยอมได้กับยอมไม่ได้"
       frame:
         - "Thank you for meeting us. We'd like to propose ____."
         - "Our side would provide ____, on condition that ____."
@@ -146,16 +146,22 @@ sessions:
       model_pass: "Thank you for meeting us. We'd like to propose that our café runs a small coffee corner inside the community library. Our side would provide the staff, the equipment and the cleaning, on condition that the library gives us the space free of charge. In the event that customers make too much noise, we suggest that the corner closes during exam weeks. If need be, we could also donate five per cent of our income to the library; however, a fixed monthly rent would preclude us from keeping our prices low. Were you to accept these terms, we would be ready to start in January."
       model_good: "Thank you for taking the time to meet us. In brief, we'd like to propose that our café operates a small coffee corner inside the community library. Our side would provide trained staff, all equipment and daily cleaning, on condition that the library makes the space available without rent for an initial year. We recognise that noise is the obvious concern, so, in the event that complaints exceed an agreed level, we suggest that the corner closes forthwith during exam periods. If need be, we could also contribute five per cent of our income to the library's book fund; a fixed monthly rent, by contrast, would effectively preclude us from keeping prices affordable for students, which is, after all, the point of the project. Were you to accept these terms in principle, we'd be happy to put them in writing and start in January. And should the first year not work for either of us, so be it; we would simply part as friends."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกสองหน่วยงาน แล้วจดสิ่งที่ให้ เงื่อนไข และจุดที่ยอมไม่ได้
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 105 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้เงื่อนไขแฝงหรือทางการอย่างน้อย 3 แบบ (on condition that · in the event that · were you to)
-        - ใช้ subjunctive หรือสำนวนตายตัวอย่างน้อย 1 จุด (if need be · so be it · suggest that it be)
-        - บอกจุดที่ยอมได้และยอมไม่ได้อย่างสุภาพ
-        - พูดได้ประมาณ 3 นาทีอย่างลื่นไหล
+        - "ใช้เงื่อนไขแฝงหรือทางการอย่างน้อย 3 แบบ (on condition that · in the event that · were you to)"
+        - "ใช้ subjunctive หรือสำนวนตายตัวอย่างน้อย 1 จุด (if need be · so be it · suggest that it be)"
+        - "บอกจุดที่ยอมได้และยอมไม่ได้อย่างสุภาพ"
+        - "ยาวประมาณ 105 คำ"
+      words: 105
+      checks:
+        - {th: "ใช้เงื่อนไขทางการอย่างน้อย 3 แบบ", any: ["on condition that", "in the event that", "were you to", "provided that", "should you"], min: 3}
+        - {th: "ใช้ subjunctive หรือสำนวนตายตัว", any: ["if need be", "so be it", "suggest that", "be it"], min: 1}
+        - {th: "บอกจุดที่ยอมได้และยอมไม่ได้", any: ["we could also", "however", "preclude", "so be it", "cannot", "we would be willing"], min: 2}
+      phrases: ["Thank you for taking the time to meet us", "In brief, we'd like to propose that", "on condition that the library makes the space available", "for an initial year"]
     practice: [cefr-c2-w03-042]
   - day: 6
     type: mock

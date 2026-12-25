@@ -130,12 +130,12 @@ sessions:
     classroom: {en: "Is it OK to take photos here?", th: "ถ่ายรูปตรงนี้ได้ไหม"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 20
-    title_th: ห้องฝึกพูด อธิบายกฎ 3 ข้อของที่ที่คุณใช้บ่อย
+    title_th: ห้องฝึกเขียน อธิบายกฎ 3 ข้อของที่ที่คุณใช้บ่อย 35 คำ
     lab:
-      mode: speak
-      prompt_th: พูดอธิบายกฎ 3 ข้อของสถานที่ที่คุณใช้บ่อย (ที่ทำงาน ยิม คอนโด สระว่ายน้ำ) ให้เพื่อนใหม่ฟัง และให้คำแนะนำ 1 ข้อ (30 วินาที)
+      mode: write
+      prompt_th: "เขียนอธิบายกฎ 3 ข้อของสถานที่ที่คุณใช้บ่อย (ที่ทำงาน ยิม คอนโด สระว่ายน้ำ) ให้เพื่อนใหม่อ่าน และให้คำแนะนำ 1 ข้อ ประมาณ 35 คำ"
       frame:
         - "At my ____, there are some rules."
         - "You have to ____."
@@ -145,16 +145,23 @@ sessions:
       model_pass: "At my condo, there are some rules. You have to show your key card. You mustn't swim after nine p.m. You don't have to book the gym. And I think you should say hello to the guards."
       model_good: "At my condo, there are a few rules you should know. You have to show your key card every time you come in. You mustn't use the pool after nine p.m., because it's next to the bedrooms. You don't have to book the gym — just go when it's free. And I think you should be friendly to the security guards; they're really helpful."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกสถานที่และจดกฎ 3 ข้อจริง
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเสียงตัวเองเทียบกับตัวอย่าง แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 35 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ have to / mustn't / don't have to อย่างละ 1 ครั้ง
-        - ไม่ใช้ mustn't ในความหมายไม่จำเป็น
-        - มีคำแนะนำด้วย should 1 ข้อ
-        - หลัง must should have to ใช้กริยารูปเดิม
+        - "ใช้ have to / mustn't / don't have to อย่างละ 1 ครั้ง"
+        - "ไม่ใช้ mustn't ในความหมายไม่จำเป็น"
+        - "มีคำแนะนำด้วย should 1 ข้อ"
+        - "หลัง must should have to ใช้กริยารูปเดิม"
+      words: 35
+      checks:
+        - {th: "ใช้ have to", re: "\\b(have|has) to\\s+\\w+", min: 1}
+        - {th: "ใช้ mustn't", re: "\\b(mustn't|must not)\\s+\\w+", min: 1}
+        - {th: "ใช้ don't have to", re: "\\b(don't|do not|doesn't) have to\\b", min: 1}
+        - {th: "ให้คำแนะนำด้วย should", re: "\\bshould\\s+\\w+", min: 1}
+      phrases: ["a few rules you should know", "every time you come in", "just go when it's free", "they're really helpful"]
     practice: [cefr-a2-w11-042]
   - day: 6
     type: mock

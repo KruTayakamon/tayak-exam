@@ -146,16 +146,23 @@ sessions:
       model_pass: "It is often claimed that drinking coffee helps people live longer. A recent study appears to support this: people who drank three cups a day were less likely to die during the ten-year study. However, one plausible alternative explanation is that coffee drinkers are different in other ways. For example, they may be wealthier or have more active social lives. The study also relied on people remembering how much coffee they drank, which is not always accurate. Were researchers to compare people with similar incomes and lifestyles, we might get a clearer answer. On the basis of current evidence, it would be fairer to say that coffee does not seem to be harmful for most adults, and that it may have some benefits. Newspapers should be careful not to claim more than this."
       model_good: "It is frequently claimed that coffee is the secret to a longer life. A widely reported study appears to support this: over ten years, participants who drank around three cups a day were somewhat less likely to die than those who drank none. However, the link is arguably more tenuous than the headlines suggest. One plausible alternative explanation is that regular coffee drinkers tend to be healthier to begin with, since people with certain illnesses are often advised to avoid caffeine. Moreover, the study relied on participants' own estimates of their consumption, which are notoriously fallible. Were researchers to follow people who changed their coffee habits over time, we might be able to discern whether coffee itself makes a difference. On the basis of current evidence, it would be fairer to say that moderate coffee drinking is unlikely to be harmful for most adults and may offer modest benefits. That is a far less exciting headline, but a considerably more credible one."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกข้ออ้างที่คุณเคยเห็นจริง แล้วคิดคำอธิบายอื่นอย่างน้อย 1 ข้อ
-        - เติมโครง 5 ส่วน แล้วเขียนให้ได้ประมาณ 180–220 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนแล้วเปลี่ยนคำที่ฟันธงเกินไป (prove · always · definitely) ให้ระวังขึ้น
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 200 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - แยกชัดว่าส่วนไหนคือข้ออ้าง หลักฐาน และความเห็นของคุณ
-        - มีคำอธิบายอื่นที่เป็นไปได้อย่างน้อย 1 ข้อ
-        - ใช้ hedging อย่างน้อย 3 แบบ (appears to · arguably · may · tend to · it would be fairer to say)
-        - ใช้เงื่อนไขระดับสูง 1 ครั้ง และยาวประมาณ 200 คำ
+        - "แยกชัดว่าส่วนไหนคือข้ออ้าง หลักฐาน และความเห็นของคุณ"
+        - "มีคำอธิบายอื่นที่เป็นไปได้อย่างน้อย 1 ข้อ"
+        - "ใช้ hedging อย่างน้อย 3 แบบ (appears to · arguably · may · tend to · it would be fairer to say)"
+        - "ใช้เงื่อนไขระดับสูง 1 ครั้ง และยาวประมาณ 200 คำ"
+      words: 200
+      checks:
+        - {th: "แยกข้ออ้างกับหลักฐาน", any: ["it is often claimed", "it is frequently claimed", "a recent study", "a widely reported study", "appears to support"], min: 2}
+        - {th: "มีคำอธิบายอื่นที่เป็นไปได้", any: ["alternative explanation", "another explanation", "could be explained", "it may be that", "plausible"], min: 1}
+        - {th: "ใช้ hedging อย่างน้อย 3 แบบ", any: ["appears to", "arguably", "may", "might", "tend to", "it would be fairer to say", "somewhat", "likely"], min: 3}
+        - {th: "เงื่อนไขระดับสูง (Were ... to / Should ...)", re: "\\b(were\\s+\\w+\\s+to|should\\s+\\w+\\s+\\w+,|had\\s+\\w+\\s+\\w+,)\\b", min: 1}
+      phrases: ["appears to support this", "were somewhat less likely to", "the link is arguably more tenuous than the headlines suggest", "it would be fairer to say"]
     practice: [cefr-c1-w06-042]
   - day: 6
     type: mock

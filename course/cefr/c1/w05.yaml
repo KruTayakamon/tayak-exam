@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "To sum up in one sentence, ...", th: "สรุปในประโยคเดียวคือ..."}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด สรุปบทความใน 90 วินาที
+    title_th: ห้องฝึกเขียน สรุปบทความใน 80 คำ
     lab:
-      mode: speak
-      prompt_th: เลือกบทความภาษาไทยหรืออังกฤษที่คุณเพิ่งอ่าน (หรือใช้บทวิจารณ์ในวันที่ 4) แล้วพูดสรุปเป็นภาษาอังกฤษใน 90 วินาที บอกประเด็นหลัก หลักฐานสำคัญ 2 ข้อ จุดอ่อนหนึ่งข้อ และความเห็นของคุณ โดยไม่อ่านประโยคจากบทความ
+      mode: write
+      prompt_th: "เลือกบทความภาษาไทยหรืออังกฤษที่คุณเพิ่งอ่าน (หรือใช้บทวิจารณ์ในวันที่ 4) แล้วเขียนสรุปเป็นภาษาอังกฤษประมาณ 80 คำ บอกประเด็นหลัก หลักฐานสำคัญ 2 ข้อ จุดอ่อนหนึ่งข้อ และความเห็นของคุณ โดยไม่คัดลอกประโยคจากบทความ"
       frame:
         - "The article, written by ____, argues that ____."
         - "Drawing on ____, the writer shows that ____."
@@ -146,16 +146,22 @@ sessions:
       model_pass: "The review, written by a journalist, argues that the book The Art of Saying Less is useful for people who write at work. Drawing on interviews with eighty managers, the author shows that long reports often hide the important information. The most pertinent point, in my view, is the idea of defensive writing. Less convincing is the last part of the book, because the rules are quite basic. In short, the reviewer thinks it is a good book, especially for managers."
       model_good: "The review, published in a business magazine, argues that The Art of Saying Less is a timely and largely convincing book. Drawing on interviews with more than eighty managers, the author shows that much workplace writing is long not because the topic is complex but because writers want to appear thorough. The most pertinent point, in my view, is her idea of defensive writing, which I recognise from my own inbox. Less convincing, as the reviewer notes, is the final section, whose rules feel rudimentary for experienced readers. In short, it's a cogent, succinct book whose main lesson most of us, managers included, could still benefit from."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - อ่านบทความของคุณ แล้วจดคำสำคัญไม่เกิน 10 คำ ห้ามจดเป็นประโยค
-        - อัดเสียงสรุป 1 รอบ จับเวลาให้ไม่เกิน 90 วินาที (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีกรอบ ตัดคำที่ซ้ำหรือออกนอกเรื่องออก
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 80 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - บอกประเด็นหลักในประโยคแรก ไม่เล่าตามลำดับบทความ
-        - ใช้ participle clause หรือการละ/การแทนอย่างน้อย 2 ครั้ง (Drawing on · Having read · do so · one)
-        - แยกสิ่งที่ผู้เขียนพูดกับความเห็นของคุณชัดเจน (argues · shows · in my view)
-        - จบภายใน 90 วินาทีและไม่ออกนอกเรื่อง
+        - "บอกประเด็นหลักในประโยคแรก ไม่เล่าตามลำดับบทความ"
+        - "ใช้ participle clause หรือการละ/การแทนอย่างน้อย 2 ครั้ง (Drawing on · Having read · do so · one)"
+        - "แยกสิ่งที่ผู้เขียนเขียนกับความเห็นของคุณชัดเจน (argues · shows · in my view)"
+        - "ยาวประมาณ 80 คำ"
+      words: 80
+      checks:
+        - {th: "บอกประเด็นหลักในประโยคแรก", any: ["argues that", "contends that", "claims that", "the main point"], min: 1}
+        - {th: "ใช้ participle clause หรือการละ/แทน", any: ["drawing on", "having read", "having", "based on", "published in", "managers included", "do so"], min: 2}
+        - {th: "แยกสิ่งที่ผู้เขียนพูดกับความเห็นตัวเอง", any: ["argues", "shows", "claims", "in my view", "i think", "less convincing"], min: 2}
+      phrases: ["Drawing on interviews with", "the author shows that", "not because the topic is complex but because", "The most"]
     practice: [cefr-c1-w05-042]
   - day: 6
     type: mock

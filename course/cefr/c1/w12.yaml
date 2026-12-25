@@ -146,16 +146,23 @@ sessions:
       model_pass: "Rarely has daily life changed as quickly as in the last ten years. In this essay, I will argue that convenience has made life easier but not always better. The most obvious benefit is time. We can order food, pay bills and talk to friends without leaving home. What is less often noticed, however, is the cost of this convenience. Much as I enjoy food delivery, it creates a lot of plastic waste and puts riders in danger. Such costs are rarely included in the price we pay. It could be argued that people are free to choose and that nobody is forced to use these services. That said, when everyone around us uses them, it becomes difficult to live differently. In conclusion, convenience has given us more time, but we should think more carefully about how we use it. It is high time we paid attention to the hidden costs."
       model_good: "Rarely has everyday life been transformed as rapidly as it has in the past decade. Groceries, meals, taxis and even medical advice can now be summoned with a few taps on a screen. In this essay, I will argue that while this convenience has undeniably made life easier, it has not necessarily made it better. The most obvious benefit is time: tasks that once took an afternoon now take minutes, which is particularly valuable for working parents and older people with limited mobility. What is less often noticed, however, is who absorbs the cost of that saved time. Much as customers appreciate thirty-minute deliveries, the speed depends on riders who are given every incentive to take risks, and on packaging that is discarded within the hour. Such costs are rarely reflected in the price. It could be argued that consumers are free to choose and that these services create jobs. That said, freedom of choice means little when the alternatives, such as local shops, are gradually disappearing. In conclusion, convenience is not the problem in itself; the problem is a system that hides its true cost. It is high time we demanded that this cost be shared more fairly."
       steps_th:
-        - อ่านโจทย์แล้ววางแผน 5 นาที (จุดยืน · เหตุผล 2 ข้อ · ข้อแย้ง 1 ข้อ)
-        - เขียนตามโครง 5 ส่วนให้ได้ 230–270 คำ ภายใน 30 นาที
-        - ใช้ 5 นาทีสุดท้ายทวน (กริยาตามประธาน · คำเชื่อม · คำคู่)
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - เลือกย่อหน้าที่อ่อนที่สุดแล้วเขียนใหม่ด้วยโครงสร้างของคอร์สอีก 1 แบบ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 250 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - บทนำบอกจุดยืนชัดในประโยคเดียว
-        - ใช้โครงสร้างจากคอร์สอย่างน้อย 4 แบบ (inversion · cleft · much as · It is high time · albeit · subjunctive)
-        - ยอมรับข้อแย้งแล้วตอบกลับอย่างมีเหตุผล
-        - เขียนเสร็จภายใน 40 นาที และยาวประมาณ 250 คำ
+        - "บทนำบอกจุดยืนชัดในประโยคเดียว"
+        - "ใช้โครงสร้างจากคอร์สอย่างน้อย 4 แบบ (inversion · cleft · much as · It is high time · albeit · subjunctive)"
+        - "ยอมรับข้อแย้งแล้วตอบกลับอย่างมีเหตุผล"
+        - "เขียนเสร็จภายใน 40 นาที และยาวประมาณ 250 คำ"
+      words: 250
+      checks:
+        - {th: "บทนำบอกจุดยืนชัด", any: ["in this essay", "i will argue that"], min: 1}
+        - {th: "ใช้โครงสร้างจากคอร์สอย่างน้อย 4 แบบ", any: ["rarely has", "what is less often noticed", "much as", "it is high time", "albeit", "such", "it could be argued"], min: 4}
+        - {th: "ยอมรับข้อแย้งแล้วตอบกลับ", any: ["it could be argued", "that said", "admittedly", "nevertheless"], min: 2}
+        - {th: "มีบทสรุป", any: ["in conclusion", "to conclude", "overall"], min: 1}
+      phrases: ["Rarely has everyday life been transformed as rapidly", "can now be summoned with a few taps", "In this essay, I will argue that", "it has not necessarily made it better"]
     practice: [cefr-c1-w12-042]
   - day: 6
     type: mock

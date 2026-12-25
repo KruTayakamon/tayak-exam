@@ -148,16 +148,23 @@ sessions:
       model_pass: "Hi Fon, You asked me about apps for saving money. I'd recommend 'Piggy'. It's easier to use than my bank's app because it shows all your spending in one picture. The only disadvantage is the adverts, but they are short. If I were you, I'd try the free version first and check your spending every evening. Let me know what you think! Mint"
       model_good: "Hi Fon, You asked me which app I use to manage my money, so I'd strongly recommend 'Piggy'. It's much simpler than my bank's app because it puts all your spending into clear colour groups, so you can see where your money goes in seconds. The only real disadvantage is that the free version has a few adverts, but they don't bother me much. If I were you, I'd start with the free version and set a weekly limit for eating out. Let me know how it goes! Mint"
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกหนังสือหรือแอปจริง แล้วเติมโครง 5 ส่วน
-        - เขียนลงช่อง แล้วนับคำให้ได้ประมาณ 70–90 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - เขียนอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 80 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - มีคำทักทายและคำลงท้ายแบบอีเมลถึงเพื่อน
-        - มีประโยคเปรียบเทียบขั้นกว่าที่ถูกรูป
-        - ใช้ recommend, suggest หรือ If I were you อย่างน้อย 1 ครั้ง
-        - ยาวประมาณ 80 คำ
+        - "มีคำทักทายและคำลงท้ายแบบอีเมลถึงเพื่อน"
+        - "มีประโยคเปรียบเทียบขั้นกว่าที่ถูกรูป"
+        - "ใช้ recommend, suggest หรือ If I were you อย่างน้อย 1 ครั้ง"
+        - "ยาวประมาณ 80 คำ"
+      words: 80
+      checks:
+        - {th: "มีประโยคเปรียบเทียบขั้นกว่า", re: "\\b(\\w+er|more \\w+|less \\w+) than\\b", min: 1}
+        - {th: "ใช้ recommend / suggest / If I were you", any: ["recommend", "suggest", "if i were you"], min: 1}
+        - {th: "มีข้อเสีย", any: ["disadvantage", "but", "however", "although"], min: 2}
+        - {th: "มีคำทักทายและคำลงท้าย", any: ["hi", "dear", "let me know", "best", "cheers", "see you"], min: 2}
+      phrases: ["I'd strongly recommend", "It's much simpler than", "The only real disadvantage is that", "If I were you, I'd start with"]
     practice: [cefr-b1-w06-042]
   - day: 6
     type: mock

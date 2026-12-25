@@ -2,7 +2,7 @@
 """ตัวตรวจคุณภาพคลังข้อและไฟล์คอร์ส · รัน: python3 bank/check_bank.py  (ต้องผ่านก่อน commit)
 กติกาอยู่ใน docs/writing/cefr.md และ docs/phase-a/05_site_architecture.md ข้อ 5.3
 คืนค่า 0 เมื่อไม่มี ERROR · WARN ไม่ทำให้ล้ม แต่ต้องอ่าน"""
-import sys, re, glob, os, collections
+import re, sys, glob, os, collections
 import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -198,8 +198,17 @@ def main():
                 if not s.get('classroom'): err(where, 'ต้องมี "ประโยคพร้อมใช้" (classroom)')
             if s.get('type') == 'lab':
                 lab = s.get('lab') or {}
-                for k in ('mode', 'prompt_th', 'frame', 'model_pass', 'model_good', 'checklist_th'):
+                for k in ('mode', 'prompt_th', 'frame', 'model_pass', 'model_good', 'checklist_th', 'words', 'checks', 'phrases'):
                     if not lab.get(k): err(where, f'lab ขาด {k}')
+                # กติกาตรวจงานเขียน (tools/lab_src/checks.txt): แต่ละข้อมีป้าย และมี any หรือ re อย่างใดอย่างหนึ่ง · วลีต้องมาจากตัวอย่างระดับดี
+                for ck in lab.get('checks') or []:
+                    if not ck.get('th') or (('any' in ck) == ('re' in ck)) or not isinstance(ck.get('min', 1), int): err(where, f'ข้อตรวจงานเขียนรูปแบบผิด: {ck}')
+                    elif 're' in ck:
+                        try: re.compile(re.sub(r'\{(PAST|PP|ING|BE)\}', 'x', ck['re']), re.I)
+                        except re.error as e: err(where, f'regex ข้อตรวจผิด: {e}')
+                good = str(lab.get('model_good', '')).lower().replace('\u2019', "'")
+                for ph in lab.get('phrases') or []:
+                    if str(ph).lower().replace('\u2019', "'") not in good: err(where, f'วลีเด่น "{ph}" ไม่มีในตัวอย่างระดับดี')
             body = text_of(s)
             for b in BANNED:
                 if b.lower() in body.lower(): err(where, f'มีคำต้องห้าม "{b}"')
@@ -217,7 +226,7 @@ def main():
             for k in ('theme_th', 'd1', 'd3', 'vocab', 'd4', 'lab_mode', 'lab_task_th', 'can_do_th'):
                 if not w.get(k): err(where, f'ขาด {k}')
             if len(w.get('vocab', [])) != 12: err(where, 'ต้องมีศัพท์ 12 คำ')
-            if w.get('lab_mode') != ('speak' if w.get('week', 0) % 2 else 'write'): err(where, 'lab_mode ต้องสลับ speak (สัปดาห์คี่) / write (สัปดาห์คู่)')
+            if w.get('lab_mode') != 'write': err(where, 'lab_mode ต้องเป็น write (มติ 25 ธ.ค. 2569: ห้องฝึกทุกสัปดาห์เป็นห้องฝึกเขียน)')
             for x in w.get('vocab', []): words[x] += 1
             for d in ('d1', 'd3'):
                 t = (w.get(d) or {}).get('topic')

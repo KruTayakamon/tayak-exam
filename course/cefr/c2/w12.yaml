@@ -146,16 +146,23 @@ sessions:
       model_pass: "Both texts address the question of how companies should pay bonuses, but they reach very different conclusions. Text A argues that bonuses should be based on individual performance, because people who work harder deserve more and need a clear reason to try. It supports this with a figure showing that companies using this system increased sales by 12% on average. Text B, by contrast, claims that individual bonuses damage teamwork. It argues that staff will compete instead of helping each other, and that important but hard-to-measure work, such as training new colleagues, will be ignored. It therefore recommends team-based bonuses. Where the two texts agree is that bonuses affect behaviour; they simply disagree about which behaviour matters most. In my view, Text A's evidence is weaker than it first appears. A 12% rise in sales does not prove that individual bonuses caused it, and it tells us nothing about other kinds of work. Text B makes a more convincing point, although it gives no evidence at all. Taken together, the best solution may be a mixed system, with part of the bonus based on the individual and part on the team, provided that the company also recognises work that is difficult to measure."
       model_good: "Both texts address how companies should reward performance, yet they arrive at opposing conclusions from what is, at heart, a shared assumption: that bonuses shape behaviour. Text A contends that bonuses should reflect individual effort, arguing that those who contribute more deserve more and that clear incentives motivate staff. In support, it cites an average 12% rise in sales among firms that have adopted the approach. Text B, by contrast, maintains that individual rewards erode collaboration, encouraging colleagues to compete rather than cooperate and, more subtly, devaluing work that resists measurement, such as mentoring new staff. It therefore favours team-based bonuses. On closer inspection, Text A's evidence is less persuasive than it first appears. Sales figures capture only one dimension of performance, and the text offers no grounds for assuming that the bonuses, rather than other factors, produced the increase; correlation, in other words, is presented as causation. Text B's argument is more nuanced, but it, too, rests on assertion rather than data. Neither text, then, fully substantiates its central claim. Taken together, they suggest that the choice between individual and collective rewards may be a false one. A hybrid scheme, combining individual and team components, would seem to preserve the motivational benefits Text A describes while protecting the cooperative work Text B rightly values, provided that organisations make a deliberate effort to recognise contributions that do not appear in the sales figures."
       steps_th:
-        - อ่านสองข้อความแล้วทำตาราง A คิด / B คิด / ตรงกัน / จุดอ่อนของแต่ละฝ่าย
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ส่วนแล้วเขียนให้ได้ประมาณ 270–330 คำ ภายใน 40 นาที
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนหนึ่งรอบดูความสม่ำเสมอของระดับภาษาและคู่คำ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 300 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - สรุปทั้งสองฝ่ายอย่างเที่ยงตรง และชี้จุดที่ตรงกันอย่างน้อย 1 จุด
-        - ประเมินหลักฐานของแต่ละฝ่าย (ใช้คำเช่น substantiate · correlation · nuanced)
-        - ใช้โครงสร้าง C2 อย่างน้อย 3 แบบ (inversion · cleft · hedging · participle)
-        - มีข้อสรุปของตัวเองพร้อมเงื่อนไข ระดับภาษาสม่ำเสมอ และยาวประมาณ 300 คำ
+        - "สรุปทั้งสองฝ่ายอย่างเที่ยงตรง และชี้จุดที่ตรงกันอย่างน้อย 1 จุด"
+        - "ประเมินหลักฐานของแต่ละฝ่าย (ใช้คำเช่น substantiate · correlation · nuanced)"
+        - "ใช้โครงสร้าง C2 อย่างน้อย 3 แบบ (inversion · cleft · hedging · participle)"
+        - "มีข้อสรุปของตัวเองพร้อมเงื่อนไข ระดับภาษาสม่ำเสมอ และยาวประมาณ 300 คำ"
+      words: 300
+      checks:
+        - {th: "สรุปทั้งสองฝ่าย และจุดที่ตรงกัน", any: ["text a", "text b", "both texts", "where they agree", "shared assumption"], min: 3}
+        - {th: "ประเมินหลักฐาน", any: ["substantiate", "correlation", "nuanced", "evidence", "cites", "figure", "prove", "data"], min: 2}
+        - {th: "ใช้โครงสร้าง C2 อย่างน้อย 3 แบบ", re: "\\b(rarely|what is|it is \\w+ that|arguably|appears|arguing|citing|having|not only)\\b", min: 3}
+        - {th: "มีข้อสรุปพร้อมเงื่อนไข", any: ["taken together", "provided that", "on balance"], min: 1}
+      phrases: ["yet they arrive at opposing conclusions", "what is, at heart, a shared assumption", "Text A contends that", "arguing that those who contribute more deserve more"]
     practice: [cefr-c2-w12-042]
   - day: 6
     type: mock

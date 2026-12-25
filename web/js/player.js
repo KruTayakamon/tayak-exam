@@ -8,6 +8,7 @@ import { timedSet } from './checkpoint.js';
 import { grade } from './engine/grade.mjs';
 import { SITE } from './config.js';
 import { planCard, planLine, getStudy } from './habit.js';
+import { writingLab } from './writing.js';
 
 // ---------- คำชม ดาว และตราพิเศษ (มติบอส 17 พ.ย. รอบ 17) ----------
 const PRAISE = ['เก่งมาก!', 'ถูกเป๊ะ!', 'เยี่ยมเลย!', 'แม่นมาก!', 'สุดยอด!', 'ใช่เลย!', 'ปังมาก!', 'คล่องขึ้นเรื่อย ๆ!'];
@@ -203,8 +204,11 @@ export async function openSession(root, kind, onExit) {
         body.append(m, nextBtn('พร้อมแล้ว ไปลงมือ'));
       } else {
         body.appendChild(el('<div class="card"><p class="small">ขั้นตอน</p><ol>' + lab.steps_th.map((x) => `<li>${esc(x)}</li>`).join('') + '</ol></div>'));
-        if (!speak) body.appendChild(el('<label class="field">งานเขียนของคุณ (เก็บในเครื่องนี้เท่านั้น)<textarea id="labIn" spellcheck="false"></textarea></label>'));
-        body.appendChild(el(`<div class="card"><p class="small">ตัวอย่างระดับดี</p><p class="en">${esc(lab.model_good)}</p></div>`));
+        if (!speak && lab.checks) body.appendChild(writingLab(lab, (all) => { if (all) { s.wrote = 1; putSession(s); } }));
+        else {
+          if (!speak) body.appendChild(el('<label class="field">งานเขียนของคุณ (เก็บในเครื่องนี้เท่านั้น)<textarea id="labIn" spellcheck="false"></textarea></label>'));
+          body.appendChild(el(`<div class="card"><p class="small">ตัวอย่างระดับดี</p><p class="en">${esc(lab.model_good)}</p></div>`));
+        }
         const cl = el('<div class="card"><p class="small">ตรวจตนเอง ติ๊กข้อที่ทำได้แล้ว</p>' + lab.checklist_th.map((x, i) => `<label class="check"><input type="checkbox" id="chk${i}"><span>${esc(x)}</span></label>`).join('') + '<div id="labCheer"></div></div>');
         cl.addEventListener('change', () => {
           const n = cl.querySelectorAll('input:checked').length, all = lab.checklist_th.length;

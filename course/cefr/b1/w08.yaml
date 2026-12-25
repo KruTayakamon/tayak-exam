@@ -147,16 +147,23 @@ sessions:
       model_pass: "If someone gave me 10,000 baht, I would not spend it all. First, I'd put 5,000 baht in the bank because I want to save for a trip. Then I'd buy a good pair of running shoes. As a result, I would be healthier and have some money for the future. I wish I could travel now, but I need to save first."
       model_good: "If someone gave me an extra 10,000 baht, I would try to use it wisely rather than spend it in one day. First, I'd pay back the small loan I took from my sister, because I hate owing money to family. Then I'd spend about 3,000 baht on an online course to improve my English, since it could help me earn a better salary. As a result, I would feel free and more confident. I wish it were real, but I'm still going to follow this plan with my next bonus!"
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - คิดแผนใช้เงินจริงของคุณ แล้วเติมโครง 5 ส่วน
-        - เขียนลงช่อง แล้วนับคำให้ได้ประมาณ 60–80 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านออกเสียงสิ่งที่เขียน 1 รอบ แล้วเขียนอีกรอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 70 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ If + อดีต และ would ถูกรูปอย่างน้อย 2 ครั้ง
-        - บอกเหตุผลด้วย because หรือ since อย่างน้อย 1 ครั้ง
-        - บอกผลด้วย As a result หรือ so
-        - ยาวประมาณ 70 คำ
+        - "ใช้ If + อดีต และ would ถูกรูปอย่างน้อย 2 ครั้ง"
+        - "บอกเหตุผลด้วย because หรือ since อย่างน้อย 1 ครั้ง"
+        - "บอกผลด้วย As a result หรือ so"
+        - "ยาวประมาณ 70 คำ"
+      words: 70
+      checks:
+        - {th: "If + อดีต และ would", re: "\\bif\\b[^.]*\\b(gave|had|won|got|were|was)\\b", min: 1}
+        - {th: "ใช้ would / I'd อย่างน้อย 2 ครั้ง", re: "\\b(would|i'd|'d)\\b", min: 2}
+        - {th: "บอกเหตุผลด้วย because / since", any: ["because", "since"], min: 1}
+        - {th: "บอกผลด้วย As a result / so", any: ["as a result", "so"], min: 1}
+      phrases: ["rather than spend it in one day", "because I hate owing money", "since it could help me", "I wish it were real"]
     practice: [cefr-b1-w08-042]
   - day: 6
     type: mock

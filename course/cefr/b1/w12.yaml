@@ -146,16 +146,23 @@ sessions:
       model_pass: "My name is Dao, and I've been working as a nurse for twelve years. Five years ago, I moved to a hospital in Khon Kaen. It was difficult because I didn't know anyone. In my opinion, changing careers at 40 is a good idea if you are determined. Although it might be hard at first, I think people are capable of learning new skills at any age. In conclusion, I would change my career if I found something I really loved."
       model_good: "My name is Dao, and I've been working as a nurse at a provincial hospital for twelve years. Five years ago, I made the difficult decision to leave Bangkok and move closer to my parents. It was challenging because I had to build a new team from nothing, but it taught me how to communicate better. In my opinion, changing careers at 40 can be a smart move, especially if your current job no longer motivates you. Although you might earn less at first, experience from your first career is never wasted. In conclusion, I'd encourage anyone who is determined to try."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ส่วนด้วยเรื่องจริงของคุณ
-        - เขียนลงช่อง แล้วนับคำให้ได้ประมาณ 90–110 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านออกเสียง จับเวลาให้ได้ประมาณ 2 นาที (เสียงเก็บในเครื่องของคุณเท่านั้น)
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 100 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - มีครบ 3 ส่วน แนะนำตัว บรรยาย แสดงความเห็น
-        - ใช้ present perfect กับ past simple ถูกที่ (have been working / years ago)
-        - ใช้ although หรือ might / can't / must อย่างน้อย 1 ครั้ง
-        - ปิดด้วย In conclusion และยาวประมาณ 100 คำ
+        - "มีครบ 3 ส่วน แนะนำตัว บรรยาย แสดงความเห็น"
+        - "ใช้ present perfect กับ past simple ถูกที่ (have been working / years ago)"
+        - "ใช้ although หรือ might / can't / must อย่างน้อย 1 ครั้ง"
+        - "ปิดด้วย In conclusion และยาวประมาณ 100 คำ"
+      words: 100
+      checks:
+        - {th: "ใช้ present perfect (have been working)", re: "\\b(have|has|'ve|'s)\\s+been\\s+{ING}", min: 1}
+        - {th: "ใช้ past simple กับ years ago", re: "\\bago\\b", min: 1}
+        - {th: "ใช้ although หรือ might / can't / must", any: ["although", "might", "can't", "must", "may"], min: 1}
+        - {th: "ปิดด้วย In conclusion", any: ["in conclusion", "to sum up", "overall"], min: 1}
+      phrases: ["I've been working as", "I made the difficult decision to", "it taught me how to", "experience from your first career is never wasted"]
     practice: [cefr-b1-w12-042]
   - day: 6
     type: mock

@@ -146,16 +146,23 @@ sessions:
       model_pass: "This has been a successful year for the Riverside Running Club, although it has not been without problems. Membership rose from 80 to 140, and our Sunday beginners' group has met with considerable success, with most new runners completing their first five-kilometre race. The club also garnered support from local businesses, which sponsored our charity run and helped us raise 85,000 baht for the children's hospital. However, we incurred higher costs than expected for insurance and equipment, and we had to acknowledge that many new members stopped coming after two or three months. In response, we adopted a buddy system in which each new runner trains with an experienced member. Early results suggest that this has helped people stay. Next year, our priority will be to keep our current members rather than grow quickly. We also plan to strike a better balance between competitive training and social events, so that the club remains welcoming for runners of every level."
       model_good: "This has been a year of considerable achievement for the Riverside Running Club, tempered by some genuine challenges. Membership grew from 80 to 140, and the Sunday beginners' programme has met with remarkable success: over 70% of participants completed their first five-kilometre race within three months. The club also garnered substantial support from local businesses, whose sponsorship of our annual charity run enabled us to raise 85,000 baht for the children's hospital. Growth, however, has not come without cost. We incurred insurance and equipment expenses almost 40% above budget, and we were forced to acknowledge a problem we had hitherto underestimated: nearly half of new members stopped attending within three months. In response, we adopted a buddy scheme, pairing each newcomer with an experienced runner, and early indications suggest that it is beginning to bear fruit. Looking ahead, the committee has decided against an active recruitment campaign. Our priority will instead be to consolidate the membership we have, strike a better balance between competitive training and social activities, and instil in every member the sense that the club belongs to them. We believe that, in the long run, this approach will allow us to reap far greater rewards than rapid expansion."
       steps_th:
-        - จดผลงานที่วัดได้ 2 ข้อ ปัญหา 1–2 ข้อ การแก้ไข และแผนปีหน้า
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ส่วนแล้วเขียนให้ได้ประมาณ 250–300 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - ขีดเส้นใต้คู่คำทุกคู่ แล้วตรวจว่าใช้ถูกคู่
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 280 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้คู่คำและกริยาทางการอย่างน้อย 6 จุด ถูกคู่ทุกจุด
-        - มีตัวเลขหรือผลที่วัดได้อย่างน้อย 2 จุด
-        - พูดถึงปัญหาอย่างตรงไปตรงมาแต่ใช้ภาษาทางการ
-        - ไม่มีกริยาวลีภาษาพูด และยาวประมาณ 280 คำ
+        - "ใช้คู่คำและกริยาทางการอย่างน้อย 6 จุด ถูกคู่ทุกจุด"
+        - "มีตัวเลขหรือผลที่วัดได้อย่างน้อย 2 จุด"
+        - "พูดถึงปัญหาอย่างตรงไปตรงมาแต่ใช้ภาษาทางการ"
+        - "ไม่มีกริยาวลีภาษาพูด และยาวประมาณ 280 คำ"
+      words: 280
+      checks:
+        - {th: "ใช้คู่คำและกริยาทางการอย่างน้อย 6 จุด", any: ["met with", "garnered", "incurred", "acknowledge", "adopted", "tempered by", "considerable", "prioritise", "sustain", "secure", "allocate", "implement"], min: 4}
+        - {th: "มีตัวเลขที่วัดได้อย่างน้อย 2 จุด", re: "\\d+", min: 2}
+        - {th: "พูดถึงปัญหาตรงไปตรงมา", any: ["however", "challenges", "incurred", "unexpected", "exceeded"], min: 2}
+        - {th: "ไม่ใช้กริยาวลีภาษาพูด", re: "^(?![\\s\\S]*\\b(sort out|find out|put off|get rid of|look into|figure out|come up with)\\b)", min: 1}
+      phrases: ["a year of considerable achievement", "tempered by some genuine challenges", "has met with remarkable success", "over 70% of participants"]
     practice: [cefr-c2-w08-042]
   - day: 6
     type: mock

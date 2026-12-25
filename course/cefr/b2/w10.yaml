@@ -146,16 +146,23 @@ sessions:
       model_pass: "The data shows how staff at one company travelled to work between 2023 and 2026. The most notable change was the rise in train use, which increased from 22% to 36%. At the same time, the proportion of people driving fell from 48% to 35%. Motorbike use fell only marginally, from 25% to 24%, whereas cycling and walking remained at 5%. This would seem to suggest that the office move near a train station in 2024 had a big effect. However, other factors, such as fuel prices, may also have played a part. On the whole, it appears that staff tend to choose public transport when it is convenient."
       model_good: "The data illustrates how employees at one company commuted to work between 2023 and 2026. What stands out most is the sharp rise in rail use, which increased from 22% to 36%, while the proportion of staff driving fell by a similar amount, from 48% to 35%. By contrast, motorbike use declined only marginally, and the share of people cycling or walking remained unchanged at 5%. It is likely that the company's move to an office near a train station in 2024 was a crucial factor in this shift. Nevertheless, these conclusions should be treated as tentative. Other factors, such as rising fuel or parking costs, may also have encouraged people to leave their cars at home. On the whole, the figures would seem to suggest that commuters tend to choose public transport when it is genuinely convenient."
       steps_th:
-        - อ่านตัวเลขแล้ววงการเปลี่ยนแปลงที่ใหญ่ที่สุดและเล็กที่สุด
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ส่วนแล้วเขียนให้ได้ประมาณ 130–170 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนดูว่าไม่มีประโยคที่สรุปเกินข้อมูล
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 150 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - บรรยายตัวเลขถูกต้องอย่างน้อย 4 จุด
-        - ใช้ภาษาระวังอย่างน้อย 3 จุด (seem · likely · may · tend to)
-        - มีการเน้นอย่างน้อย 1 จุด (What stands out is ... / It was ... that)
-        - แยกข้อเท็จจริงกับการตีความ และยาวประมาณ 150 คำ
+        - "บรรยายตัวเลขถูกต้องอย่างน้อย 4 จุด"
+        - "ใช้ภาษาระวังอย่างน้อย 3 จุด (seem · likely · may · tend to)"
+        - "มีการเน้นอย่างน้อย 1 จุด (What stands out is ... / It was ... that)"
+        - "แยกข้อเท็จจริงกับการตีความ และยาวประมาณ 150 คำ"
+      words: 150
+      checks:
+        - {th: "บรรยายตัวเลขอย่างน้อย 4 จุด", re: "\\d+\\s*(%|per cent|percent)", min: 4}
+        - {th: "ใช้ภาษาระวังอย่างน้อย 3 จุด", any: ["seem", "seems", "likely", "may", "might", "tend to", "appears", "suggest", "possibly", "probably"], min: 3}
+        - {th: "มีการเน้น", any: ["what stands out", "it was", "what is striking", "the most notable"], min: 1}
+        - {th: "แยกข้อเท็จจริงกับการตีความ", any: ["however", "this would seem", "it is likely", "on the whole", "although"], min: 1}
+      phrases: ["What stands out most is", "which increased from 22% to 36%", "declined only marginally", "remained unchanged at 5%"]
     practice: [cefr-b2-w10-042]
   - day: 6
     type: mock

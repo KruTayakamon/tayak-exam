@@ -146,16 +146,23 @@ sessions:
       model_pass: "This brief summarises the problem of staff leaving our company and recommends two changes. The data reveal that 30 per cent of new staff leave within their first year. This is largely due to heavy workloads and a lack of training. First, we recommend a three-month training programme for every new employee. Second, regular meetings between staff and managers would help mitigate stress and make problems visible earlier. These measures are not without cost. Training requires time from experienced staff, which may hamper their own work in the short term. However, replacing staff is far more expensive. We therefore recommend that the training programme be introduced in January and reviewed after six months."
       model_good: "This brief summarises the causes of high staff turnover at our company and recommends two measures that could be introduced within the next quarter. The data reveal that nearly a third of new employees leave within twelve months, a rate considerably higher than the industry average. Exit interviews suggest that this is largely due to unrealistic workloads in the first weeks and limited access to training. First, we recommend a structured induction programme, whereby every new employee is paired with an experienced colleague for three months. Second, monthly one-to-one meetings with line managers would help mitigate the stress that currently goes unreported until it is too late. These measures are not without cost. Mentoring will inevitably curtail the time senior staff can spend on their own projects, and managers may need training themselves. Nevertheless, the cost of recruiting and training replacements far outweighs these investments. We therefore recommend that both measures be piloted in two departments from January and evaluated after six months."
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกปัญหาจริงในที่ทำงานหรือชุมชนของคุณ แล้วหาตัวเลข 1 จุด
-        - เติมโครง 5 ส่วน แล้วเขียนให้ได้ประมาณ 200–240 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนแล้วเปลี่ยนกริยาวลี 2 คำให้เป็นคำทางการ
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 220 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้คู่คำที่เป็นธรรมชาติอย่างน้อย 4 คู่ (make a contribution · cause damage · reach a decision · narrow the gap)
-        - ใช้ศัพท์ของสัปดาห์อย่างน้อย 2 คำ (mitigate · hamper · curtail · deter)
-        - มีย่อหน้าข้อจำกัดที่ตรงไปตรงมา
-        - ใช้ภาษาทางการตลอด (ไม่มีกริยาวลีแบบพูด) และยาวประมาณ 220 คำ
+        - "ใช้คู่คำที่เป็นธรรมชาติอย่างน้อย 4 คู่ (make a contribution · cause damage · reach a decision · narrow the gap)"
+        - "ใช้ศัพท์ของสัปดาห์อย่างน้อย 2 คำ (mitigate · hamper · curtail · deter)"
+        - "มีย่อหน้าข้อจำกัดที่ตรงไปตรงมา"
+        - "ใช้ภาษาทางการตลอด (ไม่มีกริยาวลีแบบพูด) และยาวประมาณ 220 คำ"
+      words: 220
+      checks:
+        - {th: "ใช้คู่คำทางการ", any: ["staff turnover", "considerably higher", "largely due to", "limited access", "not without cost", "take measures", "pose a risk", "raise awareness", "meet demand", "play a role", "address the issue", "two measures"], min: 2}
+        - {th: "ใช้ศัพท์ของสัปดาห์", any: ["mitigate", "hamper", "curtail", "deter"], min: 2}
+        - {th: "มีส่วนข้อจำกัด", any: ["not without cost", "limitation", "however", "drawback", "would require"], min: 1}
+        - {th: "ใช้ subjunctive ปิดท้าย", re: "\\brecommend\\w*\\s+that\\s+[\\w\\s,-]{1,60}?\\bbe\\b", min: 1}
+      phrases: ["This brief summarises the causes of", "The data reveal that", "considerably higher than the industry average", "Exit interviews suggest that"]
     practice: [cefr-c1-w08-042]
   - day: 6
     type: mock

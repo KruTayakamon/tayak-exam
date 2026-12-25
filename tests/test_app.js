@@ -8,7 +8,7 @@ let fails = 0;
 const ok = (c, name) => { console.log((c ? 'PASS ' : 'FAIL ') + name); if (!c) fails++; };
 
 /** ตอบการ์ดปัจจุบันแล้วไปต่อ · wrong = จงใจตอบผิด (เฉพาะข้อเลือกตอบ) · คืนชนิดของการ์ด */
-const NB = new Set(), USE = {}, CHEER = { ok: 0, try: 0 }, VO_LOCK = [], RT = { n: 0, ok: 0, recall: 0, hint: 0 };   // RT = แก้มือท้ายเซสชัน + ทบทวนแบบพิมพ์เอง   // โทนสีหน้าสมุดโน้ตที่เจอ (d1–d6 ตามวัน) · ผลตรวจข้อเขียน · คำชม/คำปลอบที่เจอ
+const NB = new Set(), USE = {}, LAB = {}, CHEER = { ok: 0, try: 0 }, VO_LOCK = [], RT = { n: 0, ok: 0, recall: 0, hint: 0 };   // RT = แก้มือท้ายเซสชัน + ทบทวนแบบพิมพ์เอง   // โทนสีหน้าสมุดโน้ตที่เจอ (d1–d6 ตามวัน) · ผลตรวจข้อเขียน · คำชม/คำปลอบที่เจอ
 async function step(p, wrong = false) {
   const nb = await p.$('#nbPage'); if (nb) NB.add(await nb.getAttribute('class'));
   if (await p.$('#useIn') && !USE.done) {                     // ข้อเขียน: ตรวจแล้วต้องมีคำติชม จุดตรวจ และตัวอย่าง
@@ -16,6 +16,17 @@ async function step(p, wrong = false) {
     USE.partial = (await p.locator('#useFb .ck-bad').count()) > 0 && (await p.locator('#useModel').count()) === 1;
     await p.fill('#useIn', 'I usually start work at eight. This week I am preparing a sales report.'); await p.click('#checkUse');
     USE.full = (await p.locator('#useFb .ck-bad').count()) === 0 && (await p.textContent('#useFb')).includes('ครบทุกจุด'); USE.done = 1;
+  }
+  if (await p.$('#labCheck') && !LAB.done) {                 // ห้องฝึกเขียน: ร่าง 1 สั้น ๆ → ผลตรวจมีจุดที่ยังขาด → ร่าง 2 ใช้ตัวอย่าง → ผ่านครบ ดีขึ้น
+    await p.fill('#labIn', 'i like my job'); await p.click('#labCheck'); await p.waitForSelector('#labFb');
+    LAB.d1 = (await p.locator('#labFb .ck-bad').count()) >= 2 && (await p.locator('#labPhr .phr').count()) >= 3 && (await p.locator('#labIn2').count()) === 1;
+    await p.screenshot({ path: path.join(SHOTS, 'app_write_d1.png'), fullPage: true });
+    const good = await p.textContent('#goodModel p.en');
+    await p.fill('#labIn2', good); await p.click('#labCheck2'); await p.waitForSelector('#wrCompare');
+    LAB.d2 = (await p.locator('#labFb2 .ck-bad').count()) === 0 && (await p.textContent('#wrCompare')).includes('ผ่านครบทุกจุด') && (await p.locator('#labFb2 mark.wk').count()) > 0;
+    LAB.wide = await noOverflow(p); await p.screenshot({ path: path.join(SHOTS, 'app_write_d2.png'), fullPage: true });
+    await p.evaluate(() => document.querySelectorAll('#card input[type=checkbox]').forEach((c) => { c.checked = true; c.dispatchEvent(new Event('change', { bubbles: true })); }));
+    LAB.done = 1;
   }
   const lk = await p.evaluate(() => { const h = document.querySelector('[data-item]'); const it = h && window.DEMO_DATA.items[h.dataset.item]; return it && it.skill === 'vo' && !h.querySelector('.opt.ok,.fb') ? h.dataset.nolookup === '1' : null; });
   if (lk !== null) VO_LOCK.push(lk);
@@ -203,6 +214,11 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   st = await state(p); ok(st.enrol.week === 2 && st.enrol.day === 1 && st.sessions.filter((x) => x.kind !== 'short').length === 6, 'ทำครบ 6 เซสชันของสัปดาห์');
   for (const r of ['course', 'extra', 'results', 'buy', 'account']) { await p.goto(base + '/dist-demo/app.html#' + r); await p.waitForSelector('#view h1'); ok(await noOverflow(p), `หน้า ${r} เปิดได้และไม่ล้นจอ`); }
   await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#view h1'); await p.screenshot({ path: path.join(SHOTS, 'app_results.png'), fullPage: true });
+  ok(LAB.d1 && LAB.d2 && LAB.wide, 'ห้องฝึกเขียน: ร่าง 1 เห็นจุดที่ขาดและวลีเด่น ร่าง 2 ผ่านครบ มีระบายสีและเทียบผล ไม่ล้นจอ');
+  ok((await p.textContent('#journalCard')).includes('สมุดงานเขียน 1 ชิ้น'), 'หน้าผลมีการ์ดสมุดงานเขียน');
+  await p.click('#journalCard'); await p.waitForSelector('.jitem'); await p.click('.jitem summary');
+  ok((await p.textContent('.jitem')).includes('ร่างที่ 2') && await noOverflow(p), 'สมุดงานเขียนเปิดดูร่าง 1 และ 2 ได้'); await p.screenshot({ path: path.join(SHOTS, 'app_journal.png'), fullPage: true });
+  await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#knownCard');
   ok(await p.$$eval('#knownCard .knowngrid > div', (d) => d.length) >= 2 && (await p.textContent('#knownCard')).includes('แน่นแล้ว'), 'หน้าผลแสดงสิ่งที่จำได้แล้วรายทักษะ');
   // ชุดวัดผลครั้งที่ 1: ยังไม่ถึงสัปดาห์ 4 = ล็อก · ถึงแล้วเปิด · ทำครบ (ตอบตัวเลือกแรกทุกข้อ + เรียงประโยค) → ได้คะแนนและเฉลย → หน้าผลแสดงคะแนน
   ok(!(await p.$('#cpGo1')) && (await p.textContent('#cpCard')).includes('เปิดเมื่อถึงสัปดาห์ 4'), 'ชุดวัดผลยังล็อกก่อนถึงสัปดาห์ 4');

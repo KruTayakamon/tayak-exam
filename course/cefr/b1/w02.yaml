@@ -150,16 +150,23 @@ sessions:
       model_pass: "Hi Ploy, I'm sorry, but I can't make our meeting on Tuesday because I have to visit a customer. Would Wednesday at ten be convenient for you instead? I'm also available on Thursday afternoon if that's better. Thanks, Ton"
       model_good: "Hi Ploy, I'm really sorry, but I won't be able to make our meeting on Tuesday morning. My manager has asked me to visit a customer in Rayong. Would Wednesday at ten be convenient for you instead? If not, I'm also available on Thursday after two. Just let me know what works best. Thanks, Ton"
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 บรรทัดด้วยเรื่องจริงของคุณ
-        - เขียนลงช่อง แล้วนับคำให้ได้ประมาณ 45–55 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - เขียนอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 50 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ขอโทษและบอกเหตุผลที่เลื่อน
-        - เสนอเวลาใหม่อย่างน้อย 1 เวลา ด้วย Would ... be convenient
-        - ใช้ at กับเวลา และ on กับวันถูกต้อง
-        - ยาวประมาณ 50 คำ มีคำขึ้นต้นและลงท้าย
+        - "ขอโทษและบอกเหตุผลที่เลื่อน"
+        - "เสนอเวลาใหม่อย่างน้อย 1 เวลา ด้วย Would ... be convenient"
+        - "ใช้ at กับเวลา และ on กับวันถูกต้อง"
+        - "ยาวประมาณ 50 คำ มีคำขึ้นต้นและลงท้าย"
+      words: 50
+      checks:
+        - {th: "ขอโทษและบอกเหตุผล", any: ["sorry", "because", "unfortunately", "has asked me"], min: 2}
+        - {th: "เสนอเวลาด้วย Would ... be convenient", re: "\\bwould\\s+[\\w\\s]{1,25}\\s+be convenient\\b", min: 1}
+        - {th: "ใช้ on กับวัน", re: "\\bon (monday|tuesday|wednesday|thursday|friday|saturday|sunday)\\b", min: 1}
+        - {th: "มีคำขึ้นต้นและลงท้าย", any: ["hi", "dear", "hello", "thanks", "best", "regards", "cheers"], min: 2}
+      phrases: ["I won't be able to make", "Would Wednesday at ten be convenient", "If not, I'm also available", "Just let me know what works best"]
     practice: [cefr-b1-w02-042]
   - day: 6
     type: mock

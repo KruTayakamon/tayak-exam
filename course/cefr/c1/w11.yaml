@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "Let me correct something I said earlier.", th: "ขอแก้สิ่งที่พูดไปเมื่อกี้หน่อย"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด อภิปรายหัวข้อนามธรรมและตอบคำถามต่อเนื่อง 3 นาที
+    title_th: ห้องฝึกเขียน อภิปรายหัวข้อนามธรรมและตอบคำถามต่อเนื่อง 100 คำ
     lab:
-      mode: speak
-      prompt_th: พูด 3 นาทีตอบคำถามหลัก "Is it ever too late to learn something new?" แล้วตอบคำถามต่อเนื่องอีก 2 ข้อทีละข้อ (1) What makes adults stop learning? (2) Who should pay for adult education? ใช้การเรียบเรียงใหม่เพื่ออธิบายความคิดให้ชัดขึ้น
+      mode: write
+      prompt_th: "เขียนประมาณ 100 คำตอบคำถามหลัก \"Is it ever too late to learn something new?\" แล้วตอบคำถามต่อเนื่องอีก 2 ข้อ (1) What makes adults stop learning? (2) Who should pay for adult education? ใช้การเรียบเรียงใหม่เพื่ออธิบายความคิดให้ชัดขึ้น"
       frame:
         - "My answer, put simply, is ____."
         - "To put it another way, ____."
@@ -146,16 +146,23 @@ sessions:
       model_pass: "My answer, put simply, is no, it's never too late. My father started learning English at sixty and now he talks to tourists every week. To put it another way, age changes how we learn, not whether we can learn. What stops many adults is not so much ability as fear of looking silly. As for who should pay, I'd argue that employers should pay part of it, provided that the course is useful for the job. If I could go back, I wish I had started learning a second language much earlier, but I'm glad I'm doing it now."
       model_good: "My answer, put simply, is that it's almost never too late, although what we learn and how we learn it certainly change with age. My father, for instance, took up English at sixty-two, and within two years he was proficient enough to guide visitors around his village temple. To put it another way, age seems to affect the speed of learning far less than it affects our confidence. What stops many adults is not so much a lack of ability as a fear of being judged, which is why patient, impartial teachers matter so much. As for who should pay, I'd argue that the cost should be shared between individuals, employers and the state, provided that courses lead to skills people can actually use. If I could go back, I wish I had been less afraid of making mistakes in my twenties; I'd have learned a great deal more."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - จดคำสำคัญสำหรับคำถามหลักและคำถามต่อเนื่องทั้งสองข้อ
-        - อัดเสียงตอบทีละคำถาม รวมประมาณ 3 นาที (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดใหม่โดยให้คนอื่นอ่านคำถามต่อเนื่องให้ฟัง (หรือเปิดแบบสุ่มลำดับ)
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 100 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ตอบตรงคำถามในประโยคแรกทุกครั้ง แล้วจึงขยาย
-        - ใช้การเรียบเรียงใหม่อย่างน้อย 2 ครั้ง (To put it another way · In other words · wish + had)
-        - ใช้ศัพท์ของสัปดาห์อย่างน้อย 3 คำ (proficient · resilient · impartial · insightful)
-        - ตอบคำถามต่อเนื่องได้โดยไม่หยุดนานเกิน 3 วินาที รวมประมาณ 3 นาที
+        - "ตอบตรงคำถามในประโยคแรกทุกครั้ง แล้วจึงขยาย"
+        - "ใช้การเรียบเรียงใหม่อย่างน้อย 2 ครั้ง (To put it another way · In other words · wish + had)"
+        - "ใช้ศัพท์ของสัปดาห์อย่างน้อย 3 คำ (proficient · resilient · impartial · insightful)"
+        - "ยาวประมาณ 100 คำ"
+      words: 100
+      checks:
+        - {th: "ตอบตรงคำถามในประโยคแรก", any: ["my answer", "put simply", "in short", "simply put"], min: 1}
+        - {th: "ใช้การเรียบเรียงใหม่อย่างน้อย 2 ครั้ง", any: ["to put it another way", "in other words", "wish i had", "that is to say", "what i mean is"], min: 2}
+        - {th: "ใช้ศัพท์ของสัปดาห์", any: ["proficient", "resilient", "impartial", "insightful"], min: 2}
+        - {th: "ตอบคำถามต่อเนื่องครบ", any: ["what stops", "as for who should pay", "should pay", "provided that"], min: 2}
+      phrases: ["My answer, put simply, is that", "took up English at sixty-two", "proficient enough to", "To put it another way"]
     practice: [cefr-c1-w11-042]
   - day: 6
     type: mock

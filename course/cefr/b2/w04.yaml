@@ -146,16 +146,23 @@ sessions:
       model_pass: "The community reading room was opened in the evenings for six months and was evaluated after that period. Approximately 2,400 visits were recorded, compared with an estimate of 1,500. Feedback from 300 users indicates that 82% were satisfied with the service. However, two problems were identified: the lighting was not good enough, and the room was often full during exam periods. In addition, electricity costs were 20% higher than the budget. It is recommended that LED lights should be installed and that twenty more seats should be added. Overall, the project is considered a success and should be continued."
       model_good: "The community reading room was opened in the evenings as a six-month trial and was evaluated at the end of that period. Usage was significantly higher than expected: approximately 2,400 visits were recorded, compared with an original estimate of 1,500. Feedback collected from 300 users indicates a high level of satisfaction, with 82% rating the service positively. However, two problems were identified. First, the lighting was considered inadequate, particularly for older readers. Second, the room was frequently full during exam periods, and some students were turned away. Electricity costs were also 20% above budget. It is therefore recommended that the existing lights be replaced with LED lighting, which should reduce costs, and that twenty additional seats be provided. Overall, the trial is believed to have met its objectives, and it should be continued."
       steps_th:
-        - อ่านข้อมูลแล้วจัดเป็นสามกลุ่ม ผลที่ได้ ปัญหา ข้อเสนอ
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เติมโครง 5 ส่วนแล้วเขียนให้ได้ประมาณ 110–150 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนเฉพาะ passive ทุกจุด (be + ช่อง 3 ครบไหม)
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 130 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ passive อย่างน้อย 4 จุด และถูกรูปทุกจุด
-        - มีตัวเลขเทียบกับที่คาด อย่างน้อย 1 จุด
-        - มีปัญหาและข้อเสนอแนะ (It is recommended that ...)
-        - ภาษาเป็นทางการ ไม่ใช้ I หรือ we มากเกินไป และยาวประมาณ 130 คำ
+        - "ใช้ passive อย่างน้อย 4 จุด และถูกรูปทุกจุด"
+        - "มีตัวเลขเทียบกับที่คาด อย่างน้อย 1 จุด"
+        - "มีปัญหาและข้อเสนอแนะ (It is recommended that ...)"
+        - "ภาษาเป็นทางการ ไม่ใช้ I หรือ we มากเกินไป และยาวประมาณ 130 คำ"
+      words: 130
+      checks:
+        - {th: "ใช้ passive อย่างน้อย 4 จุด", re: "\\b(is|are|was|were|be|been|being)\\s+(\\w+ly\\s+)?{PP}", min: 4}
+        - {th: "มีตัวเลขเทียบกับที่คาด", re: "\\d", min: 2}
+        - {th: "มีข้อเสนอแนะ", any: ["it is recommended that", "it is therefore recommended", "recommended"], min: 1}
+        - {th: "ไม่ใช้ I / we มากเกินไป", re: "^(?![\\s\\S]*(\\b(i|we)\\b[\\s\\S]*){3})", min: 1}
+      phrases: ["Usage was significantly higher than expected", "compared with an original estimate of", "Feedback collected from 300 users indicates", "It is therefore recommended that"]
     practice: [cefr-b2-w04-042]
   - day: 6
     type: mock

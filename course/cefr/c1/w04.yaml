@@ -146,16 +146,23 @@ sessions:
       model_pass: "Dear Ms Wanida, I am writing to propose the introduction of a recycling point on each floor of our building. At present, all waste is collected in one bin, which has resulted in very little recycling. I would therefore recommend that separate bins for paper, plastic and glass be placed next to the lifts. The implementation of this proposal would reduce the amount of waste we send to landfill and could earn the building a small income from recycled materials. The only caveat is that cleaners would need some extra time each week. It is essential that residents be informed clearly before the change. I would be grateful if this proposal could be discussed at the next committee meeting. Yours sincerely, Somchai Rattana, Room 804"
       model_good: "Dear Ms Wanida, I am writing to propose the introduction of a recycling point on every floor of Sukhumvit Garden Residence. At present, all household waste is collected in a single bin, which has resulted in an estimated 90 per cent of recyclable material ending up in landfill. I would therefore recommend that colour-coded bins for paper, plastic and glass be installed beside the lifts, and that a short guide be sent to every unit. The implementation of this proposal would entail a one-off cost of around 15,000 baht; however, the sale of sorted materials could cover this within a year. The only caveat is that the cleaning team's workload would increase slightly, which I suggest be reflected in their schedule. It is essential that residents be consulted before any change is made. I would be grateful if this proposal could be placed on the agenda for the next committee meeting. Yours sincerely, Somchai Rattana, Room 804"
       steps_th:
-        - อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกเรื่องที่คุณอยากเสนอจริง แล้วหาตัวเลข 1 จุด (ค่าใช้จ่าย จำนวนคน หรือเวลา)
-        - เติมโครง 5 ส่วน แล้วเขียนให้ได้ประมาณ 180–220 คำ
-        - เทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อ่านทวนแล้วเปลี่ยนประโยคแบบพูด 2 ประโยคให้เป็นแบบนาม
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 200 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ subjunctive ถูกอย่างน้อย 2 ครั้ง (recommend that ... be · It is essential that ...)
-        - ใช้รูปนามอย่างน้อย 3 คำ (the introduction of · implementation · reduction)
-        - มีข้อแม้หรือค่าใช้จ่ายอย่างตรงไปตรงมา 1 ข้อ
-        - ขึ้นต้นและลงท้ายแบบจดหมายทางการ และยาวประมาณ 200 คำ
+        - "ใช้ subjunctive ถูกอย่างน้อย 2 ครั้ง (recommend that ... be · It is essential that ...)"
+        - "ใช้รูปนามอย่างน้อย 3 คำ (the introduction of · implementation · reduction)"
+        - "มีข้อแม้หรือค่าใช้จ่ายอย่างตรงไปตรงมา 1 ข้อ"
+        - "ขึ้นต้นและลงท้ายแบบจดหมายทางการ และยาวประมาณ 200 คำ"
+      words: 200
+      checks:
+        - {th: "ใช้ subjunctive อย่างน้อย 2 ครั้ง", re: "\\b(recommend|suggest|essential|vital|important|propose|request)\\w*\\s+that\\s+[\\w\\s,-]{1,60}?\\b(be|have|receive|install|introduce|consider)\\b", min: 2}
+        - {th: "ใช้รูปนามอย่างน้อย 3 คำ", any: ["introduction", "implementation", "reduction", "installation", "provision", "consideration", "improvement", "approval", "allocation", "proposal", "sale", "workload"], min: 3}
+        - {th: "มีข้อแม้หรือค่าใช้จ่าย", any: ["caveat", "cost", "budget", "however", "would require", "baht"], min: 1}
+        - {th: "ขึ้นต้นและลงท้ายแบบทางการ", any: ["dear", "yours sincerely", "yours faithfully", "i am writing to", "i would be grateful"], min: 2}
+      phrases: ["I am writing to propose the introduction of", "which has resulted in", "I would therefore recommend that", "be installed beside the lifts"]
     practice: [cefr-c1-w04-042]
   - day: 6
     type: mock

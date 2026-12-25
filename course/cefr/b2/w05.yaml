@@ -130,12 +130,12 @@ sessions:
     classroom: {en: "What would you have done differently?", th: "ถ้าย้อนได้ จะทำอะไรต่างไป"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด สะท้อนการตัดสินใจในอดีต 90 วินาที
+    title_th: ห้องฝึกเขียน สะท้อนการตัดสินใจในอดีต 95 คำ
     lab:
-      mode: speak
-      prompt_th: พูด 90 วินาทีเกี่ยวกับการตัดสินใจครั้งสำคัญในอดีต บอกสิ่งที่ตัดสินใจ ผลที่เกิด สิ่งที่จะทำต่างไปถ้าย้อนได้ และผลต่อชีวิตตอนนี้
+      mode: write
+      prompt_th: "เขียน 95 คำเกี่ยวกับการตัดสินใจครั้งสำคัญในอดีต บอกสิ่งที่ตัดสินใจ ผลที่เกิด สิ่งที่จะทำต่างไปถ้าย้อนได้ และผลต่อชีวิตตอนนี้"
       frame:
         - "A few years ago, I decided to ____."
         - "At the time, it seemed reasonable because ____."
@@ -145,16 +145,23 @@ sessions:
       model_pass: "A few years ago, I decided to buy a car instead of saving money. At the time, it seemed reasonable because the buses near my house were very slow. But the car was expensive to run. If I had waited one more year, I would have saved enough for a deposit on a condo. On the other hand, if I hadn't bought the car, I wouldn't be working at my current company now, because it's far from the train line. So, do I regret it? Not really. It was a compromise, and it worked."
       model_good: "A few years ago, I faced a real dilemma: I could either buy a car or keep saving for a condo. At the time, the car seemed the more reasonable choice, because the buses in my area were unreliable and I was wasting two hours a day. Financially, it was probably a mistake. If I had waited just one more year, I would have saved enough for a deposit, and I'd be paying a mortgage now instead of rent. Then again, if I hadn't bought the car, I wouldn't have been able to accept my current job, which is miles from any train line. So, do I regret it? Not really. Looking back, I'd make the same choice, provided that I kept a closer eye on running costs."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกการตัดสินใจจริงของคุณ แล้วจดคำสำคัญตามโครง 5 ส่วน
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 95 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ third conditional อย่างน้อย 1 ครั้ง และเงื่อนไขผสมอย่างน้อย 1 ครั้ง
-        - ใช้คำศัพท์ของสัปดาห์อย่างน้อย 3 คำ (เช่น dilemma regret reasonable)
-        - มีข้อสรุปว่าเสียใจหรือไม่ พร้อมเหตุผล
-        - พูดได้ประมาณ 90 วินาทีโดยไม่หยุดนานเกิน 3 วินาที
+        - "ใช้ third conditional อย่างน้อย 1 ครั้ง และเงื่อนไขผสมอย่างน้อย 1 ครั้ง"
+        - "ใช้คำศัพท์ของสัปดาห์อย่างน้อย 3 คำ (เช่น dilemma regret reasonable)"
+        - "มีข้อสรุปว่าเสียใจหรือไม่ พร้อมเหตุผล"
+        - "ยาวประมาณ 95 คำ"
+      words: 95
+      checks:
+        - {th: "third conditional (If + had + ช่อง 3, would have)", re: "\\bif\\b[^.]*\\bhad\\b[^.]*\\bwould have\\b", min: 1}
+        - {th: "เงื่อนไขผสม (would + ตอนนี้)", re: "\\b(would|wouldn't|'d)\\s+(be|have|live|own)\\b[^.]*\\bnow\\b", min: 1}
+        - {th: "ใช้ศัพท์ของสัปดาห์", any: ["dilemma", "regret", "reasonable", "consequence", "hindsight"], min: 2}
+        - {th: "สรุปว่าเสียใจหรือไม่", any: ["do i regret", "i don't regret", "i regret", "on balance", "looking back"], min: 1}
+      phrases: ["I faced a real dilemma", "At the time, the car seemed the more reasonable choice", "If I had waited just one more year", "I'd be paying a mortgage now"]
     practice: [cefr-b2-w05-042]
   - day: 6
     type: mock

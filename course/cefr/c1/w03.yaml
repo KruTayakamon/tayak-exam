@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "Not quite. What I meant was that we should wait.", th: "ไม่ใช่อย่างนั้น ที่หมายถึงคือเราควรรอ"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด โน้มน้าวที่ประชุมให้สนับสนุนโครงการ 2 นาที
+    title_th: ห้องฝึกเขียน โน้มน้าวที่ประชุมให้สนับสนุนโครงการ 90 คำ
     lab:
-      mode: speak
-      prompt_th: คุณต้องโน้มน้าวที่ประชุม (ที่ทำงาน หมู่บ้าน หรือคอนโด) ให้สนับสนุนโครงการหนึ่ง เช่น สวนผักส่วนกลาง ชั่วโมงทำงานยืดหยุ่น หรือห้องอ่านหนังสือ พูด 2 นาที บอกปัญหาที่แท้จริง สิ่งที่โครงการจะทำ ยอมรับข้อกังวลหนึ่งข้อแล้วตอบ และขอให้ที่ประชุมตัดสินใจ
+      mode: write
+      prompt_th: "คุณต้องโน้มน้าวที่ประชุม (ที่ทำงาน หมู่บ้าน หรือคอนโด) ให้สนับสนุนโครงการหนึ่ง เช่น สวนผักส่วนกลาง ชั่วโมงทำงานยืดหยุ่น หรือห้องอ่านหนังสือ เขียน 90 คำ บอกปัญหาที่แท้จริง สิ่งที่โครงการจะทำ ยอมรับข้อกังวลหนึ่งข้อแล้วตอบ และขอให้ที่ประชุมตัดสินใจ"
       frame:
         - "What I'd like to propose today is ____."
         - "The real problem isn't ____. It's ____."
@@ -146,16 +146,22 @@ sessions:
       model_pass: "What I'd like to propose today is a shared vegetable garden on the empty land behind our building. The real problem isn't the cost of food. It's that many of us never meet our neighbours. What this project would do is give us a reason to spend time together every weekend. I do understand that some people are worried about the cost. However, the seeds and tools would cost less than two thousand baht in total. So what I'm asking for is your permission to try it for three months."
       model_good: "What I'd like to propose this evening is something small that could make a surprisingly big difference: a shared vegetable garden on the empty land behind Building B. The real problem in our community isn't the price of vegetables. It's that most of us have lived here for years without ever having a proper conversation with our neighbours. What this project would do is give people of every age a reason to come outside, work side by side and swap advice, and perhaps a few recipes. I do understand the concern about who will water it during the hot season. However, twelve residents have already volunteered to take turns. So what I'm asking for tonight is simply this: three months, two thousand baht and your support to see whether it works."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกโครงการจริงของคุณ แล้วจดคำสำคัญของแต่ละส่วนในโครง 5 ส่วน
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเสียงตัวเองเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบ โดยเน้นเสียงที่คำสำคัญหลัง What ... is และ It's ...
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 90 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้โครงสร้างเน้นอย่างน้อย 3 ครั้ง (What ... is · It's not X, it's Y · I do ...)
-        - ยอมรับข้อกังวลของผู้ฟังก่อนตอบ
-        - จบด้วยคำขอที่ชัดเจน (เวลา งบ หรือสิ่งที่ต้องการให้ตัดสิน)
-        - พูดได้ประมาณ 2 นาทีโดยไม่อ่านจากบท
+        - "ใช้โครงสร้างเน้นอย่างน้อย 3 ครั้ง (What ... is · It's not X, it's Y · I do ...)"
+        - "ยอมรับข้อกังวลของผู้อ่านก่อนตอบ"
+        - "จบด้วยคำขอที่ชัดเจน (เวลา งบ หรือสิ่งที่ต้องการให้ตัดสิน)"
+        - "ยาวประมาณ 90 คำ"
+      words: 90
+      checks:
+        - {th: "ใช้โครงสร้างเน้นอย่างน้อย 3 ครั้ง", any: ["what i'd like to", "what this project would do", "the real problem", "isn't", "it's that", "i do understand", "what i'm asking"], min: 3}
+        - {th: "ยอมรับข้อกังวลก่อนตอบ", any: ["i do understand", "i appreciate", "i realise", "i realize", "i know that", "however"], min: 2}
+        - {th: "จบด้วยคำขอชัดเจน", any: ["what i'm asking for", "i'm asking", "i would ask", "approve", "vote", "budget"], min: 1}
+      phrases: ["What I'd like to propose this evening is", "The real problem in our community isn't", "What this project would do is", "a reason"]
     practice: [cefr-c1-w03-042]
   - day: 6
     type: mock

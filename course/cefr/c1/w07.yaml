@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "Let me break this down into three parts.", th: "ขอแบ่งเรื่องนี้เป็นสามส่วนนะ"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด นำเสนอประเด็นซับซ้อนให้มีโครงเรื่องชัด 3 นาที
+    title_th: ห้องฝึกเขียน นำเสนอประเด็นซับซ้อนให้มีโครงเรื่องชัด 100 คำ
     lab:
-      mode: speak
-      prompt_th: นำเสนอ 3 นาทีเรื่องที่มีสองด้าน (เช่น ทำงานที่บ้านกับที่ออฟฟิศ ท่องเที่ยวแบบมวลชนกับแบบชุมชน รถยนต์ไฟฟ้ากับขนส่งสาธารณะ) บอกโครงตั้งแต่ต้น อธิบายทั้งสองด้าน เทียบกัน และสรุปจุดยืนของคุณ
+      mode: write
+      prompt_th: "นำเสนอ 100 คำเรื่องที่มีสองด้าน (เช่น ทำงานที่บ้านกับที่ออฟฟิศ ท่องเที่ยวแบบมวลชนกับแบบชุมชน รถยนต์ไฟฟ้ากับขนส่งสาธารณะ) บอกโครงตั้งแต่ต้น อธิบายทั้งสองด้าน เทียบกัน และสรุปจุดยืนของคุณ"
       frame:
         - "I'll divide this into three parts: first ____, then ____, and finally ____."
         - "Let's start with ____. The main advantage is ____."
@@ -146,16 +146,22 @@ sessions:
       model_pass: "I'll divide this into three parts: first working from home, then working in the office, and finally my own view. Let's start with working from home. The main advantage is that people save time and money on travel. Turning now to the office. By contrast, it is easier to ask quick questions and build friendships with colleagues. That said, the choice isn't a simple dichotomy. Many companies now use a mix of both. To sum up, both have benefits. Insofar as teams need to meet in person, I'd argue that two office days a week is a good balance."
       model_good: "I'll divide this into three parts: first, the case for working from home; second, the case for the office; and finally, why I think the debate itself is slightly misleading. Let's start with home working. Its main advantage, beyond the obvious savings in time and money, is control: people can organise their day around when they concentrate best. Turning now to the office. By contrast, its value lies in the conversations nobody plans, the quick question at someone's desk that saves an hour of emails. Such moments are hard to measure, which is precisely why they're so often overlooked. That said, the choice isn't a simple dichotomy. The former suits focused individual work; the latter suits collaboration and training. To sum up, insofar as most jobs involve both, I'd argue that the question shouldn't be where we work, but which tasks we do where."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกหัวข้อของคุณ แล้วจดคำสำคัญของแต่ละส่วนในโครง 5 ส่วน
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบ จับเวลาให้ได้ประมาณ 3 นาที
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 100 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - บอกโครงการนำเสนอตั้งแต่ประโยคแรก และพูดตามลำดับนั้นจริง
-        - ใช้ signposting เปลี่ยนส่วนอย่างน้อย 3 ครั้ง (Let's start with · Turning now to · To sum up)
-        - ใช้คำอ้างอิงหรือคำเชื่อมทางการอย่างน้อย 2 ตัว (the former/the latter · such · albeit · insofar as)
-        - สรุปด้วยจุดยืนของตัวเองที่ชัด และพูดได้ประมาณ 3 นาที
+        - "บอกโครงการนำเสนอตั้งแต่ประโยคแรก และเขียนตามลำดับนั้นจริง"
+        - "ใช้ signposting เปลี่ยนส่วนอย่างน้อย 3 ครั้ง (Let's start with · Turning now to · To sum up)"
+        - "ใช้คำอ้างอิงหรือคำเชื่อมทางการอย่างน้อย 2 ตัว (the former/the latter · such · albeit · insofar as)"
+        - "สรุปด้วยจุดยืนของตัวเองที่ชัด และยาวประมาณ 100 คำ"
+      words: 100
+      checks:
+        - {th: "บอกโครงการนำเสนอตั้งแต่ต้น", any: ["i'll divide this into", "first", "second", "finally", "three parts"], min: 2}
+        - {th: "ใช้ signposting เปลี่ยนส่วนอย่างน้อย 3 ครั้ง", any: ["let's start with", "turning now to", "to sum up", "moving on", "that said", "finally"], min: 3}
+        - {th: "ใช้คำอ้างอิงหรือคำเชื่อมทางการ", any: ["the former", "the latter", "such", "albeit", "insofar as", "by contrast"], min: 2}
+      phrases: ["I'll divide this into three parts", "Let's start with home working", "beyond the obvious savings in time and money", "slightly misleading"]
     practice: [cefr-c1-w07-042]
   - day: 6
     type: mock

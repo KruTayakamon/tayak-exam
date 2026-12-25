@@ -131,12 +131,12 @@ sessions:
     classroom: {en: "Going back to your earlier point ...", th: "ย้อนกลับไปที่ประเด็นที่คุณพูดก่อนหน้า..."}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด สังเคราะห์ความเห็นของผู้พูดสามคนแล้วเสนอข้อสรุป 3 นาที
+    title_th: ห้องฝึกเขียน สังเคราะห์ความเห็นของผู้เขียนสามคนแล้วเสนอข้อสรุป 125 คำ
     lab:
-      mode: speak
-      prompt_th: "อ่านความเห็นสามคนนี้ แล้วพูด 3 นาทีสรุปว่าแต่ละคนคิดอย่างไร ตรงกันและต่างกันตรงไหน และเสนอข้อสรุปของคุณ — หัวข้อ: บริษัทควรให้พนักงานทำงานสี่วันต่อสัปดาห์ไหม · น้อย (ฝ่ายบุคคล): ช่วยรักษาพนักงานไว้ ลดการลาออก · ต้น (ฝ่ายขาย): ลูกค้าติดต่อไม่ได้ในวันที่หยุด เสียลูกค้า · ฝน (ผู้จัดการ): ทดลองได้ แต่ต้องวัดผลงานจริง ไม่ใช่ดูแค่ความพอใจ"
+      mode: write
+      prompt_th: "อ่านความเห็นสามคนนี้ แล้วเขียน 125 คำสรุปว่าแต่ละคนคิดอย่างไร ตรงกันและต่างกันตรงไหน และเสนอข้อสรุปของคุณ — หัวข้อ: บริษัทควรให้พนักงานทำงานสี่วันต่อสัปดาห์ไหม · น้อย (ฝ่ายบุคคล): ช่วยรักษาพนักงานไว้ ลดการลาออก · ต้น (ฝ่ายขาย): ลูกค้าติดต่อไม่ได้ในวันที่หยุด เสียลูกค้า · ฝน (ผู้จัดการ): ทดลองได้ แต่ต้องวัดผลงานจริง ไม่ใช่ดูแค่ความพอใจ"
       frame:
         - "Three colleagues gave their views on ____."
         - "Noi focused chiefly on ____; Ton, on ____."
@@ -146,16 +146,23 @@ sessions:
       model_pass: "Three colleagues gave their views on whether we should move to a four-day week. Noi, from HR, focused chiefly on keeping staff, because she thinks fewer people would resign. Ton, from sales, was worried about customers, who might not be able to contact us on the extra day off. Fon, our manager, took a middle position, namely that we could try it but should measure real results, not just how happy people are. Where Noi and Fon agree is that the idea is worth testing. Conversely, Ton thinks the risk to sales is too high. On balance, I'd suggest a three-month trial with a rota, so that someone is always available for customers. Hence we could keep both the staff and the clients happy."
       model_good: "Three colleagues have given their views on whether we should move to a four-day week, and their positions overlap more than they might first appear. Noi, speaking for HR, focused chiefly on retention: in her view, the extra day would reduce resignations, which have been costly. Ton, from sales, raised the opposite concern, namely that clients who can't reach us on the extra day may simply go elsewhere. Fon, as manager, took a more cautious line. She is not opposed to the idea per se, but insists that any trial be judged on output rather than on satisfaction surveys. Where Noi and Fon agree, then, is that the idea deserves a test. Ton's objection, conversely, is not really to the four-day week itself but to the gap in coverage it might create. If that is the case, the solution may be organisational rather than a matter of principle: a staggered rota would keep the office open five days while giving each person four. On balance, I'd recommend a three-month pilot on that basis, with clear targets agreed in advance. Hence each of the three concerns would be addressed rather than dismissed."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - จดความเห็นของแต่ละคนเป็นคำสำคัญ แล้วหาจุดที่ตรงกันและต่างกัน
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเทียบกับตัวอย่างระดับดี แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 125 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - สรุปความเห็นครบทั้งสามคนอย่างเที่ยงตรง
-        - ชี้จุดที่ตรงกันและต่างกันอย่างน้อยอย่างละ 1 จุด
-        - ใช้คำเชื่อมและคำอ้างอิงของสัปดาห์อย่างน้อย 3 คำ (namely · conversely · hence · chiefly)
-        - มีข้อสรุปของตัวเองที่ตอบความกังวลของแต่ละฝ่าย และพูดได้ประมาณ 3 นาที
+        - "สรุปความเห็นครบทั้งสามคนอย่างเที่ยงตรง"
+        - "ชี้จุดที่ตรงกันและต่างกันอย่างน้อยอย่างละ 1 จุด"
+        - "ใช้คำเชื่อมและคำอ้างอิงของสัปดาห์อย่างน้อย 3 คำ (namely · conversely · hence · chiefly)"
+        - "มีข้อสรุปของตัวเองที่ตอบความกังวลของแต่ละฝ่าย และยาวประมาณ 125 คำ"
+      words: 125
+      checks:
+        - {th: "สรุปความเห็นครบสามคน", any: ["noi", "ton", "fon"], min: 3}
+        - {th: "ชี้จุดที่ตรงกันและต่างกัน", any: ["where noi and fon agree", "agree", "overlap", "differ", "conversely", "by contrast"], min: 2}
+        - {th: "ใช้คำเชื่อมของสัปดาห์อย่างน้อย 3 คำ", any: ["namely", "conversely", "hence", "chiefly", "whereas", "thereby"], min: 3}
+        - {th: "มีข้อสรุปของตัวเอง", any: ["on balance", "i'd suggest", "i would suggest", "i'd recommend"], min: 1}
+      phrases: ["their positions overlap more than they might first appear", "focused chiefly on retention", "raised the opposite", "in her view"]
     practice: [cefr-c2-w05-042]
   - day: 6
     type: mock

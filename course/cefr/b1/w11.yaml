@@ -132,12 +132,12 @@ sessions:
     classroom: {en: "I'm writing to ask about ...", th: "เขียนมาเพื่อสอบถามเรื่อง..."}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 25
-    title_th: ห้องฝึกพูด ฝากข้อความเสียงขอความร่วมมือ 60 วินาที
+    title_th: ห้องฝึกเขียน เขียนข้อความขอความร่วมมือ 60 คำ
     lab:
-      mode: speak
-      prompt_th: โทรไปร้านหรือบริษัทแล้วไม่มีคนรับ ฝากข้อความเสียง 60 วินาที แนะนำตัว บอกเหตุผลที่โทร ขอให้ช่วยอย่างสุภาพ และบอกวิธีติดต่อกลับ (เขียนเป็นอีเมล 80–100 คำก่อนพูดได้)
+      mode: write
+      prompt_th: "คุณโทรไปร้านหรือบริษัทแล้วไม่มีคนรับ จึงเขียนอีเมลแทนประมาณ 60 คำ แนะนำตัว บอกเหตุผลที่ติดต่อ ขอให้ช่วยอย่างสุภาพ และบอกวิธีติดต่อกลับ"
       frame:
         - "Hello, this is ____. I'm calling about ____."
         - "Unfortunately, ____."
@@ -147,16 +147,23 @@ sessions:
       model_pass: "Hello, this is Nong. I'm calling about my order number 4821. Unfortunately, I won't be at home on Thursday. Would you mind putting off the delivery until Saturday? If that's not possible, you can leave it with my neighbour in room 302. You can reach me at 081 234 5678. I look forward to hearing from you. Thank you."
       model_good: "Hello, this is Nong Saengdao calling about order number 4821, the bookshelf and two chairs. Unfortunately, I have to travel for work on Thursday, so nobody will be at home to receive the delivery. Would you mind putting it off until Saturday morning? If Saturday doesn't work for your team, could you leave it with my neighbour in room 302? She has kindly agreed to look after it. You can reach me on 081 234 5678 any time after five. Thank you for your help, and I look forward to hearing from you."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - เลือกเรื่องจริงที่ต้องโทรไปขอ แล้วเติมโครง 5 ประโยค
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเสียงตัวเองเทียบกับตัวอย่าง แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 60 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - แนะนำตัวและบอกเหตุผลที่โทรในสองประโยคแรก
-        - ใช้ Would you mind + -ing หรือ Could you อย่างน้อย 1 ครั้ง
-        - ใช้กริยาวลีของสัปดาห์อย่างน้อย 1 คำ (put off, look after, set up)
-        - บอกวิธีติดต่อกลับชัดเจน และพูดได้ประมาณ 60 วินาที
+        - "แนะนำตัวและบอกเหตุผลที่โทรในสองประโยคแรก"
+        - "ใช้ Would you mind + -ing หรือ Could you อย่างน้อย 1 ครั้ง"
+        - "ใช้กริยาวลีของสัปดาห์อย่างน้อย 1 คำ (put off, look after, set up)"
+        - "บอกวิธีติดต่อกลับชัดเจน และยาวประมาณ 60 คำ"
+      words: 60
+      checks:
+        - {th: "แนะนำตัวและบอกเหตุผลที่ติดต่อ", any: ["this is", "my name is", "i'm calling about", "i'm writing about", "about order"], min: 1}
+        - {th: "ขออย่างสุภาพด้วย Would you mind / Could you", any: ["would you mind", "could you"], min: 1}
+        - {th: "ใช้กริยาวลีของสัปดาห์", any: ["put off", "putting off", "look after", "looking after", "set up", "setting up"], min: 1}
+        - {th: "บอกวิธีติดต่อกลับ", any: ["reach me", "call me", "contact me", "email me", "on 0", "at 0"], min: 1}
+      phrases: ["Would you mind putting it off until", "could you leave it with", "She has kindly agreed to look after it", "I look forward to hearing from you"]
     practice: [cefr-b1-w11-042]
   - day: 6
     type: mock

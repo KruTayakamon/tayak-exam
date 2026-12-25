@@ -130,12 +130,12 @@ sessions:
     classroom: {en: "Did you have a good weekend?", th: "สุดสัปดาห์เป็นไงบ้าง"}
   - day: 5
     type: lab
-    skill: sp
+    skill: wr
     minutes: 20
-    title_th: ห้องฝึกพูด เล่าว่าเมื่อวานทำอะไร 30 วินาที
+    title_th: ห้องฝึกเขียน เล่าว่าเมื่อวานทำอะไร 30 คำ
     lab:
-      mode: speak
-      prompt_th: พูดเล่าว่าเมื่อวานคุณทำอะไรบ้าง 30 วินาที ตั้งแต่เช้าถึงเย็น บอกว่าอยู่ที่ไหน อากาศเป็นอย่างไร และรู้สึกอย่างไร
+      mode: write
+      prompt_th: "เขียนเล่าว่าเมื่อวานคุณทำอะไรบ้าง 30 คำ ตั้งแต่เช้าถึงเย็น บอกว่าอยู่ที่ไหน อากาศเป็นอย่างไร และรู้สึกอย่างไร"
       frame:
         - "Yesterday was ____ (วัน)."
         - "In the morning, I ____."
@@ -145,16 +145,22 @@ sessions:
       model_pass: "Yesterday was Sunday. In the morning, I cleaned my room. The weather was hot. In the afternoon, I visited my friend and we watched a film. In the evening, I was tired."
       model_good: "Yesterday was Sunday, so I didn't go to work. In the morning, I cleaned my room and washed my clothes. The weather was very hot, so I stayed inside until three. In the afternoon, I visited my friend Joy and we watched a funny film at her place. In the evening, I was tired but happy."
       steps_th:
-        - ฟังตัวอย่างระดับผ่านเกณฑ์ 1 รอบ
-        - จดสิ่งที่ทำเมื่อวาน 3–4 อย่าง
-        - อัดเสียงตัวเอง 1 รอบ (เสียงเก็บในเครื่องของคุณเท่านั้น)
-        - ฟังเสียงตัวเองเทียบกับตัวอย่าง แล้วติ๊กรายการตรวจ
-        - อัดอีก 1 รอบโดยไม่ดูโครง
+        - "อ่านตัวอย่างระดับผ่านเกณฑ์ 1 รอบ แล้วเลือกเรื่องจริงของคุณ"
+        - "ใช้โครงช่วยเขียนร่างแรกประมาณ 30 คำ"
+        - "กดตรวจร่างแรก ดูว่าทำจุดไหนได้แล้ว และจุดไหนยังขาด"
+        - "อ่านตัวอย่างระดับดี เลือกวลีที่ชอบมาใช้ แล้วเขียนร่างที่ 2 โดยไม่ดูโครง"
+        - "ติ๊กรายการตรวจตนเองข้อที่ทำได้แล้ว"
       checklist_th:
-        - ใช้ was / were ถูกกับประธาน
-        - กริยาทุกตัวเป็นรูปอดีต
-        - ออกเสียง -ed ไม่เป็น "เอ็ด" ทุกคำ
-        - เล่าเรียงตามเวลา เช้า บ่าย เย็น
+        - "ใช้ was / were ถูกกับประธาน"
+        - "กริยาทุกตัวเป็นรูปอดีต"
+        - "สะกดกริยารูปอดีตถูก (-ed และกริยาไม่ปกติ)"
+        - "เล่าเรียงตามเวลา เช้า บ่าย เย็น"
+      words: 30
+      checks:
+        - {th: "ใช้ was / were", re: "\\b(was|were)\\b", min: 2}
+        - {th: "กริยารูปอดีตอย่างน้อย 4 คำ", re: "{PAST}", min: 4}
+        - {th: "เล่าเรียงตามเวลา เช้า บ่าย เย็น", any: ["in the morning", "in the afternoon", "in the evening"], min: 3}
+      phrases: ["so I didn't go to work", "I stayed inside until", "at her place", "tired but happy"]
     practice: [cefr-a2-w07-042]
   - day: 6
     type: mock
