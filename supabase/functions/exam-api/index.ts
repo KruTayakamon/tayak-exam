@@ -101,6 +101,25 @@ Deno.serve(async (req) => {
     const uid = user.id;
     const enrolQ = () => admin.from("exam_enrolments").select("*").eq("user_id", uid).eq("exam", EXAM).eq("course", course).maybeSingle();
 
+    // สมุดงานเขียน (มติบอส 25 ธ.ค. 2569): หนึ่งแถวต่อห้องฝึกเขียนหนึ่งสัปดาห์ · เวลาแก้ล่าสุดในเครื่อง (ts) ใหม่กว่าชนะ
+    if (action === "journal_get") {
+      const { data } = await admin.from("exam_journal").select("week,title,d1,d2,meta,ts").eq("user_id", uid).eq("course", course).order("week");
+      return json({ entries: data ?? [] });
+    }
+    if (action === "journal_put") {
+      const list: Any[] = Array.isArray(body.entries) ? body.entries.slice(0, 20) : [];
+      const txt = (v: unknown) => String(v ?? "").slice(0, 4000);
+      const rows = list.map((e) => ({ user_id: uid, course, week: Math.floor(Number(e.week)), title: String(e.title ?? "").slice(0, 120), d1: txt(e.d1), d2: txt(e.d2),
+        meta: { w1: Number(e.w1) || 0, w2: Number(e.w2) || 0, s1: Array.isArray(e.s1) ? e.s1.slice(0, 2).map(Number) : null, s2: Array.isArray(e.s2) ? e.s2.slice(0, 2).map(Number) : null, links: Number(e.links) || 0, vocab: Number(e.vocab) || 0 },
+        ts: Math.min(Math.floor(Number(e.ts)) || now, now), updated_at: new Date(now).toISOString() }))
+        .filter((r) => r.week >= 0 && r.week <= 12 && (r.d1 || r.d2));
+      if (!rows.length) return json({ saved: 0 });
+      const { data: cur } = await admin.from("exam_journal").select("week,ts").eq("user_id", uid).eq("course", course).in("week", rows.map((r) => r.week));
+      const old = Object.fromEntries((cur ?? []).map((r: Any) => [r.week, Number(r.ts)]));
+      const fresh = rows.filter((r) => !(old[r.week] >= r.ts));
+      if (fresh.length) { const { error } = await admin.from("exam_journal").upsert(fresh, { onConflict: "user_id,course,week" }); if (error) return json({ error: "save_failed" }, 500); }
+      return json({ saved: fresh.length });
+    }
     if (action === "enrol") {
       const pace = [10, 20, 40].includes(Number(body.pace)) ? Number(body.pace) : 20;
       const { data: cur } = await enrolQ();

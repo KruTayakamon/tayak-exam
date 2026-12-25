@@ -130,6 +130,13 @@ export const demoApi = {
     cp.score = { total, max, pct: max ? Math.round(100 * total / max) : 0, by_skill: by }; put(s);
     return { score: cp.score, extended: false, items: Object.fromEntries(cp.ids.map((id) => [id, itemOf(id)])) };
   },
+  async journalGet() { return { entries: Object.values(st().journal || {}) }; },
+  async journalPut(entries) {                                // เหมือนเซิร์ฟเวอร์จริง: หนึ่งชิ้นต่อสัปดาห์ เวลาแก้ล่าสุดชนะ
+    const s = st(), j = (s.journal ||= {}); let n = 0;
+    for (const e of entries.slice(0, 20)) { const w = Math.floor(Number(e.week)); if (!(w >= 0 && w <= 12) || (j[w] && j[w].ts >= e.ts)) continue;
+      j[w] = { week: w, title: e.title || '', d1: e.d1 || '', d2: e.d2 || '', ts: e.ts, meta: { w1: e.w1, w2: e.w2, s1: e.s1, s2: e.s2, links: e.links, vocab: e.vocab } }; n++; }
+    put(s); return { saved: n };
+  },
   async report({ item_id, why }) { const s = st(); (s.reports ||= []).push({ item_id, why, at: Date.now() }); put(s); return { ok: true }; },
   // เฉพาะโหมดสาธิต: เลื่อนวัน และล้างข้อมูล
   demoShiftDay(n) { const s = st(); s.offset = (s.offset || 0) + n; put(s); return s.offset; },

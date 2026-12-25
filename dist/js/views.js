@@ -1,5 +1,5 @@
 // จอนอกเซสชัน: ตั้งแผน · วันนี้ · คอร์ส · ฝึกเพิ่ม · ผล · ซื้อ · บัญชี (ตามต้นแบบ design/cefr_prototype.html)
-import { journalCard } from './writing.js';
+import { journalCard, syncJournal } from './writing.js';
 import { api } from './api.js';
 import { getSession, clearSession, getPrefs, putPrefs, getStars, mergeStars } from './store.js';
 import { el, esc } from './items.js';
@@ -116,6 +116,7 @@ export async function viewResults(root) {
   root.innerHTML = header() + '<h1>ผลและความพร้อม</h1>';
   if (!h || h.error) { root.appendChild(el('<p class="small">ยังไม่มีข้อมูล</p>')); return; }
   mergeStars(h.stars);
+  await syncJournal();
   root.appendChild(el(trophyCard()));
   root.appendChild(el(knownCard(h.known)));
   root.appendChild(el(journalCard()));

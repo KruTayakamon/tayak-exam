@@ -232,6 +232,12 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   ok((await p.textContent('#journalCard')).includes('สมุดงานเขียน 1 ชิ้น'), 'หน้าผลมีการ์ดสมุดงานเขียน');
   await p.click('#journalCard'); await p.waitForSelector('.jitem'); await p.click('.jitem summary');
   ok((await p.textContent('.jitem')).includes('ร่างที่ 2') && await noOverflow(p), 'สมุดงานเขียนเปิดดูร่าง 1 และ 2 ได้'); await p.screenshot({ path: path.join(SHOTS, 'app_journal.png'), fullPage: true });
+  // ซิงก์กับบัญชี: ล้างสมุดในเครื่อง (เหมือนเปิดจากเครื่องใหม่) แล้วเปิดสมุดอีกครั้ง ต้องได้งานกลับมาจากเซิร์ฟเวอร์
+  const upd = await p.evaluate(() => JSON.parse(localStorage.getItem('cfk_journal') || '[]').every((x) => x.up === x.ts));
+  await p.evaluate(() => localStorage.removeItem('cfk_journal'));
+  await p.evaluate(() => { location.hash = 'results'; }); await p.waitForSelector('#journalCard');
+  await p.evaluate(() => { location.hash = 'journal'; }); await p.waitForSelector('.jitem'); await p.click('.jitem summary');
+  ok(upd && (await p.textContent('.jitem')).includes('ร่างที่ 2') && (await p.textContent('#jNote')).includes('บัญชี'), 'สมุดงานเขียนส่งขึ้นบัญชีแล้ว · ล้างในเครื่องแล้วได้กลับมาจากบัญชีครบ');
   await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#knownCard');
   ok(await p.$$eval('#knownCard .knowngrid > div', (d) => d.length) >= 2 && (await p.textContent('#knownCard')).includes('แน่นแล้ว'), 'หน้าผลแสดงสิ่งที่จำได้แล้วรายทักษะ');
   // ชุดวัดผลครั้งที่ 1: ยังไม่ถึงสัปดาห์ 4 = ล็อก · ถึงแล้วเปิด · ทำครบ (ตอบตัวเลือกแรกทุกข้อ + เรียงประโยค) → ได้คะแนนและเฉลย → หน้าผลแสดงคะแนน
@@ -323,7 +329,7 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   await p3.goto(base + '/dist/app.html'); await p3.waitForSelector('#signIn');
   ok(await p3.isDisabled('#signIn'), 'เว็บจริง: ปุ่มล็อกอินกดไม่ได้จนกว่าจะยอมรับนโยบาย'); await p3.check('#consent'); ok(!(await p3.isDisabled('#signIn')), 'ยอมรับนโยบายแล้วกดล็อกอินได้');
   await p3.screenshot({ path: path.join(SHOTS, 'live_login.png') });
-  await p3.goto(base + '/dist/privacy.html'); ok((await p3.textContent('h1')).includes('นโยบายความเป็นส่วนตัว'), 'มีหน้านโยบายความเป็นส่วนตัว');
+  await p3.goto(base + '/dist/privacy.html'); ok((await p3.textContent('h1')).includes('นโยบายความเป็นส่วนตัว') && (await p3.textContent('body')).includes('สมุดงานเขียน'), 'มีหน้านโยบายความเป็นส่วนตัว (ฉบับที่ 2 บอกเรื่องสมุดงานเขียน)');
   ok(e3.length === 0 && (await p3.evaluate(() => typeof window.DEMO_DATA)) === 'undefined', 'เว็บจริงไม่มีข้อมูลสาธิตฝังอยู่ และไม่มีข้อผิดพลาดตอนเปิด');
   ok(errs.length === 0, 'ไม่มีข้อผิดพลาดในคอนโซล ' + JSON.stringify(errs.slice(0, 3)));
   await b.close(); server.close();

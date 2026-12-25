@@ -4,7 +4,7 @@ export const SITE = {
   // คอร์สที่กำลังเรียน (มติบอส 18 พ.ย. รอบ 26: เปิด B1 B2 C1 · C2 เปิด 23 พ.ย. · A2 เปิด 24 พ.ย. (ครบ 5 คอร์ส)) · จำในเครื่อง cfk_course · ลิงก์ ?course=c1 ตั้งให้
   get course() { let c = null; try { c = localStorage.getItem('cfk_course'); } catch { /* ไม่มีที่เก็บ */ } return OPEN_COURSES.includes(c) ? c : 'b1'; },
   site: 'https://cefrforyou.pages.dev',   // ที่อยู่เว็บจริง ใช้ในลิงก์ชวนเพื่อน (ปุ่มแชร์)
-  consentVersion: 1,      // เพิ่มเลขเมื่อนโยบายความเป็นส่วนตัวเปลี่ยน ผู้ใช้จะถูกขอให้ยอมรับใหม่
+  consentVersion: 2,      // เพิ่มเลขเมื่อนโยบายความเป็นส่วนตัวเปลี่ยน ผู้ใช้จะถูกขอให้ยอมรับใหม่
   supabaseUrl: 'https://sleozjpeectuawvmxgyn.supabase.co',
   functions: 'https://sleozjpeectuawvmxgyn.supabase.co/functions/v1',   // โปรเจกต์ tayak-kitchen (ใช้ร่วมกับเกมครัว)
   anonKey: 'sb_publishable_cqL9wPky_Gyl_6RzJghiMw_WCtQ3O02',            // publishable key: เปิดเผยได้ตามการออกแบบของ Supabase (ไม่ใช่ความลับ)

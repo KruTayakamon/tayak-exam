@@ -39,9 +39,25 @@ async function signedIn() {
   return false;
 }
 
+// ผู้ที่ล็อกอินอยู่แล้วแต่ยอมรับนโยบายฉบับเก่า: แจ้งสิ่งที่เปลี่ยนและขอยอมรับฉบับใหม่ก่อนเรียนต่อ (ครั้งเดียวต่อเครื่อง)
+function consentOk() {
+  let v = null; try { v = localStorage.getItem('cfk_consent'); } catch { return true; }
+  if (v === String(SITE.consentVersion)) return true;
+  app.innerHTML = `<div class="screen" id="view"><div class="topbar"><span class="brand">${esc(SITE.brand)}</span><span class="small">by TAYAK</span></div>
+    <h1>นโยบายความเป็นส่วนตัวฉบับใหม่</h1>
+    <div class="card" id="policyNew"><p>ตอนนี้สมุดงานเขียนบันทึกไว้กับบัญชีของคุณแล้ว งานที่เขียนในห้องฝึกเขียนจะเปิดดูได้จากทุกเครื่อง ไม่มีใครอ่านนอกจากคุณ และขอลบได้ทุกเมื่อ</p>
+    <p class="small">อ่านฉบับเต็มได้ที่ <a href="privacy.html" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัว ฉบับที่ ${SITE.consentVersion}</a></p></div>
+    <label class="check"><input type="checkbox" id="consent2"><span>ฉันอ่านและยอมรับนโยบายความเป็นส่วนตัวฉบับใหม่</span></label>
+    <button class="btn" id="consentGo" disabled>เรียนต่อ</button></div>`;
+  const box = app.querySelector('#consent2'), btn = app.querySelector('#consentGo');
+  box.onchange = () => { btn.disabled = !box.checked; };
+  btn.onclick = () => { try { localStorage.setItem('cfk_consent', String(SITE.consentVersion)); } catch { /* ไม่มีที่เก็บ */ } render(); };
+  return false;
+}
+
 function go(route) { if (location.hash.slice(1) === route) render(); else location.hash = route; }
 async function render() {
-  if (api.mode === 'remote' && !(await signedIn())) return;
+  if (api.mode === 'remote' && (!(await signedIn()) || !consentOk())) return;
   const route = location.hash.slice(1) || 'today';
   app.innerHTML = '';
   const main = el('<div class="screen" id="view"></div>'); app.appendChild(main);

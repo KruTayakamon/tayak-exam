@@ -3,6 +3,7 @@
 // กติกาตรวจต่อห้องอยู่ใน lab.checks (ต้นทาง tools/lab_src/checks.txt)
 import { el, esc, say, canSay } from './items.js';
 import { SITE } from './config.js';
+import { api } from './api.js';
 
 const IRR_PAST = 'was|were|went|had|got|saw|took|made|came|left|found|lost|bought|met|felt|told|said|did|ate|drank|wrote|gave|thought|knew|began|ran|sat|stood|spent|paid|sent|kept|heard|forgot|became|brought|caught|taught|chose|broke|woke|won|led|built|held|lent|meant|put|read|set|cut|let|understood|fell|grew|drove|rode|flew|threw|wore|sold|slept|swam|sang|spoke|stole|hid|shut|lit|fed|fought|bit|dug|hung|rang|rose|shook|shot|sank|struck|swore|tore|wept|wound';
 const IRR_PP = 'been|done|gone|had|got|gotten|seen|taken|made|come|left|found|lost|bought|met|felt|told|said|eaten|written|given|thought|known|begun|run|sat|stood|spent|paid|sent|kept|heard|forgotten|become|brought|caught|taught|chosen|broken|won|led|built|held|lent|meant|put|read|set|cut|let|understood|fallen|grown|driven|ridden|flown|thrown|worn|sold|slept|shown|risen|spoken|stolen|hidden|shut|lit|fed|fought|drunk|sung|swum|woken|withdrawn|overcome|undertaken';
@@ -67,7 +68,7 @@ export function markText(text, spans) {
   return (out + esc(t.slice(i))).replace(/\n/g, '<br>');
 }
 
-// ---------- ร่างที่ค้าง และสมุดงานเขียน (เก็บในเครื่องนี้เท่านั้น) ----------
+// ---------- ร่างที่ค้าง (ในเครื่อง) และสมุดงานเขียน (ในเครื่อง + ซิงก์กับบัญชี exam_journal · มติบอส 25 ธ.ค. 2569) ----------
 const JKEY = 'cfk_journal';
 export const labKey = (lab) => `${SITE.course}-w${lab.week || 0}`;
 const draftKey = (lab) => 'cfk-wr-' + labKey(lab);
@@ -81,6 +82,38 @@ export function saveJournal(lab, d, r1, r2) {
   a.push({ id: labKey(lab), course: SITE.course, week: lab.week || 0, title: lab.title || '', ts: Date.now(), d1: d.d1 || '', d2: d.d2 || '',
     w1: r1 ? r1.words : 0, w2: r2 ? r2.words : 0, s1: r1 ? [r1.ok, r1.tot] : null, s2: r2 ? [r2.ok, r2.tot] : null, links: (r2 || r1 || {}).links?.length || 0, vocab: (r2 || r1 || {}).vocab?.length || 0 });
   putJournal(a);
+  pushJournal();
+}
+/** ส่งงานที่ยังไม่ขึ้นบัญชี (up !== ts) · เงียบเมื่อออฟไลน์/ไม่ล็อกอิน แล้วค่อยส่งรอบหน้า */
+export async function pushJournal() {
+  if (!api.journalPut) return 0;
+  const todo = getJournal().filter((x) => x.course === SITE.course && x.up !== x.ts).slice(-20);
+  if (!todo.length) return 0;
+  try {
+    const r = await api.journalPut(todo);
+    if (!r || r.error) return 0;
+    const done = new Map(todo.map((x) => [x.id, x.ts]));
+    putJournal(getJournal().map((x) => (done.get(x.id) === x.ts ? { ...x, up: x.ts } : x)));
+    return todo.length;
+  } catch { return 0; }
+}
+/** ดึงสมุดจากบัญชีมารวมกับในเครื่อง (ชิ้นที่แก้ล่าสุดชนะ) แล้วส่งชิ้นที่บัญชียังไม่มี */
+export async function syncJournal() {
+  if (!api.journalGet) return false;
+  let r; try { r = await api.journalGet(); } catch { return false; }
+  if (!r || r.error || !Array.isArray(r.entries)) return false;
+  const a = getJournal(); let changed = false;
+  for (const e of r.entries) {
+    const id = `${SITE.course}-w${e.week}`, i = a.findIndex((x) => x.id === id), ts = Number(e.ts) || 0;
+    if (i >= 0 && a[i].ts >= ts) { if (a[i].ts === ts && a[i].up !== ts) { a[i] = { ...a[i], up: ts }; changed = true; } continue; }
+    const m = e.meta || {};
+    const x = { id, course: SITE.course, week: e.week, title: e.title || '', ts, up: ts, d1: e.d1 || '', d2: e.d2 || '', w1: m.w1 || 0, w2: m.w2 || 0, s1: m.s1 || null, s2: m.s2 || null, links: m.links || 0, vocab: m.vocab || 0 };
+    if (i >= 0) a[i] = x; else a.push(x);
+    changed = true;
+  }
+  if (changed) putJournal(a);
+  await pushJournal();
+  return changed;
 }
 
 function resultHtml(r, id, text) {
@@ -98,7 +131,7 @@ export function writingLab(lab, onDone) {
   let r1 = d.d1 && d.c1 ? checkWriting(d.d1, lab) : null, r2 = d.d2 && d.c2 ? checkWriting(d.d2, lab) : null;
   const counter = (ta, out) => { const f = () => { out.textContent = `${wordCount(ta.value)}${W ? ` / ประมาณ ${W}` : ''} คำ`; }; ta.addEventListener('input', f); f(); };
   const draw = () => {
-    box.innerHTML = `<label class="field">ร่างที่ 1 (เก็บในเครื่องนี้เท่านั้น)<textarea id="labIn" spellcheck="false" rows="7">${esc(d.d1 || '')}</textarea></label>
+    box.innerHTML = `<label class="field">ร่างที่ 1 (บันทึกอัตโนมัติ · กดตรวจแล้วเก็บลงสมุดงานเขียนในบัญชี)<textarea id="labIn" spellcheck="false" rows="7">${esc(d.d1 || '')}</textarea></label>
       <p class="small wc" id="wc1"></p><button class="btn" id="labCheck">${r1 ? 'ตรวจร่างที่ 1 อีกครั้ง' : 'ตรวจร่างที่ 1'}</button><div id="fb1">${r1 ? resultHtml(r1, 'labFb', d.d1) : ''}</div><div id="stage2"></div>`;
     const ta = box.querySelector('#labIn'); counter(ta, box.querySelector('#wc1'));
     ta.addEventListener('input', () => { d.d1 = ta.value; putDraft(lab, d); });
@@ -144,13 +177,14 @@ export function journalStats(a = getJournal().filter((x) => x.course === SITE.co
 }
 export function journalCard() {
   const s = journalStats();
-  if (!s.n) return '<div class="card" id="journalCard"><h2>สมุดงานเขียน</h2><p class="small">งานจากห้องฝึกเขียน (วันที่ 5 ของทุกสัปดาห์) จะเก็บไว้ที่นี่ ให้ย้อนดูพัฒนาการของตัวเองได้ เก็บในเครื่องนี้เท่านั้น</p></div>';
+  if (!s.n) return '<div class="card" id="journalCard"><h2>สมุดงานเขียน</h2><p class="small">งานจากห้องฝึกเขียน (วันที่ 5 ของทุกสัปดาห์) จะเก็บไว้ที่นี่ ให้ย้อนดูพัฒนาการของตัวเองได้ บันทึกไว้กับบัญชีของคุณ เปิดเครื่องไหนก็เห็น</p></div>';
   return `<a class="card knownline" id="journalCard" href="#journal"><b>สมุดงานเขียน ${s.n} ชิ้น</b><span class="small">${s.n > 1 ? `สัปดาห์ ${s.first.week} เขียน ${s.wordsFrom} คำ → สัปดาห์ ${s.last.week} เขียน ${s.wordsTo} คำ · คำเชื่อม ${s.linksFrom} → ${s.linksTo} แบบ` : `ล่าสุด ${s.wordsTo} คำ`} · แก้เป็นร่างที่ 2 แล้ว ${s.revised} ชิ้น · เปิดดู</span></a>`;
 }
 export async function viewJournal(root, go) {
+  await syncJournal();
   const a = getJournal().filter((x) => x.course === SITE.course).sort((x, y) => y.week - x.week || y.ts - x.ts), s = journalStats();
   root.innerHTML = `<div class="topbar"><button class="x" id="jBack">← ผล</button><span class="small">${esc(SITE.brand)}</span></div>
-    <h1>สมุดงานเขียน</h1><p class="small">งานทุกชิ้นเก็บในเครื่องนี้เท่านั้น ถ้าล้างข้อมูลเบราว์เซอร์หรือเปลี่ยนเครื่องจะไม่เห็น</p>
+    <h1>สมุดงานเขียน</h1><p class="small" id="jNote">งานทุกชิ้นบันทึกไว้กับบัญชีของคุณ เปิดจากเครื่องไหนก็เห็น · ขอลบได้ทุกเมื่อ (ดูหน้านโยบายความเป็นส่วนตัว)</p>
     ${s.n > 1 ? `<div class="knowngrid"><div><b>${s.wordsFrom}→${s.wordsTo}</b><span>จำนวนคำ</span><small>สัปดาห์ ${s.first.week} → ${s.last.week}</small></div><div><b>${s.linksFrom}→${s.linksTo}</b><span>คำเชื่อม</span><small>จำนวนแบบที่ใช้</small></div><div><b>${s.revised}</b><span>แก้เป็นร่าง 2</span><small>จาก ${s.n} ชิ้น</small></div></div>` : ''}
     ${a.length ? a.map((x) => `<details class="card jitem"><summary><b>สัปดาห์ ${x.week}</b> ${esc(x.title.replace(/^ห้องฝึกเขียน\s*/, ''))}<small>${x.w2 || x.w1} คำ${x.s2 ? ` · ร่าง 2 ผ่าน ${x.s2[0]}/${x.s2[1]}` : x.s1 ? ` · ร่าง 1 ผ่าน ${x.s1[0]}/${x.s1[1]}` : ''}</small></summary>
       ${x.d2 ? `<p class="small">ร่างที่ 2</p><div class="wrtext en">${esc(x.d2).replace(/\n/g, '<br>')}</div>` : ''}<p class="small">ร่างที่ 1</p><div class="wrtext en">${esc(x.d1).replace(/\n/g, '<br>')}</div></details>`).join('')
