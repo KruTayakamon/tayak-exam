@@ -9,18 +9,19 @@ import { pushEvent, newId, getStars, putStars, load, save } from './store.js';
 export const GAME_N = 5;
 const KEY = 'cfk-fixgame';
 export const getGame = () => ({ rounds: 0, right: 0, total: 0, best: 0, perfect: 0, ...load(KEY, {}) });
+// เกณฑ์เป็นสัดส่วน เพราะสัปดาห์แรกมีโจทย์ 4 ข้อ (สัปดาห์ละ 4 ข้อ)
 const RESULT = [
-  [5, '👑', 'ตาเหยี่ยว! จับผิดได้ครบทุกข้อ'],
-  [4, '🌟', 'เก่งมาก เกือบครบแล้ว'],
-  [3, '👍', 'ดีเลย เกินครึ่งแล้ว'],
-  [1, '💪', 'เริ่มต้นได้ดี รอบหน้าต้องได้มากกว่านี้'],
+  [1, '👑', 'ตาเหยี่ยว! จับผิดได้ครบทุกข้อ'],
+  [0.75, '🌟', 'เก่งมาก เกือบครบแล้ว'],
+  [0.5, '👍', 'ดีเลย ได้ครึ่งหนึ่งแล้ว'],
+  [0.01, '💪', 'เริ่มต้นได้ดี รอบหน้าต้องได้มากกว่านี้'],
   [0, '🌱', 'ไม่เป็นไร ดูคำตอบแล้วลองรอบใหม่ ข้อจะไม่ซ้ำเดิม'],
 ];
 
 /** การ์ดชวนเล่น (หน้าวันนี้ หน้าผล และท้ายวันทบทวนรวม) */
 export function gameCard() {
   const g = getGame();
-  return `<a class="card gamecard" id="fixGameCard" href="#fix"><span class="gicon" aria-hidden="true">🔍</span><span class="grow"><b>มินิเกม จับผิดประโยค</b><span class="small">แก้ประโยคที่ผิดให้ถูก รอบละ ${GAME_N} ข้อ ไม่ถึง 3 นาที${g.rounds ? ` · เล่นแล้ว ${g.rounds} รอบ ดีที่สุด ${g.best}/${GAME_N}` : ''}</span></span><span class="go" aria-hidden="true">›</span></a>`;
+  return `<a class="card gamecard" id="fixGameCard" href="#fix"><span class="gicon" aria-hidden="true">🔍</span><span class="grow"><b>มินิเกม จับผิดประโยค</b><span class="small">แก้ประโยคที่ผิดให้ถูก รอบละ ${GAME_N} ข้อ ไม่ถึง 3 นาที${g.rounds ? ` · เล่นแล้ว ${g.rounds} รอบ ดีที่สุด ${g.best}/${g.bestOf || GAME_N}` : ''}</span></span><span class="go" aria-hidden="true">›</span></a>`;
 }
 
 export async function viewFixGame(root, go) {
@@ -60,14 +61,14 @@ export async function viewFixGame(root, go) {
 
   function end() {
     const g = getGame();
-    g.rounds++; g.right += right; g.total += ids.length; g.best = Math.max(g.best, right); if (right === ids.length) g.perfect++;
+    g.rounds++; g.right += right; g.total += ids.length; g.best = Math.max(g.best, right); g.bestOf = right === g.best ? ids.length : g.bestOf; if (right === ids.length) g.perfect++;
     save(KEY, g);
     flush(null, stars);
-    const [, icon, msg] = RESULT.find(([n]) => right >= n);
+    const [, icon, msg] = RESULT.find(([n]) => right / ids.length >= n);
     root.innerHTML = '';
     const box = el(`<div class="screen" id="gameEnd"><div class="topbar"><span class="small">จับผิดประโยค</span></div>
       <div class="card gameend"><span class="bigicon" aria-hidden="true">${icon}</span><h1 id="gameResult">ถูก ${right} จาก ${ids.length} ข้อ</h1><p>${esc(msg)}</p>
-      <p class="small">เล่นแล้ว ${g.rounds} รอบ · ดีที่สุด ${g.best}/${GAME_N}${g.perfect ? ` · ครบทุกข้อ ${g.perfect} ครั้ง` : ''}</p></div>
+      <p class="small">เล่นแล้ว ${g.rounds} รอบ · ดีที่สุด ${g.best}/${g.bestOf || GAME_N}${g.perfect ? ` · ครบทุกข้อ ${g.perfect} ครั้ง` : ''}</p></div>
       <button class="btn" id="gameAgain">เล่นอีกรอบ</button><button class="btn quiet" id="gameHome">กลับหน้าวันนี้</button>
       <p class="small">โจทย์มาจากเรื่องที่เรียนถึงสัปดาห์ ${r.weeks} · รอบถัดไปเลือกข้อที่ยังไม่เคยเล่นก่อน</p></div>`);
     box.querySelector('#gameAgain').onclick = () => viewFixGame(root, go);
