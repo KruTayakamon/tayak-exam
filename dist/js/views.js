@@ -1,6 +1,7 @@
 // จอนอกเซสชัน: ตั้งแผน · วันนี้ · คอร์ส · ฝึกเพิ่ม · ผล · ซื้อ · บัญชี (ตามต้นแบบ design/cefr_prototype.html)
 import { journalCard, syncJournal } from './writing.js';
 import { gameCard } from './fixgame.js';
+import { donateCard } from './donate.js';
 import { api } from './api.js';
 import { getSession, clearSession, getPrefs, putPrefs, getStars, mergeStars } from './store.js';
 import { el, esc } from './items.js';
@@ -128,6 +129,7 @@ export async function viewResults(root) {
   root.appendChild(el(`<p class="small">สัปดาห์ ${h.pointer.week} จาก 12 · เซสชันเต็ม ${h.full_sessions} ครั้ง · เรียนแล้ว ${Math.floor(h.minutes / 60)} ชม. ${h.minutes % 60} นาที</p>`));
   root.appendChild(el(`<div class="card"><h2>ความพร้อมรายทักษะ</h2>${readyRows(h.readiness)}<p class="small">คำนวณจากคำตอบครั้งแรกใน 14 วันล่าสุด เป็นการประเมินจากแบบฝึกของเรา ไม่ใช่ผลสอบ</p></div>`));
   root.appendChild(el(cpCard(h)));
+  const dn = donateCard(); if (dn) root.appendChild(dn);           // สนับสนุนแล้วแต่ศรัทธา (มติบอส 30 ธ.ค.)
 }
 
 const thDay = (ms) => new Date(ms).toLocaleDateString('th-TH', { dateStyle: 'medium' });
@@ -195,6 +197,7 @@ export async function viewAccount(root, go) {
     a.querySelector('#signOut').addEventListener('click', async () => { await signOut(); location.reload(); });
     root.appendChild(a);
   }
+  const dn = donateCard(); if (dn) root.appendChild(dn);
   if (api.mode === 'demo') {
     const d = el('<div class="card"><h2>เครื่องมือของโหมดสาธิต</h2><p class="small">ใช้ดูว่าข้อที่ผิดกลับมาทบทวนในวันถัดไปอย่างไร</p><button class="btn quiet" id="demoNext">ข้ามไปวันถัดไป</button><button class="btn quiet" id="demoReset">ล้างข้อมูลสาธิต เริ่มใหม่</button></div>');
     d.querySelector('#demoNext').addEventListener('click', () => { api.demoShiftDay(1); go('today'); });

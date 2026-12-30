@@ -262,6 +262,16 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   const pool = await p.evaluate(() => { const re = /^cefr-b1-w0[12]-/; return Object.values(window.DEMO_DATA.items).filter((i) => re.test(i.id)).length; });
   const seen2 = await p.evaluate(() => JSON.parse(localStorage.getItem('cfk-quick')).seen);
   ok(pool > 0 && seen2.length === 8, 'รอบที่ 2 เปิดได้');
+  // ปุ่มสนับสนุนแล้วแต่ศรัทธา (มติบอส 30 ธ.ค.): ซ่อนจนกว่าจะตั้ง QR · ตั้งแล้วเห็นการ์ดในหน้า ผล/บัญชี เปิดหน้าต่าง QR ปิดได้
+  await p.goto(base + '/dist-demo/app.html#account'); await p.waitForSelector('#view h1');
+  ok(!(await p.$('#donateCard')), 'ยังไม่ตั้ง QR: ไม่มีปุ่มสนับสนุน');
+  await p.evaluate(() => { window.__DONATE = { qr: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240"><rect width="240" height="240" fill="#fff"/><rect x="20" y="20" width="60" height="60"/><rect x="160" y="20" width="60" height="60"/><rect x="20" y="160" width="60" height="60"/><text x="120" y="130" font-size="16" text-anchor="middle">QR ตัวอย่าง</text></svg>'), name: 'ชื่อบัญชีตัวอย่าง', bank: 'พร้อมเพย์' }; location.hash = 'results'; });
+  await p.waitForSelector('#donateCard'); await p.evaluate(() => { location.hash = 'account'; }); await p.waitForSelector('#donateCard');
+  await p.click('#donateBtn'); await p.waitForSelector('#donateBox #donateQr');
+  ok((await p.textContent('#donateName')) === 'ชื่อบัญชีตัวอย่าง' && await noOverflow(p), 'เปิดหน้าต่าง QR สนับสนุน เห็นชื่อบัญชี ไม่ล้นจอ');
+  await p.waitForTimeout(200); await p.screenshot({ path: path.join(SHOTS, 'app_donate.png') });
+  await p.click('#donateClose'); ok(!(await p.$('#donateBox')), 'ปิดหน้าต่างสนับสนุนได้');
+  await p.evaluate(() => { delete window.__DONATE; });
   // สมุดงานเขียน: ห้องฝึกเขียนถอดออกแล้ว · หน้าผลแสดงการ์ดเฉพาะคนที่เคยเขียน และยังซิงก์กับบัญชีได้
   await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#fixGameCard');
   ok(!(await p.$('#journalCard')), 'คนที่ไม่เคยเขียน ไม่เห็นการ์ดสมุดงานเขียน');

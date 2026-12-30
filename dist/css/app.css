@@ -351,3 +351,15 @@ a.tag{text-decoration:none}
 .qg-fix{margin:0;font-weight:600} .qg-right{margin:0;font-size:1.15rem;line-height:1.6}
 .qg-why{margin:0} .qg-stars{font-size:1.4rem;letter-spacing:2px;margin:0;color:var(--ink2)}
 @media (prefers-reduced-motion:no-preference){.qg-card{animation:qgIn .25s ease-out}.qg-fb{animation:cheerIn .2s ease-out}@keyframes qgIn{from{opacity:0;transform:translateY(10px) rotate(-1deg)}to{opacity:1;transform:none}}}
+/* ปุ่มสนับสนุนแล้วแต่ศรัทธา (30 ธ.ค.) */
+.donate{display:flex;flex-direction:row;align-items:center;text-align:left;gap:12px}
+.donate .grow{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.donate .dicon{font-size:1.7rem;line-height:1}
+.donate .btn{width:auto;min-height:44px;padding:0 14px}
+.dbox{position:fixed;inset:0;z-index:90;background:rgba(10,20,40,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+.dsheet{position:relative;background:var(--card);color:var(--ink);border-radius:20px;padding:20px 18px 16px;width:min(360px,100%);max-height:calc(100vh - 32px);overflow:auto;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.dsheet h2{margin:0;font-size:1.2rem}
+.dclose{position:absolute;right:10px;top:8px}
+.dqr{width:240px;height:240px;max-width:100%;object-fit:contain;background:#fff;border-radius:12px;border:1px solid var(--line);image-rendering:pixelated}
+.dname{margin:0}
+.dsheet .btn{width:100%}

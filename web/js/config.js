@@ -22,3 +22,7 @@ export function rememberSrc() {
     if (v && /^[a-z0-9-]{1,40}$/.test(v) && !localStorage.getItem('cfk_src_post')) localStorage.setItem('cfk_src_post', v);
   } catch { /* โหมดส่วนตัว: ไม่จำที่มา */ }
 }
+
+// ปุ่มสนับสนุนแล้วแต่ศรัทธา (มติบอส 30 ธ.ค. 2569): แสดง QR พร้อมเพย์ให้โอนเอง ไม่ผ่าน Beam ไม่บันทึกอะไร ไม่ปลดล็อกอะไร
+// ปุ่มซ่อนอยู่จนกว่าจะใส่รูป QR ที่ web/img/ แล้วตั้ง qr · name = ชื่อบัญชีที่จะขึ้นในแอปธนาคาร (ให้ผู้โอนตรวจก่อนโอน)
+export const DONATE = { qr: '', name: '', bank: '' };

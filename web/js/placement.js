@@ -3,6 +3,7 @@
 import { api } from './api.js';
 import { el, esc } from './items.js';
 import { SITE, OPEN_COURSES, rememberSrc } from './config.js';
+import { donateCard } from './donate.js';
 
 const app = document.getElementById('app');
 const BAND = { a2: 'A2', b1: 'B1', b2: 'B2', c1: 'C1', c2: 'C2' };
@@ -92,6 +93,7 @@ function result(R) {
     <p class="small">ผลนี้เป็นการประเมินคร่าว ๆ จากแบบวัด 25 ข้อเพื่อช่วยเลือกคอร์ส ไม่ใช่การรับรองระดับภาษาและไม่ได้บอกผลสอบจริง</p>
     <button class="btn quiet" id="again">ทำอีกครั้ง</button></div>`);
   v.querySelector('#again').onclick = () => start();
+  const dn = donateCard(); if (dn) v.appendChild(dn);           // สนับสนุนแล้วแต่ศรัทธา (มติบอส 30 ธ.ค.)
   app.appendChild(v);
 }
 
