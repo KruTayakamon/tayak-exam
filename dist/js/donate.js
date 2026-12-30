@@ -22,9 +22,9 @@ export function openDonate() {
     <button class="x dclose" id="donateClose" type="button" aria-label="ปิด">✕</button>
     <h2 id="donateTitle">☕ สนับสนุนแล้วแต่ศรัทธา</h2>
     <p class="small">สแกนด้วยแอปธนาคาร (พร้อมเพย์) ใส่จำนวนเท่าไรก็ได้</p>
-    <img class="dqr" id="donateQr" src="${esc(d.qr)}" alt="QR พร้อมเพย์สำหรับสนับสนุน" width="240" height="240">
+    <img class="dqr" id="donateQr" src="${esc(d.qr)}" alt="QR พร้อมเพย์สำหรับสนับสนุน" width="1106" height="1613">
     ${d.name ? `<p class="dname">ชื่อบัญชี: <b id="donateName">${esc(d.name)}</b>${d.bank ? ` · ${esc(d.bank)}` : ''}</p>` : ''}
-    <a class="btn quiet" id="donateSave" href="${esc(d.qr)}" download="cefr-for-you-qr.png">บันทึกรูป QR ไว้สแกนจากแอปธนาคาร</a>
+    <a class="btn quiet" id="donateSave" href="${esc(d.qr)}" download="cefr-for-you-qr.jpg">บันทึกรูป QR ไว้สแกนจากแอปธนาคาร</a>
     <p class="small">ขอบคุณมากครับ 🙏 ทุกบาทช่วยให้เว็บเปิดให้ทุกคนเรียนฟรีต่อไป · การสนับสนุนไม่ปลดล็อกอะไรเพิ่ม ทุกคนเรียนได้เท่ากัน · ตรวจชื่อบัญชีในแอปธนาคารก่อนกดโอนทุกครั้ง</p>
   </div></div>`);
   const close = () => { box.remove(); document.removeEventListener('keydown', esc1); };
