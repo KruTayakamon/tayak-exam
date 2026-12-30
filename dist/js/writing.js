@@ -177,7 +177,7 @@ export function journalStats(a = getJournal().filter((x) => x.course === SITE.co
 }
 export function journalCard() {
   const s = journalStats();
-  if (!s.n) return '<div class="card" id="journalCard"><h2>สมุดงานเขียน</h2><p class="small">งานจากห้องฝึกเขียน (วันที่ 5 ของทุกสัปดาห์) จะเก็บไว้ที่นี่ ให้ย้อนดูพัฒนาการของตัวเองได้ บันทึกไว้กับบัญชีของคุณ เปิดเครื่องไหนก็เห็น</p></div>';
+  if (!s.n) return '';                                          // ห้องฝึกเขียนถอดออกจากบทเรียนหลักแล้ว (30 ธ.ค.) · แสดงเฉพาะคนที่เคยเขียน
   return `<a class="card knownline" id="journalCard" href="#journal"><b>สมุดงานเขียน ${s.n} ชิ้น</b><span class="small">${s.n > 1 ? `สัปดาห์ ${s.first.week} เขียน ${s.wordsFrom} คำ → สัปดาห์ ${s.last.week} เขียน ${s.wordsTo} คำ · คำเชื่อม ${s.linksFrom} → ${s.linksTo} แบบ` : `ล่าสุด ${s.wordsTo} คำ`} · แก้เป็นร่างที่ 2 แล้ว ${s.revised} ชิ้น · เปิดดู</span></a>`;
 }
 export async function viewJournal(root, go) {

@@ -10,11 +10,12 @@
 //   session {course, kind:'full'|'short'}                 ประกอบเซสชัน พร้อมเฉลย (ผู้มีสิทธิ์)
 //   sync {course, events:[{eid,item,q?,answer,mode,ts}], completed?:{kind,minutes}}   เซิร์ฟเวอร์ตรวจคำตอบเอง ไม่เชื่อ correct จากเครื่อง
 //   checkpoint_start {course, n} · checkpoint_submit {course, n, answers}
+//   fix_game {course}                                     มินิเกมจับผิดประโยค 5 ข้อ พร้อมเฉลย (มติบอส 30 ธ.ค. 2569) · คำตอบส่งผ่าน sync mode "extra" ไม่เข้าตารางทบทวน
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient, type SupabaseClient } from "jsr:@supabase/supabase-js@2";
 import cfg from "../_shared/config.mjs";
 import { knownBySkill, dayNo, placementEstimate, projectFinish, readiness, recentRate, srsUpdate, weekProgress, weekStart, guaranteeEligible } from "../_shared/engine.mjs";
-import { advancePointer, buildSession, mockPlan, remainingSessions } from "../_shared/assemble.mjs";
+import { advancePointer, buildSession, isFixId, mockPlan, pickFixGame, remainingSessions, sessionInfo } from "../_shared/assemble.mjs";
 import { applyGuarantee, catalog, COURSES, studyAccess } from "../_shared/pricing.mjs";
 import { grade, strip } from "../_shared/grade.mjs";   // ตัวตรวจคำตอบตัวเดียวกับหน้าเว็บ
 
@@ -171,7 +172,7 @@ Deno.serve(async (req) => {
       return json({
         pointer, access: acc, pace: en.pace, day: today, stars: en.stars ?? null, due: due ?? 0, readiness: ready, checkpoints: cps ?? [], known,
         week: { ...weekProgress(days, today, cfg), days: [0, 1, 2, 3, 4, 5, 6].map((i) => days.includes(w0 + i)), todayIndex: today - w0 },
-        title: ses?.title_th ?? null, theme: wb?.theme_th ?? null, session_minutes: ses?.minutes ?? 20, content_missing: !wb,
+        title: sessionInfo(ses).title, theme: wb?.theme_th ?? null, session_minutes: sessionInfo(ses).minutes, content_missing: !wb,
         minutes: (sess ?? []).reduce((a: number, x: Any) => a + (x.minutes || 0), 0),
         done_today: (sess ?? []).some((x: Any) => x.day_no === today && x.kind !== "short"),
         finish_day: projectFinish(remainingSessions(pointer), en.pace, today, cfg, recentRate(sess ?? [], en.pace, today, cfg)),
@@ -210,6 +211,20 @@ Deno.serve(async (req) => {
       return json({ plan, items: Object.fromEntries((items ?? []).map((i: Any) => [i.id, i.body])), day: today });
     }
 
+    if (action === "fix_game") {
+      // เล่นได้ถึงสัปดาห์ที่เรียนอยู่ (สิทธิ์เต็ม) หรือสัปดาห์ 1 (สิทธิ์ทบทวน) · ข้อที่ยังไม่เคยเล่นก่อน · เพดานต่อวันใช้ caps_per_day.extra_items
+      const { count: nToday } = await admin.from("exam_events").select("eid", { count: "exact", head: true }).eq("user_id", uid).eq("course", course).eq("mode", "extra").eq("day_no", today);
+      if ((nToday ?? 0) >= cfg.caps_per_day.extra_items) return json({ error: "daily_cap" }, 429);
+      const maxW = acc.full ? Math.max(1, pointer.done ? 12 : pointer.week) : 1;
+      const { data: rows } = await admin.from("exam_items").select("id,body").eq("exam", EXAM).eq("course", course).eq("status", "approved").lte("week", maxW).eq("body->>kind", "fix");
+      const pool = (rows ?? []).filter((r: Any) => isFixId(r.id));
+      if (!pool.length) return json({ error: "content_missing" }, 404);
+      const { data: seenRows } = await admin.from("exam_events").select("item_id").eq("user_id", uid).eq("course", course).eq("mode", "extra").in("item_id", pool.map((r: Any) => r.id));
+      const ids = pickFixGame(pool.map((r: Any) => r.id), new Set((seenRows ?? []).map((x: Any) => x.item_id)), 5);
+      const byId = Object.fromEntries(pool.map((r: Any) => [r.id, r.body]));
+      return json({ ids, items: Object.fromEntries(ids.map((id: string) => [id, byId[id]])), weeks: maxW, total: pool.length });
+    }
+
     if (action === "sync") {
       const events: Any[] = Array.isArray(body.events) ? body.events.slice(0, 200) : [];
       const ids = [...new Set(events.map((e) => String(e.item)))];
@@ -231,7 +246,7 @@ Deno.serve(async (req) => {
         rows.push({ eid: String(e.eid), user_id: uid, exam: EXAM, course, item_id: it.id, q, correct: ok, first: !answered.has(key), mode: String(e.mode ?? "practice"), day_no: d });
         answered.add(key);
         // ข้อเดี่ยวเข้าตารางทบทวนตามเวลา · ชุดข้อความ (บทอ่าน บทฟัง ช่องว่าง) ไม่วนซ้ำรายข้อ: เซิร์ฟเวอร์จัดชุดอื่นของหัวข้อเดียวกันแทน (03 ข้อ 2)
-        if (!it.body.questions) { states[it.id] = srsUpdate(states[it.id] ?? null, ok, d, cfg); touched.add(it.id); }
+        if (!it.body.questions && !isFixId(it.id)) { states[it.id] = srsUpdate(states[it.id] ?? null, ok, d, cfg); touched.add(it.id); }
       }
       if (rows.length) await admin.from("exam_events").insert(rows);
       if (touched.size) await admin.from("exam_item_state").upsert([...touched].map((id) => {

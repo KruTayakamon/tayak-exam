@@ -318,3 +318,12 @@ a.tag{text-decoration:none}
 .df-add{color:#C0392B;text-decoration:line-through;text-decoration-thickness:2px}
 .df-miss{background:#C8F2D4;color:#1D5E2C;border-radius:4px;padding:0 3px;font-weight:600}
 @media (prefers-color-scheme:dark){.fixwrong{background:#3A2222}.fixparts p{background:#222A3A}.df-miss{background:#2F5D3D;color:#D6F5DE}.df-add{color:#FF8A80}}
+/* มินิเกมจับผิดประโยค (มติบอส 30 ธ.ค. 2569) */
+.gamecard{display:flex;flex-direction:row;align-items:center;text-align:left;gap:12px;text-decoration:none;color:var(--ink);border:2px dashed var(--hl-o);background:linear-gradient(135deg,var(--card),var(--note))}
+.gamecard .grow{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.gamecard .gicon{font-size:1.8rem;line-height:1}
+.gamecard .go{font-size:1.6rem;color:var(--accent);font-weight:700}
+.gamecard .btn{width:auto;min-height:44px}
+.gtitle{font-size:1.2rem;margin:0}
+.gameend{text-align:center;align-items:center}
+.gameend .bigicon{font-size:3rem;line-height:1}

@@ -9,6 +9,7 @@ import { authInit, signIn } from './auth.js';
 import { viewCheckpoint } from './checkpoint.js';
 import { installLookup } from './lookup.js';
 import { viewJournal } from './writing.js';
+import { viewFixGame } from './fixgame.js';
 
 const TABS = [['today', 'วันนี้'], ['course', 'คอร์ส'], ['extra', 'ฝึกเพิ่ม'], ['results', 'ผล']];
 const VIEWS = { today: viewToday, course: viewCourse, extra: viewExtra, results: viewResults, buy: viewBuy, account: viewAccount };
@@ -26,7 +27,7 @@ async function signedIn() {
   app.innerHTML = `<div class="screen" id="view"><div class="topbar"><span class="brand">${esc(SITE.brand)}</span><span class="small">by TAYAK</span></div>
     <h1>เข้าสู่ระบบเพื่อเริ่มเรียน</h1>
     <div class="card"><ul class="list">
-      <li><span class="tick">✓</span><span>เรียนสัปดาห์แรกฟรีทั้งสัปดาห์ วันละประมาณ 20 นาที</span></li>
+      <li><span class="tick">✓</span><span>ฝึก คำศัพท์ · ไวยากรณ์ · การอ่าน · การฟัง วันละประมาณ 20 นาที</span></li>
       <li><span class="tick">✓</span><span>ระบบจำความคืบหน้าและพาทบทวนข้อที่เคยผิดตามเวลา</span></li>
       <li><span class="tick">✓</span><span>ไม่ต้องใส่บัตร ไม่มีการตัดเงินอัตโนมัติ</span></li></ul></div>
     <label class="check"><input type="checkbox" id="consent" ${agreed ? 'checked' : ''}><span>ฉันอ่านและยอมรับ <a href="privacy.html" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัว</a> (เก็บอีเมลและความคืบหน้าการเรียนเท่าที่จำเป็น)</span></label>
@@ -65,11 +66,13 @@ async function render() {
     await openSession(main, route.slice(8), (why, info) => {
       if (why === 'error') { if (info === 'trial_ended' || info === 'no_access') { go('buy'); return; } const MSG = { content_missing: 'บทเรียนนี้ยังไม่เปิด', daily_cap: 'วันนี้เรียนไปเยอะมากแล้ว พักสมองก่อน พรุ่งนี้มาต่อนะ', course_done: 'เรียนครบทั้งคอร์สแล้ว เก่งมาก! ทบทวนต่อได้จากหน้าวันนี้', no_session: 'กรุณาเข้าสู่ระบบอีกครั้ง' }; main.innerHTML = `<div class="note">${MSG[info] || `เปิดเซสชันไม่ได้ (${esc(String(info))})`}</div>`; main.appendChild(Object.assign(el('<button class="btn quiet">กลับหน้าวันนี้</button>'), { onclick: () => go('today') })); return; }
       if (why === 'next' && !(info && info.pointer && info.pointer.done)) { go('session-full'); return; }
+      if (why === 'fix') { go('fix'); return; }
       go('today');
     });
     return;
   }
   if (route === 'journal') { viewJournal(main, go); return; }
+  if (route === 'fix') { await viewFixGame(main, go); return; }
   if (/^cp-[123]$/.test(route)) { await viewCheckpoint(main, go, Number(route.slice(3))); return; }
   await (VIEWS[route] || viewToday)(main, go);
   const nav = el('<nav class="nav" aria-label="เมนูหลัก">' + TABS.map(([r, t]) => `<button data-route="${r}" class="${r === route ? 'on' : ''}">${t}</button>`).join('') + '</nav>');

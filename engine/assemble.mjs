@@ -4,6 +4,28 @@ import { pickReview, gapMode } from './engine.mjs';
 
 const idsOf = (s) => [...(s.check || []), ...(s.practice || [])];
 
+// มติบอส 30 ธ.ค. 2569: ตัดการเขียนออกจากเส้นทางหลัก (เหลือ คำศัพท์ · ไวยากรณ์ · อ่าน · ฟัง)
+// ข้อแก้ประโยค/รวมประโยค (รหัส -061..-064 ของทุกสัปดาห์) ย้ายไปอยู่ในมินิเกม "จับผิดประโยค" เท่านั้น
+export const FIX_RE = /-06[1-4]$/;
+export const isFixId = (id) => FIX_RE.test(String(id));
+/** ชื่อและเวลาของเซสชันที่แสดงในหน้าวันนี้ · วันห้องฝึกเขียนเดิมกลายเป็นวันทบทวนรวม */
+export const sessionInfo = (ses) => !ses ? { title: null, minutes: 20 }
+  : ses.type === 'lab' ? { title: 'ทบทวนรวมของสัปดาห์', minutes: 15 } : { title: ses.title_th ?? null, minutes: ses.minutes ?? 20 };
+
+/** ข้อทบทวนรวมของสัปดาห์: ข้อของวันที่ 1–4 ที่ยังไม่แน่น · เคยผิดมากก่อน แล้วข้อที่ยังไม่เคยเจอ */
+export function recapIds(week, states, exclude, cap) {
+  const ex = new Set(exclude), out = [];
+  const ids = week.sessions.filter((s) => s.type === 'lesson').flatMap(idsOf).filter((id) => !ex.has(id) && !isFixId(id));
+  const score = (id) => { const s = states[id]; return !s ? 1 : s.mastered ? 9 : s.wrong > 0 ? -s.wrong : 2; };
+  for (const id of [...new Set(ids)].sort((a, b) => score(a) - score(b) || (a < b ? -1 : 1))) { if (out.length >= cap) break; if ((states[id] || {}).mastered) continue; out.push(id); }
+  return out;
+}
+
+/** มินิเกมจับผิดประโยค: เลือก n ข้อ · ข้อที่ยังไม่เคยเล่นก่อน แล้วสุ่ม · pool = [id] */
+export function pickFixGame(pool, seen, n, rng = Math.random) {
+  return pool.map((id) => ({ id, k: (seen.has(id) ? 1 : 0) + rng() * 0.999 })).sort((a, b) => a.k - b.k).slice(0, n).map((x) => x.id);
+}
+
 /** ตัวชี้เริ่มต้นของคอร์ส */
 export const startPointer = () => ({ week: 1, day: 1, part: 'a', done: false });
 
@@ -20,7 +42,8 @@ export function buildSession({ kind, pointer, week, states, day, lastDay, pace, 
   if (!sess) throw new Error('ไม่มีเซสชันของวันนี้ในไฟล์สัปดาห์');
   const today = idsOf(sess);
   const cap = kind === 'short' ? cfg.review.cap_short : mode === 'comeback' ? cfg.review.cap_comeback : cfg.review.cap_session;
-  let review = pickReview(states, day, cap, today);
+  const live = Object.fromEntries(Object.entries(states).filter(([id]) => !isFixId(id)));   // ข้อแก้ประโยคไม่วนกลับมาในบทเรียนหลักแล้ว
+  let review = pickReview(live, day, cap, today);
   if (kind === 'full' && week.week >= 2 && review.length < cap) {      // สลับหัวข้อ: เติมข้อใหม่จากสัปดาห์ก่อน ๆ
     const add = oldPool.filter((id) => !states[id] && !today.includes(id) && !review.includes(id)).slice(0, Math.min(cfg.review.new_old_items, cap - review.length));
     review = review.concat(add);
@@ -32,12 +55,14 @@ export function buildSession({ kind, pointer, week, states, day, lastDay, pace, 
   const half = pace === 10;                                             // จังหวะเบา: วันแรกขั้น 1–2 วันถัดไปขั้น 3–5
   const partA = !half || pointer.part === 'a', partB = !half || pointer.part === 'b';
   if (partA) steps.push(stepReview);
-  if (sess.type === 'lab') {
-    if (partA) steps.push({ step: 'lab_prepare', lab: sess.lab });
-    if (partB) steps.push({ step: 'lab_do', lab: sess.lab }, { step: 'practice', ids: sess.practice || [] }, { step: 'close' });
+  if (sess.type === 'lab') {                                            // วันทบทวนรวม (เดิมห้องฝึกเขียน)
+    const prac = (sess.practice || []).filter((id) => !isFixId(id));
+    const extra = recapIds(week, live, [...review, ...prac], Math.max(0, (cfg.review.cap_recap ?? 12) - review.length));
+    if (partA) stepReview.ids = review = review.concat(extra);
+    if (partB) steps.push({ step: 'practice', ids: prac }, { step: 'close', recap: true });
   } else {
     if (partA) steps.push({ step: 'learn', lesson: sess.lesson, check: sess.check || [], day: sess.day, title: sess.title_th });   // day/title ใช้เลือกโทนสีของบทเรียน
-    if (partB) steps.push({ step: 'practice', ids: sess.practice || [] }, { step: 'use', use: sess.use }, { step: 'close', classroom: sess.classroom });
+    if (partB) steps.push({ step: 'practice', ids: sess.practice || [] }, { step: 'close', classroom: sess.classroom });
   }
   return { kind, mode, steps, reviewIds: partA ? review : [], advance: true };
 }

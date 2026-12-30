@@ -8,9 +8,11 @@ let fails = 0;
 const ok = (c, name) => { console.log((c ? 'PASS ' : 'FAIL ') + name); if (!c) fails++; };
 
 /** ตอบการ์ดปัจจุบันแล้วไปต่อ · wrong = จงใจตอบผิด (เฉพาะข้อเลือกตอบ) · คืนชนิดของการ์ด */
-const NB = new Set(), USE = {}, LAB = {}, FX = {}, CHEER = { ok: 0, try: 0 }, VO_LOCK = [], RT = { n: 0, ok: 0, recall: 0, hint: 0 };   // RT = แก้มือท้ายเซสชัน + ทบทวนแบบพิมพ์เอง   // โทนสีหน้าสมุดโน้ตที่เจอ (d1–d6 ตามวัน) · ผลตรวจข้อเขียน · คำชม/คำปลอบที่เจอ
+const RECAP = {}, NB = new Set(), USE = {}, LAB = {}, FX = {}, CHEER = { ok: 0, try: 0 }, VO_LOCK = [], RT = { n: 0, ok: 0, recall: 0, hint: 0 };   // RT = แก้มือท้ายเซสชัน + ทบทวนแบบพิมพ์เอง   // โทนสีหน้าสมุดโน้ตที่เจอ (d1–d6 ตามวัน) · ผลตรวจข้อเขียน · คำชม/คำปลอบที่เจอ
 async function step(p, wrong = false) {
   const nb = await p.$('#nbPage'); if (nb) NB.add(await nb.getAttribute('class'));
+  if (await p.$('#useIn')) USE.seen = 1;                     // มติ 30 ธ.ค.: ไม่มีขั้นเขียนในบทเรียนหลักแล้ว (ถ้าเจอ = เทสต์ตก)
+  if (await p.$('#labCheck')) LAB.seen = 1;
   if (await p.$('#useIn') && !USE.done) {                     // ข้อเขียน: ตรวจแล้วต้องมีคำติชม จุดตรวจ และตัวอย่าง
     await p.fill('#useIn', 'i usually check email'); await p.click('#checkUse');
     USE.partial = (await p.locator('#useFb .ck-bad').count()) > 0 && (await p.locator('#useModel').count()) === 1;
@@ -106,7 +108,7 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   ok(await noOverflow(p), 'หน้าวันนี้ไม่ล้นจอ 390'); await p.screenshot({ path: path.join(SHOTS, 'app_today.png'), fullPage: true });
 
   await p.click('#startBtn'); await p.waitForSelector('#stepLabel');
-  ok((await p.textContent('#stepLabel')).includes('ขั้น 2 จาก 5'), 'วันแรกไม่มีข้อทบทวน เริ่มที่ขั้นเรียน');
+  ok((await p.textContent('#stepLabel')).includes('ขั้น 2 จาก 4'), 'วันแรกไม่มีข้อทบทวน เริ่มที่ขั้นเรียน');
   await p.screenshot({ path: path.join(SHOTS, 'app_learn.png'), fullPage: true });
   ok(await p.$$eval('.sticky', (x) => x.length) === 2 && await p.$$eval('h2.rule mark.hl', (x) => x.length) === 3 && await p.$$eval('h2.rule mark.hl.y', (x) => x.length) === 1 && await p.$$eval('h2.rule mark.hl.g', (x) => x.length) === 1, 'บทเรียนมีโน้ตแปะ 2 ใบ และไฮไลต์ในกติกาหลายสี');
   ok(await p.$$eval('.ex .spk', (x) => x.length) === 4 && await p.$('.spkth') !== null, 'บทเรียนมีปุ่มฟังประโยคตัวอย่างครบ 4 ประโยค และปุ่มฟังคำอธิบาย');
@@ -188,6 +190,7 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   for (let d = 2; d <= 6; d++) {
     if (!jumped) await p.click('#startBtn'); jumped = false; await p.waitForSelector('#stepLabel');
     if (d === 4) { await p.waitForSelector('[data-item], #nextBtn'); }
+    if (d === 5) RECAP.title = await p.evaluate(() => JSON.parse(localStorage.getItem('cfk-session') || '{}').plan.steps.map((x) => x.step).join(','));
     if (d === 6) {                                                    // ชุดย่อยจับเวลาวันที่ 6: ข้อจากคลังสำรอง ตอบถูกทุกข้อ → เห็นคะแนนและเฉลย
       await p.waitForSelector('#mockStart'); ok((await p.textContent('#mockIntro')).includes('20 ข้อ 15 นาที'), 'ชุดย่อยวันที่ 6 มี 20 คะแนน 15 นาที');
       await p.click('#mockStart'); await p.waitForSelector('#cpSubmit');
@@ -202,7 +205,8 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
       await p.click('#cpBack');
     }
     const k = await runSession(p); Object.assign(kinds, k);
-    if (d === 5) await p.screenshot({ path: path.join(SHOTS, 'app_lab_close.png'), fullPage: true });
+    if (d === 5) { await p.screenshot({ path: path.join(SHOTS, 'app_recap_close.png'), fullPage: true });
+      ok(await p.$('#recapGame') !== null && kinds.fix === undefined, 'วันที่ 5 ทบทวนรวม: ไม่มีข้อแก้ประโยค ท้ายเซสชันชวนเล่นมินิเกม'); }
     if (d === 3) {                                                    // เรียนล่วงหน้า: จากหน้าสรุปไปเซสชันถัดไปได้ทันที
       const sh = await p.evaluate(() => { const c = document.querySelector('#shareCard'); if (!c) return null; const q = (s) => c.querySelector(s);
         return { line: q('#shareLine') && q('#shareLine').href, fb: q('#shareFb') && q('#shareFb').href, copy: !!q('#shareCopy') }; });
@@ -222,22 +226,57 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   const dis0 = await p.$eval('[data-buy]', (b) => b.disabled); await p.check('#terms'); const dis1 = await p.$eval('[data-buy]', (b) => b.disabled);
   ok(dis0 && !dis1 && (await p.getAttribute('#termsBox a', 'href')) === 'terms.html' && !!(await p.$('#myAccess')), 'หน้าซื้อ: ต้องติ๊กยอมรับข้อกำหนดก่อนกดซื้อ และแสดงสิทธิ์ที่มี');
   await p.screenshot({ path: path.join(SHOTS, 'app_buy.png'), fullPage: true });
-  ok(USE.partial && USE.full, 'ข้อเขียนลองใช้เอง: ตรวจแล้วบอกจุดที่ยังขาด และชมเมื่อครบทุกจุด');
+  ok(!USE.seen && !LAB.seen && RECAP.title === 'review,practice,close', `บทเรียนหลักไม่มีขั้นเขียน · วันที่ 5 = ทบทวนรวม (${RECAP.title})`);
   ok(CHEER.ok > 0 && CHEER.try > 0, `ตอบถูกมีคำชมและดาว (${CHEER.ok}) ตอบผิดมีคำปลอบ (${CHEER.try})`);
   st = await state(p); ok(st.enrol.week === 2 && st.enrol.day === 1 && st.sessions.filter((x) => x.kind !== 'short').length === 6, 'ทำครบ 6 เซสชันของสัปดาห์');
   for (const r of ['course', 'extra', 'results', 'buy', 'account']) { await p.goto(base + '/dist-demo/app.html#' + r); await p.waitForSelector('#view h1'); ok(await noOverflow(p), `หน้า ${r} เปิดได้และไม่ล้นจอ`); }
   await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#view h1'); await p.screenshot({ path: path.join(SHOTS, 'app_results.png'), fullPage: true });
-  ok(FX.same && FX.diff, 'ข้อแก้ประโยค: ยังไม่แก้กดตรวจได้คำเตือน · ข้อรวมประโยคตอบผิดเห็นคำตอบและเทียบทีละคำ');
-  ok(LAB.d1 && LAB.d2 && LAB.wide, 'ห้องฝึกเขียน: ร่าง 1 เห็นจุดที่ขาดและวลีเด่น ร่าง 2 ผ่านครบ มีระบายสีและเทียบผล ไม่ล้นจอ');
-  ok((await p.textContent('#journalCard')).includes('สมุดงานเขียน 1 ชิ้น'), 'หน้าผลมีการ์ดสมุดงานเขียน');
-  await p.click('#journalCard'); await p.waitForSelector('.jitem'); await p.click('.jitem summary');
-  ok((await p.textContent('.jitem')).includes('ร่างที่ 2') && await noOverflow(p), 'สมุดงานเขียนเปิดดูร่าง 1 และ 2 ได้'); await p.screenshot({ path: path.join(SHOTS, 'app_journal.png'), fullPage: true });
-  // ซิงก์กับบัญชี: ล้างสมุดในเครื่อง (เหมือนเปิดจากเครื่องใหม่) แล้วเปิดสมุดอีกครั้ง ต้องได้งานกลับมาจากเซิร์ฟเวอร์
+  // มินิเกมจับผิดประโยค (มติบอส 30 ธ.ค.): การ์ดในหน้าวันนี้ → 5 ข้อ → หน้าผล · ไม่เข้าตารางทบทวน · ดาวเพิ่ม
+  await p.goto(base + '/dist-demo/app.html#today'); await p.waitForSelector('#fixGameCard');
+  ok(await noOverflow(p), 'หน้าวันนี้พร้อมการ์ดมินิเกมไม่ล้นจอ 390'); await p.screenshot({ path: path.join(SHOTS, 'app_today_game.png'), fullPage: true });
+  const star0 = await p.evaluate(() => JSON.parse(localStorage.getItem('cfk-stars') || '{}').stars || 0);
+  await p.click('#fixGameCard'); await p.waitForSelector('#gameCard [data-item]');
+  let gRight = 0;
+  for (let g = 0; g < 5; g++) {
+    await p.waitForSelector('#gameCard [data-item] #fixIn');
+    const it = await p.evaluate(() => window.DEMO_DATA.items[document.querySelector('#gameCard [data-item]').dataset.item]);
+    if (it.mode === 'fix' && !FX.same) {
+      await p.click('[data-item] form .btn'); FX.same = (await p.locator('#fixSame').count()) === 1 && (await p.locator('#fixFb').count()) === 0;
+      await p.screenshot({ path: path.join(SHOTS, 'app_fix.png'), fullPage: true });
+    }
+    if (it.mode === 'join' && !FX.diff) {
+      await p.fill('#fixIn', it.parts.join(' ')); await p.click('[data-item] form .btn'); await p.waitForSelector('#fixFb');
+      FX.diff = (await p.locator('#fixFb.bad').count()) === 1 && (await p.locator('#fixDiff .df-add, #fixDiff .df-miss').count()) > 0 && (await p.locator('#comeBack').count()) === 1 && await noOverflow(p);
+      await p.screenshot({ path: path.join(SHOTS, 'app_join.png'), fullPage: true });
+    } else {
+      await p.fill('#fixIn', it.answer); await p.click('[data-item] form .btn'); await p.waitForSelector('#fixFb'); gRight++;
+      if (g === 0 || !FX.okShot) { FX.okShot = (await p.locator('#cheer').count()) === 1; await p.screenshot({ path: path.join(SHOTS, 'app_game.png'), fullPage: true }); }
+    }
+    await p.click('#gameNext');
+  }
+  await p.waitForSelector('#gameResult');
+  ok((await p.textContent('#gameResult')).includes(`ถูก ${gRight} จาก 5`) && await noOverflow(p), `มินิเกมจบ 5 ข้อ ได้ผล ถูก ${gRight} จาก 5`);
+  await p.screenshot({ path: path.join(SHOTS, 'app_game_end.png'), fullPage: true });
+  ok(FX.same && FX.diff && FX.okShot, 'มินิเกม: ยังไม่แก้กดตรวจได้คำเตือน · ข้อรวมประโยคตอบผิดเห็นคำตอบและเทียบทีละคำ · ตอบถูกมีคำชม');
+  await p.waitForTimeout(300);
+  const gst = await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('cfk-demo')); return { ev: s.events.filter((e) => e.mode === 'extra').length, fixState: Object.keys(s.states).filter((k) => /-06[1-4]$/.test(k)).length, stars: JSON.parse(localStorage.getItem('cfk-stars') || '{}').stars || 0, game: JSON.parse(localStorage.getItem('cfk-fixgame') || '{}') }; });
+  ok(gst.ev >= 5 && gst.fixState === 0 && gst.stars === star0 + gRight && gst.game.rounds === 1, `คำตอบมินิเกมส่งแล้ว (${gst.ev}) ไม่เข้าตารางทบทวน ดาวเพิ่ม ${gRight}`);
+  const firstIds = await p.evaluate(() => JSON.parse(localStorage.getItem('cfk-demo')).events.filter((e) => e.mode === 'extra').map((e) => e.item));
+  await p.click('#gameAgain'); await p.waitForSelector('#gameCard [data-item]');
+  const nextId = await p.evaluate(() => document.querySelector('#gameCard [data-item]').dataset.item);
+  ok(!firstIds.includes(nextId), 'รอบที่ 2 เริ่มด้วยข้อที่ยังไม่เคยเล่น');
+  // สมุดงานเขียน: ห้องฝึกเขียนถอดออกแล้ว · หน้าผลแสดงการ์ดเฉพาะคนที่เคยเขียน และยังซิงก์กับบัญชีได้
+  await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#fixGameCard');
+  ok(!(await p.$('#journalCard')), 'คนที่ไม่เคยเขียน ไม่เห็นการ์ดสมุดงานเขียน');
+  await p.evaluate(() => { const t = Date.now(); localStorage.setItem('cfk_journal', JSON.stringify([{ id: 'b1-w01', course: 'b1', week: 1, title: 'ทดสอบ', ts: t, d1: 'I work at a bank.', d2: 'I work at a bank and I like it.', w1: 5, w2: 9, s1: [3, 5], s2: [5, 5], links: 1, vocab: 1 }])); });
+  await p.evaluate(() => { location.hash = 'today'; }); await p.waitForSelector('#startBtn, #shortBtn');
+  await p.evaluate(() => { location.hash = 'results'; }); await p.waitForSelector('#journalCard');
+  ok((await p.textContent('#journalCard')).includes('สมุดงานเขียน 1 ชิ้น'), 'คนที่เคยเขียน ยังเห็นสมุดงานเขียนในหน้าผล');
   const upd = await p.evaluate(() => JSON.parse(localStorage.getItem('cfk_journal') || '[]').every((x) => x.up === x.ts));
   await p.evaluate(() => localStorage.removeItem('cfk_journal'));
-  await p.evaluate(() => { location.hash = 'results'; }); await p.waitForSelector('#journalCard');
+  await p.evaluate(() => { location.hash = 'today'; }); await p.waitForSelector('#startBtn, #shortBtn');
   await p.evaluate(() => { location.hash = 'journal'; }); await p.waitForSelector('.jitem'); await p.click('.jitem summary');
-  ok(upd && (await p.textContent('.jitem')).includes('ร่างที่ 2') && (await p.textContent('#jNote')).includes('บัญชี'), 'สมุดงานเขียนส่งขึ้นบัญชีแล้ว · ล้างในเครื่องแล้วได้กลับมาจากบัญชีครบ');
+  ok(upd && (await p.textContent('.jitem')).includes('ร่างที่ 2') && (await p.textContent('#jNote')).includes('บัญชี') && await noOverflow(p), 'สมุดงานเขียนส่งขึ้นบัญชีแล้ว · ล้างในเครื่องแล้วได้กลับมาจากบัญชี');
   await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#knownCard');
   ok(await p.$$eval('#knownCard .knowngrid > div', (d) => d.length) >= 2 && (await p.textContent('#knownCard')).includes('แน่นแล้ว'), 'หน้าผลแสดงสิ่งที่จำได้แล้วรายทักษะ');
   // ชุดวัดผลครั้งที่ 1: ยังไม่ถึงสัปดาห์ 4 = ล็อก · ถึงแล้วเปิด · ทำครบ (ตอบตัวเลือกแรกทุกข้อ + เรียงประโยค) → ได้คะแนนและเฉลย → หน้าผลแสดงคะแนน

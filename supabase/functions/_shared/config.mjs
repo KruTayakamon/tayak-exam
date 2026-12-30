@@ -20,6 +20,7 @@ export default {
     "cap_session": 8,
     "cap_short": 8,
     "cap_comeback": 10,
+    "cap_recap": 12,
     "new_old_items": 2
   },
   "pace": {

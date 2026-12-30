@@ -33,7 +33,7 @@ export function badgesOf(s) {
   if (s.wrote) b.push({ k: 'wrote', icon: '✍️', th: 'ลงมือเขียนเอง' });
   return b;
 }
-const starRow = (n) => `<span class="stars" aria-label="${n} ดาว">${'★'.repeat(Math.min(n, 12))}${n > 12 ? ` <small>×${n}</small>` : ''}</span>`;
+const starRow = (n) => `<span class="stars" aria-label="${n} ดาว">${'★'.repeat(Math.min(n, 10))}${n > 10 ? ` <small>×${n}</small>` : ''}</span>`;
 
 /** ตรวจงานเขียนสั้นแบบไม่ใช้ AI: เทียบกับโครงและตัวอย่าง · คืนรายการจุดตรวจ [{ok, th}] */
 export function checkUse(text, frame, model) {
@@ -56,7 +56,7 @@ export function checkUse(text, frame, model) {
   return out;
 }
 
-const STEP_NO = { review: 0, learn: 1, check: 1, lab_prepare: 1, practice: 2, mock: 2, use: 3, lab_do: 3, close: 4 };
+const STEP_NO = { review: 0, learn: 1, check: 1, lab_prepare: 1, practice: 2, mock: 2, use: 2, lab_do: 2, close: 3 };   // มติ 30 ธ.ค.: ตัดขั้นเขียน เหลือ 4 ขั้น
 const STEP_TH = { review: 'ทบทวน', learn: 'เรียน', check: 'เรียน', lab_prepare: 'เตรียม', practice: 'ฝึก', mock: 'ชุดย่อย', use: 'ใช้', lab_do: 'ลงมือ', close: 'สรุป' };
 const COST = { item: 0.75, learn: 3, use: 2, close: 1, lab_prepare: 6, lab_do: 10, mock: 15 };
 
@@ -67,7 +67,7 @@ export function flatten(plan) {
     if (s.step === 'review' || s.step === 'practice') for (const id of s.ids || []) cards.push({ type: 'item', step: s.step, mode: s.step, id });
     else if (s.step === 'learn') { cards.push({ type: 'learn', step: 'learn', lesson: s.lesson, day: s.day || 1, title: s.title || '' }); for (const id of s.check || []) cards.push({ type: 'item', step: 'check', mode: 'check', id }); }
     else if (s.step === 'use') cards.push({ type: 'use', step: 'use', use: s.use });
-    else if (s.step === 'close') cards.push({ type: 'close', step: 'close', classroom: s.classroom });
+    else if (s.step === 'close') cards.push({ type: 'close', step: 'close', classroom: s.classroom, recap: !!s.recap });
     else if (s.step === 'lab_prepare' || s.step === 'lab_do') cards.push({ type: s.step, step: s.step, lab: s.lab });
     else if (s.step === 'mock') cards.push({ type: 'mock', step: 'mock', mock: s.mock, ids: s.ids || [] });
   }
@@ -101,9 +101,9 @@ export async function openSession(root, kind, onExit) {
 
   function frame(card) {
     root.innerHTML = '';
-    const top = el(`<div class="topbar"><button class="x" id="exitBtn">✕ ออก</button><span class="small" id="stepLabel">ขั้น ${STEP_NO[card.step] + 1} จาก 5 · ${STEP_TH[card.step]}</span><span class="small">เหลือ ~${minutesLeft(cards, s.idx)} นาที</span></div>`);
+    const top = el(`<div class="topbar"><button class="x" id="exitBtn">✕ ออก</button><span class="small" id="stepLabel">ขั้น ${STEP_NO[card.step] + 1} จาก 4 · ${STEP_TH[card.step]}</span><span class="small">เหลือ ~${minutesLeft(cards, s.idx)} นาที</span></div>`);
     top.querySelector('#exitBtn').addEventListener('click', () => { flush(); onExit('paused'); });
-    const bar = el('<div class="steps" aria-hidden="true">' + [0, 1, 2, 3, 4].map((i) => `<i class="${i <= STEP_NO[card.step] ? 'on' : ''}"></i>`).join('') + '</div>');
+    const bar = el('<div class="steps" aria-hidden="true">' + [0, 1, 2, 3].map((i) => `<i class="${i <= STEP_NO[card.step] ? 'on' : ''}"></i>`).join('') + '</div>');
     const body = el('<div class="screen" id="card"></div>');
     root.append(top, bar, body);
     return body;
@@ -302,6 +302,12 @@ export async function openSession(root, kind, onExit) {
       };
       fin.addEventListener('click', () => save(fin, 'จบเซสชัน', 'done'));
       body.appendChild(fin);
+      if (card.recap) {                                                       // วันทบทวนรวม: ชวนเล่นมินิเกมจับผิดประโยค (บันทึกเซสชันก่อนแล้วจึงไป)
+        const g = el('<div class="card gamecard" id="recapGame"><span class="gicon" aria-hidden="true">🔍</span><span class="grow"><b>ต่อด้วยมินิเกม จับผิดประโยค</b><span class="small">แก้ประโยคที่ผิดให้ถูก 5 ข้อ ไม่ถึง 3 นาที</span></span><button class="btn quiet" id="recapGameBtn">เล่นเลย</button></div>');
+        const gb = g.querySelector('#recapGameBtn');
+        gb.addEventListener('click', () => save(gb, 'เล่นเลย', 'fix'));
+        body.appendChild(g);
+      }
       if (nxt) {
         nxt.addEventListener('click', () => save(nxt, 'ไปเซสชันถัดไปเลย', 'next'));
         body.append(nxt, el('<p class="small" id="nextNote">ยังมีแรงอยู่? เรียนต่อได้เลยไม่ต้องรอพรุ่งนี้ คอร์สจะจบเร็วขึ้น ส่วนระยะเวลาใช้งานยังเท่าเดิม</p>'));

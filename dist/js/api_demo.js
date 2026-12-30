@@ -2,7 +2,7 @@
 // ใช้ทดสอบและให้บอสลองเล่นโดยไม่ต้องมีฐานข้อมูล · ข้อมูลเนื้อหา (มีเฉลย) มาจาก DEMO_DATA ที่ build ใส่ให้เฉพาะ dist-demo/ ห้าม deploy
 // พฤติกรรมต้องตรงกับ supabase/functions/exam-api (สัญญาเดียวกัน) เพื่อให้หน้าเว็บสลับไปของจริงได้โดยไม่แก้
 import { knownBySkill, dayNo, srsUpdate, weekProgress, weekStart, projectFinish, recentRate, readiness, placementEstimate } from './engine/engine.mjs';
-import { buildSession, advancePointer, remainingSessions, startPointer, mockPlan } from './engine/assemble.mjs';
+import { buildSession, advancePointer, remainingSessions, startPointer, mockPlan, isFixId, pickFixGame, sessionInfo } from './engine/assemble.mjs';
 import { grade, strip } from './engine/grade.mjs';
 import { quote, PRODUCTS } from './engine/pricing.mjs';
 import { load, save, drop } from './store.js';
@@ -68,7 +68,7 @@ export const demoApi = {
       readiness: ready, checkpoints: (s.cps || []).filter((c) => c.score).map((c) => ({ n: c.n, score: c.score })), access: { level: 'paid', full: true, short: true, checkpoint: true }, finish_day: projectFinish(remainingSessions(pointer), en.pace, d, cfgOf(), recentRate(s.sessions, en.pace, d, cfgOf())),
       full_sessions: s.sessions.filter((x) => x.kind === 'full').length,
       minutes: s.sessions.reduce((a, x) => a + (x.minutes || 0), 0),
-      title: sess ? sess.title_th : null, theme: wk ? wk.theme_th : null, session_minutes: sess ? sess.minutes : 20,
+      title: sessionInfo(sess).title, theme: wk ? wk.theme_th : null, session_minutes: sessionInfo(sess).minutes,
       content_missing: !wk, done_today: s.sessions.some((x) => x.day_no === d && x.kind !== 'short'),
       known: knownBySkill(Object.entries(s.states).map(([item_id, x]) => ({ item_id, ...x })), new Proxy({}, { get: (_, id) => (itemOf(id) || {}).skill })),
     };
@@ -102,7 +102,7 @@ export const demoApi = {
       const q = e.q || 0, ok = grade(it, q, e.answer), key = `${e.item}:${q}`;
       s.events.push({ eid: e.eid, item: e.item, q, correct: ok, first: !answered.has(key), mode: e.mode, day_no: d });
       answered.add(key);
-      if (!it.questions) s.states[e.item] = srsUpdate(s.states[e.item] || null, ok, d, cfgOf());
+      if (!it.questions && !isFixId(e.item)) s.states[e.item] = srsUpdate(s.states[e.item] || null, ok, d, cfgOf());
       graded.push({ eid: e.eid, correct: ok });
     }
     let pointer = { week: s.enrol.week, day: s.enrol.day, part: s.enrol.part, done: s.enrol.done };
@@ -136,6 +136,14 @@ export const demoApi = {
     for (const e of entries.slice(0, 20)) { const w = Math.floor(Number(e.week)); if (!(w >= 0 && w <= 12) || (j[w] && j[w].ts >= e.ts)) continue;
       j[w] = { week: w, title: e.title || '', d1: e.d1 || '', d2: e.d2 || '', ts: e.ts, meta: { w1: e.w1, w2: e.w2, s1: e.s1, s2: e.s2, links: e.links, vocab: e.vocab } }; n++; }
     put(s); return { saved: n };
+  },
+  async fixGame() {                                          // เหมือน exam-api fix_game · โหมดสาธิตเล่นได้ถึงสัปดาห์ที่เรียนอยู่
+    const s = st(); if (!s.enrol) return { error: 'not_enrolled' };
+    const re = new RegExp(`^cefr-${SITE.course}-w(\\d{2})-\\d{3}$`), maxW = Math.max(1, s.enrol.done ? 12 : s.enrol.week);
+    const pool = Object.values(globalThis.DEMO_DATA.items).filter((i) => i.kind === 'fix' && isFixId(i.id) && re.test(i.id) && Number(i.id.match(re)[1]) <= maxW).map((i) => i.id);
+    if (!pool.length) return { error: 'content_missing' };
+    const ids = pickFixGame(pool, new Set(s.events.filter((e) => e.mode === 'extra').map((e) => e.item)), 5);
+    return { ids, items: Object.fromEntries(ids.map((id) => [id, itemOf(id)])), weeks: maxW, total: pool.length };
   },
   async report({ item_id, why }) { const s = st(); (s.reports ||= []).push({ item_id, why, at: Date.now() }); put(s); return { ok: true }; },
   // เฉพาะโหมดสาธิต: เลื่อนวัน และล้างข้อมูล

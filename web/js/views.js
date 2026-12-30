@@ -1,5 +1,6 @@
 // จอนอกเซสชัน: ตั้งแผน · วันนี้ · คอร์ส · ฝึกเพิ่ม · ผล · ซื้อ · บัญชี (ตามต้นแบบ design/cefr_prototype.html)
 import { journalCard, syncJournal } from './writing.js';
+import { gameCard } from './fixgame.js';
 import { api } from './api.js';
 import { getSession, clearSession, getPrefs, putPrefs, getStars, mergeStars } from './store.js';
 import { el, esc } from './items.js';
@@ -11,6 +12,8 @@ import { currentUser, signOut } from './auth.js';
 import { cpCard } from './checkpoint.js';
 import { planCard, planLine, getStudy } from './habit.js';
 
+// มติบอส 30 ธ.ค. 2569: เส้นทางหลักเหลือ 4 ทักษะนี้ (ตัดการเขียนและการพูด) · ข้อมูลทักษะอื่นจากของเก่าไม่แสดง
+export const MAIN_SKILLS = ['vo', 'gm', 'rd', 'li'];
 const SKILL_TH = { gm: 'ไวยากรณ์', vo: 'คำศัพท์', rd: 'การอ่าน', li: 'การฟัง', dlg: 'สนทนา', wr: 'การเขียน', sp: 'การพูด' };
 const READY = { in_target: ['อยู่ในช่วงเป้า', 'ok'], near: ['ใกล้เป้า', 'near'], far: ['ยังห่างเป้า', 'far'], insufficient: ['ข้อมูลยังไม่พอ', 'far'] };
 const DOW = ['จ', 'อ', 'พ', 'พฤ', 'ศ', 'ส', 'อา'];
@@ -23,13 +26,13 @@ function trophyCard() {
   const rank = t.stars >= 300 ? ['💎', 'นักสะสมดาวเพชร'] : t.stars >= 150 ? ['🥇', 'นักสะสมดาวทอง'] : t.stars >= 60 ? ['🥈', 'นักสะสมดาวเงิน'] : t.stars >= 20 ? ['🥉', 'นักสะสมดาวทองแดง'] : ['🌱', 'ดาวดวงแรก ๆ'];
   return `<div class="card trophy" id="starStats"><div class="row"><h2 class="grow">ดาวและตราสะสม</h2><span class="rank">${rank[0]} ${rank[1]}</span></div>
     <div class="statgrid"><div><b>⭐ ${t.stars}</b><small>ดาวทั้งหมด</small></div><div><b>👑 ${t.perfect}</b><small>วันที่ถูกหมด</small></div><div><b>🔥 ${t.best}</b><small>ถูกติดกันสูงสุด</small></div></div>
-    <div class="badges">${Object.entries(BADGE_TH).map(([k, [i, th]]) => `<span class="badge b-${k}${t.badges[k] ? '' : ' off'}"><i>${i}</i>${th}${t.badges[k] ? ` ×${t.badges[k]}` : ''}</span>`).join('')}</div>
+    <div class="badges">${Object.entries(BADGE_TH).filter(([k]) => k !== 'wrote' || t.badges.wrote).map(([k, [i, th]]) => `<span class="badge b-${k}${t.badges[k] ? '' : ' off'}"><i>${i}</i>${th}${t.badges[k] ? ` ×${t.badges[k]}` : ''}</span>`).join('')}</div>
     <p class="small">ตอบถูกตั้งแต่ครั้งแรก 1 ข้อ = 1 ดาว · เก็บไว้ในเครื่องนี้</p></div>`;
 }
 /** สิ่งที่จำได้แล้ว (รอบพัฒนาการเรียน 24 ธ.ค.) · h.known = {skill:{known,firm,fixing}} จากสถานะทบทวน */
-const knownTotal = (k) => Object.values(k || {}).reduce((a, x) => ({ known: a.known + (x.known || 0), firm: a.firm + (x.firm || 0), fixing: a.fixing + (x.fixing || 0) }), { known: 0, firm: 0, fixing: 0 });
+const knownTotal = (k) => Object.entries(k || {}).filter(([s]) => MAIN_SKILLS.includes(s)).map(([, x]) => x).reduce((a, x) => ({ known: a.known + (x.known || 0), firm: a.firm + (x.firm || 0), fixing: a.fixing + (x.fixing || 0) }), { known: 0, firm: 0, fixing: 0 });
 function knownCard(k) {
-  const order = ['vo', 'gm', 'rd', 'li'], keys = Object.keys(k || {}).sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
+  const order = MAIN_SKILLS, keys = Object.keys(k || {}).filter((x) => order.includes(x)).sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
   if (!keys.length) return '<div class="card" id="knownCard"><h2>สิ่งที่จำได้แล้ว</h2><p class="small">เรียนเซสชันแรกก่อน แล้วจะเห็นตรงนี้ว่าจำอะไรได้แล้วบ้าง</p></div>';
   const t = knownTotal(k);
   return `<div class="card" id="knownCard"><h2>สิ่งที่จำได้แล้ว ${t.known} ข้อ</h2><div class="knowngrid">${keys.map((s) => { const x = k[s]; return `<div><b>${x.known}</b><span>${SKILL_TH[s] || s}</span><small>แน่นแล้ว ${x.firm}${x.fixing ? ` · กำลังฝึก ${x.fixing}` : ''}</small></div>`; }).join('')}</div>
@@ -41,7 +44,7 @@ const CL = (c) => (c || SITE.course).toUpperCase();
 async function switchCourse(c, go) { await flush().catch(() => null); clearSession(); setCourse(c); go('today'); }
 
 function readyRows(r) {
-  const keys = Object.keys(r);
+  const keys = MAIN_SKILLS.filter((k) => r[k]);
   if (!keys.length) return '<p class="small">ยังไม่มีข้อมูล ทำเซสชันแรกก่อน</p>';
   return keys.map((k) => { const x = r[k], [t, c] = READY[x.state]; return `<div class="skill"><span>${SKILL_TH[k] || k}</span><div class="bar" role="img" aria-label="${SKILL_TH[k] || k} ${x.value ?? 0} จากเกณฑ์ 70"><span style="width:${x.value ?? 0}%"></span><em style="left:70%"></em></div><small class="s-${c}">${t}</small></div>`; }).join('');
 }
@@ -90,6 +93,7 @@ export async function viewToday(root, go) {
   const short = el(`<button class="btn quiet" id="shortBtn" ${h.due ? '' : 'disabled'}>${h.due ? `วันนี้ยุ่ง ทบทวน 5 นาที (${h.due} ข้อถึงกำหนด)` : 'ยังไม่มีข้อถึงกำหนดทบทวน'}</button>`);
   short.addEventListener('click', () => go('session-short'));
   root.appendChild(short);
+  if (!h.content_missing) root.appendChild(el(gameCard()));          // มินิเกมจับผิดประโยค (มติบอส 30 ธ.ค.)
   root.appendChild(el(`<div class="card"><div class="row"><h2 class="grow" id="weekCount">สัปดาห์นี้ ${h.week.count} จาก ${h.week.goal} วัน</h2><span class="small">${h.week.streakWeeks ? `ต่อเนื่อง ${h.week.streakWeeks} สัปดาห์` : ''}</span></div><div class="week">` + h.week.days.map((on, i) => `<div class="${on ? 'done' : i === h.week.todayIndex ? 'today' : ''}">${DOW[i]}<span>${on ? '✓' : i === h.week.todayIndex ? 'วันนี้' : '–'}</span></div>`).join('') + '</div></div>'));
   const kt = knownTotal(h.known);
   if (kt.known) root.appendChild(el(`<a class="card knownline" id="knownLine" href="#results"><b>จำได้แล้ว ${kt.known} ข้อ</b><span class="small">แน่นแล้ว ${kt.firm}${kt.fixing ? ` · กำลังฝึก ${kt.fixing}` : ''} · ดูรายทักษะ</span></a>`));
@@ -119,7 +123,8 @@ export async function viewResults(root) {
   await syncJournal();
   root.appendChild(el(trophyCard()));
   root.appendChild(el(knownCard(h.known)));
-  root.appendChild(el(journalCard()));
+  root.appendChild(el(gameCard()));
+  const jc = journalCard(); if (jc) root.appendChild(el(jc));      // สมุดงานเขียน: แสดงเฉพาะคนที่เคยเขียนไว้ (ห้องฝึกเขียนถอดออก 30 ธ.ค.)
   root.appendChild(el(`<p class="small">สัปดาห์ ${h.pointer.week} จาก 12 · เซสชันเต็ม ${h.full_sessions} ครั้ง · เรียนแล้ว ${Math.floor(h.minutes / 60)} ชม. ${h.minutes % 60} นาที</p>`));
   root.appendChild(el(`<div class="card"><h2>ความพร้อมรายทักษะ</h2>${readyRows(h.readiness)}<p class="small">คำนวณจากคำตอบครั้งแรกใน 14 วันล่าสุด เป็นการประเมินจากแบบฝึกของเรา ไม่ใช่ผลสอบ</p></div>`));
   root.appendChild(el(cpCard(h)));

@@ -8,7 +8,7 @@ let fails = 0;
 const eq = (a, b, name) => { const ok = JSON.stringify(a) === JSON.stringify(b); console.log((ok ? 'PASS ' : 'FAIL ') + name + (ok ? '' : `  ได้ ${JSON.stringify(a)} ควรเป็น ${JSON.stringify(b)}`)); if (!ok) fails++; };
 const base = { week: w1, states: {}, day: 100, lastDay: 99, pace: 20, cfg };
 let s = A.buildSession({ ...base, kind: 'full', pointer: A.startPointer() });
-eq(s.steps.map((x) => x.step), ['review', 'learn', 'practice', 'use', 'close'], 'เซสชันเต็มมี 5 ขั้นตามลำดับ');
+eq(s.steps.map((x) => x.step), ['review', 'learn', 'practice', 'close'], 'เซสชันเต็มไม่มีขั้นเขียน (มติ 30 ธ.ค.)');
 eq([s.steps[0].ids.length, s.steps[1].check.length, s.steps[2].ids.length], [0, 2, 10], 'วันแรกยังไม่มีข้อทบทวน มีข้อเช็ก 2 และข้อฝึก 10');
 const states = { 'cefr-b1-w01-001': { due: 99, lapses: 0 }, 'cefr-b1-w01-013': { due: 100, lapses: 1 }, 'cefr-b1-w01-014': { due: 120, lapses: 0 } };
 s = A.buildSession({ ...base, kind: 'full', pointer: { week: 1, day: 2, part: 'a' }, states });
@@ -16,11 +16,17 @@ eq(s.steps[0].ids, ['cefr-b1-w01-001'], 'ทบทวนเฉพาะข้อ
 s = A.buildSession({ ...base, kind: 'short', pointer: { week: 1, day: 3, part: 'a' }, states });
 eq([s.steps.map((x) => x.step), s.advance, s.steps[0].ids], [['review'], false, ['cefr-b1-w01-001', 'cefr-b1-w01-013']], 'เซสชันสั้นมีแต่ทบทวน และไม่ขยับตัวชี้');
 s = A.buildSession({ ...base, kind: 'full', pointer: { week: 1, day: 5, part: 'a' } });
-eq(s.steps.map((x) => x.step), ['review', 'lab_prepare', 'lab_do', 'practice', 'close'], 'วันห้องฝึก');
+eq(s.steps.map((x) => x.step), ['review', 'practice', 'close'], 'วันที่ 5 เป็นทบทวนรวม ไม่มีห้องฝึกเขียน');
+eq([s.steps[0].ids.length, s.steps[1].ids.some(A.isFixId), s.steps[2].recap], [12, false, true], 'ทบทวนรวม 12 ข้อจากวันที่ 1–4 · ไม่มีข้อแก้ประโยค');
+{ const st = { 'cefr-b1-w01-005': { due: 999, wrong: 2, mastered: false }, 'cefr-b1-w01-003': { due: 999, wrong: 0, mastered: true }, 'cefr-b1-w01-061': { due: 1, wrong: 1 } };
+  const r = A.buildSession({ ...base, states: st, kind: 'full', pointer: { week: 1, day: 5, part: 'a' } });
+  eq([r.steps[0].ids[0], r.steps[0].ids.includes('cefr-b1-w01-003'), r.steps[0].ids.includes('cefr-b1-w01-061')], ['cefr-b1-w01-005', false, false], 'ทบทวนรวมเอาข้อที่เคยผิดก่อน ข้ามข้อที่แน่นแล้วและข้อแก้ประโยค'); }
+eq([A.sessionInfo(w1.sessions[4]).title, A.sessionInfo(w1.sessions[0]).title], ['ทบทวนรวมของสัปดาห์', w1.sessions[0].title_th], 'ชื่อวันที่ 5 ในหน้าวันนี้');
+eq(A.pickFixGame(['a', 'b', 'c', 'd'], new Set(['a', 'b']), 2, () => 0.5).sort(), ['c', 'd'], 'มินิเกมเลือกข้อที่ยังไม่เคยเล่นก่อน');
 s = A.buildSession({ ...base, kind: 'full', pointer: { week: 1, day: 6, part: 'a' } });
 eq([s.steps[0].step, s.steps[0].mock.items], ['mock', 20], 'วันที่ 6 เป็นชุดย่อย');
 const a = A.buildSession({ ...base, kind: 'full', pace: 10, pointer: { week: 1, day: 1, part: 'a' } }), b = A.buildSession({ ...base, kind: 'full', pace: 10, pointer: { week: 1, day: 1, part: 'b' } });
-eq([a.steps.map((x) => x.step), b.steps.map((x) => x.step)], [['review', 'learn'], ['practice', 'use', 'close']], 'จังหวะเบาแบ่งเซสชันเป็นสองวัน');
+eq([a.steps.map((x) => x.step), b.steps.map((x) => x.step)], [['review', 'learn'], ['practice', 'close']], 'จังหวะเบาแบ่งเซสชันเป็นสองวัน');
 eq(A.buildSession({ ...base, kind: 'full', lastDay: 90, pointer: A.startPointer() }).mode, 'comeback', 'หายไป 10 วัน เข้าโหมดกลับมาใหม่');
 const w2 = { ...w1, week: 2 };
 s = A.buildSession({ ...base, week: w2, kind: 'full', pointer: { week: 2, day: 1, part: 'a' }, oldPool: ['old-1', 'old-2', 'old-3'] });
