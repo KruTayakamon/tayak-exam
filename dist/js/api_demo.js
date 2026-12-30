@@ -2,7 +2,7 @@
 // ใช้ทดสอบและให้บอสลองเล่นโดยไม่ต้องมีฐานข้อมูล · ข้อมูลเนื้อหา (มีเฉลย) มาจาก DEMO_DATA ที่ build ใส่ให้เฉพาะ dist-demo/ ห้าม deploy
 // พฤติกรรมต้องตรงกับ supabase/functions/exam-api (สัญญาเดียวกัน) เพื่อให้หน้าเว็บสลับไปของจริงได้โดยไม่แก้
 import { knownBySkill, dayNo, srsUpdate, weekProgress, weekStart, projectFinish, recentRate, readiness, placementEstimate } from './engine/engine.mjs';
-import { buildSession, advancePointer, remainingSessions, startPointer, mockPlan, isFixId, pickFixGame, sessionInfo } from './engine/assemble.mjs';
+import { buildSession, advancePointer, remainingSessions, startPointer, mockPlan, isFixId, quickCards, QUICK_N, sessionInfo } from './engine/assemble.mjs';
 import { grade, strip } from './engine/grade.mjs';
 import { quote, PRODUCTS } from './engine/pricing.mjs';
 import { load, save, drop } from './store.js';
@@ -137,13 +137,12 @@ export const demoApi = {
       j[w] = { week: w, title: e.title || '', d1: e.d1 || '', d2: e.d2 || '', ts: e.ts, meta: { w1: e.w1, w2: e.w2, s1: e.s1, s2: e.s2, links: e.links, vocab: e.vocab } }; n++; }
     put(s); return { saved: n };
   },
-  async fixGame() {                                          // เหมือน exam-api fix_game · โหมดสาธิตเล่นได้ถึงสัปดาห์ที่เรียนอยู่
+  async quickGame(seen = []) {                               // เหมือน exam-api quick_game · ข้อไวยากรณ์ของสัปดาห์ที่เรียนถึงแล้ว
     const s = st(); if (!s.enrol) return { error: 'not_enrolled' };
     const re = new RegExp(`^cefr-${SITE.course}-w(\\d{2})-\\d{3}$`), maxW = Math.max(1, s.enrol.done ? 12 : s.enrol.week);
-    const pool = Object.values(globalThis.DEMO_DATA.items).filter((i) => i.kind === 'fix' && isFixId(i.id) && re.test(i.id) && Number(i.id.match(re)[1]) <= maxW).map((i) => i.id);
-    if (!pool.length) return { error: 'content_missing' };
-    const ids = pickFixGame(pool, new Set(s.events.filter((e) => e.mode === 'extra').map((e) => e.item)), 5);
-    return { ids, items: Object.fromEntries(ids.map((id) => [id, itemOf(id)])), weeks: maxW, total: pool.length };
+    const bodies = Object.values(globalThis.DEMO_DATA.items).filter((i) => re.test(i.id) && Number(i.id.match(re)[1]) <= maxW);
+    const cards = quickCards(bodies, new Set(seen), QUICK_N);
+    return cards.length ? { cards, weeks: maxW } : { error: 'content_missing' };
   },
   async report({ item_id, why }) { const s = st(); (s.reports ||= []).push({ item_id, why, at: Date.now() }); put(s); return { ok: true }; },
   // เฉพาะโหมดสาธิต: เลื่อนวัน และล้างข้อมูล

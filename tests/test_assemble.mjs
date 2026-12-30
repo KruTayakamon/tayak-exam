@@ -57,4 +57,17 @@ const oldPts = pts(mp.ids.filter((id) => id.startsWith('w1')));
 eq([pts(mp.ids), oldPts, mp.ids.filter((id) => id.startsWith('w2rd')).length], [20, 6, 1], 'สัปดาห์ 2: 20 คะแนน 6 คะแนนจากสัปดาห์ก่อน บทอ่านเป็นของสัปดาห์นี้');
 mp = A.mockPlan({ pool: [...poolW.filter((p) => p.week === 2)], week: 2, blueprint: bp, rng: () => 0.5 });
 eq([pts(mp.ids), mp.short], [20, {}], 'ไม่มีข้อสำรองสัปดาห์ก่อน → เติมจากสัปดาห์นี้จนครบ');
+// เกม ถูกหรือผิด?: ข้อเลือกตอบเว้นช่องเดียว → ประโยคถูก/ผิด · ข้อแก้ประโยค → wrong/answer · ข้อรวมประโยคและโจทย์มีภาษาไทยไม่ใช้
+const QB = [
+  { id: 'q1', kind: 'mcq', skill: 'gm', stem: 'She ____ to work every day.', answer: 0, choices: [{ t: 'goes', why: '++goes++' }, { t: 'go', why: 'she ต้องเติม -es' }] },
+  { id: 'q2', kind: 'fix', mode: 'fix', skill: 'gm', wrong: 'He are tired.', answer: 'He is tired.', why: 'he ใช้ ==is==' },
+  { id: 'q3', kind: 'fix', mode: 'join', skill: 'gm', parts: ['A.', 'B.'], answer: 'A and B.' },
+  { id: 'q4', kind: 'mcq', skill: 'gm', stem: 'เลือกคำ ____', answer: 0, choices: [{ t: 'a' }, { t: 'b' }] },
+  { id: 'q5', kind: 'mcq', skill: 'vo', stem: 'A ____ b.', answer: 0, choices: [{ t: 'x' }, { t: 'y' }] },
+];
+eq(QB.map(A.quickSource).map((x) => x && x.right), ['She goes to work every day.', 'He is tired.', null, null, null], 'quickSource: ใช้เฉพาะข้อไวยากรณ์ที่แปลงเป็นประโยคได้');
+let qc = A.quickCards(QB, new Set(), 8, () => 0.1);
+eq([qc.length, qc.every((c) => c.ok && c.s === c.right)], [2, true], 'quickCards: rng ต่ำ = ประโยคถูก');
+qc = A.quickCards(QB, new Set(['q1']), 1, () => 0.9);
+eq([qc[0].id, qc[0].ok, qc[0].s, qc[0].why], ['q2', false, 'He are tired.', 'he ใช้ is'], 'quickCards: การ์ดที่ยังไม่เห็นมาก่อน · ประโยคผิดพร้อมเหตุผล (ตัดมาร์กอัป)');
 console.log(fails ? `${fails} FAILED` : 'ALL PASS'); process.exit(fails ? 1 : 0);

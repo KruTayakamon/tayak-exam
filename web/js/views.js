@@ -93,7 +93,7 @@ export async function viewToday(root, go) {
   const short = el(`<button class="btn quiet" id="shortBtn" ${h.due ? '' : 'disabled'}>${h.due ? `วันนี้ยุ่ง ทบทวน 5 นาที (${h.due} ข้อถึงกำหนด)` : 'ยังไม่มีข้อถึงกำหนดทบทวน'}</button>`);
   short.addEventListener('click', () => go('session-short'));
   root.appendChild(short);
-  if (!h.content_missing) root.appendChild(el(gameCard()));          // มินิเกมจับผิดประโยค (มติบอส 30 ธ.ค.)
+  if (!h.content_missing) root.appendChild(el(gameCard()));          // มินิเกม ถูกหรือผิด? (มติบอส 30 ธ.ค.)
   root.appendChild(el(`<div class="card"><div class="row"><h2 class="grow" id="weekCount">สัปดาห์นี้ ${h.week.count} จาก ${h.week.goal} วัน</h2><span class="small">${h.week.streakWeeks ? `ต่อเนื่อง ${h.week.streakWeeks} สัปดาห์` : ''}</span></div><div class="week">` + h.week.days.map((on, i) => `<div class="${on ? 'done' : i === h.week.todayIndex ? 'today' : ''}">${DOW[i]}<span>${on ? '✓' : i === h.week.todayIndex ? 'วันนี้' : '–'}</span></div>`).join('') + '</div></div>'));
   const kt = knownTotal(h.known);
   if (kt.known) root.appendChild(el(`<a class="card knownline" id="knownLine" href="#results"><b>จำได้แล้ว ${kt.known} ข้อ</b><span class="small">แน่นแล้ว ${kt.firm}${kt.fixing ? ` · กำลังฝึก ${kt.fixing}` : ''} · ดูรายทักษะ</span></a>`));

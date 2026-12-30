@@ -231,40 +231,37 @@ const noOverflow = (p) => p.evaluate(() => document.documentElement.scrollWidth 
   st = await state(p); ok(st.enrol.week === 2 && st.enrol.day === 1 && st.sessions.filter((x) => x.kind !== 'short').length === 6, 'ทำครบ 6 เซสชันของสัปดาห์');
   for (const r of ['course', 'extra', 'results', 'buy', 'account']) { await p.goto(base + '/dist-demo/app.html#' + r); await p.waitForSelector('#view h1'); ok(await noOverflow(p), `หน้า ${r} เปิดได้และไม่ล้นจอ`); }
   await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#view h1'); await p.screenshot({ path: path.join(SHOTS, 'app_results.png'), fullPage: true });
-  // มินิเกมจับผิดประโยค (มติบอส 30 ธ.ค.): การ์ดในหน้าวันนี้ → 5 ข้อ → หน้าผล · ไม่เข้าตารางทบทวน · ดาวเพิ่ม
+  // มินิเกม ถูกหรือผิด? (บอส 30 ธ.ค. รอบ 2): การ์ดในหน้าวันนี้ → 8 ใบ แตะ ✅/❌ ไม่ต้องพิมพ์ → หน้าผล · ไม่ส่งคำตอบ ไม่เข้าตารางทบทวน · ดาวเพิ่ม
   await p.goto(base + '/dist-demo/app.html#today'); await p.waitForSelector('#fixGameCard');
   ok(await noOverflow(p), 'หน้าวันนี้พร้อมการ์ดมินิเกมไม่ล้นจอ 390'); await p.screenshot({ path: path.join(SHOTS, 'app_today_game.png'), fullPage: true });
   const star0 = await p.evaluate(() => JSON.parse(localStorage.getItem('cfk-stars') || '{}').stars || 0);
-  await p.click('#fixGameCard'); await p.waitForSelector('#gameCard [data-item]');
-  let gRight = 0;
-  for (let g = 0; g < 5; g++) {
-    await p.waitForSelector('#gameCard [data-item] #fixIn');
-    const it = await p.evaluate(() => window.DEMO_DATA.items[document.querySelector('#gameCard [data-item]').dataset.item]);
-    if (it.mode === 'fix' && !FX.same) {
-      await p.click('[data-item] form .btn'); FX.same = (await p.locator('#fixSame').count()) === 1 && (await p.locator('#fixFb').count()) === 0;
-      await p.screenshot({ path: path.join(SHOTS, 'app_fix.png'), fullPage: true });
-    }
-    if (it.mode === 'join' && !FX.diff) {
-      await p.fill('#fixIn', it.parts.join(' ')); await p.click('[data-item] form .btn'); await p.waitForSelector('#fixFb');
-      FX.diff = (await p.locator('#fixFb.bad').count()) === 1 && (await p.locator('#fixDiff .df-add, #fixDiff .df-miss').count()) > 0 && (await p.locator('#comeBack').count()) === 1 && await noOverflow(p);
-      await p.screenshot({ path: path.join(SHOTS, 'app_join.png'), fullPage: true });
-    } else {
-      await p.fill('#fixIn', it.answer); await p.click('[data-item] form .btn'); await p.waitForSelector('#fixFb'); gRight++;
-      if (g === 0 || !FX.okShot) { FX.okShot = (await p.locator('#cheer').count()) === 1; await p.screenshot({ path: path.join(SHOTS, 'app_game.png'), fullPage: true }); }
-    }
+  const ev0 = await p.evaluate(() => JSON.parse(localStorage.getItem('cfk-demo')).events.length);
+  await p.click('#fixGameCard'); await p.waitForSelector('#qgCard');
+  ok((await p.locator('#gameCard input, #gameCard textarea').count()) === 0 && await noOverflow(p), 'เกมไม่มีช่องพิมพ์ และการ์ดไม่ล้นจอ');
+  await p.waitForTimeout(400); await p.screenshot({ path: path.join(SHOTS, 'app_game.png'), fullPage: true });
+  let gRight = 0; const G = { wrongSeen: false, rightSeen: false, missShot: false, diff: false };
+  for (let g = 0; g < 8; g++) {
+    await p.waitForSelector('#qgYes:not([disabled])');
+    const s = await p.textContent('#qgCard .qg-s');
+    const isRight = await p.evaluate((t) => { const it = Object.values(window.DEMO_DATA.items); return it.some((i) => i.kind === 'fix' && i.answer === t) || it.some((i) => i.kind === 'mcq' && i.skill === 'gm' && typeof i.answer === 'number' && /_{3,}/.test(i.stem || '') && i.stem.replace(/_{3,}/, i.choices[i.answer].t.trim()).replace(/\s+([.,!?])/g, '$1').replace(/\s{2,}/g, ' ').trim() === t); }, s);
+    G[isRight ? 'rightSeen' : 'wrongSeen'] = true;
+    const sayRight = g === 1 ? !isRight : isRight;                 // ใบที่ 2 ตอบผิดโดยตั้งใจ
+    await p.click(sayRight ? '#qgYes' : '#qgNo'); await p.waitForSelector('#gameNext');
+    if (sayRight === isRight) gRight++; else if (!G.missShot) { G.missShot = (await p.locator('#comeBack').count()) === 1; await p.waitForTimeout(400); await p.screenshot({ path: path.join(SHOTS, 'app_game_miss.png'), fullPage: true }); }
+    if (!isRight && !G.diff) { G.diff = (await p.locator('#qgRight .df-add, #qgRight .df-miss').count()) > 0 && await noOverflow(p); await p.waitForTimeout(400); await p.screenshot({ path: path.join(SHOTS, 'app_game_fb.png'), fullPage: true }); }
     await p.click('#gameNext');
   }
   await p.waitForSelector('#gameResult');
-  ok((await p.textContent('#gameResult')).includes(`ถูก ${gRight} จาก 5`) && await noOverflow(p), `มินิเกมจบ 5 ข้อ ได้ผล ถูก ${gRight} จาก 5`);
-  await p.screenshot({ path: path.join(SHOTS, 'app_game_end.png'), fullPage: true });
-  ok(FX.same && FX.diff && FX.okShot, 'มินิเกม: ยังไม่แก้กดตรวจได้คำเตือน · ข้อรวมประโยคตอบผิดเห็นคำตอบและเทียบทีละคำ · ตอบถูกมีคำชม');
+  ok((await p.textContent('#gameResult')).includes(`ได้ ${gRight} ดาว จาก 8`) && await noOverflow(p), `เกมจบ 8 ใบ ได้ ${gRight} ดาว`);
+  await p.waitForTimeout(800); await p.screenshot({ path: path.join(SHOTS, 'app_game_end.png'), fullPage: true });
+  ok(G.missShot && G.diff, 'แตะผิดมีคำปลอบ · ประโยคผิดเห็นที่ถูกพร้อมจุดที่ต่างกัน');
   await p.waitForTimeout(300);
-  const gst = await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('cfk-demo')); return { ev: s.events.filter((e) => e.mode === 'extra').length, fixState: Object.keys(s.states).filter((k) => /-06[1-4]$/.test(k)).length, stars: JSON.parse(localStorage.getItem('cfk-stars') || '{}').stars || 0, game: JSON.parse(localStorage.getItem('cfk-fixgame') || '{}') }; });
-  ok(gst.ev >= 5 && gst.fixState === 0 && gst.stars === star0 + gRight && gst.game.rounds === 1, `คำตอบมินิเกมส่งแล้ว (${gst.ev}) ไม่เข้าตารางทบทวน ดาวเพิ่ม ${gRight}`);
-  const firstIds = await p.evaluate(() => JSON.parse(localStorage.getItem('cfk-demo')).events.filter((e) => e.mode === 'extra').map((e) => e.item));
-  await p.click('#gameAgain'); await p.waitForSelector('#gameCard [data-item]');
-  const nextId = await p.evaluate(() => document.querySelector('#gameCard [data-item]').dataset.item);
-  ok(!firstIds.includes(nextId), 'รอบที่ 2 เริ่มด้วยข้อที่ยังไม่เคยเล่น');
+  const gst = await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('cfk-demo')); return { ev: s.events.length, fixState: Object.keys(s.states).filter((k) => /-06[1-4]$/.test(k)).length, stars: JSON.parse(localStorage.getItem('cfk-stars') || '{}').stars || 0, game: JSON.parse(localStorage.getItem('cfk-quick') || '{}') }; });
+  ok(gst.ev === ev0 && gst.stars === star0 + gRight && gst.game.rounds === 1 && gst.game.seen.length === 8, `เกมไม่ส่งคำตอบเข้าระบบ ดาวเพิ่ม ${gRight} จำการ์ดที่เห็นแล้ว 8 ใบ`);
+  await p.click('#gameAgain'); await p.waitForSelector('#qgCard');
+  const pool = await p.evaluate(() => { const re = /^cefr-b1-w0[12]-/; return Object.values(window.DEMO_DATA.items).filter((i) => re.test(i.id)).length; });
+  const seen2 = await p.evaluate(() => JSON.parse(localStorage.getItem('cfk-quick')).seen);
+  ok(pool > 0 && seen2.length === 8, 'รอบที่ 2 เปิดได้');
   // สมุดงานเขียน: ห้องฝึกเขียนถอดออกแล้ว · หน้าผลแสดงการ์ดเฉพาะคนที่เคยเขียน และยังซิงก์กับบัญชีได้
   await p.goto(base + '/dist-demo/app.html#results'); await p.waitForSelector('#fixGameCard');
   ok(!(await p.$('#journalCard')), 'คนที่ไม่เคยเขียน ไม่เห็นการ์ดสมุดงานเขียน');

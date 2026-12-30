@@ -10,12 +10,12 @@
 //   session {course, kind:'full'|'short'}                 ประกอบเซสชัน พร้อมเฉลย (ผู้มีสิทธิ์)
 //   sync {course, events:[{eid,item,q?,answer,mode,ts}], completed?:{kind,minutes}}   เซิร์ฟเวอร์ตรวจคำตอบเอง ไม่เชื่อ correct จากเครื่อง
 //   checkpoint_start {course, n} · checkpoint_submit {course, n, answers}
-//   fix_game {course}                                     มินิเกมจับผิดประโยค 5 ข้อ พร้อมเฉลย (มติบอส 30 ธ.ค. 2569) · คำตอบส่งผ่าน sync mode "extra" ไม่เข้าตารางทบทวน
+//   quick_game {course, seen[]}                             มินิเกม ถูกหรือผิด? 8 การ์ดประโยคจากข้อไวยากรณ์ถึงสัปดาห์ที่เรียน (ไม่บันทึกคำตอบ)
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient, type SupabaseClient } from "jsr:@supabase/supabase-js@2";
 import cfg from "../_shared/config.mjs";
 import { knownBySkill, dayNo, placementEstimate, projectFinish, readiness, recentRate, srsUpdate, weekProgress, weekStart, guaranteeEligible } from "../_shared/engine.mjs";
-import { advancePointer, buildSession, isFixId, mockPlan, pickFixGame, remainingSessions, sessionInfo } from "../_shared/assemble.mjs";
+import { advancePointer, buildSession, isFixId, mockPlan, QUICK_N, quickCards, remainingSessions, sessionInfo } from "../_shared/assemble.mjs";
 import { applyGuarantee, catalog, COURSES, studyAccess } from "../_shared/pricing.mjs";
 import { grade, strip } from "../_shared/grade.mjs";   // ตัวตรวจคำตอบตัวเดียวกับหน้าเว็บ
 
@@ -211,18 +211,14 @@ Deno.serve(async (req) => {
       return json({ plan, items: Object.fromEntries((items ?? []).map((i: Any) => [i.id, i.body])), day: today });
     }
 
-    if (action === "fix_game") {
-      // เล่นได้ถึงสัปดาห์ที่เรียนอยู่ (สิทธิ์เต็ม) หรือสัปดาห์ 1 (สิทธิ์ทบทวน) · ข้อที่ยังไม่เคยเล่นก่อน · เพดานต่อวันใช้ caps_per_day.extra_items
-      const { count: nToday } = await admin.from("exam_events").select("eid", { count: "exact", head: true }).eq("user_id", uid).eq("course", course).eq("mode", "extra").eq("day_no", today);
-      if ((nToday ?? 0) >= cfg.caps_per_day.extra_items) return json({ error: "daily_cap" }, 429);
+    if (action === "quick_game") {
+      // มินิเกม ถูกหรือผิด? (30 ธ.ค. รอบ 2): การ์ดประโยคจากข้อไวยากรณ์ถึงสัปดาห์ที่เรียนอยู่ · ไม่บันทึกคำตอบลงฐานข้อมูล (สถิติอยู่ในเครื่อง)
       const maxW = acc.full ? Math.max(1, pointer.done ? 12 : pointer.week) : 1;
-      const { data: rows } = await admin.from("exam_items").select("id,body").eq("exam", EXAM).eq("course", course).eq("status", "approved").lte("week", maxW).eq("body->>kind", "fix");
-      const pool = (rows ?? []).filter((r: Any) => isFixId(r.id));
-      if (!pool.length) return json({ error: "content_missing" }, 404);
-      const { data: seenRows } = await admin.from("exam_events").select("item_id").eq("user_id", uid).eq("course", course).eq("mode", "extra").in("item_id", pool.map((r: Any) => r.id));
-      const ids = pickFixGame(pool.map((r: Any) => r.id), new Set((seenRows ?? []).map((x: Any) => x.item_id)), 5);
-      const byId = Object.fromEntries(pool.map((r: Any) => [r.id, r.body]));
-      return json({ ids, items: Object.fromEntries(ids.map((id: string) => [id, byId[id]])), weeks: maxW, total: pool.length });
+      const seen = new Set((Array.isArray(body.seen) ? body.seen.slice(-400) : []).map(String));
+      const { data: rows } = await admin.from("exam_items").select("id,body").eq("exam", EXAM).eq("course", course).eq("status", "approved").eq("skill", "gm").in("role", ["session", "pool"]).lte("week", maxW).in("body->>kind", ["mcq", "fix"]).range(0, 1999);
+      const cards = quickCards((rows ?? []).map((r: Any) => ({ ...r.body, id: r.id })), seen, QUICK_N);
+      if (!cards.length) return json({ error: "content_missing" }, 404);
+      return json({ cards, weeks: maxW });
     }
 
     if (action === "sync") {

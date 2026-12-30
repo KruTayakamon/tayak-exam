@@ -110,3 +110,34 @@ export function mockPlan({ pool, week, blueprint, seen = new Set(), rng = Math.r
   const c = pickMock(pool.filter((p) => !used.has(p.id)), b.short, seen, rng);  // ยังขาด → เติมจากข้อที่เหลือทั้งหมด
   return { ids: [...a.ids, ...b.ids, ...c.ids], short: c.short };
 }
+
+// มินิเกม "ถูกหรือผิด?" (บอส 30 ธ.ค. รอบ 2: เกมเดิมให้พิมพ์แก้ทั้งประโยค ดูซีเรียสและยากเกินไป)
+// แปลงข้อไวยากรณ์ที่มีอยู่เป็นการ์ดประโยคเดียว ผู้เล่นแตะ ✅ ถูก หรือ ❌ ผิด ไม่ต้องพิมพ์
+// ข้อเลือกตอบเว้นช่องเดียว → เติมคำตอบ = ประโยคถูก · เติมตัวลวง = ประโยคผิด (เหตุผลจาก why ของตัวลวง)
+// ข้อแก้ประโยค (mode fix) → wrong / answer · ข้อรวมประโยคไม่ใช้
+const THAI = /[\u0E00-\u0E7F]/;
+const BLANK = /_{3,}/;
+const plain = (s) => String(s ?? '').replace(/==|\+\+|~~/g, '');
+export function quickSource(body) {
+  if (!body) return null;
+  if (body.kind === 'fix' && body.mode === 'fix' && body.wrong && body.answer) return { id: body.id, right: body.answer, wrongs: [{ s: body.wrong, why: body.why }], why: body.why, th: body.th };
+  if (body.kind !== 'mcq' || body.skill !== 'gm' || !Array.isArray(body.choices) || typeof body.answer !== 'number') return null;
+  const stem = String(body.stem ?? '');
+  if ((stem.match(/_{3,}/g) || []).length !== 1 || THAI.test(stem) || stem.length > 140 || /\n/.test(stem)) return null;
+  if (body.choices.some((c) => THAI.test(c.t) || !String(c.t).trim() || String(c.t).split(/\s+/).length > 6)) return null;
+  const fill = (t) => stem.replace(BLANK, String(t).trim()).replace(/\s+([.,!?])/g, '$1').replace(/\s{2,}/g, ' ').trim();
+  const right = fill(body.choices[body.answer].t);
+  const wrongs = body.choices.map((c, k) => k === body.answer ? null : { s: fill(c.t), why: c.why }).filter((w) => w && w.s !== right);
+  if (!wrongs.length) return null;
+  return { id: body.id, right, wrongs, why: body.choices[body.answer].why, th: null };
+}
+export const QUICK_N = 8;
+export function quickCards(bodies, seen, n = QUICK_N, rng = Math.random, pRight = 0.4) {
+  const src = bodies.map(quickSource).filter(Boolean);
+  const pick = src.map((x) => ({ x, k: (seen.has(x.id) ? 1 : 0) + rng() * 0.999 })).sort((a, b) => a.k - b.k).slice(0, n).map((o) => o.x);
+  return pick.map((x) => {
+    const w = x.wrongs[Math.floor(rng() * x.wrongs.length)];
+    const ok = rng() < pRight;
+    return { id: x.id, s: ok ? x.right : w.s, ok, right: x.right, why: plain(ok ? x.why : (w.why || x.why)), th: x.th || null };
+  });
+}

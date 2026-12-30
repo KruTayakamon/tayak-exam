@@ -327,3 +327,27 @@ a.tag{text-decoration:none}
 .gtitle{font-size:1.2rem;margin:0}
 .gameend{text-align:center;align-items:center}
 .gameend .bigicon{font-size:3rem;line-height:1}
+/* เกม ถูกหรือผิด? (30 ธ.ค. รอบ 2) · การ์ดสีพาสเทล ปุ่มใหญ่สองปุ่ม ไม่มี text-shadow */
+.qg-top{align-items:center}
+.qg-dots{display:flex;gap:5px;flex:1;justify-content:center}
+.qg-dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.qg-dots i.done{background:var(--hl-o)} .qg-dots i.now{background:var(--accent);transform:scale(1.25)}
+.qg-score{font-weight:700;min-width:3.2em;text-align:right}
+.qg{gap:14px}
+.qg-ask{margin:0;text-align:center;color:var(--ink2)} .qg-ask b{color:var(--ink)}
+.qg-fire{display:inline-block;background:var(--hl-o);color:var(--ink);border-radius:999px;padding:0 10px;font-weight:700}
+.qg-card{position:relative;border-radius:22px;padding:30px 18px 26px;min-height:150px;display:flex;align-items:center;justify-content:center;border:2px solid var(--line)}
+.qg-card.t1{background:var(--hl-y)} .qg-card.t2{background:var(--hl-g)} .qg-card.t3{background:var(--hl-b)} .qg-card.t4{background:var(--hl-p)}
+.qg-card .spk{position:absolute;right:10px;bottom:10px;width:38px;height:38px}
+.qg-s{font-size:1.35rem;line-height:1.5;text-align:center;margin:0;color:var(--ink);font-weight:600}
+.qg-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.qg-b{min-height:78px;border-radius:20px;border:3px solid transparent;font:inherit;font-size:1.25rem;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;color:var(--ink)}
+.qg-b span{font-size:1.6rem;line-height:1}
+.qg-b.yes{background:var(--ok-soft);border-color:var(--ok)} .qg-b.no{background:var(--bad-soft);border-color:var(--bad)}
+.qg-b:disabled{opacity:.45;cursor:default} .qg-b.picked{opacity:1;outline:4px solid var(--hl-y);outline-offset:2px}
+.qg-fb{border-radius:18px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.qg-fb.ok{background:var(--ok-soft)} .qg-fb.no{background:var(--note)}
+.qg-head{display:flex;align-items:center;gap:10px;margin:0;font-size:1.15rem} .qg-head small{color:var(--ok);font-weight:700;margin-left:auto}
+.qg-fix{margin:0;font-weight:600} .qg-right{margin:0;font-size:1.15rem;line-height:1.6}
+.qg-why{margin:0} .qg-stars{font-size:1.4rem;letter-spacing:2px;margin:0;color:var(--ink2)}
+@media (prefers-reduced-motion:no-preference){.qg-card{animation:qgIn .25s ease-out}.qg-fb{animation:cheerIn .2s ease-out}@keyframes qgIn{from{opacity:0;transform:translateY(10px) rotate(-1deg)}to{opacity:1;transform:none}}}

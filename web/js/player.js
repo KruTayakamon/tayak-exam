@@ -302,8 +302,8 @@ export async function openSession(root, kind, onExit) {
       };
       fin.addEventListener('click', () => save(fin, 'จบเซสชัน', 'done'));
       body.appendChild(fin);
-      if (card.recap) {                                                       // วันทบทวนรวม: ชวนเล่นมินิเกมจับผิดประโยค (บันทึกเซสชันก่อนแล้วจึงไป)
-        const g = el('<div class="card gamecard" id="recapGame"><span class="gicon" aria-hidden="true">🔍</span><span class="grow"><b>ต่อด้วยมินิเกม จับผิดประโยค</b><span class="small">แก้ประโยคที่ผิดให้ถูก 5 ข้อ ไม่ถึง 3 นาที</span></span><button class="btn quiet" id="recapGameBtn">เล่นเลย</button></div>');
+      if (card.recap) {                                                       // วันทบทวนรวม: ชวนเล่นมินิเกม ถูกหรือผิด? (บันทึกเซสชันก่อนแล้วจึงไป)
+        const g = el('<div class="card gamecard" id="recapGame"><span class="gicon" aria-hidden="true">⚡</span><span class="grow"><b>ต่อด้วยเกม ถูกหรือผิด?</b><span class="small">แตะ ✅ หรือ ❌ 8 ประโยค ไม่ต้องพิมพ์ 2 นาทีจบ</span></span><button class="btn quiet" id="recapGameBtn">เล่นเลย</button></div>');
         const gb = g.querySelector('#recapGameBtn');
         gb.addEventListener('click', () => save(gb, 'เล่นเลย', 'fix'));
         body.appendChild(g);
